@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 42
+nb_cotes: 83
 tags:
   - index/matière
 ---
@@ -52,6 +52,47 @@ tags:
 - [[32J 39]] F (s.d.)
 - [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc (1895-1993)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
+- [[C4.E2.D1]] Assistance (2 dossiers) (1885-1944)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C6.E4.D1]] Etablissements charitables : Bureau de bienfaisance : Registre des délibérations de 1881 à 1888. Comptabilité 1877 à 1882 – 1883 à 1910 (1877-1910)
+- [[C6.E4.D2]] Etablissements charitables : Bureau de bienfaisance : Comptabilité de 1910 à 1923 & 1925 à 1938 (1910-1938)
+- [[C6.E4.D3]] Etablissements charitables (6 dossiers) (1848-1898)
+- [[C6.E4.D4]] Etablissements charitables (6 dossiers) (1898-1920)
+- [[C6.E4.D5]] Etablissements charitables (7 dossiers) (1920-1938)
+- [[C6.E4.D8]] Etablissements charitables (7 dossiers) (1910-1928)
+- [[C6.E4.D16]] Etablissements charitables : HÔPITAL : Dortoir des orphelins 1877. Travaux 1874. Métré des travaux 1842 à 1858. (1842-1877)
+- [[C7.E3.D11]] Justice ; Secours national (2 dossiers) (1962)
+- [[C7.E3.D13 bis]] Secours national ; Societe d'assurance, epargne, capitalisation ; Soupe d'entraide (3 dossiers) (1919-1944)
+- [[C7.E3.D14]] Mutualite : Société de secours mutuels : années 1903 – 1906 à 1909 (1903-1909)
+- [[C7.E6.D6]] Mutualite : Sociétés diverses de secours mutuels 1902 / 1913 (1902-1913)
+- [[C7.E8.D10]] Refugies & sinistres ; Souscriptions secours (3 dossiers) (1844-1920)
+- [[C7.E9.D2]] Etablissements charitables (3 dossiers) (1939-1957)
+- [[C9.E1.D6]] Souscriptions secours : Demande de souscription pour l'érection de divers monuments 1899 / 1905 (1899-1905)
+- [[C9.E3.D14]] Achats ; Associations ; Habitations a bon marche … (8 dossiers) (1922-1962)
+- [[C9.E4.D7]] Refugies & sinistres (5 dossiers) (1933-1956)
+- [[C9.E6.D32]] Bâtiments & edifices communaux ; Cultes (3 dossiers) (1863-1917)
+- [[C9.E7.D12]] Souscriptions secours : Souscription publique pour l'achat d'une couronne pour les obsèques du Président Carnot. Achat d'un buste du Président pour le Musée… (1894)
+- [[C9.E7.D13]] Souscriptions secours : Années 1870 – 1872 – 1873 – 1876 – 1877 (1870-1877)
+- [[C9.E7.D15]] Souscriptions secours : Allocations à des marins pêcheurs victimes de calamités 1900 / 1901 (1900-1901)
+- [[C11.E2.D14]] Refugies & sinistres / souscriptions secours : Inondations 1875 / 1876 Subventions, distributions diverses approuvées (1875-1876)
+- [[C11.E6.D3]] Mutualite (2 dossiers) (1903-1920)
+- [[C11.E6.D4]] Mutualite : Secours mutuels – Coopératives - Correspondance 1899 / 1921 (1899-1921)
+- [[C11.E6.D20]] Bâtiments & edifices communaux ; Instruction publique (6 dossiers) (1850-1882)
+- [[C13.E5.D4]] Mutualite : Secours mutuels : années 1894 à 1908 (1894-1908)
+- [[C13.E5.D5]] Mutualite : Secours mutuels : 1886 / 1893 (1886-1893)
+- [[C13.E5.D6]] Mutualite : Sociétés diverses de secours mutuels : Années 1896 à 1902 (1896-1902)
+- [[C13.E7.D2]] Souscriptions secours : Dossiers 1878 à 1889 Manquant (1878-1889)
+- [[C13.E7.D6]] Spectacles (3 dossiers) (1923-1927)
+- [[C13.E8.D1]] Instruction publique ; Reconstruction ; Reconstruction logements … (6 dossiers) (1940-1958)
+- [[C15.E2.D5]] Mutualite (2 dossiers) (1878-1907)
+- [[C21.E3.D4]] Mutualite (2 dossiers) (1903-1939)
+- [[C26.E11.D35]] Constructions ; Justice (2 dossiers)
+- [[C27.E1.D3]] Cimetieres (2 dossiers) (1835-1893)
+- [[Série R, registre 50]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1959-1960) (1959-1960)
+- [[Série R, registre 51]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1962-1964) (1962-1964)
+- [[Série R, registre 52]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1964-1968) (1964-1968)
+- [[Série non identifiée, chemise 45]] Assistance publique : protection des enfants du 1er âge… (2 dossiers) (1895-1925)
+- [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers) (1950-1981)
 
 ## Mes annotations
 

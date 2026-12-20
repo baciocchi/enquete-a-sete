@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 53
+nb_cotes: 69
 tags:
   - index/lieu
 ---
@@ -63,6 +63,22 @@ tags:
 - [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d (1974-2000)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
 - [[34J 2]] Ouvrages : 1958-2001 - Étang de Thau, Étang de rêves, Jacques ROURÉ, 2004 (s.d.)
+- [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers) (1856-1894)
+- [[C6.E2.D3]] Associations (7 dossiers) (1872-1899)
+- [[C7.E9.D5]] Biens communaux ; Ventes ; Voirie (12 dossiers) (1876-1968)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E9.D10]] Voirie (22 dossiers) (1835-1867)
+- [[C19.E5.D11]] Canaux ; Fêtes reception ceremonies ; Police (3 dossiers) (1909-1963)
+- [[C23.E2.D8]] Port de sete (6 dossiers) (1959-1969)
+- [[C23.E2.D11]] Chemins de fer ; Hydrocarbures ; Manifestations … (6 dossiers) (1960-1963)
+- [[C26.E11.D4]] Enquêtes diverses (2 dossiers) (1962-1966)
+- [[Documents divers, boîte 68]] Marché 23/81 : Construction école primaire III Ile de Thau (1982) (1982)
+- [[Documents divers, chemise 124]] Marchés publics – Groupe scolaire Ile de Thau 2ème tranche (1975-1978) (1975-1978)
+- [[Documents divers, chemise 131]] Marchés publics – Construction d'un groupe scolaire Ile de Thau (1974-1976) (1974-1976)
+- [[Documents divers, chemise 132]] Marchés publics – Construction d'un groupe scolaire Ile de Thau (1974-1976) (1974-1976)
+- [[Documents divers, chemise 156]] Marchés publics – Zup du Barrou – Construction d'une école maternelle Ile de Thau (17978-1981) [Date telle qu'écrite dans l'original (« 17978-1981 »),… (1981)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[ZI des Eaux Blanches, boîte 15]] Actes de vente notariés : à la société Albaracin des lots 90, 91 et 95… (4 dossiers) (1974-1977)
 
 ## Mes annotations
 

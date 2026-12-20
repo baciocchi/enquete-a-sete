@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 152
+nb_cotes: 200
 tags:
   - index/matière
 ---
@@ -162,6 +162,54 @@ tags:
 - [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
 - [[32J 40]] F (1845)
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[C3.E8.D3]] Hygiene publique (2 dossiers) (1903-1904)
+- [[C4.E3.D3]] Administration (3 dossiers) (1920-1928)
+- [[C6.E2.D2]] Associations (10 dossiers) (1872-1899)
+- [[C6.E5.D8]] Tramways electriques (9 dossiers) (1892-1941)
+- [[C6.E6.D9]] Bâtiments & edifices communaux ; Chasse ; Construction … (6 dossiers) (1954-2017)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C7.E1.D6]] Bâtiments & edifices communaux : Installation d'une sirène à l'usine hydraulique de la ville 1906 / 1914 (1906-1914)
+- [[C7.E8.D11]] Canaux ; Instruction publique ; Port de sete (8 dossiers) (1857-1912)
+- [[C7.E9.D20]] Eaux (2 dossiers) (1920-1921)
+- [[C9.E6.D8]] Hygiene publique : Établissements insalubres et dangereux : Distillerie de soufre Julien père & fils. Entrepôts des pétroles verdier Caen et Guernin ; Enquête… (1880-1890)
+- [[C9.E6.D32]] Bâtiments & edifices communaux ; Cultes (3 dossiers) (1863-1917)
+- [[C9.E7.D3]] Biens communaux (3 dossiers) (1894-1904)
+- [[C11.E2.D2]] Eaux (2 dossiers) (1903-1914)
+- [[C11.E4.D8]] Consulats ; Port de sete (10 dossiers) (1927-1958)
+- [[C11.E5.D1]] Entrepôt reel des douanes (3 dossiers) (1913-1946)
+- [[C13.E4.D5]] Oeuvres sociales ; Urbanisme (5 dossiers) (1896-1962)
+- [[C13.E8.D16]] Eaux (3 dossiers) (1910-1920)
+- [[C15.E9.D10]] Voirie (22 dossiers) (1835-1867)
+- [[C18.E8.D5]] Hygiene publique (7 dossiers) (1849-1938)
+- [[C19.E9.D1]] Tramways electriques (2 dossiers)
+- [[C19.E9.D2]] Entrepôt reel des douanes (2 dossiers) (1912-1936)
+- [[C25.E1.D7]] Bâtiments & edifices communaux : Collège Technique (École pratique de commerce et d'industrie) Devis, plans, minutes, projets divers 1889 / 1941 (1889-1941)
+- [[C25.E3.D1]] Assainissement : Projet d'assainissement Évacuation des eaux-vannes ménagères et industrielles Plan, devis, note de calculs 1933 (1933)
+- [[C25.E3.D10]] Assainissement : Chemise N° 8 : normalisations, cartes industrielles, microfilms... Chemise N° 9 : Assainissement, hygiène, fosses septiques... Chemise N° 10 :… (1940-1950)
+- [[C25.E4.D5]] Eaux : Usine Élévatoire de la Caraussane Ensemble de l'installation, plans, pompes, chaudières, moteurs...1902/1903 (1902-1903)
+- [[C26.E11.D4]] Enquêtes diverses (2 dossiers) (1962-1966)
+- [[C26.E11.D5]] Enquêtes diverses (2 dossiers)
+- [[C26.E11.D29]] Hygiene publique (2 dossiers)
+- [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers) (1960-1979)
+- [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers… (1845-1984)
+- [[Documents divers, boîte 9]] Demandes d'accord préalable dont : (Projet construction usine Eaux Blanches Société Produits Chimiques d'Auby) (1964-1965) (1964-1965)
+- [[Questions (sans cote)]] Campings municipaux : convention d'exploitation entre la Ville de Sète et l'association «… (3 dossiers) (1965-1984)
+- [[Versement des Services techniques, chemise 2]] Usine hydraulique du quai des Moulins : construction d'un logement de fonction : devis, situations, pièces écrites… (1947-1976) (1947-1976)
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
+- [[ZI des Eaux Blanches, boîte 11]] Actes de vente notariés : aux Ets Larosa des lots 13 et 14… (4 dossiers) (1974-1975)
+- [[ZI des Eaux Blanches, boîte 19]] Syndicat mixte d'équipement de Sète – Bordereau général adjudication travaux de voirie… (2 dossiers) (1965)
+- [[ZI des Eaux Blanches, boîte 24]] 1 chemise zone de gypse : Liste des acquéreurs I plan II autorisation donnée au président de signer les actes de vente ; 1 chemise nouveau plan parcellaire du… (1974)
+- [[ZI des Eaux Blanches, boîte 26]] Aménagement des V.R.D de la zone de gypse… (2 dossiers) (1975-1977)
+- [[ZI des Eaux Blanches, boîte 30]] Syndicat mixte d'équipement de la zone industrielle des Etangs – Budget 1965 à 1977… (3 dossiers) (1965-1977)
+- [[ZI des Eaux Blanches, boîte 32]] Comptes de gestion 1966 à 1973… (7 dossiers) (1965-1973)
+- [[ZI des Eaux Blanches, boîte 33]] Zone Industrielle : Remblaiement de l'étang – 2. Un dossier : emprunt supplémentaire de… (2 dossiers) (1970-1971)
+- [[ZI des Eaux Blanches, boîte 34]] Caisse des Dépôts et Consignations Prêt de 1. 000… (3 dossiers) (1971-1972)
+- [[ZI des Eaux Blanches, boîte 35]] 1. Subvention exceptionnelle de 100M d'anciens francs + bilan de la Zone Industrielle… (3 dossiers) (1973-1978)
+- [[ZI des Eaux Blanches, boîte 38]] Implantation d'industries – Listes de demandeurs, dossiers pour les parcelles A18 à A72… (2 dossiers) (1968-1970)
+- [[ZI des Eaux Blanches, boîte 39]] Syndicat mixte d'Equipement de la Zone Industrielle des Etangs des Eaux Blanches… (2 dossiers) (1970-1971)
+- [[ZI des Eaux Blanches, boîte 6]] 1 chemise : administration Arraut : décentralisation industrielle – dossiers… (2 dossiers) (1960-1967)
+- [[ZI des Eaux Blanches, boîte 7]] Syndicat mixte d'équipement de la Z.I Correspondance avec diverses sociétés industrielles… (2 dossiers) (1972-1979)
+- [[ZI des Eaux Blanches, boîte 8]] Non respect du cahier des charges des sociétés Albaracin/Delmas/SCI Parc… (5 dossiers) (1974-1984)
 
 ## Mes annotations
 

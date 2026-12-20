@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 11
+nb_cotes: 12
 tags:
   - index/lieu
 ---
@@ -21,6 +21,7 @@ tags:
 - [[11J 1]] DON DE M (1805-2005)
 - [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
 - [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois (1978-2000)
+- [[ZI des Eaux Blanches, boîte 11]] Actes de vente notariés : aux Ets Larosa des lots 13 et 14… (4 dossiers) (1974-1975)
 
 ## Mes annotations
 

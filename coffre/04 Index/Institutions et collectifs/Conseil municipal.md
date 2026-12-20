@@ -1,6 +1,6 @@
 ---
 type: institution
-nb_cotes: 29
+nb_cotes: 30
 tags:
   - index/institution
 ---
@@ -39,6 +39,7 @@ tags:
 - [[14J 5]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Tempête…
 - [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au… (1970-1982)
 - [[32J 40]] F (1845)
+- [[Série R, boîte 8]] Sète-station climatique : demande de classement, correspondance et rapports divers, séances officieuses du Conseil municipal, correspondance avec les… (1896-1914)
 
 ## Mes annotations
 

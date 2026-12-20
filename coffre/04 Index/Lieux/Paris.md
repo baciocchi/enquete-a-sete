@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 27
+nb_cotes: 29
 tags:
   - index/lieu
 ---
@@ -37,6 +37,8 @@ tags:
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
 - [[33J 11]] Ouvrages et documents sur les joutes : 1956-1997 - Les joutes à Sète, Louis Paul Blanc Centre culturel Sétois 4… (s.d.)
+- [[C11.E8.D11]] Police (6 dossiers) (1952-1959)
+- [[C11.E9.D6]] Eaux ; Fêtes reception ceremonies (2 dossiers) (1899-1919)
 
 ## Mes annotations
 

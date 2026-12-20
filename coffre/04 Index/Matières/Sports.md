@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 72
+nb_cotes: 126
 tags:
   - index/matière
 ---
@@ -82,6 +82,60 @@ tags:
 - [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995 (1963-1998)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
 - [[34J 6]] Société Nationale de Sauvetage en Mer « annal du sauvetage maritime », 1977
+- [[C3.E3.D14]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers) (1901-1904)
+- [[C5.E4.D1]] Associations / sports : Direction du Foot Ball Club de Sète Important : dossier provenant du Cabinet du Secrétaire Général. Ne doit être ni communiqué ni… (1965)
+- [[C6.E2.D2]] Associations (10 dossiers) (1872-1899)
+- [[C6.E2.D3]] Associations (7 dossiers) (1872-1899)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C6.E2.D5]] Associations (8 dossiers) (1920-1947)
+- [[C6.E2.D8]] Associations (2 dossiers) (1901-1945)
+- [[C6.E2.D9]] Associations (6 dossiers) (1920-1949)
+- [[C6.E3.D10]] Associations (5 dossiers) (1902-1961)
+- [[C6.E5.D8]] Tramways electriques (9 dossiers) (1892-1941)
+- [[C6.E6.D5]] Tramways electriques (7 dossiers) (1932-1934)
+- [[C6.E6.D7]] Fêtes reception ceremonies ; Oeuvres sociales ; Sports (3 dossiers) (1947-1955)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C7.E4.D20]] Chemins de fer / transports : Dossier de la création des chemins de fer à Cette en 1853 (1853)
+- [[C7.E9.D11]] Transports (6 dossiers) (1930-1961)
+- [[C9.E3.D10]] Associations ; Instruction publique (13 dossiers) (1920-1959)
+- [[C9.E7.D22]] Associations ; Domaines ; Fêtes reception ceremonies … (10 dossiers) (1929-1963)
+- [[C9.E8.D3]] Associations ; Port de sete ; Sports … (4 dossiers) (1903-1964)
+- [[C9.E8.D4]] Sports (2 dossiers) (1934-1957)
+- [[C9.E8.D6]] Associations ; Hygiene publique (4 dossiers) (1913-1965)
+- [[C11.E4.D5]] Associations ; Voirie (4 dossiers) (1879-1958)
+- [[C11.E5.D4]] Achats ; Bâtiments & edifices communaux ; Baux … (7 dossiers) (1929-1954)
+- [[C11.E8.D11]] Police (6 dossiers) (1952-1959)
+- [[C12.E2.D14]] Fêtes reception ceremonies : Concours de gymnastique 1906 – 1907 (1906-1907)
+- [[C12.E3.D12]] Fêtes reception ceremonies (15 dossiers) (1789-1932)
+- [[C13.E3.D17]] Bâtiments & edifices communaux ; Instruction publique (11 dossiers) (1871-1921)
+- [[C13.E5.D20]] Police (8 dossiers) (1933-1965)
+- [[C13.E7.D25]] Cie nationale du rhône ; Eclairage (4 dossiers) (1925-1951)
+- [[C13.E8.D15]] Hygiene publique ; Justice ; Sports (3 dossiers) (1930-1947)
+- [[C14.E3.D8]] Port de sete : Transport et manutention des liquides inflammables : arrêté préfectoral du 25 juillet 1959 (1959)
+- [[C14.E5.D12]] Transports : Cars Urbains : affaires diverses 1937 à 1942 (1937-1942)
+- [[C14.E7.D10]] Etablissements charitables ; Sports (2 dossiers) (1947-1959)
+- [[C14.E9.D10]] Fêtes reception ceremonies (2 dossiers) (1930)
+- [[C17.E7.D6]] Transports : Voitures de place Modification au règlement 1921 (1921)
+- [[C18.E8.D4]] Sports : Années 1941 – 1947 – 1948 (1941-1948)
+- [[C19.E3.D8]] Fêtes reception ceremonies : Championnat de France de Gymnastique et cinquantenaire de la Sétoise 1934 (1934)
+- [[C23.E2.D11]] Chemins de fer ; Hydrocarbures ; Manifestations … (6 dossiers) (1960-1963)
+- [[C25.E1.D26]] Bâtiments & edifices communaux : Cité Technique : soumissions, plans, équipements sportifs, électricité 1960 (1960)
+- [[C26.E11.D21]] Bâtiments & edifices communaux : Chai Bisset : Aménagement des salles spécialisées Aménagement d'un centre sport et jeunesse dans l'ancien chai Bisset (1… (1963-1970)
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[C26.E11.D55]] Associations : Amicale des clubs amateurs 1959 / 67 La Sétoise 1959 / 1964 Basket Ball de Sète jusqu'en 1961 Tournois Jouteurs Sétois 1965 Stade Olympien… (1958-1976)
+- [[Documents divers, boîte 137]] Marchés publics – Centre omnisports ex chais Bisset – Dossiers d'admission – 1er et 2ème temps demande de candidats (1965) (1965)
+- [[Documents divers, boîte 138]] Marchés publics – Centre omnisports ex chais Bisset – Dossiers d'admission lots groupés (1965) (1965)
+- [[Documents divers, boîte 139]] Marchés publics – Centre omnisports ex chais Bisset et stade Paul Langevin (1964-1969) (1964-1969)
+- [[Documents divers, boîte 140]] Marchés publics – Centre omnisports ex chais Bisset et stade Paul Langevin (1964-1969) (1964-1969)
+- [[Documents divers, boîte 141]] Marchés publics – Maison des Jeunes Centre médico-sportif ex chais Bisset (1964-1970) (1964-1970)
+- [[Documents divers, boîte 69]] Centre omnisport du Barrou – Construction d'un gymnase (1981) (1981)
+- [[Documents divers, boîte 92]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1965) (1965)
+- [[Documents divers, chemise 91]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1965) (1965)
+- [[Documents divers, chemise 93]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1964-1967) (1964-1967)
+- [[Documents divers, chemise 98]] Marchés publics – Lycée Paul Valéry – Grosses réparations et aménagement installations d'éducation physique et sportive (1961-1965) (1961-1965)
+- [[Versement des Services techniques, boîte 10]] Aménagement équipements sportifs de la Ville de Sète : Stand J.B Marty… (7 dossiers) (1960-1978)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[ZI des Eaux Blanches, boîte 16]] Actes de vente notariés : à la So.Lu.Co (société luzienne de conserve) de la parcelle de… (5 dossiers) (1977-1979)
 
 ## Mes annotations
 

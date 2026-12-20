@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 54
+nb_cotes: 55
 tags:
   - index/matière
 ---
@@ -64,6 +64,7 @@ tags:
 - [[6H 33]] Prisonniers de guerre, réquisition, recensement des Israélites domiciliés à Sète, service des étrangers : contrôles des… (1943-1948)
 - [[3K 3]] Visite de son altesse la Bégum Aga Khan à l’occasion de la fête locale (1958) ; réception de Monsieur l’ambassadeur de… (1950-1972)
 - [[32J 21]] Études de monsieur A
+- [[C6.E2.D3]] Associations (7 dossiers) (1872-1899)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 28
+nb_cotes: 33
 tags:
   - index/lieu
 ---
@@ -38,6 +38,11 @@ tags:
 - [[24Fi 10]] Plan Abri 23 rue Hôtel de Ville sans date (s.d.)
 - [[24Fi 11]] Plan Abri 23 rue de l'Hôtel de Ville ([1940])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C2.E9.D8]] Bâtiments & edifices communaux ; Hygiene publique ; Voirie (6 dossiers) (1888-1894)
+- [[C7.E9.D2]] Etablissements charitables (3 dossiers) (1939-1957)
+- [[C11.E6.D20]] Bâtiments & edifices communaux ; Instruction publique (6 dossiers) (1850-1882)
+- [[C13.E10.D7]] Bâtiments & edifices communaux ; Etablissements charitables (5 dossiers) (1880-1897)
+- [[C25.E1.D25]] Bâtiments & edifices communaux : Hôtel de ville : plans divers, réfection de la salle des mariages, aménagement d'un cabinet d'aisance, installation de… (1920-1930)
 
 ## Mes annotations
 

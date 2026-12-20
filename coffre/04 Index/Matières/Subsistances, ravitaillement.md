@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 136
+nb_cotes: 138
 tags:
   - index/matière
 ---
@@ -146,6 +146,8 @@ tags:
 - [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
 - [[3H 3]] Champ de tir et de manœuvres : terrain Vivarez à Frontignan (1846, 1856-1857), terrain du Lazaret (1868-1869),… (1846-1869)
 - [[1K 493]] Listes des électeurs : tonneliers en vieux, rabatteurs et soutireurs, cordonniers, bourreliers, boulangers, chapeliers,… (1890-1903)
+- [[C6.E2.D3]] Associations (7 dossiers) (1872-1899)
+- [[C13.E2.D2]] Instruction publique : Collège : fournitures : pain – viande 1876 – 1877 (1876-1877)
 
 ## Mes annotations
 

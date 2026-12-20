@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 95
+nb_cotes: 104
 tags:
   - index/lieu
 ---
@@ -105,6 +105,15 @@ tags:
 - [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
 - [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :… (1979-1991)
 - [[32J 34]] Gérard TALON : 1972-1994 - Émile REYNAUD 1844-1918, (1972) copie
+- [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers) (1934-1966)
+- [[C9.E7.D18]] Voirie : Égouts : Construction d'un égout au chemin de Saint Clair : 1875 (1875)
+- [[C9.E8.D1]] Eclairage ; Hygiene publique ; Urbanisme (11 dossiers) (1938-1966)
+- [[C25.E3.D13]] Assainissement : Assainissement de la zone à urbaniser dite : « Saint Clair » Adjudication du 24 novembre 1966 (1966)
+- [[Documents divers, boîte 160]] Marchés publics – Assainissement Z.U du Mont Saint Clair 1ère tranche 2ème tranche – Réseaux Château Vert (1962-1963) (1962-1963)
+- [[Documents divers, boîte 161]] Marchés publics – Assainissement Z.U du Mont Saint Clair 1ère tranche 2ème tranche – Réseaux Château Vert (1963-1970) (1963-1970)
+- [[Documents divers, boîte 184]] Marchés publics – Eau potable divers secteurs Ville et Z.U Mont Saint Clair [Pas de date dans l'original]
+- [[Documents divers, chemise 165]] Marchés publics – Z.U Saint Clair voies 12 et 16 1er tronçon et rue Caraussane (1962, 1969, 1971) (1962-1971)
+- [[Série W (sans cote)]] Construction d'un pont sur le canal de La Peyrade – Marché 2/93 (1993) — 1 chemise à… (2 dossiers) (1993-2013)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 451
+nb_cotes: 480
 tags:
   - index/matière
 ---
@@ -461,6 +461,35 @@ tags:
 - [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents (1985-1988)
 - [[32J 49]] Registres des actes GRANGENT, RATYÉ et ARTAUD (1780-1815) copies (s.d.)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C2.E9.D7]] Bâtiments & edifices communaux ; Hygiene publique ; Postes telegraphes … (5 dossiers) (1894-1899)
+- [[C6.E4.D5]] Etablissements charitables (7 dossiers) (1920-1938)
+- [[C6.E4.D8]] Etablissements charitables (7 dossiers) (1910-1928)
+- [[C7.E1.D15]] Voirie (3 dossiers) (1891-1904)
+- [[C7.E9.D4]] Voirie (5 dossiers) (1726-1958)
+- [[C9.E1.D14]] Voirie (2 dossiers) (1896-1966)
+- [[C9.E2.D2]] Voirie : Reconnaissance des chemins ruraux N° 36, 40, 42, 43, 80, 81, 82, 87, 88. (Enquête 1923) [Dossier pris par les Services techniques le 14 mars 1966;… (1923-2016)
+- [[C9.E2.D3]] Voirie : Reconnaissance des chemins ruraux N° 18, 78, 79, 27, 28, 29, 31, 38, 39, 83, 84, : 1922 / 1923 [Dossier pris par les Services techniques le 14 mars… (1922-2016)
+- [[C9.E2.D5]] Voirie : Reconnaissance et élargissement des chemins ruraux N° 17 & 33. 1903 à 1905 [Dossier pris par les Services techniques le 14 mars 1966; Manquant le 17… (1903-2016)
+- [[C9.E4.D4]] Cimetieres : Entretien des sépultures militaires Correspondance diverse 1929 à 1957 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour… (1929-1976)
+- [[C9.E6.D23]] Voirie (2 dossiers) (1893-1966)
+- [[C9.E9.D6]] Voirie (2 dossiers) (1892-1966)
+- [[C9.E9.D7]] Voirie (3 dossiers) (1902-1966)
+- [[C11.E5.D38]] Voirie : Chemins vicinaux et ruraux : Reconnaissance des chemins ruraux N° 11, 12, 10, 15, 16, 20, 49, 86. [Dossier pris par les Services techniques le 14 mars… (1966)
+- [[C11.E7.D21]] Bâtiments & edifices communaux : Agrandissement École Renaissance 1899 (1899)
+- [[C11.E9.D36]] Colonies de vacances ; Urbanisme (4 dossiers) (1910-1950)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C14.E5.D9]] Bâtiments & edifices communaux : Acquisition de l'immeuble BERTIN-SANS École Renaissance 1924 (1924)
+- [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers) (1889-1925)
+- [[C14.E8.D14]] Biens communaux ; Voirie (4 dossiers) (1904-1966)
+- [[C15.E5.D5]] Mutualite (3 dossiers) (1898-1928)
+- [[C15.E6.D11]] Biens communaux ; Voirie (7 dossiers) (1868-1968)
+- [[C18.E9.D1]] Oeuvres sociales (6 dossiers) (1930-1949)
+- [[C25.E1.D25]] Bâtiments & edifices communaux : Hôtel de ville : plans divers, réfection de la salle des mariages, aménagement d'un cabinet d'aisance, installation de… (1920-1930)
+- [[C25.E1.D31]] Bâtiments & edifices communaux : École Renaissance : plans, construction de classes 1900 / 1909 (1900-1909)
+- [[Documents divers, chemise 113]] Marchés publics – Ecole La Renaissance – Aménagement et extension (1960, 1966-1967) (1960-1967)
+- [[Documents divers, chemise 114]] Marchés publics – Ecole La Renaissance – Aménagement et extension (1967-1969) (1967-1969)
+- [[Série R, boîte 46]] Registres d'inscriptions des élèves – Louis Pasteur 2 registres (1936-1958 ;… (2 dossiers) (1936-1969)
+- [[Série R, boîte 9]] Sète-station climatique : enquête sur la demande de classement, vœux divers tendant à la reconnaissance, correspondance et divers (1910-1949) (1910-1949)
 
 ## Mes annotations
 

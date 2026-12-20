@@ -1,6 +1,6 @@
 ---
 type: institution
-nb_cotes: 22
+nb_cotes: 28
 tags:
   - index/institution
 ---
@@ -32,6 +32,12 @@ tags:
 - [[6J 10]] 1 chemise : Brouillon Sète, un port non autonome, exposé fait le 16 décembre 1983 par les Professeurs M (1962-1999)
 - [[14J 5]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Tempête…
 - [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
+- [[C4.E3.D3]] Administration (3 dossiers) (1920-1928)
+- [[C7.E8.D11]] Canaux ; Instruction publique ; Port de sete (8 dossiers) (1857-1912)
+- [[C11.E4.D8]] Consulats ; Port de sete (10 dossiers) (1927-1958)
+- [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers) (1960-1979)
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
+- [[ZI des Eaux Blanches, boîte 32]] Comptes de gestion 1966 à 1973… (7 dossiers) (1965-1973)
 
 ## Mes annotations
 

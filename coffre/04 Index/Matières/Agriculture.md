@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 50
+nb_cotes: 52
 tags:
   - index/matière
 ---
@@ -60,6 +60,8 @@ tags:
 - [[11J 1]] DON DE M (1805-2005)
 - [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[C26.E11.D5]] Enquêtes diverses (2 dossiers)
+- [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers) (1960-1979)
 
 ## Mes annotations
 

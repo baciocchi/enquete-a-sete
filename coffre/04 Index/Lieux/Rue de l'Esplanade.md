@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 16
+nb_cotes: 18
 tags:
   - index/lieu
 ---
@@ -26,6 +26,8 @@ tags:
 - [[1Fi 632]] 31-CETTE-La Rue de l'Esplanade-LL ([Colorisée-avant 1928])
 - [[1Fi 642]] CETTE-Esplanade et Rue de l'Esplanade ([Cliché J, Mathieu-Dauphin, Cette-Galeries Cettoises-avant 1928])
 - [[1Fi 732]] 30-CETTE-Le Pont sur le Canal et la Rue de l'Esplanade-LL ([avant 1928])
+- [[C7.E7.D16]] Voirie (3 dossiers) (1903-1929)
+- [[C11.E9.D31]] Tramways electriques ; Voirie (4 dossiers) (1861-1900)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 155
+nb_cotes: 167
 tags:
   - index/matière
 ---
@@ -165,6 +165,18 @@ tags:
 - [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration (1940-1971)
 - [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
 - [[32J 55]] Planisphère couleur 92 X 59 (s.d.)
+- [[C7.E3.D1]] Associations ; Biens communaux (2 dossiers) (1880-1912)
+- [[C7.E9.D5]] Biens communaux ; Ventes ; Voirie (12 dossiers) (1876-1968)
+- [[C9.E2.D9]] Voirie : Chemin vicinal ordinaire N° 1. Tableau des offres d'indemnités aux propriétaires et copie des jugements 1890 [Manquant le 17 novembre 2016] (1890-2016)
+- [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers) (1928-1960)
+- [[C17.E5.D1]] Bâtiments & edifices communaux ; Voirie (6 dossiers) (1882-1905)
+- [[C18.E2.D1]] Biens communaux : Titres de propriétés années 1850 à 1888 (1850-1888)
+- [[C18.E2.D2]] Biens communaux : Titres de propriétés années 1887 à 1889 (1887-1889)
+- [[C26.E11.D3]] Voirie : Délaissés divers : Aménagement d'un carrefour ; Demande Bonfils, Stento, Marchand. Voirie correspondance chemins ruraux. Aménagement du carrefour du… (1968-1970)
+- [[C26.E11.D8]] Voirie : Acte de vente par Henri Sèbe en faveur de la ville de Sète. 1 bordereau vente d'une propriété communale nommée « Villa Saint Henri. 1 chemise : titres…
+- [[C26.E11.D12]] Constructions : Ville de Sète-Coopérative d'organisation du bâtiment France Sud. Château Vert : différents travaux '+ extraits du plan cadastral
+- [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers… (1845-1984)
+- [[ZI des Eaux Blanches, boîte 7]] Syndicat mixte d'équipement de la Z.I Correspondance avec diverses sociétés industrielles… (2 dossiers) (1972-1979)
 
 ## Mes annotations
 

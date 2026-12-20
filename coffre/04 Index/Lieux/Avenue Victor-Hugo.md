@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 16
+nb_cotes: 20
 tags:
   - index/lieu
 ---
@@ -26,6 +26,10 @@ tags:
 - [[14Fi 108]] Cliché négatif sur plaque de verre représentant l'ancien collège avenue Victor Hugo 12 X 9 cm (s.d.)
 - [[18Fi 41]] Plan Perron et Théâtre avenue Victor Hugo sans date (s.d.)
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C11.E9.D30]] Voirie (3 dossiers) (1888-1899)
+- [[C15.E7.D2]] Voirie (6 dossiers) (1860-1932)
+- [[C20.E4.D4]] Reconstruction ; Urbanisme ; Voirie (8 dossiers) (1929-1960)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
 
 ## Mes annotations
 

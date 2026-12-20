@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 13
+nb_cotes: 16
 tags:
   - index/lieu
 ---
@@ -23,6 +23,9 @@ tags:
 - [[1Fi 717]] 54-CETTE-Le Pont National et le Quai de Bosc ([avant 1928])
 - [[1Fi 764]] 2170-Cette-Quai de Bosc & Pont National ([Colorisée-1910])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C7.E9.D25]] Eaux (5 dossiers) (1860-1893)
+- [[C14.E8.D7]] Eaux (4 dossiers) (1881-1882)
+- [[C26.E11.D11]] Bâtiments & edifices communaux ; Voirie (2 dossiers) (1965-1972)
 
 ## Mes annotations
 

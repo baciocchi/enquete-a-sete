@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 40
+nb_cotes: 45
 tags:
   - index/lieu
 ---
@@ -50,6 +50,11 @@ tags:
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
 - [[6J 4]] Documents photocopiés : La presse sétoise de 1819 à 1875 par Roland ANDRÉANI 1820-1995 - 24,5 X 16 cm (s.d.)
 - [[7J 1]] Journal de Cette Janvier à Juin 1910 - Rédaction et Administration : 5 quai de Bosc, Cette (1910)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E4.D4]] Hygiene publique (6 dossiers) (1880-1930)
+- [[C17.E5.D8]] Voirie (11 dossiers) (1870-1887)
+- [[C26.E11.D3]] Voirie : Délaissés divers : Aménagement d'un carrefour ; Demande Bonfils, Stento, Marchand. Voirie correspondance chemins ruraux. Aménagement du carrefour du… (1968-1970)
 
 ## Mes annotations
 

@@ -80,6 +80,11 @@ def sort_key(r):
     if r["source"] == "mod":
         ss = r["sous_serie"] or ""
         return (1, ORDRE_MOD.index(r["serie"]), int(re.match(r"\d+", ss).group()), num(c), c)
+    if r["source"] == "CED":
+        m = re.match(r"^C(\d+)(bis)?(?:\.E(\d+))?(?:\.D(\d+))?", c)
+        if m:
+            return (4, int(m.group(1)), 1 if m.group(2) else 0, int(m.group(3) or 0) * 1000 + int(m.group(4) or 0), c)
+        return (5, 0, 0, 0, c)
     ss = int(re.match(r"(\d+)", c).group(1))
     if r["serie"] == "Fi":
         return (2, 0, ss, num(c), c)
@@ -104,6 +109,8 @@ def covered(c):
 
 groups = defaultdict(set)
 for r in merged:
+    if r["source"] == "CED":
+        continue
     pre = r["cote"].split(" ")[0]
     groups[(r["source"] if r["source"] != "CP" else "Fi", pre)] |= covered(r["cote"])
 
@@ -140,6 +147,14 @@ for r in merged:
     if not r.get("dates") and not d0:
         anom("sans date", r["cote"], "aucune date dans l'inventaire", r["source"], r["page"])
 
+# ---------- 4 bis. corrections de cotes (fonds CED) ----------
+for r in merged:
+    for c in r.get("corrections") or []:
+        kind = "dossier manquant" if "manquant" in c.lower() else ("doublon interne" if c.startswith("doublon") else "cote corrigée ou incomplète")
+        anom(kind, r["cote"], c, r["source"], r["page"])
+    if r["source"] == "CED" and re.match(r"^C0\.", r["cote"]):
+        anom("cote suspecte", r["cote"], "casier 0 : probable erreur de saisie dans l'inventaire", r["source"], r["page"])
+
 # ---------- 5. descriptions vides ----------
 for r in merged:
     if not r["description"] and not r.get("parent"):
@@ -156,18 +171,18 @@ for r in merged:
 (OUT / "fusion.json").write_text(json.dumps({"sous_series": sous_serie_notes, "fiches": merged}, ensure_ascii=False, indent=1), encoding="utf-8")
 FIELDS = ["cote", "source", "fichier", "page", "serie", "serie_titre", "sous_serie", "sous_serie_titre", "niveau", "parent",
           "intitule_parent", "intitule", "description", "dates", "date_debut", "date_fin", "provenance", "localisation",
-          "communicabilite_restreinte", "annotations"]
+          "communicabilite_restreinte", "annotations", "rubriques"]
 with open(OUT / "fusion.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore"); w.writeheader(); w.writerows(merged)
 (OUT / "anomalies.json").write_text(json.dumps(anoms, ensure_ascii=False, indent=1), encoding="utf-8")
 
 # ---------- rapport ----------
 cnt = Counter(a["type"] for a in anoms)
-SRC = {"anc": "avant 1790", "mod": "séries modernes", "J": "série J", "Fi": "série Fi", "CP": "cartes postales"}
+SRC = {"anc": "avant 1790", "mod": "séries modernes", "J": "série J", "Fi": "série Fi", "CP": "cartes postales", "CED": "fonds CED"}
 L = ["# Rapport de contrôle : fusion des inventaires", "",
      f"Base fusionnée : **{len(merged)} fiches**. " + ", ".join(f"{SRC[k]} {v}" for k, v in Counter(r['source'] for r in merged).items()) + ".", "",
      "| Type de point | Nombre |", "|---|---|"] + [f"| {k} | {v} |" for k, v in cnt.most_common()] + [""]
-order = ["doublon entre inventaires", "doublon interne", "ajout", "complément", "lacune de cotes", "date suspecte",
+order = ["doublon entre inventaires", "doublon interne", "cote corrigée ou incomplète", "cote suspecte", "dossier manquant", "ajout", "complément", "lacune de cotes", "date suspecte",
          "date incohérente", "date hors du groupe", "sans description", "sans date"]
 for t in order:
     items = [a for a in anoms if a["type"] == t]

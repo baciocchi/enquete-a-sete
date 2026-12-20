@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 164
+nb_cotes: 193
 tags:
   - index/matière
 ---
@@ -174,6 +174,35 @@ tags:
 - [[32J 38]] F (s.d.)
 - [[32J 48]] Archives administratives de la Société d’Étude Historique et Scientifique de sans date Sète : - Liste des membres (s.d.)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C6.E1.D10]] Justice : Actes d'huissiers : année 1923 Registre des déclarations de 1915 à 1924 (1915-1924)
+- [[C6.E1.D11]] Justice : Actes d'huissiers : Pièces justifiant la remise d'actes en 1922 Actes en 1925 (1922-1925)
+- [[C6.E1.D12]] Justice : Actes d'huissiers : Année 1928 (1928)
+- [[C6.E1.D13]] Justice : Actes d'huissiers : Année 1931 (1931)
+- [[C6.E1.D14]] Justice : Actes d'huissiers : Années 1932 / 1933 (1932-1933)
+- [[C6.E2.D10]] Justice : Actes d'huissiers : Années 1934 – 1935 Et 1 acte de 1936 (1934-1936)
+- [[C6.E2.D11]] Justice : Actes d'huissiers : Années 1940 – 1941 – 1942 (1940-1942)
+- [[C6.E2.D12]] Justice : Actes d'huissiers : Année 1943 Correspondance 1943 / 1944 (1943-1944)
+- [[C6.E2.D13]] Justice : Actes d'huissiers : Années 1948 – 1949 – 1950 (1948-1950)
+- [[C6.E2.D14]] Justice : Actes d'huissiers : Années 1951 – 1952 (1951-1952)
+- [[C6.E3.D8]] Justice : Actes d'huissiers : Années 1953 – 1954 (1953-1954)
+- [[C6.E3.D9]] Justice : Actes d'huissiers : Registre des remises de 1939 à 1948 et convocations diverses années 1946 à 1948 et 1951 / 1952 (1939-1952)
+- [[C6.E4.D3]] Etablissements charitables (6 dossiers) (1848-1898)
+- [[C6.E5.D2]] Justice : Actes d'huissiers : Années 1955 – 1956 – 1957 (1955-1957)
+- [[C6.E5.D3]] Justice : Actes d'huissiers : Années 1958 – Registre de 1949 à 1957 (1949-1958)
+- [[C7.E3.D2]] Justice : Acte d'huissiers Années 1959 (1959)
+- [[C7.E3.D5]] Justice : Actes d'huissiers : Années 1960 (1960)
+- [[C7.E3.D6]] Justice : Actes d'huissiers : Années 1961 (1961)
+- [[C7.E3.D11]] Justice ; Secours national (2 dossiers) (1962)
+- [[C7.E9.D9]] Cantines scolaires ; Etablissements charitables ; Instruction publique … (7 dossiers) (1939-2017)
+- [[C9.E2.D9]] Voirie : Chemin vicinal ordinaire N° 1. Tableau des offres d'indemnités aux propriétaires et copie des jugements 1890 [Manquant le 17 novembre 2016] (1890-2016)
+- [[C9.E9.D17]] Hygiene publique (5 dossiers) (1846-1885)
+- [[C13.E8.D15]] Hygiene publique ; Justice ; Sports (3 dossiers) (1930-1947)
+- [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers) (1950-1959)
+- [[C26.E11.D7]] Jugement ; Voirie (3 dossiers) (1941-1963)
+- [[C26.E11.D35]] Constructions ; Justice (2 dossiers)
+- [[C26.E11.D39]] Hygiene publique ; Justice (2 dossiers) (1954-1957)
+- [[Documents divers, boîte 192]] Club du Béret Rouge : 1 livre de caisse 1914-1955 ; 1 répertoire procès verbaux des séances avec règlement et liste des membres 1913-1931 ; 1 cahier procès… (1913-1955)
+- [[Série R, registre 13]] Registre : procès verbaux de la commission administrative de l'Ecole Nationale de Musique, budget, subvention de l'Etat et de la Ville (1899-1946) (1899-1946)
 
 ## Mes annotations
 

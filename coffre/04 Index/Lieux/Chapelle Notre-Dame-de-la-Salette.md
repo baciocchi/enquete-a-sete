@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 17
+nb_cotes: 19
 tags:
   - index/lieu
 ---
@@ -27,6 +27,8 @@ tags:
 - [[18Fi 148]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan du Rez de… (s.d.)
 - [[18Fi 149]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan des 1er et 2ème… (s.d.)
 - [[18Fi 150]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Coupe longitudinale (s.d.)
+- [[C11.E4.D7]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (5 dossiers) (1925-1963)
+- [[C26.E11.D23]] Biens communaux : - Ancien Collège Technique : bail avec le département - Implantation d'une station service Total RN 108 - Immeubles 47 & 49 Rue Paul Valéry -…
 
 ## Mes annotations
 

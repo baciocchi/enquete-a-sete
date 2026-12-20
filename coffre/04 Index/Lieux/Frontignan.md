@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 21
+nb_cotes: 29
 tags:
   - index/lieu
 ---
@@ -31,6 +31,14 @@ tags:
 - [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois (1978-2000)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
 - [[33J 71]] Affiches Saint-Louis, animations et divers : 1987-2000 - Fête de la Saint Louis 1987 - Fête de la Saint Louis 1994 -… (s.d.)
+- [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers) (1856-1894)
+- [[C3.E8.D3]] Hygiene publique (2 dossiers) (1903-1904)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C6.E6.D3]] Tramways electriques (6 dossiers) (1899-1924)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C9.E7.D11]] Bâtiments & edifices communaux ; Eaux ; Ventes (5 dossiers) (1930-1958)
+- [[C26.E11.D27]] Eaux ; Enquêtes diverses (2 dossiers)
+- [[C26.E11.D28]] Eaux : '-Syndicat du Bas Rhône Languedoc : PV de réunions Adhésion des communes d'Agde, Frontignan, Pignan, Fabrègues, Balaruc, & Murviel les Montpelliers.… (1955-1974)
 
 ## Mes annotations
 

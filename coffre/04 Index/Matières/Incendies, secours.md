@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 31
+nb_cotes: 47
 tags:
   - index/matière
 ---
@@ -41,6 +41,22 @@ tags:
 - [[24Fi 68]] Construction d'un abri souterrain Poste des Pompiers – Plan et coupe (1944)
 - [[5J 6]] 5J6-1 à 5J6-4 photographies noir et blancs : SD - Photographies noir et blanc du 24 juillet 1910, incendie du Kursaal
 - [[13J 1]] Photos noir et blanc sur l'incendie de L'OMBRINA (3) (1959) (s.d.)
+- [[C3.E3.D13]] Bâtiments & edifices communaux ; Theatre municipal (4 dossiers) (1901-1902)
+- [[C3.E3.D14]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers) (1901-1904)
+- [[C3.E4.D1]] Theatre municipal (7 dossiers) (1903)
+- [[C3.E4.D5]] Theatre ; Theatre municipal (3 dossiers) (1890-1922)
+- [[C7.E1.D16]] Instruction publique ; Port de sete (3 dossiers) (1913-1919)
+- [[C7.E9.D3]] Eclairage (2 dossiers) (1915-1938)
+- [[C9.E6.D13]] Bâtiments & edifices communaux : Réparation des dégâts causés à l'Église S. Joseph par l'incendie du 11 décembre 1909 (1909)
+- [[C11.E5.D13]] Bâtiments & edifices communaux (7 dossiers) (1877)
+- [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers) (1950-1959)
+- [[C14.E5.D4]] Sapeurs pompiers : Résidence des Sapeurs Pompiers : Avant projet 1964 (dossier dépassé) (1964)
+- [[C17.E7.D2]] Biens communaux ; Voirie (5 dossiers) (1876-1901)
+- [[C25.E9.D2]] Theatre municipal : Chauffage et ventilation, pompe à incendie, Correspondance, plans : 1898 – 1947 (1898-1947)
+- [[C26.E11.D30]] Police locale ; Sinistrés (2 dossiers) (1955-1960)
+- [[Documents divers, chemise 83]] Marchés publics – Reconstruction garage incendie sapeurs-pompiers 1ère tranche (1962-1967) (1962-1967)
+- [[Documents divers, chemise 84]] Marchés publics – Reconstruction garage incendie sapeurs-pompiers 1ère tranche (1962-1967) (1962-1967)
+- [[Série non identifiée, boîte 43]] IRCANTEC… (3 dossiers) (1961-1975)
 
 ## Mes annotations
 

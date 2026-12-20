@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 6
+nb_cotes: 7
 tags:
   - index/lieu
 ---
@@ -16,6 +16,7 @@ tags:
 - [[1Fi 720]] 1-CETTE-Quai de l'Avenir ([avant 1928])
 - [[1Fi 899]] 38 ([avant 1928])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C9.E4.D5]] Domaines ; Poids public (6 dossiers) (1920-1960)
 
 ## Mes annotations
 

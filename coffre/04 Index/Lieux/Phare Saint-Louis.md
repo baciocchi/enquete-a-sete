@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 31
+nb_cotes: 32
 tags:
   - index/lieu
 ---
@@ -41,6 +41,7 @@ tags:
 - [[9Fi 4]] 1 photographie France, Sète, Le Grand Phare (1949)
 - [[23Fi 46]] Plan topographique Chemin du Phare ([1960])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C11.E9.D6]] Eaux ; Fêtes reception ceremonies (2 dossiers) (1899-1919)
 
 ## Mes annotations
 

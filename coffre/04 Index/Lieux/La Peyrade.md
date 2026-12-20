@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 21
+nb_cotes: 34
 tags:
   - index/lieu
 ---
@@ -31,6 +31,19 @@ tags:
 - [[6J 9]] 1 chemise : Chambre de Commerce – Elections CCI – 1962 – Règlement intérieur 1962-1998 1962, 1969 (s.d.)
 - [[11J 1]] DON DE M (1805-2005)
 - [[18J 2]] Revue de presse Mario Roustan 1988 (photocopies reliées) (1988)
+- [[C4.E3.D3]] Administration (3 dossiers) (1920-1928)
+- [[C5.E1.D1]] Octroi (2 dossiers) (1807-1872)
+- [[C6.E2.D1]] Octroi (8 dossiers) (1876-1925)
+- [[C6.E6.D6]] Reconstruction : Projet partiel de reconstruction 1949 des quartiers de la Consigne – Ramassis – La Peyrade (1949)
+- [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers) (1934-1966)
+- [[C9.E5.D9]] Fêtes reception ceremonies ; Instruction publique (7 dossiers) (1932-1958)
+- [[C9.E7.D11]] Bâtiments & edifices communaux ; Eaux ; Ventes (5 dossiers) (1930-1958)
+- [[C11.E4.D11]] Eaux (10 dossiers) (1914-1951)
+- [[C11.E4.D16]] Eaux (2 dossiers) (1883-1897)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C20.E4.D4]] Reconstruction ; Urbanisme ; Voirie (8 dossiers) (1929-1960)
+- [[Série W (sans cote)]] Construction d'un pont sur le canal de La Peyrade – Marché 2/93 (1993) — 1 chemise à… (2 dossiers) (1993-2013)
+- [[Versement des Services techniques, chemise 8]] Ecoles Condorcet et Gaston Baby : étanchéité, plafonds… (2 dossiers) (1956-1973)
 
 ## Mes annotations
 

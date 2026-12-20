@@ -1,6 +1,6 @@
 ---
 type: institution
-nb_cotes: 1
+nb_cotes: 2
 tags:
   - index/institution
 ---
@@ -11,6 +11,7 @@ tags:
 ## Cotes
 
 - [[6J 6]] 1 registre procès-verbaux Société Nautique de Cette février 1885 à février 1905 (s.d.)
+- [[Série R, boîte 10]] Instruction publique : délibérations diverses approuvées… (4 dossiers) (1874-1976)
 
 ## Mes annotations
 

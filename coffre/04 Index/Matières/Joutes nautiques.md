@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 109
+nb_cotes: 112
 tags:
   - index/matière
 ---
@@ -119,6 +119,9 @@ tags:
 - [[33J 71]] Affiches Saint-Louis, animations et divers : 1987-2000 - Fête de la Saint Louis 1987 - Fête de la Saint Louis 1994 -… (s.d.)
 - [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
 - [[34J 6]] Société Nationale de Sauvetage en Mer « annal du sauvetage maritime », 1977
+- [[C6.E2.D8]] Associations (2 dossiers) (1901-1945)
+- [[C12.E3.D12]] Fêtes reception ceremonies (15 dossiers) (1789-1932)
+- [[C26.E11.D55]] Associations : Amicale des clubs amateurs 1959 / 67 La Sétoise 1959 / 1964 Basket Ball de Sète jusqu'en 1961 Tournois Jouteurs Sétois 1965 Stade Olympien… (1958-1976)
 
 ## Mes annotations
 

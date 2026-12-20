@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 325
+nb_cotes: 374
 tags:
   - index/matière
 ---
@@ -335,6 +335,55 @@ tags:
 - [[32J 45]] F (1971-1995)
 - [[32J 54]] 1 plan général des lieux : projet de halles sur l’emplacement des anciennes casernes Rosiès 7 août 1883. (1883)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C2.E2.D7]] Armee : Entretien des armes du Bataillon Scolaire 1886 – 1889 Et réorganisation 1884 (1884-1889)
+- [[C4.E1.D1]] Affaires civiles et militaires (2 dossiers) (1820-1946)
+- [[C4.E1.D4]] Affaires civiles et militaires : Correspondance diverse 1938 / 1939 (1938-1939)
+- [[C4.E1.D6]] Affaires civiles et militaires : Ouverture, fermeture, police de la chasse de 1906 à 1910 Jury criminel 1938 (1906-1938)
+- [[C6.E2.D1]] Octroi (8 dossiers) (1876-1925)
+- [[C6.E2.D6]] Hygiene publique : Assainissement de la ville : Adjudication pour la construction d'un égout sous le sol du Ch. V. N° 1 1879. Adjudication pour la construction… (1879-1887)
+- [[C6.E4.D3]] Etablissements charitables (6 dossiers) (1848-1898)
+- [[C6.E6.D4]] Tramways electriques (9 dossiers) (1904-1936)
+- [[C7.E1.D4]] Hygiene publique (24 dossiers) (1868-1913)
+- [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers) (1934-1966)
+- [[C9.E3.D11]] Postes telegraphes (7 dossiers) (1932-1958)
+- [[C9.E4.D4]] Cimetieres : Entretien des sépultures militaires Correspondance diverse 1929 à 1957 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour… (1929-1976)
+- [[C9.E5.D11]] Fêtes reception ceremonies ; Hygiene publique ; Instruction publique (4 dossiers) (1938-1956)
+- [[C9.E6.D20]] Voirie (3 dossiers) (1876-1891)
+- [[C9.E7.D1]] Voirie (2 dossiers) (1889)
+- [[C9.E7.D17]] Voirie (2 dossiers) (1881-1893)
+- [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers) (1928-1960)
+- [[C11.E9.D3]] Bâtiments & edifices communaux ; Instruction publique (4 dossiers) (1903-1906)
+- [[C11.E9.D26]] Voirie (13 dossiers) (1902)
+- [[C11.E9.D29]] Postes telegraphes (7 dossiers) (1894-1920)
+- [[C11.E10.D25]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (3 dossiers) (1892-1901)
+- [[C13.E2.D8]] Bâtiments & edifices communaux (9 dossiers) (1874-1886)
+- [[C13.E2.D10]] Instruction publique (4 dossiers) (1883-1897)
+- [[C13.E3.D17]] Bâtiments & edifices communaux ; Instruction publique (11 dossiers) (1871-1921)
+- [[C13.E4.D8]] Bâtiments & edifices communaux (5 dossiers) (1878-1912)
+- [[C13.E10.D17]] Fêtes reception ceremonies : Inauguration des nouvelles casernes 1885 (1885)
+- [[C15.E7.D2]] Voirie (6 dossiers) (1860-1932)
+- [[C17.E5.D1]] Bâtiments & edifices communaux ; Voirie (6 dossiers) (1882-1905)
+- [[C17.E5.D5]] Voirie (6 dossiers) (1859-1887)
+- [[C17.E5.D8]] Voirie (11 dossiers) (1870-1887)
+- [[C18.E8.D2]] Bâtiments & edifices communaux ; Biens communaux ; Police … (10 dossiers) (1948-1968)
+- [[C19.E5.D4]] Eaux : Locaux occupés par l'armée allemande réclamation des concessionnaires 1942-1943 (1942-1943)
+- [[C23.E2.D5]] Administration ; Associations ; Colonies de vacances … (18 dossiers) (1913-1955)
+- [[C25.E1.D21]] Bâtiments & edifices communaux : Lycée Paul Valéry : Classes scientifique : appel d'offres 1961 Lycée Technique : devis, plans (1961)
+- [[C25.E1.D31]] Bâtiments & edifices communaux : École Renaissance : plans, construction de classes 1900 / 1909 (1900-1909)
+- [[C25.E2.D11]] Voirie : Chemin vicinal ordinaire N° 1 (Nouvelles Casernes & Ramassis)
+- [[C25.E5.D3]] Eclairage electrique : Réseau Concession Communale : E.D.F. avis de branchements...(Métairies, Triolet, Caserne Vauban, Pointe Courte, Pointe Longue, Quai des… (1962-1963)
+- [[C26.E11.D23]] Biens communaux : - Ancien Collège Technique : bail avec le département - Implantation d'une station service Total RN 108 - Immeubles 47 & 49 Rue Paul Valéry -…
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[C26.E11.D40]] Affaires civiles et militaires ; Police (2 dossiers) (1969)
+- [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers… (1845-1984)
+- [[Documents divers, boîte 95]] Marchés publics – Lycée Paul Valéry – Aménagement classes sciences naturelles (1963) (1963)
+- [[Documents divers, boîte 96]] Marchés publics – Lycée Paul Valéry – Aménagement classes scientifiques physique-chimie (1959-1964) (1959-1964)
+- [[Documents divers, boîte 97]] Marchés publics – Lycée Paul Valéry – Aménagement classes scientifiques physique-chimie (1959-1964) (1959-1964)
+- [[Documents divers, chemise 104]] Marchés publics – CES Victor Hugo 2 classes (1970-1971) (1970-1971)
+- [[Documents divers, chemise 85]] Marchés publics – Construction caserne (1968-1969) (1968-1969)
+- [[Série R, boîte 31]] Correspondance diverse : concours pour recrutement des professeurs, distribution des prix, concerts 1961-1965, 1969, 1971-1976 ; Concours international à… (1931-1976)
+- [[Versement des Services techniques, boîte 14]] Bâtiments préfabriqués pour établissements scolaires : catalogue, correspondances… (4 dossiers) (1957-1980)
+- [[Cartons non trouvés (série H), C3E8D…]] Registres de recensement des classes (1820-1934) [Cote suivie d'un point d'interrogation dans l'original] (1820-1934)
 
 ## Mes annotations
 

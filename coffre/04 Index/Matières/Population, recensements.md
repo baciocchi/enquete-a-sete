@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 127
+nb_cotes: 133
 tags:
   - index/matière
 ---
@@ -137,6 +137,12 @@ tags:
 - [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
 - [[32J 19]] Languedoc Méditerranéen et Roussillon d’hier et d’aujourd’hui ouvrage publié 1920-1955 sous la direction de M
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[C4.E1.D1]] Affaires civiles et militaires (2 dossiers) (1820-1946)
+- [[C6.E6.D7]] Fêtes reception ceremonies ; Oeuvres sociales ; Sports (3 dossiers) (1947-1955)
+- [[C9.E5.D13]] Police (2 dossiers) (1952-1961)
+- [[C11.E7.D5]] Constructions : Constructions publiques. Recensement des besoins et des équipements 1964 (1964)
+- [[C11.E9.D4]] Recensement population (1914-1918) (1914-1918)
+- [[Cartons non trouvés (série H), C3E8D…]] Registres de recensement des classes (1820-1934) [Cote suivie d'un point d'interrogation dans l'original] (1820-1934)
 
 ## Mes annotations
 

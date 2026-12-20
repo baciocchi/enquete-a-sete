@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 109
+nb_cotes: 128
 tags:
   - index/matière
 ---
@@ -119,6 +119,25 @@ tags:
 - [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,… (1966-2000)
 - [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,… (1958-1993)
 - [[34J 9]] 2 cassettes vidéo VHS « Vilar », s.d (s.d.)
+- [[C6.E3.D10]] Associations (5 dossiers) (1902-1961)
+- [[C7.E1.D3]] Hygiene publique (13 dossiers) (1877-1914)
+- [[C7.E8.D11]] Canaux ; Instruction publique ; Port de sete (8 dossiers) (1857-1912)
+- [[C9.E3.D4]] Hygiene publique (3 dossiers) (1891-1913)
+- [[C9.E7.D14]] Hygiene publique (11 dossiers) (1920-1958)
+- [[C9.E7.D15]] Souscriptions secours : Allocations à des marins pêcheurs victimes de calamités 1900 / 1901 (1900-1901)
+- [[C9.E7.D22]] Associations ; Domaines ; Fêtes reception ceremonies … (10 dossiers) (1929-1963)
+- [[C11.E4.D8]] Consulats ; Port de sete (10 dossiers) (1927-1958)
+- [[C11.E6.D33]] Bâtiments & edifices communaux (3 dossiers) (1934-1935)
+- [[C11.E8.D7]] Hygiene publique (7 dossiers) (1878-1901)
+- [[C11.E8.D12]] Port de sete : Pêches : destruction des marsouins 1904/1910 (1904-1910)
+- [[C15.E3.D16]] Biens communaux ; Cimetieres ; Port de sete … (3 dossiers) (1919-1976)
+- [[C18.E8.D5]] Hygiene publique (7 dossiers) (1849-1938)
+- [[C20.E4.D4]] Reconstruction ; Urbanisme ; Voirie (8 dossiers) (1929-1960)
+- [[C23.E2.D4]] Administration ; Voirie (5 dossiers) (1955-1958)
+- [[C23.E2.D8]] Port de sete (6 dossiers) (1959-1969)
+- [[C25.E8.D2]] Halles & marches : Halle à poisson (Quai Général Durand), construction d'un marché couvert sur la place de la poissonnerie. Projet de construction d'une halle… (1934-1942)
+- [[C26.E11.D22]] Port de sete : Aménagement du port de pêche, construction d'une criée. Suppression du bâtiment de la Santé (dossier complet avec plan) Criée aux poissons.…
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
 
 ## Mes annotations
 

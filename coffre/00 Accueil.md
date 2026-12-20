@@ -4,7 +4,7 @@ tags:
 ---
 # Archives municipales de Sète : inventaires réunis
 
-Ce coffre réunit 4730 fiches issues de cinq inventaires des Archives municipales de Sète, une note par cote.
+Ce coffre réunit 6116 fiches issues de six inventaires des Archives municipales de Sète, une note par cote.
 
 ## Sources
 
@@ -13,6 +13,7 @@ Ce coffre réunit 4730 fiches issues de cinq inventaires des Archives municipale
 - [[Série J archives privées]] (257 fiches)
 - [[Série Fi documents figurés]] (860 fiches)
 - [[Inventaire cartes postales 1 Fi]] (915 fiches)
+- [[Inventaire du fonds CED]] (1386 fiches)
 
 ## Cadre de classement
 
@@ -35,15 +36,17 @@ Ce coffre réunit 4730 fiches issues de cinq inventaires des Archives municipale
 - [[Série K - Elections et personnel]]
 - [[Série Fi - Documents figurés]]
 - [[Série J - Entrées extraordinaires, archives privées]]
+- [[Fonds CED]]
 
 ## Index
 
-- [[Index des personnes]] (415)
-- [[Index des lieux]] (239)
+- [[Index des personnes]] (455)
+- [[Index des lieux]] (309)
 - [[Index des matières]] (43)
-- [[Index des institutions et collectifs]] (146)
+- [[Index des institutions et collectifs]] (339)
 - [[Index chronologique]]
 - [[Table analytique (E. Thomas)]] (index d'origine du répertoire antérieur à 1790)
+- [[Table thématique du fonds CED]] (ordre d'origine de l'inventaire CED, par rubriques)
 - [[Index de mes annotations]]
 - Vue tableau filtrable : `Fiches.base` (module Bases)
 

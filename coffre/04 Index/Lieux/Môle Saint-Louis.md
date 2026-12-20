@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 52
+nb_cotes: 56
 tags:
   - index/lieu
 ---
@@ -62,6 +62,10 @@ tags:
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
 - [[33J 1]] Programmes sociétés de joutes : 1974-2000 Amicale des Pêcheurs Sète Môle Grand Pardon de Saint – Pierre 1974-1975,…
 - [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,… (1966-2000)
+- [[C7.E6.D5]] Hygiene publique ; Voirie (2 dossiers) (1926-1928)
+- [[C9.E3.D13]] Achats ; Bâtiments & edifices communaux ; Biens communaux … (7 dossiers) (1928-1948)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C15.E9.D10]] Voirie (22 dossiers) (1835-1867)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 314
+nb_cotes: 332
 tags:
   - index/matière
 ---
@@ -324,6 +324,24 @@ tags:
 - [[32J 39]] F (s.d.)
 - [[32J 40]] F (1845)
 - [[32J 49]] Registres des actes GRANGENT, RATYÉ et ARTAUD (1780-1815) copies (s.d.)
+- [[C3.E1.D15]] Theatre ; Theatre municipal (4 dossiers) (1879-1896)
+- [[C3.E3.D8]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers) (1887-1904)
+- [[C4.E2.D1]] Assistance (2 dossiers) (1885-1944)
+- [[C6.E4.D1]] Etablissements charitables : Bureau de bienfaisance : Registre des délibérations de 1881 à 1888. Comptabilité 1877 à 1882 – 1883 à 1910 (1877-1910)
+- [[C6.E5.D10]] Tramways electriques (7 dossiers) (1886-1925)
+- [[C7.E2.D1]] Biens communaux ; Eaux ; Etablissements charitables … (7 dossiers) (1872-1881)
+- [[C9.E1.D8]] Cimetieres ; Ventes (2 dossiers) (1872-1910)
+- [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers) (1928-1960)
+- [[C11.E8.D11]] Police (6 dossiers) (1952-1959)
+- [[C13.E1.D9]] Instruction publique (4 dossiers) (1870-1878)
+- [[C13.E4.D4]] Instruction publique : Délibérations commission scolaire : 1886 à 1907 (1886-1907)
+- [[C13.E5.D21]] Police (2 dossiers) (1953-1959)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C18.E6.D10]] Beaux arts : Musée – Bibliothèque 1933 à 1937 Délibérations diverses approuvées (1933-1937)
+- [[C19.E5.D1]] Eclairage : '- Arrêt du courant 1911 à 1931 '- Délibérations diverses approuvées '- Divers années : 1943 à 1946 (1911-1946)
+- [[Série R, boîte 10]] Instruction publique : délibérations diverses approuvées… (4 dossiers) (1874-1976)
+- [[Série R, boîte 8]] Sète-station climatique : demande de classement, correspondance et rapports divers, séances officieuses du Conseil municipal, correspondance avec les… (1896-1914)
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
 
 ## Mes annotations
 

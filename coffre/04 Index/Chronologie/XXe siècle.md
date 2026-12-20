@@ -16,13 +16,36 @@ tags:
 - 1900 : [[2E 167]] 1900.
 - 1900 : [[2E 362]] 1900.
 - 1900 : [[2E 560]] 1900.
+- 1900 : [[C11.E6.D26]] Instruction publique : École pratique : Concours pour l'emploi de contremaître 1900
+- 1900 : [[C25.E2.D1]] Voirie : Chemin rural N° 40 à 49 (1900)
+- 1900 : [[C7.E1.D19]] Accidents du travail : Déclaration d'accidents 1er semestre 1900
 - 1900-1901 : [[1D 55]] 13 juillet 1900-25 octobre 1901.
+- 1900-1901 : [[C15.E3.D4]] Police municipale : Années 1900 – 1901
+- 1900-1901 : [[C9.E7.D15]] Souscriptions secours : Allocations à des marins pêcheurs victimes de calamités 1900 / 1901
+- 1900-1902 : [[C12.E2.D13]] Fêtes reception ceremonies : Fête locale 1900 & 1902
+- 1900-1902 : [[C6.E5.D12]] Tramways electriques : Plans d'exécution 1900 / 1902
+- 1900-1902 : [[C6.E6.D1]] Tramways electriques : Projets et plans d'exécution 1900 / 1902
+- 1900-1903 : [[C2.E4.D10]] Hygiene publique : Années 1900 / 1903
+- 1900-1904 : [[C3.E8.D17]] Domaines (2 dossiers)
 - 1900-1905 : [[3K 10]] Belles actions, récompenses honorifiques.
 - 1900-1905 : [[7F 31]] 1900-1905.
+- 1900-1905 : [[C11.E5.D36]] Halles & marches : Adjudication générale des étaux 1900 & 1905 Voir Série L – 2L
+- 1900-1905 : [[C3.E2.D8]] Theatre municipal : Saison 1900 à 1905
+- 1900-1907 : [[C13.E1.D14]] Instruction publique : Collège comptabilité 1900 à 1907
 - 1900-1908 : [[2K 19]] Demandes d'emploi : cantonniers, gardes-champêtres, gardes de la Halle, police, bureaux de la mairie, fontainier,…
 - 1900-1908 : [[7F 1]] Fermeture des magasins le dimanche (1900) ; conditions de travail des ouvriers du port (1908).
+- 1900-1908 : [[C15.E7.D4]] Voirie : Places & promenades : entretien 1900 à 1908
+- 1900-1909 : [[C25.E1.D31]] Bâtiments & edifices communaux : École Renaissance : plans, construction de classes 1900 / 1909
+- 1900-1909 : [[C6.E2.D4]] Associations (10 dossiers)
+- 1900-1909 : [[C6.E4.D7]] Etablissements charitables : HÔPITAL : Nomination des membres de la commission administrative : 1900, 1902 à 1904, 1906 à 1909. Laïcisation 1900 à 1903.…
 - 1900-1912 : [[2H 17]] 1900-1912.
+- 1900-1920 : [[C14.E9.D4]] Bâtiments & edifices communaux ; Instruction publique (3 dossiers)
+- 1900-1924 : [[C7.E6.D17]] Instruction publique : École Pratique 1900 à 1924
+- 1900-1925 : [[C17.E7.D3]] Caisse d'epargne : Années 1900 à 1925
+- 1900-1925 : [[Série R, boîte 6]] Collège : Livres de détail des dépenses… (2 dossiers)
+- 1900-1928 : [[C25.E2.D7]] Voirie : Chemin rural N° 2 (ancien C9.E6.D23) Chemins ruraux N° 75, 74, 41, 14, 61, 62, 72, 73 Chemin rural N° 77. (ancien C9.E2.D4) 1900 – 1928
 - 1900-1936 : [[2K 182]] Feuilles signalétiques et états de service des employés communaux : gardiens de la paix et divers…
+- 1900-1936 : [[C15.E6.D4]] Instruction publique (5 dossiers)
 - 1900-1938 : [[1K 13-47]] Liste générale des électeurs
 - 1900-1962 : [[1K 388]] Elections municipales, législatives, cantonales, au Conseil d’arrondissement, au Conseil général, Sécurité sociale et…
 - 1900-1973 : [[7F 1-7]] Législation et réglementation du travail.
@@ -40,13 +63,27 @@ tags:
 - 1901 : [[2E 168]] 1901.
 - 1901 : [[2E 363]] 1901.
 - 1901 : [[2E 561]] 1901.
+- 1901 : [[C13.E6.D15]] Fêtes reception ceremonies : Fête locale 1901
+- 1901 : [[C15.E2.D3]] Eaux : Alimentation en eaux filtrées du Rhône 1901.
+- 1901 : [[C7.E1.D20]] Accidents du travail : Déclaration d'accidents 2ème semestre 1901
 - 1901-1902 : [[1D 56]] 25 octobre 1901-14 octobre 1902.
+- 1901-1902 : [[C3.E3.D13]] Bâtiments & edifices communaux ; Theatre municipal (4 dossiers)
+- 1901-1904 : [[C17.E6.D1]] Instruction publique : Fourniture de livres : Adjudication 1901 à 1904
+- 1901-1904 : [[C3.E3.D14]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers)
+- 1901-1906 : [[C11.E9.D8]] Hygiene publique : Passeports sanitaires 1901 / 1906
 - 1901-1907 : [[1K 291]] Election d'un conseiller d'arrondissement les 21 et 28 juillet 1901 : correspondance et matériel électoral,…
 - 1901-1907 : [[2D 22]] 28 mai 1901-1er octobre 1907.
+- 1901-1907 : [[C13.E6.D10]] Port de sete : Enquêtes de 1901 à 1907
 - 1901-1908 : [[2D 194]] 1er août 1901-9 avril 1908.
 - 1901-1915 : [[1D 297]] 1901-1915.
+- 1901-1916 : [[C13.E1.D15]] Instruction publique (4 dossiers)
 - 1901-1919 : [[7F 41]] Bourse du travail : dossiers annuels (1901-1910) ; règlements (1902) ; paiement des subventions (1909-1911) ;…
+- 1901-1919 : [[C6.E4.D12]] Etablissements charitables : HÔPITAL : Comptabilité de 1901 à 1919.
+- 1901-1926 : [[C14.E5.D8]] Bâtiments & edifices communaux ; Biens communaux ; Ventes … (7 dossiers)
 - 1901-1933 : [[1G 250]] Contributions directes : divers : réduction du contingent mobilier de la ville (1901) ; taxe des étrangers : extrait…
+- 1901-1937 : [[C15.E8.D4]] Cafes - cabarets : Débits de boissons, souche des registres de déclarations du 27/04/1901 au 27/02/1912 Et du 30/09/1913 au 06/04/1937
+- 1901-1945 : [[C6.E2.D8]] Associations (2 dossiers)
+- 1901-1976 : [[C9.E6.D28]] Cimetieres : Années 1901 à 1906 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour être joint à ses propres archives.
 - 1902 : [[1Fi 115]] La Gare et L'Etang de Thau-17
 - 1902 : [[1Fi 181]] CETTE-Les Torpilleurs
 - 1902 : [[1Fi 364]] 4-Vue panoramique du Mont-St-Clair
@@ -67,11 +104,25 @@ tags:
 - 1902 : [[2E 364]] 1902.
 - 1902 : [[2E 562]] 1902.
 - 1902 : [[3F 11]] Registre de culture.
+- 1902 : [[C11.E9.D26]] Voirie (13 dossiers)
+- 1902 : [[C25.E2.D6]] Voirie : Chemin rural N° 50 à la fin. (1902)
 - 1902-1903 : [[1D 57]] 14 octobre 1902-6 novembre 1903.
+- 1902-1903 : [[C15.E3.D5]] Police municipale : Années 1902 – 1903
+- 1902-1903 : [[C25.E4.D5]] Eaux : Usine Élévatoire de la Caraussane Ensemble de l'installation, plans, pompes, chaudières, moteurs...1902/1903
 - 1902-1904 : [[2F 16]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1902-1904).
+- 1902-1904 : [[C15.E4.D2]] Hygiene publique : Établissements insalubres (Vacheries, porcheries) 1902 à 1904
+- 1902-1905 : [[C10.E2.D14]] Hygiene publique (2 dossiers)
 - 1902-1906 : [[10Fi 1]] 1 Cahier de 69 dessins d'observation de biologie de Bernard COLLIN -
 - 1902-1908 : [[2K 20]] Demandes d'emploi : jardinier, cantonnier, professeur de gymnastique, police, entrepôt des douanes, poids et mesures,…
+- 1902-1910 : [[C9.E9.D8]] Voirie : Chemins vicinaux et ruraux : Années 1902 / 1903 / 1908 à 1910
+- 1902-1911 : [[C13.E2.D7]] Instruction publique (3 dossiers)
+- 1902-1912 : [[C13.E2.D16]] Instruction publique : École pratique : années 1902 à 1912
+- 1902-1913 : [[C7.E6.D6]] Mutualite : Sociétés diverses de secours mutuels 1902 / 1913
 - 1902-1914 : [[1K 445]] Listes des électeurs du Tribunal de Commerce de Cette.
+- 1902-1917 : [[C11.E6.D22]] Instruction publique : Cours secondaires : Comptes administratifs 1902 / 1917
+- 1902-1930 : [[C15.E4.D7]] Hygiene publique (2 dossiers)
+- 1902-1961 : [[C6.E3.D10]] Associations (5 dossiers)
+- 1902-1966 : [[C9.E9.D7]] Voirie (3 dossiers)
 - 1903 : [[1Fi 102]] 27-Mairie et rue Hôtel de Ville
 - 1903 : [[1Fi 258]] 1-Plage de la Corniche et le Lazaret
 - 1903 : [[1Fi 271]] Cette-22-Plage du Diable et échouage d'un Bateau de Plaisance
@@ -100,10 +151,24 @@ tags:
 - 1903 : [[2E 170]] 1903.
 - 1903 : [[2E 365]] 1903.
 - 1903 : [[2E 563]] 1903.
+- 1903 : [[C3.E4.D1]] Theatre municipal (7 dossiers)
+- 1903 : [[C7.E1.D30]] Fêtes reception ceremonies : Fête locale 1903
 - 1903-1904 : [[12Fi 1]] 1 Cahier de 42 dessins d'observation de biologie de Bernard COLLIN -
 - 1903-1904 : [[1D 58]] 6 novembre 1903-12 décembre 1904.
+- 1903-1904 : [[C3.E8.D3]] Hygiene publique (2 dossiers)
+- 1903-1906 : [[C11.E9.D3]] Bâtiments & edifices communaux ; Instruction publique (4 dossiers)
+- 1903-1908 : [[C7.E8.D3]] Fêtes reception ceremonies (2 dossiers)
 - 1903-1909 : [[2F 22]] Usine du Creusot.
+- 1903-1909 : [[C7.E3.D14]] Mutualite : Société de secours mutuels : années 1903 – 1906 à 1909
 - 1903-1910 : [[2H 8]] 1903-1910.
+- 1903-1914 : [[C11.E2.D2]] Eaux (2 dossiers)
+- 1903-1920 : [[C11.E6.D3]] Mutualite (2 dossiers)
+- 1903-1923 : [[C7.E2.D6]] Fêtes reception ceremonies : Fête locale 1903 / 1923 (Dossier venant des travaux publics)
+- 1903-1929 : [[C7.E7.D16]] Voirie (3 dossiers)
+- 1903-1939 : [[C21.E3.D4]] Mutualite (2 dossiers)
+- 1903-1964 : [[C9.E8.D3]] Associations ; Port de sete ; Sports … (4 dossiers)
+- 1903-1966 : [[C9.E1.D13]] Voirie : Chemins vicinaux et ruraux : N° 3, 4, 26, 74 1903. [Dossier pris par les Services techniques le 14 mars 1966]
+- 1903-2016 : [[C9.E2.D5]] Voirie : Reconnaissance et élargissement des chemins ruraux N° 17 & 33. 1903 à 1905 [Dossier pris par les Services techniques le 14 mars 1966; Manquant le 17…
 - 1904 : [[1Fi 162]] 18-Intérieur des Docks
 - 1904 : [[1Fi 260]] 15-Plage de la Corniche
 - 1904 : [[1Fi 356]] 68-Port Laneau
@@ -127,13 +192,28 @@ tags:
 - 1904 : [[2E 366]] 1904.
 - 1904 : [[2E 564]] 1904.
 - 1904 : [[2K 183]] Fiches de présence (mai
+- 1904 : [[C25.E9.D5]] Theatre municipal : Machinerie de la scène 1904
+- 1904 : [[C3.E3.D15]] Bâtiments & edifices communaux / theatre municipal : Théâtre municipal : (construction 1904) Situation des entreprises.
+- 1904 : [[C3.E4.D2]] Theatre municipal (4 dossiers)
 - 1904-1905 : [[7F 77]] Grèves et conflits : grève générale, fédération nationale du tonneau, charbonniers, Compagnie Fraissinet, tramways…
+- 1904-1905 : [[C12.E2.D12]] Fêtes reception ceremonies : Fête locale 1904 & 1905
 - 1904-1906 : [[1D 59]] 12 décembre 1904-31 juillet 1906.
 - 1904-1906 : [[7F 32]] 1904-1906.
+- 1904-1906 : [[C11.E4.D25]] Police municipale : Police des cabarets 1904 à 1906
 - 1904-1908 : [[13Fi 1]] 1 Cahier de 25 dessins d'observation de biologie de Magali COUSINIER-COLLIN -
+- 1904-1909 : [[C15.E9.D8]] Eclairage : Mémoires de 1904 à 1909
+- 1904-1910 : [[C11.E8.D12]] Port de sete : Pêches : destruction des marsouins 1904/1910
 - 1904-1912 : [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair
 - 1904-1912 : [[2F 14]] 1904-1912 dont liste des commerçants sétois
+- 1904-1912 : [[C13.E2.D13]] Instruction publique (2 dossiers)
 - 1904-1913 : [[1K 450]] Elections au Tribunal de Commerce.
+- 1904-1926 : [[C13.E8.D5]] Fêtes reception ceremonies (3 dossiers)
+- 1904-1929 : [[C7.E1.D5]] Hygiene publique (4 dossiers)
+- 1904-1932 : [[C25.E2.D4]] Voirie : Chemin rural N° 16, 77, 3, 38 (chemin vicinal de grande communication de Sète à Balaruc-les-Bains (ancien C7.E9.D7). N° 26 1904-1932
+- 1904-1936 : [[C6.E6.D4]] Tramways electriques (9 dossiers)
+- 1904-1959 : [[C3.E2.D2]] Theatre municipal (2 dossiers)
+- 1904-1966 : [[C14.E8.D14]] Biens communaux ; Voirie (4 dossiers)
+- 1904-1967 : [[Série R, boîte 30]] Harmonie de Cette : correspondance : concours de musique, fêtes… (1904-1967)
 - 1905 : [[1Fi 117]] Hérault-69-CETTE, la Gare
 - 1905 : [[1Fi 127]] 447-CETTE-Le Quai de Bosc et Rampe de la Bourse
 - 1905 : [[1Fi 14]] 25-CETTE-Vue générale du Port
@@ -166,8 +246,19 @@ tags:
 - 1905 : [[2E 367]] 1905.
 - 1905 : [[2E 565]] 1905.
 - 1905 : [[3Fi 28]] 1 cliché stéréoscopique positif sur plaque de verre représentant Montpellier (dimension 4,3 X 10,7 cm) don de Mme…
+- 1905 : [[C17.E5.D11]] Pompes funebres : Concession des Pompes funèbres 1905
+- 1905-1906 : [[C15.E3.D6]] Police municipale : Années 1905 – 1906
+- 1905-1910 : [[C15.E4.D3]] Hygiene publique : Établissements insalubres (Vacheries, porcheries) 1905 à 1910
+- 1905-1911 : [[C3.E2.D9]] Theatre municipal : Saison 1905 à 1911
+- 1905-1911 : [[C3.E7.D3]] Beaux arts ; Halles & marches (2 dossiers)
+- 1905-1912 : [[C13.E3.D3]] Instruction publique : Écoles primaires : Années 1905 – 1909 à 1912
 - 1905-1915 : [[2F 17]] Commerce et industrie : statistiques (1905) ; statistiques commerciales et maritimes (1912-1915).
+- 1905-1915 : [[C9.E1.D1]] Hygiene publique : Chiens errants et enragés : 1905 à 1915
+- 1905-1916 : [[C13.E3.D18]] Instruction publique : Écoles Primaires : Fourniture de livres Mémoires 1905 à 1916
+- 1905-1919 : [[C11.E10.D19]] Tramways electriques : Années 1905 à 1919
 - 1905-1928 : [[2H 1]] Recrutement, congés, ordres de route, sursis et divers… (1905, 1907, 1909, 1911-1913, 1926, 1928) ; demandes de congé à…
+- 1905-1931 : [[C14.E5.D1]] Voirie (12 dossiers)
+- 1905-1978 : [[Série R, boîte 26]] Palmarès/distribution des prix 1905-1907, 1930-1943, 1945-1962, 1965-1978 (1905-1978)
 - 1906 : [[19Fi 3]] Grand Cinématographe Cettois
 - 1906 : [[1F 52]] 1906 (Tomes 1 et 2).
 - 1906 : [[1Fi 134]] 459-CETTE-Vue Générale du Mont St-Clair et le Quai de Bosc
@@ -187,10 +278,17 @@ tags:
 - 1906 : [[2E 368]] 1906.
 - 1906 : [[2E 566]] 1906.
 - 1906-1907 : [[3E 4]] 1906-1907.
+- 1906-1907 : [[C12.E2.D14]] Fêtes reception ceremonies : Concours de gymnastique 1906 – 1907
 - 1906-1908 : [[1D 60]] 31 juillet 1906-30 octobre 1908.
+- 1906-1910 : [[C3.E1.D14]] Theatre : Bordereau des recettes 1906 – 1908 à 1910
 - 1906-1911 : [[3K 11]] Belles actions, récompenses honorifiques.
+- 1906-1914 : [[C7.E1.D6]] Bâtiments & edifices communaux : Installation d'une sirène à l'usine hydraulique de la ville 1906 / 1914
+- 1906-1916 : [[C14.E8.D11]] Biens communaux (4 dossiers)
 - 1906-1919 : [[7F 78]] Grèves et conflits : matelot de l'art traînant, ouvriers de l'ameublement du Bois du Nord et sapins, des Bois merrains…
+- 1906-1921 : [[C13.E3.D1]] Instruction publique : Écoles primaires Livres classiques 1906 à 1921
 - 1906-1922 : [[2D 119]] 1906-1922.
+- 1906-1926 : [[C9.E4.D3]] Cultes : Séparation des églises et de l'état : inventaire des biens. Affection ou location des presbytères communaux. Loi & correspondance et affaires…
+- 1906-1938 : [[C4.E1.D6]] Affaires civiles et militaires : Ouverture, fermeture, police de la chasse de 1906 à 1910 Jury criminel 1938
 - 1906-1960 : [[1E 8]] Correspondance : décès, registres d'état civil… (1906-1925) ; Instruction générale relative à l'état civil -Journal…
 - 1906-1965 : [[3E 4-6]] Publications de mariages à l'extérieur.
 - 1907 : [[1Fi 140]] 24-CETTE-Quai de la République et Pont Régis
@@ -212,11 +310,19 @@ tags:
 - 1907 : [[2E 174]] 1907.
 - 1907 : [[2E 369]] 1907.
 - 1907 : [[2E 567]] 1907.
+- 1907-1908 : [[C15.E3.D7]] Police municipale : Années 1907 – 1908
 - 1907-1910 : [[1Fi 404]] 2172-CETTE-Chapelle Mont St Clair
 - 1907-1910 : [[7F 33]] 1907-1910.
+- 1907-1912 : [[C13.E2.D3]] Instruction publique (2 dossiers)
+- 1907-1914 : [[C3.E7.D11]] Hygiene publique : Abattoir, Vaches tuberculeuses, Fièvre aphteuse 1907, 1908, 1910 à 1914
 - 1907-1915 : [[2D 23]] 1er octobre 1907-18 mai 1915.
+- 1907-1916 : [[C14.E8.D13]] Bâtiments & edifices communaux ; Biens communaux (5 dossiers)
+- 1907-1917 : [[C3.E8.D2]] Hygiene publique (8 dossiers)
+- 1907-1918 : [[C3.E8.D1]] Hygiene publique : Bureau d'hygiène : années 1907, 1909, 1914, 1915, & 1918
 - 1907-1920 : [[3F 4]] 1907-1920.
+- 1907-1926 : [[C7.E6.D3]] Biens communaux : Location de divers immeubles et terrains 1907 – 1926
 - 1907-1929 : [[2K 101]] Personnel de l’octroi : révocation des préposés B***** et L******* (1907) ; personnel de l’abattoir (1921, 1929) ;…
+- 1907-1932 : [[C7.E7.D13]] Eclairage : '- Fourniture de becs à incandescence 1907-1912-1922- 1925-1928 '- Fourniture d'appareils à gaz et électriques 1930 / 1932
 - 1907-1949 : [[3F 4-10]] Déclarations de récoltes.
 - 1908 : [[1Fi 13]] 115-CETTE-Station Balnéaire-La Jetée
 - 1908 : [[1Fi 242]] CETTE-La Corniche
@@ -252,10 +358,15 @@ tags:
 - 1908 : [[2E 175]] 1908.
 - 1908 : [[2E 370]] 1908.
 - 1908 : [[2E 568]] 1908.
+- 1908 : [[C9.E6.D24]] Biens communaux : Location de magasins sous le perron de la Rue du Jeu de Mail 1908
+- 1908 : [[Série R, boîte 4]] Fournitures des livres à donner en prix au collège, écoles communales, cours secondaires de jeunes filles (1908)
+- 1908-1909 : [[C12.E3.D2]] Fêtes reception ceremonies : Fête locale 1908 / 1909
 - 1908-1910 : [[1D 61]] 30 octobre 1908-17 juin 1910.
+- 1908-1912 : [[C13.E2.D12]] Instruction publique : École d'apprentissage maritime Paul Bousquet Années 1908 / 1912
 - 1908-1914 : [[2K 102]] Mouvement du personnel (1908-1913) ; nomination de Monsieur C
 - 1908-1915 : [[2D 195]] 21 avril 1908-9 mars 1915.
 - 1908-1940 : [[1D 517]] Conseil municipal : affaires sans suite.
+- 1908-1942 : [[C21.E6.D5]] Instruction publique (6 dossiers)
 - 1908-1989 : [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et…
 - 1909 : [[1Fi 190]] Pont National, Quai de Bosc
 - 1909 : [[1Fi 223]] 4004-CETTE-La Plage(Avant le Bain)
@@ -281,7 +392,17 @@ tags:
 - 1909 : [[2E 176]] 1909.
 - 1909 : [[2E 371]] 1909.
 - 1909 : [[2E 569]] 1909
+- 1909 : [[C7.E8.D4]] Travaux publics / voirie : Entreprises : Correspondance et attachements : 1909
+- 1909 : [[C9.E6.D13]] Bâtiments & edifices communaux : Réparation des dégâts causés à l'Église S. Joseph par l'incendie du 11 décembre 1909
+- 1909-1910 : [[C15.E3.D8]] Police municipale ; Police (2 dossiers)
 - 1909-1911 : [[1K 495]] Listes des électeurs : ouvriers et patrons.
+- 1909-1915 : [[C1.E8.D1]] Spectacles : Kursaal Cettois : Jeux, cahier des charges : 1909 à 1915
+- 1909-1916 : [[C15.E7.D6]] Voirie : Places & promenades : entretien 1909 à 1916
+- 1909-1917 : [[C11.E5.D35]] Halles & marches : Adjudication partielle des étaux de la halle 1909, 1915, 1916, 1917 Voir Série L – 2L
+- 1909-1926 : [[C15.E8.D1]] Hygiene publique (2 dossiers)
+- 1909-1926 : [[C9.E1.D12]] Voirie (2 dossiers)
+- 1909-1930 : [[C14.E5.D11]] Hygiene publique (4 dossiers)
+- 1909-1963 : [[C19.E5.D11]] Canaux ; Fêtes reception ceremonies ; Police (3 dossiers)
 
 ## 1910
 
@@ -315,11 +436,26 @@ tags:
 - 1910 : [[3Fi 19]] 1 cliché stéréoscopique positif sur plaque de verre représentant Lecture à l'ombre du 29 mai 1910 (dimension 4,3 X 10,7…
 - 1910 : [[7J 1]] Journal de Cette Janvier à Juin 1910 - Rédaction et Administration : 5 quai de Bosc, Cette
 - 1910-1911 : [[1D 62]] 17 juin 1910-22 juin 1911.
+- 1910-1911 : [[C13.E1.D2]] Fêtes reception ceremonies : Fête locale 1910 / 1911 [Rubrique imprimée « FÊTES RECEPTION CEREMONIE » (sans S)]
 - 1910-1912 : [[1Fi 843]] CETTE-Effet de vague au Fort Saint-Pierre
+- 1910-1912 : [[C9.E4.D15]] Hygiene publique : Bureau d'hygiène 1910 / 1912
+- 1910-1913 : [[C9.E3.D3]] Hygiene publique : Bureau d'hygiène : Vaccination, revaccination 1910, 1912, 1913
 - 1910-1918 : [[3H 15]] Registres de recensement des voitures susceptibles d'être requises, listes de recensement des chevaux, juments, mules…
+- 1910-1919 : [[C13.E2.D17]] Instruction publique : École supérieure : Livres classiques 1910 à 1919
+- 1910-1920 : [[C13.E8.D16]] Eaux (3 dossiers)
+- 1910-1920 : [[Série R, registre 20]] Registre : état des jeunes filles (1910-1920)
+- 1910-1921 : [[C15.E9.D7]] Eclairage : Mémoires de 1910 à 1921
 - 1910-1922 : [[1K 245]] Elections au Conseil général des 24 et 31 juillet 1910 : tableau rectificatif des électeurs du canton, feuilles de…
 - 1910-1925 : [[1K 292]] Elections au Conseil d'arrondissement des 18 et 25 septembre 1910 : correspondance administrative, matériel électoral,…
+- 1910-1925 : [[C13.E9.D13]] Instruction publique (2 dossiers)
+- 1910-1925 : [[C15.E8.D2]] Hygiene publique : Bureau d'hygiène : comptabilité 1910 à 1925
+- 1910-1927 : [[C6.E5.D9]] Tramways electriques (2 dossiers)
+- 1910-1928 : [[C6.E4.D8]] Etablissements charitables (7 dossiers)
 - 1910-1931 : [[7F 44]] Bureau de placement : projets, règlement (1910-1919) ; dossiers divers (1926-1927, 1931).
+- 1910-1938 : [[C6.E4.D2]] Etablissements charitables : Bureau de bienfaisance : Comptabilité de 1910 à 1923 & 1925 à 1938
+- 1910-1949 : [[C2.E3.D12]] Eaux (2 dossiers)
+- 1910-1949 : [[Série R, boîte 9]] Sète-station climatique : enquête sur la demande de classement, vœux divers tendant à la reconnaissance, correspondance et divers (1910-1949)
+- 1910-1950 : [[C11.E9.D36]] Colonies de vacances ; Urbanisme (4 dossiers)
 - 1911 : [[1F 53]] 1911 (Tomes 1 et 2).
 - 1911 : [[1Fi 157]] CETTE-Les Quais de Bosc et de la Bordigue
 - 1911 : [[1Fi 234]] 33.Cette-Station Climatique et Balnéaire-La Caserne Militaire prise le 14 Juillet
@@ -335,13 +471,24 @@ tags:
 - 1911 : [[2E 178]] 1911.
 - 1911 : [[2E 373]] 1911.
 - 1911 : [[2E 571]] 1911.
+- 1911 : [[C11.E6.D32]] Eclairage : Transformations, propositions diverses 1911
+- 1911 : [[C7.E10.D5]] Retraites ouvrieres : Année 1911
 - 1911-1912 : [[1D 63]] 22 juin 1911-28 mai 1912.
+- 1911-1912 : [[C15.E3.D9]] Police municipale : Années 1911 – 1912
+- 1911-1913 : [[C3.E2.D10]] Theatre municipal : Saison 1911 à 1913
+- 1911-1914 : [[Série R, registre 22]] Registre : copie de lettres Les enfants d'Orphée (1911-1914)
 - 1911-1915 : [[2H 9]] 1911-1915, départ du bataillon du 24ème régiment colonial (1912).
 - 1911-1919 : [[7F 34]] 1911-1919.
+- 1911-1920 : [[C11.E6.D9]] Cimetieres / ventes : Vente d'objets funéraires abandonnés ; Années : 1911, 1913, 1914, 1918, 1920
 - 1911-1924 : [[3H 16]] Recensement des voitures automobiles, autos, camions, motocyclettes (1911-1921), registres uniques des chevaux,…
 - 1911-1924 : [[8E 2]] 1911-1924.
+- 1911-1925 : [[C13.E3.D15]] Instruction publique (2 dossiers)
+- 1911-1929 : [[C14.E7.D2]] Hygiene publique : Capture de chiens – hydrophobie 1911 à 1929
 - 1911-1930 : [[8E 7]] 1911-1930.
+- 1911-1931 : [[C7.E7.D5]] Hygiene publique : Établissements dangereux 1911 à 1931
 - 1911-1936 : [[1F 58]] Recensements de la population : correspondance, instructions, dépenses, divers…
+- 1911-1943 : [[C11.E4.D1]] Caisse d'epargne ; Entrepôt reel des douanes (3 dossiers)
+- 1911-1946 : [[C19.E5.D1]] Eclairage : '- Arrêt du courant 1911 à 1931 '- Délibérations diverses approuvées '- Divers années : 1943 à 1946
 - 1911-1949 : [[1K 496]] Elections au Conseil des Prud’hommes : procès-verbaux des opérations électorales, feuilles de dépouillement,…
 - 1911-1970 : [[1G 19-22]] 1G 19* Références n°°1 à 882
 - 1911-1970 : [[1G 23-31]] Matrice cadastrale des propriétés bâties : registres.
@@ -369,9 +516,11 @@ tags:
 - 1912 : [[2E 374]] 1912.
 - 1912 : [[2E 572]] 1912.
 - 1912-1913 : [[1D 64]] 28 mai 1912-28 mai 1913.
+- 1912-1919 : [[C11.E5.D33]] Voirie : Autorisations 1912 à 1919 (Ch. Ruraux)
 - 1912-1921 : [[3K 12]] Belles actions, récompenses honorifiques.
 - 1912-1922 : [[8E 10]] Dossiers de naturalisations.
 - 1912-1927 : [[2K 143]] Abattoir : augmentation des traitements (1927) ; commission de réglementation ; projet de réglementation en faveur des…
+- 1912-1936 : [[C19.E9.D2]] Entrepôt reel des douanes (2 dossiers)
 - 1912-1953 : [[1K 467]] Elections à la Chambre de Commerce de Sète : procès-verbaux des opérations électorales, listes des candidats, affiches…
 - 1913 : [[1Fi 121]] CETTE-Station Balnéaire-Station Zoologique
 - 1913 : [[1Fi 384]] CETTE-Station Balnéaire-La Plage, l'Arrivée des Canotiers, la Mer Méditerranée
@@ -394,7 +543,25 @@ tags:
 - 1913 : [[3Fi 23]] 1 cliché stéréoscopique positif sur plaque de verre représentant le Théodore Monte du 17 avril 1913 (dimension 4,3 X…
 - 1913 : [[3Fi 3]] 1 cliché stéréoscopique positif sur plaque de verre représentant Retour de pêche au Cul de Bœuf du 7 avril 1913…
 - 1913-1915 : [[1D 65]] 28 mai 1913-10 février 1915.
+- 1913-1916 : [[C15.E3.D10]] Police municipale : Années 1913 à 1916
+- 1913-1919 : [[C11.E6.D23]] Instruction publique : Collège : années 1913 à 1919
+- 1913-1919 : [[C11.E6.D24]] Instruction publique : École supérieure : années 1913 à 1919
+- 1913-1919 : [[C11.E6.D25]] Instruction publique : École pratiques : années 1913 / 1919
+- 1913-1919 : [[C11.E6.D27]] Instruction publique : Correspondance diverse 1913 / 1919
+- 1913-1919 : [[C11.E6.D5]] Hygiene publique (2 dossiers)
+- 1913-1919 : [[C3.E3.D1]] Theatre municipal : Saison 1913 – 1914 – 1917 – 1919 (Pas d'années 15 & 16)
+- 1913-1919 : [[C7.E1.D16]] Instruction publique ; Port de sete (3 dossiers)
+- 1913-1920 : [[C11.E7.D27]] Police municipale (2 dossiers)
+- 1913-1920 : [[C13.E6.D17]] Instruction publique : Écoles Primaires : Registres d'appel : 1913 / 1920
 - 1913-1922 : [[2H 18]] 1913-1922.
+- 1913-1922 : [[C7.E1.D28]] Bâtiments & edifices communaux : Acquisition de l'immeuble dit : Dames de St. Maur 1913 / 1922
+- 1913-1925 : [[C11.E9.D25]] Instruction publique (2 dossiers)
+- 1913-1925 : [[C13.E7.D19]] Domaines : Dossiers 1913 à 1925
+- 1913-1929 : [[C25.E1.D14]] Bâtiments & edifices communaux : Bains Douches : Devis, terrain de l'héritier Doumet, demande de réparations, plans, lettres 1913 / 1929
+- 1913-1946 : [[C11.E5.D1]] Entrepôt reel des douanes (3 dossiers)
+- 1913-1955 : [[C23.E2.D5]] Administration ; Associations ; Colonies de vacances … (18 dossiers)
+- 1913-1955 : [[Documents divers, boîte 192]] Club du Béret Rouge : 1 livre de caisse 1914-1955 ; 1 répertoire procès verbaux des séances avec règlement et liste des membres 1913-1931 ; 1 cahier procès…
+- 1913-1965 : [[C9.E8.D6]] Associations ; Hygiene publique (4 dossiers)
 - 1913-1969 : [[2K 2]] Statut du personnel communal de la Ville de Sète (1931) ; statut des sapeurs-pompiers communaux (1969) ; Règlement des…
 - 1914 : [[1Fi 120]] 13-CETTE-La Station Zoologique
 - 1914 : [[1Fi 132]] 6-CETTE-Station Balnéaire-La Montagne Saint-Clair
@@ -425,7 +592,10 @@ tags:
 - 1914 : [[8J 1]] 1 volume de journaux de guerre reliés L'Illustration du 1er août 1914 au 26 décembre 1914
 - 1914-1915 : [[6H 1]] Bulletin des communes
 - 1914-1915 : [[6H 17]] Renseignements sur les réfugiés, logement, allocation…
+- 1914-1915 : [[C11.E5.D24]] Police municipale : Autorisations diverses 1914 à 1915
 - 1914-1916 : [[6H 12]] Comité local de l'œuvre des vêtements de laine pour les soldats aux armées : liste des personnes nécessiteuses désirant…
+- 1914-1917 : [[C11.E10.D6]] Police municipale : Arrêtés, sauf-conduits, gardes civils, circulation publique (1914-1917)
+- 1914-1917 : [[C15.E6.D8]] Hygiene publique : Nettoiement des rues, enlèvement d'immondices 1914 / 1917
 - 1914-1918 : [[2J 1]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros)
 - 1914-1918 : [[2J 2]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros)
 - 1914-1918 : [[4F 69]] Ravitaillement de la population : pain, mobilisation générale de l'agriculture, de l'alimentation, sucre, farines,…
@@ -434,8 +604,11 @@ tags:
 - 1914-1918 : [[6H 2]] Croix Rouge et hôpitaux temporaires : arrivée de trains sanitaires, réquisition de bâtiments de l'école Victor Hugo……
 - 1914-1918 : [[6H 20]] Convois, fourniture des chaussures et vêtements, logement, liste des personnes désirant recevoir des réfugiés français,…
 - 1914-1918 : [[6H 3]] Engagements volontaires, économie de charbon, transports commerciaux et de voyageurs, réquisitions…
+- 1914-1918 : [[C11.E1.D18]] Refugies & sinistres : Soupes populaires 1914 / 1918
+- 1914-1918 : [[C11.E9.D4]] Recensement population (1914-1918)
 - 1914-1919 : [[1K 163]] Elections législatives des 26 avril et 10 mai 1914 : correspondance électorale et matériel électoral, tableau…
 - 1914-1919 : [[6H 19]] Etat des personnes désirant recevoir des militaires légèrement blessés, des réfugiés ou évacués belges ou français……
+- 1914-1919 : [[C11.E5.D34]] Voirie : Chemins vicinaux & ruraux : 1914 / 1919
 - 1914-1920 : [[6H 5]] Recrutement, sursis agricoles, service de police
 - 1914-1920 : [[6H 8]] Cantonnement des troupes de passage venues d'Algérie et du Maroc : état des hommes de troupe cantonnés dans la commune,…
 - 1914-1920 : [[6H 9]] Logements, automobiles, vins, wagons-réservoirs, futailles, denrées alimentaires… (1914-1916, 1918-1920).
@@ -447,9 +620,16 @@ tags:
 - 1914-1923 : [[6H 8-11]] Réquisitions
 - 1914-1926 : [[7H 11]] Répertoires des militaires habitants de Cette décédés pendant la 1 Guerre mondiale (2) (sans date) ; répertoire des…
 - 1914-1929 : [[6H 1-25]] Première Guerre mondiale, 1914-1918.
+- 1914-1930 : [[C14.E5.D10]] Hygiene publique (3 dossiers)
+- 1914-1930 : [[C25.E1.D5]] Bâtiments & edifices communaux : Bains Douches : Construction, plans, coupes, lettres diverses 1914 / 1930
+- 1914-1930 : [[C7.E3.D9]] Biens communaux ; Cimetieres ; Voirie (2 dossiers)
+- 1914-1936 : [[C19.E5.D3]] Eaux : Correspondance diverse 1914-1924-1934-1936
 - 1914-1937 : [[7H 4]] Allocations aux familles des militaires sous les drapeaux (1917-1918) ; dossier veuve Gaches : demande d'attribution…
 - 1914-1950 : [[4F 69-89]] Ravitaillement civil
+- 1914-1951 : [[C11.E4.D11]] Eaux (10 dossiers)
+- 1914-1955 : [[C11.E4.D2]] Instruction publique ; Pompes funebres (2 dossiers)
 - 1914-1956 : [[2K 219]] Bulletins des employés malades (1914-1925) ; dossier D
+- 1914-1967 : [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers)
 - 1914-1980 : [[2K 219-224]] Bulletins des employés malades, congés, congés maladies (1914-1980).
 - 1915 : [[1Fi 104]] 32-CETTE-La rue d'Alsace-Lorraine
 - 1915 : [[1Fi 124]] 45-CETTE-Bassin du Port-Vieux
@@ -489,6 +669,11 @@ tags:
 - 1915-1920 : [[6H 21]] Visite de Mr Vandervelde, ministre d'Etat belge et de Mr
 - 1915-1922 : [[2D 196]] 3 mars 1915-17 février 1922.
 - 1915-1922 : [[2D 24]] 23 mai 1915-27 août 1922.
+- 1915-1924 : [[C6.E1.D10]] Justice : Actes d'huissiers : année 1923 Registre des déclarations de 1915 à 1924
+- 1915-1924 : [[C7.E10.D2]] Postes telegraphes : Construction de lignes : Enquêtes : 1915 à 1917 – 1920 à 1924
+- 1915-1929 : [[C3.E1.D12]] Spectacles concerts : Correspondance diverse : 1915 / 1916 – 1919 / 1921 – 1923 / 1929
+- 1915-1930 : [[C21.E2.D9]] Port de sete : Années 1915 – 1923 à 1930
+- 1915-1938 : [[C7.E9.D3]] Eclairage (2 dossiers)
 - 1915-1970 : [[1G 43-56]] 1915-1970 (14 registres)
 - 1916 : [[1Fi 108]] 39-CETTE-Le Lycée
 - 1916 : [[1Fi 122]] 13-CETTE-Station Balnéaire-La Station Zoologique
@@ -515,6 +700,11 @@ tags:
 - 1916-1920 : [[2H 10]] 1916-1920.
 - 1916-1921 : [[6H 23]] Logement, service des écoles… (1916-1917) ; projet de création d'un hôpital de vieillards réfugiés (1918) ;…
 - 1916-1923 : [[6H 11]] Vins : état des propriétaires, instructions générales, Compagnie des Salins du Midi : domaine du Castellas et château…
+- 1916-1925 : [[C14.E7.D1]] Hygiene publique : Désinfection 1916, 1917, 1919 à 1925
+- 1916-1925 : [[C15.E4.D16]] Eclairage (2 dossiers)
+- 1916-1928 : [[C14.E6.D6]] Voirie (4 dossiers)
+- 1916-1929 : [[C13.E6.D12]] Port de sete (4 dossiers)
+- 1916-1954 : [[C14.E8.D3]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (2 dossiers)
 - 1917 : [[1Fi 139]] 47-CETTE-Le Quai de la République
 - 1917 : [[1Fi 17]] 27-CETTE-Station Balnéaire-Le Môle
 - 1917 : [[1Fi 259]] CETTE-Les Falaises, Route de la Corniche
@@ -531,12 +721,15 @@ tags:
 - 1917 : [[3Fi 2]] 1 cliché stéréoscopique positif sur plaque de verre représentant Une femme sur le Saint Clair ? du 3 mai 1917…
 - 1917 : [[8J 6]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1917 au 30 juin 1917
 - 1917 : [[8J 7]] 1 volume de journaux de guerre reliés L'Illustration du 1er juillet 1917 au 29 décembre 1917
+- 1917-1918 : [[C15.E5.D14]] Police municipale : Années 1917 – 1918
 - 1917-1919 : [[1D 67]] 24 août 1917-23 septembre 1919.
 - 1917-1919 : [[4F 75]] Ravitaillement de la population : farines, essence autos, divers moteurs, soufres, sulfates.
+- 1917-1919 : [[C7.E10.D16]] Hygiene publique : Vaccinations 1917 à 1919
 - 1917-1921 : [[4F 70]] Ravitaillement de la population : circulaires préfectorales (1918-1920) ; correspondance (1917-1921) ; litiges…
 - 1917-1921 : [[4F 73]] Ravitaillement de la population : charbons.
 - 1917-1940 : [[7E 1]] Jugements de divorces, adoptions, rectifications d'état civil…
 - 1917-1940 : [[7E 1-7]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1917-2016 : [[C9.E2.D1]] Voirie (3 dossiers)
 - 1918 : [[1Fi 19]] 21-CETTE-Le Stand inondé par un coup de mer
 - 1918 : [[1Fi 405]] Hérault-182-CETTE-Cathédrale St-Louis
 - 1918 : [[1Fi 435]] 10-CETTE-Station Balnéaire-Le Départ pour la Pêche
@@ -558,6 +751,8 @@ tags:
 - 1918-1920 : [[4F 77]] Ravitaillement de la population : charbons.
 - 1918-1921 : [[4F 76]] Ravitaillement de la population : pommes de terre (1918) ; sucre (1918-1920) ; boucherie municipale (1918-1920) ; tabac…
 - 1918-1921 : [[4F 78]] Ravitaillement de la population : farines.
+- 1918-1924 : [[C13.E9.D10]] Instruction publique : Écoles correspondance, Bourses 1918 à 1924
+- 1918-1932 : [[C7.E7.D6]] Hygiene publique : - Personnel médical 1918 / 1932 - Vaches tuberculeuses 1919 / 1922 - Logements insalubres (affaire Granier/Izard 1928 - Plaintes 1919 & 1928
 - 1918-1939 : [[2K 103]] Personnel de l’octroi (1918-1919, 1930-1939).
 - 1918-1985 : [[32J 10]] Les Halles : coupures de presse, notes
 - 1918-2010 : [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau
@@ -577,18 +772,27 @@ tags:
 - 1919 : [[3D 105]] Conférence sur Cette port Suisse.
 - 1919 : [[8J 10]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1919 au 28 juin 1919
 - 1919 : [[8J 11]] 1 volume de journaux de guerre reliés L'Illustration du 5 juillet 1919 au 27 décembre 1919
+- 1919 : [[C11.E7.D29]] Police municipale : Correspondance 1919
+- 1919 : [[C11.E7.D30]] Police municipale : Correspondance 1919
+- 1919 : [[C12.E3.D3]] Fêtes reception ceremonies : Fête locale 1919
 - 1919-1920 : [[1D 68]] 24 septembre 1919-9 novembre 1920.
 - 1919-1920 : [[6H 6]] Fiches de renseignements pour obtenir une exonération des loyers non payés pendant la période de guerre pour cause de…
 - 1919-1921 : [[6H 25]] Décomptes des allocations et secours de foyer dus aux réfugiés ou rapatriés sans ressources, évacués de certaines…
+- 1919-1921 : [[C11.E10.D13]] Fêtes reception ceremonies (3 dossiers)
+- 1919-1921 : [[C13.E8.D19]] Eclairage (2 dossiers)
+- 1919-1921 : [[C3.E3.D2]] Theatre municipal : Saison 1919 à 1921
 - 1919-1925 : [[8E 11]] N°1 à 50
 - 1919-1926 : [[4F 80]] Ravitaillement de la population : tickets (1919-1926) ; nomination d'un régisseur (1919-1926) ; registre de receveur…
 - 1919-1926 : [[4F 81]] Ravitaillement de la population : commission municipale de contrôle (1919-1926)
 - 1919-1929 : [[1K 451]] Elections au Tribunal de Commerce.
 - 1919-1929 : [[2K 104]] Personnel de l’octroi.
 - 1919-1929 : [[6H 7]] Adoption de la commune de Longuyon (Meurthe-et-Moselle), cité détruite au cours de la guerre : cartes postales de la…
+- 1919-1934 : [[C15.E7.D9]] Voirie : Places & promenades : entretien 1919 à 1930 et 1934
 - 1919-1936 : [[4F 82]] Ravitaillement de la population : divers (1919-1921) ; prix de la viande (1927-1936).
 - 1919-1944 : [[8E 11-28]] Dossiers de naturalisations (dont dossiers en instance)
+- 1919-1944 : [[C7.E3.D13 bis]] Secours national ; Societe d'assurance, epargne, capitalisation ; Soupe d'entraide (3 dossiers)
 - 1919-1960 : [[1K 408]] Nominations, démissions, dissolutions, procès-verbaux, matériel électoral, listes d’émargement, tableaux des…
+- 1919-1976 : [[C15.E3.D16]] Biens communaux ; Cimetieres ; Port de sete … (3 dossiers)
 
 ## 1920
 
@@ -600,24 +804,58 @@ tags:
 - 1920 : [[2E 382]] 1920.
 - 1920 : [[2E 580]] 1920.
 - 1920 : [[4F 84]] 1920.
+- 1920 : [[C1.E5.D12]] Fêtes reception ceremonies (3 dossiers)
+- 1920 : [[Série R, n° 23]] Annuaire officiel du Conservatoire National de Musique et de déclamation – Ecoles Nationales et succursales du Conservatoire dans les départements (1920)
+- 1920 : [[Série R, n° 24]] Annuaire officiel du Conservatoire National de Musique et de déclamation – Ecoles Nationales et succursales du Conservatoire dans les départements (1920)
 - 1920-1921 : [[4F 84-85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement.
+- 1920-1921 : [[C7.E9.D20]] Eaux (2 dossiers)
 - 1920-1922 : [[1D 69]] 9 novembre 1920-2 juin 1922.
 - 1920-1923 : [[3K 13]] Belles actions, récompenses honorifiques ; récompense honorifique pour le brigadier Pouchet tué dans l'exercice de ses…
 - 1920-1923 : [[5H 3]] Election des représentants du Conseil Supérieur, habillement, achat d'une motopompe…
+- 1920-1923 : [[C7.E10.D15]] Hygiene publique : Vaccinations 1920 à 1923
+- 1920-1924 : [[C7.E6.D16]] Instruction publique : École Pratique 1920 / 1924
+- 1920-1925 : [[C13.E3.D12]] Instruction publique (2 dossiers)
+- 1920-1925 : [[C13.E8.D13]] Beaux arts ; Bibliotheque ; Instruction publique (3 dossiers)
+- 1920-1925 : [[C13.E8.D7]] Hygiene publique (2 dossiers)
+- 1920-1925 : [[C14.E6.D11]] Voirie : Entretien des rues : Divers 1920 à 1925
 - 1920-1926 : [[4F 45]] 1920-1926.
+- 1920-1926 : [[C13.E8.D14]] Eaux (2 dossiers)
 - 1920-1927 : [[33J 24]] Tournois de joutes saisons 1920-1927 : retranscriptions articles de presse et documentations .
+- 1920-1927 : [[C13.E3.D14]] Instruction publique : Collège : Années 1920 à 1927
+- 1920-1927 : [[C13.E9.D12]] Instruction publique (2 dossiers)
 - 1920-1928 : [[2K 54]] Concours pour le recrutement de trois conducteurs-mécaniciens, vétérinaire municipal, quatre rédacteurs…
+- 1920-1928 : [[C13.E6.D11]] Instruction publique ; Port de sete (2 dossiers)
+- 1920-1928 : [[C4.E3.D3]] Administration (3 dossiers)
 - 1920-1929 : [[3G 7]] Entrepôt réel des Douanes : correspondance et affaires diverses : demandes d'exonération, modifications aux règlements…
 - 1920-1929 : [[7F 35]] 1920-1929.
+- 1920-1929 : [[C14.E8.D8]] Voirie : Autorisations : 1920 à 1924 – 1926 à 1929
+- 1920-1929 : [[C6.E4.D13]] Etablissements charitables : HÔPITAL : Comptabilité de 1920 à 1929.
+- 1920-1930 : [[C13.E8.D2]] Halles & marches (3 dossiers)
+- 1920-1930 : [[C13.E9.D11]] Instruction publique : Commande des écoles – Mémoires – Factures : 1920 à 1930
+- 1920-1930 : [[C21.E2.D1]] Hygiene publique : Enlèvement des boues et immondices 1920, 1929, 1930
+- 1920-1930 : [[C25.E1.D25]] Bâtiments & edifices communaux : Hôtel de ville : plans divers, réfection de la salle des mariages, aménagement d'un cabinet d'aisance, installation de…
+- 1920-1931 : [[C14.E6.D4]] Fêtes reception ceremonies : Fournitures pour la fête publique 1920-1922 et 1931
 - 1920-1933 : [[4F 45-46]] Mercuriales de la ville de Cette.
 - 1920-1934 : [[1K 446]] Listes des électeurs du Tribunal de Commerce de Cette.
 - 1920-1934 : [[28Fi 41]] Photocopie photographie noir et blanc collée sur carton
 - 1920-1934 : [[7F 79]] Grèves et conflits : diverses affiches (1920-1930), documents sur les grèves (1920-1934), mouvement gréviste de Mai…
+- 1920-1938 : [[C6.E4.D5]] Etablissements charitables (7 dossiers)
 - 1920-1941 : [[3D 66]] Plan d'aménagement et d'extension des villes (loi du 14 mars 1919) (1926-1928) ; aménagement et extension des villes,…
+- 1920-1941 : [[C11.E9.D35]] Urbanisme : Aménagement & extension. Documentation, correspondance et divers. Années 1920 à 1926 – 1929 à 1936 – 1939 – 1941
+- 1920-1941 : [[C19bis.E9.D6]] Bâtiments & edifices communaux (2 dossiers)
+- 1920-1941 : [[C21.E6.D8]] Bâtiments & edifices communaux ; Domaines ; Instruction publique (3 dossiers)
 - 1920-1942 : [[1B 15]] Circulaires préfectorales de quinzaine.
+- 1920-1942 : [[C21.E4.D6]] Bâtiments & edifices communaux ; Bourse du travail (2 dossiers)
+- 1920-1945 : [[C21.E4.D5]] Poids public : Années 1920 à 1945 Voir Série L – 2L
+- 1920-1947 : [[C6.E2.D5]] Associations (8 dossiers)
 - 1920-1949 : [[7H 12]] Cérémonie commémorative au cimetière Le Py (1914-1922) ; célébration de la fête de l'Armistice du 11 novembre 1918
+- 1920-1949 : [[C6.E2.D9]] Associations (6 dossiers)
+- 1920-1955 : [[C11.E4.D4]] Instruction publique (4 dossiers)
 - 1920-1958 : [[2K 200]] Ordres et notes de service (1920-1958) ; voirie communale : correspondance service, rapports, états… (1938-1941).
+- 1920-1958 : [[C9.E7.D14]] Hygiene publique (11 dossiers)
 - 1920-1959 : [[6F 7]] Taxes diverses (1920-1951) ; surtaxe sur les sels (1947-1949) ; taxe sur les apéritifs (1950-1952) ; augmentation du…
+- 1920-1959 : [[C9.E3.D10]] Associations ; Instruction publique (13 dossiers)
+- 1920-1960 : [[C9.E4.D5]] Domaines ; Poids public (6 dossiers)
 - 1921 : [[18Fi 218]] Projet de façade pour la Banque nationale de crédit
 - 1921 : [[1F 54]] 1921.
 - 1921 : [[1F 59]] Recensement de la population : correspondance…
@@ -628,17 +866,28 @@ tags:
 - 1921 : [[2E 383]] 1921.
 - 1921 : [[2E 581]] 1921.
 - 1921 : [[4F 85]] 1921.
+- 1921 : [[C11.E1.D3]] Voirie : Places & Promenades : Arrosage des voies publiques Emploi de l'eau de mer 1921
+- 1921 : [[C11.E6.D11]] Fêtes reception ceremonies : Fête locale 1921
+- 1921 : [[C15.E2.D15]] Voirie : Réparation de la passerelle du quai des Moulins 1921
+- 1921 : [[C17.E7.D6]] Transports : Voitures de place Modification au règlement 1921
+- 1921 : [[C7.E3.D3]] Tramways electriques : Arrêtés municipaux (voitures ...) 10/09/1921
+- 1921-1922 : [[C3.E3.D3]] Theatre municipal : Saison 1921 – 1922
 - 1921-1924 : [[2K 105]] Police, conseil de discipline : affaire Figuière, agent (1923).
 - 1921-1924 : [[2K 22]] Demandes d'emploi : police municipale, octroi, divers…
+- 1921-1924 : [[C14.E7.D3]] Hygiene publique : Plaintes 1921 / 1924
+- 1921-1925 : [[C3.E4.D4]] Theatre municipal (2 dossiers)
 - 1921-1926 : [[3F 5]] 1921-1926.
 - 1921-1926 : [[8E 12]] N°51 à 100
 - 1921-1927 : [[2H 19]] 1921-1927
 - 1921-1928 : [[3K 14]] Diplômes aux Morts de la Grande Guerre 1914-1918 (1921-1928).
 - 1921-1929 : [[2D 197]] 31 octobre 1921-6 juin 1929.
+- 1921-1930 : [[C14.E9.D6]] Fêtes reception ceremonies : Fête nationale de Jeanne d'Arc 1921 à 1930
 - 1921-1932 : [[8E 29]] N°1 à 600
 - 1921-1934 : [[7H 5]] Demandes de prêts d'honneur, de prêts professionnels, pensions… (1921, 1924-1929) ; allocations militaires : demandes…
 - 1921-1945 : [[8E 29-31]] Dossiers de naturalisations : ajournements
 - 1921-1950 : [[2K 184]] Carrière : dossier C
+- 1921-1963 : [[C9.E3.D15]] Fêtes reception ceremonies ; Theatre municipal ; Theatre de lamer (8 dossiers)
+- 1921-1966 : [[Série R, boîte 37]] Documents issus du service Enseignement – Effectifs trimestriels des élèves scolarisés… (4 dossiers)
 - 1921-2000 : [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de…
 - 1922 : [[1Fi 333]] 2174-CETTE-Vue Panoramique-Coté Nord
 - 1922 : [[1Fi 349]] 39-CETTE-Le Lycée-LL
@@ -647,13 +896,31 @@ tags:
 - 1922 : [[2E 189]] 1922.
 - 1922 : [[2E 384]] 1922.
 - 1922 : [[2E 582]] 1922.
+- 1922 : [[C11.E10.D10]] Fêtes reception ceremonies : Fête locale 1922
+- 1922 : [[C11.E5.D27]] Police municipale : Correspondance 1922
+- 1922 : [[C15.E6.D18]] Domaines : Isthme des Onglous : Projet de transaction entre l'état et la Cie des Salins du Midi 1922
+- 1922 : [[C25.E7.D1]] Bourse du travail : Réaménagements, constructions, devis descriptif, cahier des charges 1922
 - 1922-1923 : [[1D 70]] 2 juin 1922-30 novembre 1923.
+- 1922-1924 : [[C3.E3.D4]] Theatre municipal : Saison 1922 à 1924
+- 1922-1925 : [[C6.E1.D11]] Justice : Actes d'huissiers : Pièces justifiant la remise d'actes en 1922 Actes en 1925
 - 1922-1926 : [[2D 25]] 1 septembre 1922-26 juillet 1926.
+- 1922-1926 : [[C11.E6.D8]] Hygiene publique : Mercuriales 1922 / 1926
 - 1922-1928 : [[2H 11]] 1922-1928
+- 1922-1929 : [[C15.E9.D6]] Eclairage : Mémoires de 1922 à 1929
 - 1922-1930 : [[5H 4]] Fanfare, élection des représentants du Conseil Supérieur, habillement…
+- 1922-1930 : [[C14.E9.D9]] Fêtes reception ceremonies (3 dossiers)
+- 1922-1931 : [[C14.E6.D1]] Voirie (4 dossiers)
+- 1922-1933 : [[C13.E8.D18]] Eclairage : Correspondance diverse années : 1922 à 1924, 1927 à 1929, 1932 / 1933
 - 1922-1940 : [[3H 17]] Recensement des chevaux, juments, mulets, (1925-1938-1940), recensement des voitures automobiles (1922-1926).
 - 1922-1940 : [[5H 5]] Réorganisation de la subdivision, commission spéciale, médaille… (1922-1928, 1931-1940)
+- 1922-1943 : [[C18.E4.D7]] Instruction publique (4 dossiers)
+- 1922-1947 : [[C25.E4.D7]] Eaux : Projet de construction d'un siphon à la traversée du canal maritime (projet d'exécution) Siphon de la Vène et canalisation entre Frescaly et Balaruc.…
+- 1922-1949 : [[C21.E4.D3]] Fêtes reception ceremonies : Années 1948-1949 : Fête de quartiers 1948-1949 Loto 1922 à 1949
+- 1922-1959 : [[C9.E3.D1]] Instruction publique ; Theatre municipal (4 dossiers)
 - 1922-1960 : [[7F 42]] Bourse du travail : correspondance diverse (1922-1951) ; règlement (vers 1960)
+- 1922-1962 : [[C9.E3.D14]] Achats ; Associations ; Habitations a bon marche … (8 dossiers)
+- 1922-1962 : [[C9.E4.D2]] Associations ; Bâtiments & edifices communaux ; Instruction publique (15 dossiers)
+- 1922-2016 : [[C9.E2.D3]] Voirie : Reconnaissance des chemins ruraux N° 18, 78, 79, 27, 28, 29, 31, 38, 39, 83, 84, : 1922 / 1923 [Dossier pris par les Services techniques le 14 mars…
 - 1923 : [[17Fi 77]] Plan Salins, Vignes et Bord de Mer
 - 1923 : [[17Fi 78]] Plan Salins, Vignes et Bord de Mer
 - 1923 : [[17Fi 79]] Plan Salins, Vignes et Bord de Mer
@@ -665,20 +932,39 @@ tags:
 - 1923 : [[2E 190]] 1923.
 - 1923 : [[2E 385]] 1923.
 - 1923 : [[2E 583]] 1923.
+- 1923 : [[C11.E10.D11]] Fêtes reception ceremonies : Fête locale 1923
+- 1923 : [[C11.E8.D8]] Hygiene publique : Achat d'une auto arroseuse 1923
 - 1923-1925 : [[1D 71]] 30 novembre 1923-2 avril 1925.
+- 1923-1925 : [[C13.E9.D2]] Bâtiments & edifices communaux : Bains Douches : Projet, correspondance subventions 1923 à 1925
+- 1923-1927 : [[C13.E7.D6]] Spectacles (3 dossiers)
+- 1923-1927 : [[C7.E5.D15]] Voirie : Entretien des Rues : Pavage Grande rue Haute, Halles, Rue Alsace Lorraine, Neuve du Nord, Longuyon, Savonnerie, Paul Bousquet etc. : 1923 / 1927
 - 1923-1930 : [[6F 3]] Taxe sur le pain.
+- 1923-1934 : [[C15.E6.D9]] Voirie (3 dossiers)
+- 1923-1938 : [[C6.E5.D11]] Tramways electriques : Traités, avenants N° 7 au 22 Correspondance 1923 à 1938
+- 1923-1951 : [[C9.E5.D16]] Urbanisme : Assainissement : Correspondance et Pièces diverses. Années 1923, 1932, 1933, 1936 à 1942, 1945, 1949, 1951
+- 1923-2016 : [[C9.E2.D2]] Voirie : Reconnaissance des chemins ruraux N° 36, 40, 42, 43, 80, 81, 82, 87, 88. (Enquête 1923) [Dossier pris par les Services techniques le 14 mars 1966;…
 - 1924 : [[1Fi 215]] CETTE-Kursaal
 - 1924 : [[1Fi 243]] 33-CETTE-Station Balnéaire-Le Sémaphore
 - 1924 : [[1K 164]] Elections législatives du 11 mai 1924 : tableau rectificatif de la liste des électeurs de la commune, feuilles de…
 - 1924 : [[2E 191]] 1924.
 - 1924 : [[2E 386]] 1924
 - 1924 : [[2E 584]] 1924.
+- 1924 : [[C12.E3.D1]] Fêtes reception ceremonies : Fête locale 1924
+- 1924 : [[C14.E5.D9]] Bâtiments & edifices communaux : Acquisition de l'immeuble BERTIN-SANS École Renaissance 1924
+- 1924-1925 : [[C15.E4.D5]] Hygiene publique : Vaccinations 1924 à 1925
+- 1924-1927 : [[C13.E3.D13]] Instruction publique : École pratique : Années 1924 à 1927
+- 1924-1927 : [[C3.E3.D5]] Theatre municipal : Saison 1924 à 1927
 - 1924-1928 : [[1K 246]] Elections cantonales des 10 et 17 février 1924 : correspondance électorale, instructions, circulaires, matériel…
 - 1924-1928 : [[3K 15]] Belles actions, récompenses honorifiques.
+- 1924-1930 : [[C7.E7.D17]] Voirie : Entretien des rues : Service des travaux publics : 1924 à 1926 – 1928 à 1930
 - 1924-1934 : [[2K 106]] Personnel communal : affectés spéciaux (1924-1930) ; Ecole nationale de musique : nominations (1925-1926, 1929-1934) ;…
 - 1924-1934 : [[8E 3]] 1924-1934.
 - 1924-1938 : [[7F 80]] Grèves et conflits : ouvriers dockers (1924), ouvriers soutireurs, foudriers, pêcheurs (1925), boulangers, conflit…
 - 1924-1944 : [[1D 398]] 1924-1944.
+- 1924-1969 : [[Série R, boîte 41]] Registres d'inscriptions des élèves – Colbert 2 registres (1924-1955 ;… (2 dossiers)
+- 1924-1969 : [[Série R, boîte 43]] Registres d'inscriptions des élèves – Victor Hugo 2 registres (1938-1958 ;… (3 dossiers)
+- 1924-1969 : [[Série R, boîte 45]] Registres d'inscriptions des élèves – Marceau 2 registres (1924-1955 ;… (3 dossiers)
+- 1924-1969 : [[Série R, boîte 47]] Registres d'inscriptions des élèves – Sévigné 2 registres (1924-1957 ;… (2 dossiers)
 - 1924-1982 : [[1D 398-403]] Répertoires des affaires soumises au Conseil municipal.
 - 1925 : [[1Fi 187]] 30-CETTE-Le Pont National et la Ville
 - 1925 : [[1Fi 198]] 19-CETTE-Le Pont de la Gare
@@ -694,20 +980,38 @@ tags:
 - 1925 : [[2E 387]] 1925.
 - 1925 : [[2E 585]] 1925.
 - 1925 : [[5J 8]] Tirages de 5 photographies de 8.5 x 31 cm à partir de plaques de verre du 01 aout 1925, représentant le petit…
+- 1925 : [[C7.E6.D19]] Fêtes reception ceremonies : Fête locale 1925
 - 1925-1926 : [[1D 72]] 2 avril 1925-7 juillet 1926.
 - 1925-1927 : [[8E 13]] N°101 à 150
 - 1925-1928 : [[2K 23]] Demandes d'emploi : bureaux de la mairie, appariteurs, cantonniers, service des eaux, police…
 - 1925-1928 : [[8E 14]] N°151 à 200
+- 1925-1928 : [[C13.E8.D11]] Eaux (2 dossiers)
+- 1925-1930 : [[C13.E8.D22]] Bâtiments & edifices communaux : Bains Douches : Adjudication, projet de grille 1925 à 1930
+- 1925-1932 : [[C13.E8.D21]] Bâtiments & edifices communaux : Bains Douches : Construction – Traités 2è, 5è, 7è lots et spécialités de 1925 à 1932
 - 1925-1949 : [[1Fi 172]] 6-CETTE-Station Balnéaire-Vue de Bateaux dans le Port 739-SÈTE (Hérault) Quai de la Marine
+- 1925-1951 : [[C13.E7.D25]] Cie nationale du rhône ; Eclairage (4 dossiers)
+- 1925-1955 : [[2W 67]] Dossier : Paul Valéry (1925-1955)
+- 1925-1963 : [[C11.E4.D7]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (5 dossiers)
 - 1926 : [[1F 55]] 1926.
 - 1926 : [[1Fi 97]] CETTE(Hérault) L'Hôtel de Ville
 - 1926 : [[2E 193]] 1926.
 - 1926 : [[2E 388]] 1926.
 - 1926 : [[2E 586]] 1926.
+- 1926 : [[C13.E6.D14]] Fêtes reception ceremonies : Fête locale 1926
 - 1926-1928 : [[1D 73]] 7 juillet 1926-19 janvier 1928.
+- 1926-1928 : [[C7.E6.D5]] Hygiene publique ; Voirie (2 dossiers)
+- 1926-1929 : [[C15.E4.D6]] Hygiene publique : Vaccinations 1926 à 1929
+- 1926-1929 : [[C15.E8.D3]] Hygiene publique : Bureau d'hygiène : comptabilité 1926 à 1929
 - 1926-1930 : [[2D 26]] 6 août 1926-5 août 1930.
+- 1926-1932 : [[C14.E6.D10]] Voirie : Droits de voirie 1926 à 1932
+- 1926-1932 : [[C19.E4.D13]] Beaux arts : Musée – Bibliothèque 1926 à 1932
+- 1926-1932 : [[Série R, registre 11]] Documents issus du Conservatoire de musique – Registre : réunion générale, conseil d'administration du conservatoire (1926-1932)
+- 1926-1933 : [[C14.E6.D12]] Hygiene publique : Désinfection 1926 à 1933
+- 1926-1938 : [[C15.E4.D17]] Domaines : Années 1926 à 1932 – 1934 à 1938 Manque année 1933
 - 1926-1940 : [[6F 5]] Mesures contre la vie chère (1926) ; indice du coût de la vie : prix des denrées (1933-1940).
 - 1926-1946 : [[6E 5]] 1926-1935, 1939-1946.
+- 1926-1951 : [[C19.E3.D1]] Eclairage : Années 1926 à 1951
+- 1926-1954 : [[Série R, registre 17]] Registre : concours, prix, état des élèves (1926-1954)
 - 1926-1975 : [[6E 5-7]] Transcriptions de décès.
 - 1927 : [[1Fi 580]] 59-CETTE-Vue sur le Port-LL
 - 1927 : [[1Fi 90]] CETTE (Hérault) L'Esplanade
@@ -717,13 +1021,25 @@ tags:
 - 1927 : [[3D 68]] Changement de l'orthographe du nom de la ville de Cette (Sète).
 - 1927 : [[5E 32]] 1927.
 - 1927 : [[8E 15]] N°201 à 250
+- 1927 : [[C11.E10.D12]] Fêtes reception ceremonies (2 dossiers)
+- 1927 : [[C11.E6.D13]] Fêtes reception ceremonies (2 dossiers)
+- 1927 : [[C15.E8.D23]] Bâtiments & edifices communaux : Agrandissement de l'église Saint Joseph Donation par la Sté anonyme Catholique à la ville de Cette de terrains. 1927
 - 1927-1928 : [[8E 16]] N°251 à 300
 - 1927-1929 : [[2K 201]] Police municipale : nominations, demandes de congés, suspensions, élévations de classe, augmentations des traitements,…
+- 1927-1929 : [[C25.E4.D6]] Eaux : Motopompes d'Issanka avec plans de l'installation, fourniture d'un groupe motopompe. 1927 / 1929
+- 1927-1929 : [[C3.E3.D6]] Theatre municipal : Saison 1927 à 1929
+- 1927-1930 : [[C7.E5.D3]] Police : Rapports règlements 1927/1930
+- 1927-1931 : [[C12.E2.D7]] Instruction publique : École primaires années 1927 à 1931
+- 1927-1931 : [[C18.E9.D8]] Eaux : Rupture, réparation, remplacement de la canalisation 1927 à 1931
 - 1927-1932 : [[3F 6]] 1927-1932.
+- 1927-1932 : [[C7.E3.D8]] Instruction publique ; Port de sete (2 dossiers)
+- 1927-1936 : [[C10.E2.D17]] Eaux (2 dossiers)
 - 1927-1940 : [[5H 6]] Matériel incendie, effets d'habillement et divers…
 - 1927-1942 : [[7F 45]] Bureau de placement : caisse de chômage…
 - 1927-1945 : [[8E 33]] Dossiers de naturalisations : rejets et demandes sans suite (N°1 à 1128).
 - 1927-1949 : [[1D 644]] 1927-1949.
+- 1927-1955 : [[C11.E4.D9]] Pompes funebres : Correspondance diverse : 1927 à 1955
+- 1927-1958 : [[C11.E4.D8]] Consulats ; Port de sete (10 dossiers)
 - 1927-1975 : [[5E 32-88]] Bulletins de constatations de décès
 - 1928 : [[18Fi 126]] Plan Etablissement Héliomarin de Sète – Un pavillon au Lazaret
 - 1928 : [[1Fi 100]] 66-CETTE-Rue de l'Hôtel de Ville-Le Collège
@@ -1084,15 +1400,23 @@ tags:
 - 1928 : [[2E 390]] 1928.
 - 1928 : [[2E 588]] 1928.
 - 1928 : [[5E 33]] 1928.
+- 1928 : [[C11.E6.D12]] Fêtes reception ceremonies : Fête locale 1928
+- 1928 : [[C25.E4.D3]] Eaux : Dossier minute de l'établissement d'une conduite en fonte à l'intérieur du Parc et établissement d'une conduite en fonte de 150 m sur le réseau de la…
+- 1928 : [[C6.E1.D12]] Justice : Actes d'huissiers : Année 1928
 - 1928-1929 : [[1D 74]] 19 janvier 1928-6 juin 1929.
+- 1928-1929 : [[C14.E9…]] Police municipale : Correspondance 1928 / 1929
 - 1928-1930 : [[1Fi 11]] 4007-CETTE-Entrée du Port et la Jetée
 - 1928-1930 : [[1K 165]] Elections législatives des 22 et 29 avril 1928 : dépôt légal des listes, affiches, matériel électoral, feuilles de…
 - 1928-1930 : [[8E 17]] N°301 à 350
 - 1928-1933 : [[4F 46]] 1928, 1933.
+- 1928-1934 : [[C15.E6.D3]] Instruction publique : Ecole pratique – années 1928 à 1934
 - 1928-1940 : [[33J 25]] Tournois de joutes saisons 1928-1940 : retranscriptions articles de presse.
 - 1928-1945 : [[2K 144]] Traitements des employés municipaux, supplément familial du traitement, allocation supplémentaire pour le personnel…
+- 1928-1948 : [[C9.E3.D13]] Achats ; Bâtiments & edifices communaux ; Biens communaux … (7 dossiers)
 - 1928-1955 : [[1Fi 924]] 15 CETTE-Le Môle Saint-Louis et le Fort Saint-Pierre-LL 50
 - 1928-1957 : [[2H 20]] 1928-1929, 1933-1939, 1946-1947, 1949-1953, 1957
+- 1928-1958 : [[C13.E5.D15]] Beaux arts (3 dossiers)
+- 1928-1960 : [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers)
 - 1929 : [[18Fi 61]] Plan école Voltaire
 - 1929 : [[1Fi 202]] 68-51-SÈTE-Les Quais et le Canal
 - 1929 : [[1Fi 205]] 86-SÈTE (Hérault)-Station Balnéaire-Le Palais Consulaire et le Quai de la Bordigue
@@ -1102,14 +1426,22 @@ tags:
 - 1929 : [[1Fi 676]] 4-SÈTE (Hérault)-Station Balnéaire et Climatique-Le Théâtre et Avenue Victor-Hugo
 - 1929 : [[1K 338]] Elections municipales des 5 et 12 mai 1929 : matériel électoral et correspondance, protestation contre les opérations…
 - 1929 : [[5E 34]] 1929.
+- 1929 : [[C13.E1.D1]] Fêtes reception ceremonies : Fête locale 1929
 - 1929-1930 : [[1D 75]] 6 juin 1929-12 septembre 1930.
 - 1929-1930 : [[2K 24]] Demandes d'emploi : bureaux de la mairie, divers…
 - 1929-1930 : [[8E 18]] N°351 à 400
 - 1929-1930 : [[8E 19]] N°401 à 450
 - 1929-1931 : [[3K 16]] Belles actions, récompenses honorifiques.
+- 1929-1931 : [[C7.E3.D10]] Spectacles concerts : Dossiers divers : années 1929 / 1931
+- 1929-1932 : [[C15.E6.D15]] Bâtiments & edifices communaux : Entretien des bâtiments 1929 & 1932
 - 1929-1933 : [[2K 55]] Concours pour le recrutement de deux rédacteurs, deux préposés d’octroi, cinq expéditionnaires principaux…
 - 1929-1935 : [[2D 198]] 6 juin 1929-7 juin 1935.
 - 1929-1943 : [[3D 67]] Extension et embellissement de la ville : plan et correspondance (1929-1943) ; rectification des limites de la commune…
+- 1929-1944 : [[C21.E7.D5]] Hygiene publique (3 dossiers)
+- 1929-1954 : [[C11.E5.D4]] Achats ; Bâtiments & edifices communaux ; Baux … (7 dossiers)
+- 1929-1960 : [[C20.E4.D4]] Reconstruction ; Urbanisme ; Voirie (8 dossiers)
+- 1929-1963 : [[C9.E7.D22]] Associations ; Domaines ; Fêtes reception ceremonies … (10 dossiers)
+- 1929-1976 : [[C9.E4.D4]] Cimetieres : Entretien des sépultures militaires Correspondance diverse 1929 à 1957 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour…
 
 ## 1930
 
@@ -1119,12 +1451,24 @@ tags:
 - 1930 : [[1Fi 465]] SÈTE-2800-Pointe Courte
 - 1930 : [[1Fi 481]] BALARUC-LES-BAINS (Hérault)- Station Thermale-Avenue des Thermes
 - 1930 : [[1Fi 668]] 30-SÈTE-Le Pont National et la Ville-LL
+- 1930 : [[C14.E9.D10]] Fêtes reception ceremonies (2 dossiers)
+- 1930 : [[C15.E6.D14]] Eaux : Canalisations : remplacement de la canalisation dans les terrains NOVO. Adjudication 1930
 - 1930-1931 : [[2H 21]] 1930 B-1931 A
 - 1930-1931 : [[5E 35]] 1930-1931.
 - 1930-1932 : [[1D 76]] 12 septembre 1930-11 janvier 1932.
+- 1930-1933 : [[C13.E10.D19]] Eaux : Années 1930 à 1933
+- 1930-1936 : [[C18.E2.D9]] Bâtiments & edifices communaux : Projet de construction d'un établissement Hélio Marin 1930 / 1936
 - 1930-1938 : [[2D 27]] 6 août 1930-27 juillet 1938.
+- 1930-1940 : [[C21.E6.D9]] Instruction publique (3 dossiers)
+- 1930-1940 : [[C6.E4.D14]] Etablissements charitables : HÔPITAL : Comptabilité de 1930 à 1940.
 - 1930-1946 : [[3G 8]] Entrepôt réel des Douanes : correspondance et affaires diverses : demandes d'exonération, modifications aux règlements…
+- 1930-1947 : [[C13.E8.D15]] Hygiene publique ; Justice ; Sports (3 dossiers)
+- 1930-1949 : [[C18.E9.D1]] Oeuvres sociales (6 dossiers)
+- 1930-1953 : [[C7.E9.D8]] Hygiene publique ; Voirie (2 dossiers)
+- 1930-1955 : [[C16.E5.D7]] Fêtes reception ceremonies (8 dossiers)
+- 1930-1958 : [[C9.E7.D11]] Bâtiments & edifices communaux ; Eaux ; Ventes (5 dossiers)
 - 1930-1959 : [[1K 452]] Elections au Tribunal de Commerce (1930, 1950-1954, 1959) ; révision des listes électorales consulaires (1931-1933).
+- 1930-1961 : [[C7.E9.D11]] Transports (6 dossiers)
 - 1930-1962 : [[8E 8]] 1930-1962.
 - 1931 : [[1F 56]] 1931.
 - 1931 : [[1Fi 458]] 26-SÈTE (Hérault)-Station Balnéaire-Le Départ pour la Pêche au Thon
@@ -1134,26 +1478,43 @@ tags:
 - 1931 : [[1K 339]] Elections municipales complémentaires des 15 et 22 mars 1931: matériel électoral, correspondance électorale, feuille de…
 - 1931 : [[1K 74]] Listes d'émargement, municipales complémentaires et Conseil général …
 - 1931 : [[2K 25]] Demandes d'emploi : receveur des établissements charitables, service des eaux, voirie…
+- 1931 : [[C6.E1.D13]] Justice : Actes d'huissiers : Année 1931
+- 1931 : [[C7.E1.D27]] Fêtes reception ceremonies : Fête locale 1931
 - 1931-1932 : [[2H 22]] 1931 B-1932 A
 - 1931-1932 : [[8E 20]] N°451 à 500
 - 1931-1932 : [[8E 21]] N°501 à 550
+- 1931-1933 : [[C12.E3.D10]] Fêtes reception ceremonies : Années 1931 à 1933
 - 1931-1934 : [[1K 247]] Elections au Conseil général du 13 décembre 1931 : correspondance électorale-circulaires, affiches, tableau…
+- 1931-1934 : [[C13.E9.D9]] Voirie : Chemins vicinaux & ruraux : Années 1931 à 1934
+- 1931-1935 : [[C15.E6.D17]] Fêtes reception ceremonies (4 dossiers)
+- 1931-1935 : [[C19.E9.D4]] Voirie (2 dossiers)
+- 1931-1942 : [[C21.E4.D4]] Hygiene publique : Enlèvement des boues et immondices, poubelles 1931 à1942
 - 1931-1952 : [[3D 120]] Gestion de la municipalité Escarguel (1931-1935) ; municipalité Escarguel (1947-1952).
+- 1931-1976 : [[Série R, boîte 31]] Correspondance diverse : concours pour recrutement des professeurs, distribution des prix, concerts 1961-1965, 1969, 1971-1976 ; Concours international à…
 - 1932 : [[1Fi 394]] 7-SÈTE-La Tourelle et le Môle
 - 1932 : [[1Fi 411]] 118-SÈTE-Arrivée de la Flotte de Pêche-Bateaux Bœufs-LL
 - 1932 : [[1Fi 710]] 55-SÈTE-Le Canal de Beaucaire-
 - 1932 : [[1Fi 871]] 135-SÈTE-La Grande Plage de la Corniche-LL
 - 1932 : [[2K 26]] Demandes d'emploi : travaux publics, appariteurs, fontainiers, divers…
+- 1932 : [[C7.E2.D5]] Fêtes reception ceremonies : Fête locale 1932 (Dossier venant des travaux publics)
 - 1932-1933 : [[1D 77]] 11 janvier 1932-14 décembre 1933.
 - 1932-1933 : [[2H 23]] 1932 B-1933 A
 - 1932-1933 : [[5E 36]] 1932-1933.
 - 1932-1933 : [[8E 22]] N°551 à 600
 - 1932-1933 : [[8E 23]] N°601 à 650
+- 1932-1933 : [[C6.E1.D14]] Justice : Actes d'huissiers : Années 1932 / 1933
 - 1932-1934 : [[3K 17]] Belles actions, récompenses honorifiques.
+- 1932-1934 : [[C6.E6.D5]] Tramways electriques (7 dossiers)
 - 1932-1936 : [[1K 166]] Elections législatives du 1er mai 1932 : feuilles de dépouillement et procès-verbaux des opérations de vote pour les 4…
+- 1932-1941 : [[C19.E8.D1]] Theatre municipal : Saison 1932 à 1941
+- 1932-1942 : [[C21.E1.D10]] College et cours secondaires : Correspondance et affaires diverses de 1932 à 1942
 - 1932-1945 : [[7F 75]] Caisse de chômage (1940-1941) ; chômage : correspondance et divers (1932-1945).
 - 1932-1947 : [[7H 6]] Allocations militaires
+- 1932-1947 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 1]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1932-1947)
 - 1932-1950 : [[2F 23]] Semaines commerciales (1932-1934) ; commerce – industrie
+- 1932-1958 : [[C9.E3.D11]] Postes telegraphes (7 dossiers)
+- 1932-1958 : [[C9.E5.D9]] Fêtes reception ceremonies ; Instruction publique (7 dossiers)
+- 1932-1958 : [[C9.E7.D8]] Associations ; Oeuvres sociales ; Petitions … (5 dossiers)
 - 1932-1961 : [[1K 478]] Listes électorales des artisans-maîtres et artisans-compagnons, affiches, correspondance, révision des listes…
 - 1932-1964 : [[3G 13]] Correspondance
 - 1932-1971 : [[1K 478-480]] Elections à la Chambre de métiers de l'Hérault (1932-1971).
@@ -1161,15 +1522,31 @@ tags:
 - 1933 : [[1D 646]] Protestation du Conseil municipal contre la rédaction du Larousse XXème siècle relative à l’activité du Port de Sète.
 - 1933 : [[1Fi 250]] Camp de Vacances des Jeunesses Laïques et Républicaines-SÈTE (Hérault) Gymnastique au Camp-Campeuses
 - 1933 : [[2K 27]] Demandes d'emploi : cantonniers, service des eaux, garage, octroi, bureaux de la mairie, police municipale…
+- 1933 : [[C13.E5.D19]] Fêtes reception ceremonies : Fête locale 1933
+- 1933 : [[C25.E3.D1]] Assainissement : Projet d'assainissement Évacuation des eaux-vannes ménagères et industrielles Plan, devis, note de calculs 1933
+- 1933 : [[C25.E3.D12]] Assainissement : Projet de réseau d'égouts séparatifs, plans, détails, profils...1933
+- 1933 : [[C25.E3.D9]] Assainissement : Projet de réseau d'égouts et ouvrages d 'évacuation et épuration des eaux vannes 1933
+- 1933 : [[C25.E4.D2]] Eaux : Projet d'assainissement : Pièce N° 3 : note de calculs Pièce N° 4 : Dessins Pièce N° 5 : Devis particulier Pièce N° 6 : Avant métré Pièce N° 7 :…
 - 1933-1934 : [[2H 24]] 1933 B-1934 A
 - 1933-1934 : [[8E 24]] N°651 à 700
 - 1933-1935 : [[2K 202]] Police municipale : élévations de classe, titularisations, nominations…
+- 1933-1935 : [[C15.E5.D15]] Police municipale : Correspondance 1933 à 1935
 - 1933-1936 : [[1D 78]] 14 décembre 1933-14 février 1936.
 - 1933-1936 : [[3F 7]] 1933-1936.
+- 1933-1937 : [[C18.E6.D10]] Beaux arts : Musée – Bibliothèque 1933 à 1937 Délibérations diverses approuvées
 - 1933-1938 : [[7F 67]] Réunion organisée par les unitaires au sujet du chômage
+- 1933-1938 : [[C20.E6.D12]] Fêtes reception ceremonies : Arbre de Noël années 1933-1934-1937-1938
+- 1933-1938 : [[C25.E3.D3]] Assainissement : Réseau de collecte : Corniche, Métairies, Souras Bas, Bordigue, Dossiers reçus, plans, devis... 1933 / 1938
+- 1933-1940 : [[C25.E3.D2]] Assainissement : Projet d'épuration des eaux d'égouts, assainissement Souras Haut et installation d'une fosse septique. Assainissement Souras Bas et Grand 'Rue…
 - 1933-1942 : [[2E 20]] Table de naissances.
 - 1933-1942 : [[2E 21]] Table de mariages.
 - 1933-1942 : [[2E 22]] Table de décès.
+- 1933-1945 : [[C6.E4.D9]] Etablissements charitables : Correspondance et affaires diverses 1933 à 1938-1941-1943 à 1945.
+- 1933-1946 : [[Série non identifiée, boîte 39]] Pupilles de la nation (1933-1946)
+- 1933-1952 : [[C9.E4.D10]] Instruction publique : École d'apprentissage Paul Bousquet : Correspondance diverse 1933 à 1952
+- 1933-1956 : [[C9.E4.D7]] Refugies & sinistres (5 dossiers)
+- 1933-1964 : [[C23.E2.D10]] Associations ; Fond d'investissement routier (3 dossiers)
+- 1933-1965 : [[C13.E5.D20]] Police (8 dossiers)
 - 1934 : [[1Fi 270]] 37-SÈTE (Hérault)-Station Balnéaire-Vue de l'Eglise St-Louis
 - 1934 : [[1Fi 374]] 131 SÈTE-Le Kursaal (Henri Castan, architecte)-LL
 - 1934 : [[1Fi 501]] Au Mole de SÈTE Une croix singulière encombrante et meurtrière, une bascule à pesage obstruent le paysage -Demandons…
@@ -1178,25 +1555,38 @@ tags:
 - 1934 : [[1Fi 868]] 112-SÈTE (Hérault)-Station Balnéaire-Plage de la Corniche
 - 1934 : [[1Fi 872]] 165-SÈTE-Un Coin de la Plage de la Corniche-LL
 - 1934 : [[5E 37]] 1934.
+- 1934 : [[C19.E3.D8]] Fêtes reception ceremonies : Championnat de France de Gymnastique et cinquantenaire de la Sétoise 1934
 - 1934-1935 : [[8E 25]] N°701 à 800
+- 1934-1935 : [[C11.E6.D33]] Bâtiments & edifices communaux (3 dossiers)
+- 1934-1935 : [[C13.E8.D17]] Fêtes reception ceremonies : Fête locale 1934 / 1935
 - 1934-1936 : [[2H 25]] 1934 B-1935 A-B, 1936 A
+- 1934-1936 : [[C6.E2.D10]] Justice : Actes d'huissiers : Années 1934 – 1935 Et 1 acte de 1936
 - 1934-1939 : [[7F 74]] Chômage : état de roulement des chantiers communaux (1934-1939) ; demandes d'admissions (1939).
 - 1934-1941 : [[2K 28]] Demandes d'emploi : servantes dans les écoles, octroi, cantonniers, appariteurs, service des eaux, police municipale…
+- 1934-1942 : [[C25.E8.D2]] Halles & marches : Halle à poisson (Quai Général Durand), construction d'un marché couvert sur la place de la poissonnerie. Projet de construction d'une halle…
 - 1934-1948 : [[8E 4]] 1934-1948.
+- 1934-1950 : [[Série R, registre 15]] Registre : état des garçons et jeunes filles élèves du Conservatoire (1934-1950)
+- 1934-1957 : [[C9.E8.D4]] Sports (2 dossiers)
 - 1934-1964 : [[6F 4]] Taxe sur le pain (1934-1941) ; ravitaillement en farine (1940) ; correspondance sur la vente du pain (1951-1964).
 - 1934-1965 : [[1K 479]] Listes électorales des artisans-maîtres et artisans-compagnons, cartes d’électeurs, procès-verbaux des opérations…
+- 1934-1966 : [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers)
+- 1934-1967 : [[Série R, boîte 27]] Etats et inscriptions des anciens élèves filles et garçons 1934-1943, 1945-1967 (1934-1967)
 - 1934-1992 : [[18J 3]] Dossier préparatoire pour brochure Les Joutes à Sète avec photographies
 - 1935 : [[1Fi 112]] 154-SÈTE-La Gare
 - 1935 : [[1K 340]] Elections municipales des 5 et 12 mai 1935 : matériel et correspondance électorale, tableau rectificatif de la liste…
 - 1935 : [[5E 38]] 1935.
+- 1935-1936 : [[C15.E7.D7]] Fêtes reception ceremonies : Arbre de Noël 1935 / 1936
 - 1935-1938 : [[3K 18]] Belles actions, récompenses honorifiques.
 - 1935-1938 : [[8E 26]] N°801 à 900
 - 1935-1939 : [[2K 126]] Commission d’avancement du personnel communal (1935) ; état des employés susceptibles d’être promus (1939) ; tableaux…
+- 1935-1939 : [[C4.E4.D1]] Octroi : Construction d'un bureau à la Corniche 1935 / 1939
+- 1935-1941 : [[C18.E9.D2]] Eaux : Correspondance diverse de 1935 à 1941
 - 1935-1942 : [[2D 199]] 25 juin 1935-28 mai 1942.
 - 1935-1944 : [[8E 30]] N°601 à 800
 - 1935-1945 : [[8E 31]] N°801 à 1128
 - 1935-1945 : [[8E 32]] Dossiers de naturalisations : renseignements (1935-1939) ; correspondance diverse (1939-1945).
 - 1935-1957 : [[3D 108]] Livre d'or de la ville de Sète.
+- 1935-1969 : [[Série R, boîte 38]] Registres d'inscriptions des élèves – Arago 2 registres (1938-1962 ;… (2 dossiers)
 - 1935-1971 : [[2K 126-131]] Tableaux des effectifs, commissions d'avancement, état nominatif du personnel (1935-1971).
 - 1935-1989 : [[19J 3]] 1 photographie noir et blanc grand format du Président LARRONDE ? 1 photographie couleur grand format Football Club de…
 - 1936 : [[18Fi 144]] Notre Dame de la Salette – Plan Ensemble des terrains au Mont Saint Clair à Sète
@@ -1205,6 +1595,8 @@ tags:
 - 1936 : [[2K 29]] Demandes d'emploi : cantonniers, appariteurs, gardes, bureaux de la mairie, servantes, service des eaux, garage…
 - 1936 : [[5E 39]] 1936.
 - 1936 : [[7F 71]] 1936.
+- 1936 : [[C19bis.E9.D7]] Bâtiments & edifices communaux : Entretien et chauffage des Bât. communaux du collège, pendules et horloges Situation de crédit 1936
+- 1936 : [[C21.E5.D10]] Fêtes reception ceremonies : Fête locale 1936 ;
 - 1936-1937 : [[1D 79]] 14 février 1936-30 décembre 1937.
 - 1936-1937 : [[2H 26]] 1936 B-1937 A
 - 1936-1939 : [[2K 56]] Concours pour le recrutement de trois commis principaux, deux rédacteurs…
@@ -1214,8 +1606,15 @@ tags:
 - 1936-1939 : [[7F 70]] Chômeurs : répertoires.
 - 1936-1939 : [[7F 71-73]] Chômeurs : feuilles d'émargements.
 - 1936-1939 : [[8E 27]] N°901 à 1000
+- 1936-1939 : [[C19.E9.D5]] Voirie (2 dossiers)
 - 1936-1940 : [[7F 69]] Chômeurs, inscriptions : registres.
+- 1936-1942 : [[Série R, registre 34]] Registre : état des garçons et jeunes filles anciens et nouveaux élèves (1936-1942)
+- 1936-1945 : [[C25.E2.D12]] Voirie : Lignes souterraines à grande distance et dérivation d'Issanka, Plans, câbles, dérivation, câble téléphonique Sète Gigean. 1936 – 1945)
 - 1936-1946 : [[1F 61]] Recensement de la population : secteurs et districts (1936) ; dénombrement de la population en 1946 : nomination des…
+- 1936-1946 : [[C25.E3.D5]] Assainissement : Dossier d'exécution (1ère tranche) devis, lettres, pièces diverses 1936 / 1946
+- 1936-1954 : [[C25.E9.D6]] Theatre municipal : Entretien, crédits, correspondance 1936 – 1954
+- 1936-1959 : [[Versement des Services techniques, boîte 6]] Echange de terrain entre la Ville de Sète et l'Electricité de France au quai des Moulins… (3 dossiers)
+- 1936-1969 : [[Série R, boîte 46]] Registres d'inscriptions des élèves – Louis Pasteur 2 registres (1936-1958 ;… (2 dossiers)
 - 1936-1972 : [[3F 15]] Commission sanitaire locale agricole (1936) ; commission locale des allocations familiales agricoles (1940) ; comité…
 - 1937 : [[15J 1]] Illustrations, cartes postales : carnet "Le Languedoc, Sète" comportant 10 cartes, Les éditions d'Art Yvon
 - 1937 : [[18Fi 120]] Plan construction d'un Marché couvert place de la Poissonnerie – Elévation
@@ -1226,22 +1625,44 @@ tags:
 - 1937 : [[1K 167]] Elections législatives partielles d'avril-mai 1937 : tableau rectificatif de la liste des électeurs de la commune,…
 - 1937 : [[5E 40]] 1937.
 - 1937 : [[7F 72]] 1937.
+- 1937 : [[C21.E6.D10]] Fêtes reception ceremonies : Fête locale 1937
 - 1937-1938 : [[2K 30]] Demandes d'emploi : servantes, cantonniers, appariteurs, bureaux de la mairie, police municipale, gardes…
 - 1937-1938 : [[3F 8]] 1937-1938.
 - 1937-1939 : [[1D 80]] 30 décembre 1937-30 novembre 1939.
+- 1937-1939 : [[C19bis.E9.D4]] Bâtiments & edifices communaux : Entretien et chauffage des Bât. du collège. Pendules et horloges, situation de crédit 1937 à 1939
+- 1937-1942 : [[C14.E5.D12]] Transports : Cars Urbains : affaires diverses 1937 à 1942
+- 1937-1947 : [[C18.E7.D8]] Fêtes reception ceremonies : Années 1937 Cavalcade 1947
+- 1937-1955 : [[C18.E9.D9]] Eaux : Construction d'un siphon 1937. Correspondance diverse 1945 à 1955
+- 1937-1958 : [[C11.E5.D6]] Cafes - cabarets : Débits de boissons, registre des déclarations 1937 à 1958
+- 1937-1969 : [[Série R, boîte 40]] Registres d'inscriptions des élèves – Ferdinand Buisson 5 registres (1946-1967 ; 1966-1969 ; Filles 1937-1962 ; Filles 1962-1969 ; Garçons 1946-1969)…
+- 1937-1976 : [[C19.E3.D2]] Cimetieres : Ouverture des caveaux années 1937 à 1940 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour être joint à ses propres…
 - 1938 : [[1Fi 391]] 3597-SÈTE-La Tour des Pilotes et le Phare
 - 1938 : [[2H 27]] 1938
 - 1938 : [[5E 41]] 1938.
+- 1938 : [[C15.E6.D1]] Theatre municipal : Saison 1938 / 39
+- 1938 : [[C19.E7.D9]] Fêtes reception ceremonies : Fête locale 1938
+- 1938 : [[C19bis.E9.D8]] Bâtiments & edifices communaux : Adjudications diverses 1938
+- 1938 : [[C20.E4.D3]] Urbanisme : Projet d'assainissement de la ville 1938
+- 1938 : [[C25.E3.D11]] Assainissement : Concours pour travaux 1938
+- 1938 : [[C25.E3.D6]] Assainissement : Concours pour travaux 1938
 - 1938-1939 : [[7F 73]] 1938-1939.
+- 1938-1939 : [[C4.E1.D4]] Affaires civiles et militaires : Correspondance diverse 1938 / 1939
 - 1938-1940 : [[1G 266]] Impositions et dégrèvements en cours.
 - 1938-1941 : [[3D 2]] 1938-1941.
+- 1938-1943 : [[C14.E6.D13]] Beaux arts ; Bibliotheque (2 dossiers)
 - 1938-1944 : [[8E 28]] N°1001 à 1142
 - 1938-1945 : [[2D 28]] 10 août 1938-6 août 1945.
+- 1938-1946 : [[Documents divers, boîte 31]] Recherches d'eau (1938-1946)
 - 1938-1950 : [[6H 34]] Consignes générales et instructions, plans de la ville, personnel et matériel… (1938-1944, 1947, 1949-1950).
 - 1938-1950 : [[6H 34-42]] Défense passive.
 - 1938-1950 : [[6H 35]] Personnel et matériel… (1938-1939, 1941-1944, 1950) ; mesures d'évacuation de la ville en cas d'action de combat, plan…
 - 1938-1954 : [[2K 107]] Police : commission de reclassement (1941-1946) ; conseil de discipline : affaire F.C******* (1938) ; réintégration de…
+- 1938-1956 : [[C9.E5.D11]] Fêtes reception ceremonies ; Hygiene publique ; Instruction publique (4 dossiers)
 - 1938-1958 : [[6H 26-73]] Deuxième Guerre mondiale, 1939-1945.
+- 1938-1958 : [[C6.E6.D11]] Hygiene publique (10 dossiers)
+- 1938-1966 : [[C14.E9.D13]] Associations (16 dossiers)
+- 1938-1966 : [[C9.E8.D1]] Eclairage ; Hygiene publique ; Urbanisme (11 dossiers)
+- 1938-1972 : [[C7.E3.D15]] Instruction publique (4 dossiers)
 - 1938-1978 : [[3D 2-12]] Administration : affaires diverses et correspondance municipale.
 - 1938-1979 : [[3D 79]] Associations des Maires de France : correspondance diverse (1938-1951) ; congrès National des Maires de France (1952,…
 - 1938-1979 : [[3D 80]] Associations des Maires de France.
@@ -1261,10 +1682,13 @@ tags:
 - 1939 : [[24Fi 8]] Plan Abri 4 rue de l'Hôtel de Ville
 - 1939 : [[2H 28]] 1939
 - 1939 : [[5E 42]] 1939.
+- 1939 : [[C19.E7.D8]] Fêtes reception ceremonies : Fête locale 1939
 - 1939-1940 : [[6F 6]] Surveillance des prix (1939-1940).
+- 1939-1940 : [[C25.E4.D4]] Eaux : Canalisation d'eau Bassin du midi, Quai Nord, pose de conduites Bassin de la Méditerranée. Quai Sud, Adduction d'eau douce au bassin de la Méditerranée.…
 - 1939-1941 : [[1D 81]] 30 novembre 1939-24 juillet 1941.
 - 1939-1941 : [[2K 185]] Police : extraits de casiers judiciaires (1940) ; dossiers de fonctionnaires de police.
 - 1939-1941 : [[3F 9]] 1939-1941.
+- 1939-1942 : [[C21.E1.D7]] Etablissements charitables : HÔPITAL : Années 1939 à 1942
 - 1939-1944 : [[6H 26]] Attribution d'une solde journalière aux fonctionnaires mobilisés : agents de police, appariteurs, gardes-champêtres……
 - 1939-1945 : [[6H 36]] Décrets et instructions générales, établissements désignés… (1939-1941, 1944-1945).
 - 1939-1947 : [[6H 27]] Colis pour les prisonniers, collecte de vêtements chauds… (1939-1942) ; recensement des prisonniers de guerre et des…
@@ -1272,11 +1696,16 @@ tags:
 - 1939-1948 : [[6H 50]] Répertoire des réfugiés (1), liste des réfugiés hébergés à l'hospice Saint
 - 1939-1948 : [[6H 50-70]] Evacuation de la population, réfugiés, sinistrés.
 - 1939-1950 : [[3K 19]] Belles actions, récompenses honorifiques.
+- 1939-1950 : [[C25.E1.D18]] Bâtiments & edifices communaux : DOMMAGES DE GUERRE 1939 – 1945 Divers situation de crédits 1945 / 1950
+- 1939-1952 : [[C6.E3.D9]] Justice : Actes d'huissiers : Registre des remises de 1939 à 1948 et convocations diverses années 1946 à 1948 et 1951 / 1952
 - 1939-1955 : [[6H 43-49]] Réquisitions.
 - 1939-1957 : [[7H 13]] Morts pour la France 1939-1945 : états des militaires et victimes civiles, dossiers des militaires et victimes civiles…
 - 1939-1957 : [[7H 14]] Morts pour la France 1939-1945 : dossier n°100 à 122 (1939-1948, 1951-1957).
+- 1939-1957 : [[C7.E9.D2]] Etablissements charitables (3 dossiers)
 - 1939-1958 : [[6H 28]] Affaires courantes (1 registre) (1939-1942) ; explosion de la carrière du Ramassis, dépôts de munitions, opérations de…
+- 1939-1961 : [[2W 90]] Tourisme : correspondance (1939-1961) ; comité touristique de la Corniche (1958) (1939-1961)
 - 1939-1971 : [[2K 127]] Etats du personnel communal (registres).
+- 1939-2017 : [[C7.E9.D9]] Cantines scolaires ; Etablissements charitables ; Instruction publique … (7 dossiers)
 
 ## 1940
 
@@ -1334,31 +1763,51 @@ tags:
 - 1940 : [[2K 57]] Concours pour quelques emplois temporaires de dames auxiliaires dans les services municipaux, un emploi de…
 - 1940 : [[5E 43]] 1940.
 - 1940-1941 : [[2K 31]] Demandes d'emploi : servantes, concierges, femmes de ménage, directeurs et directrices d’école…
+- 1940-1942 : [[C6.E2.D11]] Justice : Actes d'huissiers : Années 1940 – 1941 – 1942
 - 1940-1943 : [[6H 29]] Dépôt d'explosifs, circulation des véhicules automobiles et divers… (1940-1943) ; chantiers de la jeunesse : liste des…
 - 1940-1943 : [[6H 30]] Recensement et instructions concernant les Israëlites : liste des Israëlites conduits au camp d'Agde… (1940-1941) ;…
 - 1940-1945 : [[6H 37]] Divers états nominatifs du personnel : requis civils, engagés volontaires, Légionnaires et Amis de la Légion…,…
 - 1940-1945 : [[6H 38]] Service Z, recensement des réserves d'eau, abris, carburant, bons monnaie-matière…
+- 1940-1945 : [[C6.E4.D15]] Etablissements charitables : HÔPITAL : Comptabilité de 1940 à 1945.
 - 1940-1946 : [[6H 44]] Réquisitions allemandes et italiennes : affaire Marius Destand (1940, 1945-1946) ; raffineries du Midi, raffineries de…
+- 1940-1950 : [[C25.E3.D10]] Assainissement : Chemise N° 8 : normalisations, cartes industrielles, microfilms... Chemise N° 9 : Assainissement, hygiène, fosses septiques... Chemise N° 10 :…
+- 1940-1958 : [[C13.E8.D1]] Instruction publique ; Reconstruction ; Reconstruction logements … (6 dossiers)
+- 1940-1961 : [[C25.E1.D15]] Bâtiments & edifices communaux : Cité Technique : Correspondance 1950, demandes satisfaites 1940 Collège technique et centre d'apprentissage lot N° 6,…
 - 1940-1971 : [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration
 - 1940-1971 : [[2K 162]] Fiches de notation du personnel communal : police (1940) ; divers… (1962-1966, 1970-1971).
 - 1940-1979 : [[2K 162-169]] Notation du personnel communal (1940-1979).
+- 1940-1996 : [[Versement des Services techniques, boîte 16]] O.P.H.L.M : construction de logements à loyer modéré à la Corniche…… (3 dossiers)
 - 1941 : [[1Fi 247]] SÈTE-Corniche
 - 1941 : [[1Fi 421]] 3591-SÈTE-Le Vieux Port
 - 1941 : [[2H 30]] 1941
 - 1941 : [[5E 44]] 1941.
+- 1941 : [[C19.E8.D2]] Theatre municipal : Saison 1941 à 48
+- 1941-1942 : [[C19.E1.D10]] Police municipale : Rapports Années 1941 / 1942
 - 1941-1943 : [[1D 82]] 24 juillet 1941-26 mars 1943.
+- 1941-1943 : [[C15.E8.D6]] Caisse des ecoles : Années 1941, 1942, 1943
 - 1941-1944 : [[1D 571]] 1941-1944.
 - 1941-1944 : [[6H 39]] Etats du personnel : employés municipaux… ; évacuation : pêcheurs, liste des personnes évacuées… (1941-1944) ; équipes…
+- 1941-1944 : [[C19.E5.D2]] Eaux : Comité consultatif de distribution d'eau 1942 à 1944 Dépôt de compteurs à l'atelier par suite de suppression de prises 1941
 - 1941-1945 : [[4F 87]] Ravitaillement de la population : chaussures (1941-1942) ; lait, farines, bouteilles, don croix rouge américaine,…
+- 1941-1945 : [[C19.E7.D10]] Fêtes reception ceremonies : Fête des Mères années 1941 à 1945
+- 1941-1945 : [[C25.E4.D1]] Eaux : Alimentation en eau potable, conduite d'eau d'Issanka : tronçon A &BC. Tronçon D.E.F. Plans, lettres, siphon de la Vène. 1941 / 1945
 - 1941-1946 : [[3D 3]] 1941-1946.
+- 1941-1946 : [[C4.E3.D6]] Administration : Autorisations diverses pour le stade municipal 1941 / 1946
 - 1941-1947 : [[7E 2]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1941-1947 : [[C13.E7.D24]] Fêtes reception ceremonies : Arbre de Noël 1941 / 1942 – 1944 à 1947
 - 1941-1948 : [[19J 1]] 1 photographie noir et blanc du Football Club de Sète – 1941/1942 – Photo Sport Clément
 - 1941-1948 : [[2K 108]] Police (1942-1943) ; personnel communal : réorganisation (1941-1944) ; sapeurs-pompiers : réorganisation du corps…
+- 1941-1948 : [[C18.E8.D4]] Sports : Années 1941 – 1947 – 1948
 - 1941-1949 : [[27J 1]] Société Nicoulet et Compagnie Vins, relations : correspondance, cartes de visite, déclaration de dommages, projet de…
 - 1941-1949 : [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons…
 - 1941-1950 : [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux…
+- 1941-1951 : [[C15.E3.D15]] Logements (2 dossiers)
 - 1941-1952 : [[2K 58]] Concours police municipale, sténodactylo auxiliaire, trois emplois de commis (1941) ; un commis d’ordre, un emploi de…
+- 1941-1955 : [[C19.E9.D10]] Domaines ; Port de sete (3 dossiers)
+- 1941-1956 : [[C13.E5.D16]] Police (5 dossiers)
+- 1941-1963 : [[C26.E11.D7]] Jugement ; Voirie (3 dossiers)
 - 1941-1970 : [[1D 571-581]] Rapports des Conseils municipaux et du Maire.
+- 1941-2015 : [[C11.E5.D3]] Beaux arts ; Cafes - cabarets (3 dossiers)
 - 1942 : [[18Fi 138]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du Rez de chaussée
 - 1942 : [[18Fi 139]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du sous sol
 - 1942 : [[18Fi 140]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan de la façade principale
@@ -1369,7 +1818,9 @@ tags:
 - 1942 : [[1D 454]] 1942.
 - 1942 : [[2F 24]] 1942.
 - 1942 : [[5E 45]] 1942.
+- 1942 : [[C21.E8.D2]] Theatre municipal : Saison 1942 / 43
 - 1942-1943 : [[3F 13]] Enquête agricole d'automne (1942) ; statistique agricole (1942) ; enquête agricole de printemps et d'automne (1943) ;…
+- 1942-1943 : [[C19.E5.D4]] Eaux : Locaux occupés par l'armée allemande réclamation des concessionnaires 1942-1943
 - 1942-1944 : [[4E 2]] 29 mai 1942-25 mai 1944.
 - 1942-1944 : [[6H 31]] Occupation allemande : demandes d'attribution de laissez-passer (1942-1944) ; avis, interdictions et divers……
 - 1942-1944 : [[6H 40]] Matériel : masques à gaz, réquisition de véhicules… ; alertes, établissement d'une liaison Sète-Mèze.
@@ -1380,22 +1831,31 @@ tags:
 - 1942-1949 : [[2F 24-28]] Commerce et industrie : dossiers annuels.
 - 1942-1949 : [[3F 10]] 1942-1949.
 - 1942-1954 : [[3H 5]] Champ de tir de la Gardiole (1950) ; demande d'affectation de la caserne Vauban au profit du secteur public : projet…
+- 1942-1955 : [[C19.E9.D9]] Domaine public (occupation) : Années 1942 à 1955
 - 1942-1960 : [[4E 2-4]] Registres de naissances, publications de mariages, décès : liste des noms.
 - 1942-1968 : [[1D 454-484]] Exposés des affaires soumises au Conseil municipal.
+- 1942-1970 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 2]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1942-1970)
 - 1943 : [[18Fi 176]] Plan salle de réunion et cuisine des Pompiers au Garage Municipal
 - 1943 : [[23Fi 21]] Plan Tableau d'Assemblage du Plan Cadastral Parcellaire de la Ville
 - 1943 : [[2F 25]] 1943.
 - 1943 : [[5E 46]] 1943.
+- 1943 : [[C21.E8.D3]] Theatre municipal : Saison 1943 / 44
 - 1943-1944 : [[1D 455]] 1943-1944.
 - 1943-1944 : [[6H 42]] Exercices d'alertes, vacations du personnel, éclairage…
 - 1943-1944 : [[6H 51]] Evacuation de la population et plan d'hébergement : répartition des réfugiés de Sète dans les centres d'accueil…
+- 1943-1944 : [[C21.E2.D8]] Police municipale : Rapports années 1943 / 1944
+- 1943-1944 : [[C6.E2.D12]] Justice : Actes d'huissiers : Année 1943 Correspondance 1943 / 1944
 - 1943-1945 : [[1D 83]] 26 mars 1943-25 juillet 1945.
 - 1943-1945 : [[6H 45]] Garde-voies : rémunération du personnel temporaire et permanent, listes des requis au service, exemptions…
 - 1943-1948 : [[2K 145]] Personnel communal : échelles des traitements et indemnités supplémentaires, relèvement des traitements…
 - 1943-1948 : [[6H 33]] Prisonniers de guerre, réquisition, recensement des Israélites domiciliés à Sète, service des étrangers : contrôles des…
+- 1943-1949 : [[C21.E6.D4]] Habitations a bon marche ; Hygiene publique (2 dossiers)
 - 1943-1952 : [[2E 23]] Table de naissances.
 - 1943-1952 : [[2E 24]] Table de mariages.
 - 1943-1952 : [[2E 25]] Table de décès.
+- 1943-1954 : [[C11.E4.D3]] Instruction publique (3 dossiers)
+- 1943-1955 : [[C6.E6.D13]] Associations ; Voirie (2 dossiers)
+- 1943-1958 : [[C7.E9.D10]] Etablissements charitables : Comptabilité 1943 à 1958
 - 1943-1961 : [[5H 7]] Service incendie : comptes rendus des interventions, reconstitution du stock essence ; relèvement des taux de vacations…
 - 1944 : [[24Fi 3]] Construction d'un abri souterrain Hôtel de Ville – Plan et coupe
 - 1944 : [[24Fi 68]] Construction d'un abri souterrain Poste des Pompiers – Plan et coupe
@@ -1405,6 +1865,7 @@ tags:
 - 1944 : [[6H 53]] Ordres individuels d'évacuation par les autorités allemandes… (1944) ; états nominatifs des "indispensables" après…
 - 1944 : [[6H 54]] Liste des "indispensables" après évacuation de la ville, autorisés à rester : tailleurs, négociants en vin, pâtissiers…
 - 1944 : [[6H 55-67]] Fiches d'évacuation obligatoire.
+- 1944 : [[C21.E8.D4]] Theatre municipal : Saison 1944 / 45
 - 1944-1945 : [[4F 89]] Ravitaillement de la population : comité de Libération National ; restaurant populaire : carnet de recettes, dépenses,…
 - 1944-1945 : [[6H 68]] Inventaires des biens mobiliers dressés par huissier à la demande de particuliers en vue de l'évacuation de la ville…
 - 1944-1945 : [[6H 69]] Bombardement du 25 juin 1944 : liste des tués et blessés (1944)…, souscription en faveur des sinistrés du bombardement…
@@ -1414,7 +1875,10 @@ tags:
 - 1944-1945 : [[6H 73]] Délibérations du comité ; compte rendus des séances du Comité…
 - 1944-1945 : [[7H 7]] Allocations militaires ou délégations familiales (1944-1945).
 - 1944-1946 : [[3F 14]] Enquête agricole de printemps et d'automne (1944) ; enquête agricole de printemps et d'automne (1945) ; inscriptions…
+- 1944-1947 : [[C15.E8.D5]] Cafes - cabarets : Débits de boissons, Correspondance diverse 1944 à 1947
 - 1944-1948 : [[6H 70]] Sinistrés des 25 juin et 13 août 1944 : secours, obsèques, chauffage… (1944-1946) ; état des priorités
+- 1944-1961 : [[Versement des Services techniques, boîte 11]] Services Techniques : divers (1944-1961)
+- 1944-1986 : [[Série R, boîte 36]] Documents issus de l'école Gaston Baby – Registres matricules des élèves admis à l'école maternelle Lamartine puis Gaston Baby (1944-1986)
 - 1945 : [[17Fi 16]] Plan de Sète avec annotations des destructions d'après guerre
 - 1945 : [[18Fi 166]] Plan Usine Hydraulique quai des Moulins – Salle des machines façade est
 - 1945 : [[18Fi 167]] Plan Usine Hydraulique quai des Moulins – Modification du portail d'entrée
@@ -1428,6 +1892,9 @@ tags:
 - 1945 : [[2H 31]] 1945
 - 1945 : [[3D 106]] Rapports sur la situation générale de la ville.
 - 1945 : [[5E 48]] 1945.
+- 1945 : [[C18.E4.D4]] Police municipale : Rapports année 1945
+- 1945 : [[C19.E7.D11]] Fêtes reception ceremonies : Fête locale 1945
+- 1945 : [[C21.E6.D11]] Fêtes reception ceremonies : Fêtes et Bals année 1945
 - 1945-1946 : [[1D 84]] 8 août 1945-18 décembre 1946.
 - 1945-1946 : [[1K 75]] Révision des listes électorales, extraits des casiers judiciaires
 - 1945-1946 : [[1K 76]] Révision des listes électorales, extraits des casiers judiciaires
@@ -1435,11 +1902,16 @@ tags:
 - 1945-1949 : [[1K 248]] Elections au Conseil général du 23 septembre 1945 : correspondance administrative, matériel électoral, tableau…
 - 1945-1949 : [[7F 39]] Syndicats : résolutions diverses (1945-1949) ; correspondance diverse (1947-1949).
 - 1945-1950 : [[6H 46]] Réquisitions de logements par noms de rues et noms des bénéficiaires (3 cahiers), appartements réquisitionnés au profit…
+- 1945-1950 : [[C25.E4.D8]] Eaux : Eau & assainissement. Situation (travaux exécutés) 1945 / 1950
 - 1945-1951 : [[2D 29]] 9 août 1945-29 novembre 1951.
 - 1945-1952 : [[1D 399]] 1945-1952.
 - 1945-1953 : [[2K 128]] Commission paritaire d’avancement, tableaux d’avancement…
 - 1945-1955 : [[6H 47-49]] Dossiers de réquisition de logements
+- 1945-1955 : [[C19.E9.D6]] Police municipale (2 dossiers)
 - 1945-1960 : [[33J 13]] Saint-Louis 1945-1960 : programmes, copies de coupures de presse, journaux, retranscription d’articles de presse.
+- 1945-1965 : [[C5.E4.D2]] Associations / eaux / syndicats : Syndicat d'adduction d'eau de l'Hérault 1945 / 1951 Dossier N° 1 Important : Dossier provenant du Cabinet du Secrétaire…
+- 1945-1969 : [[Série R, boîte 39]] Registres d'inscriptions des élèves – Louis Blanc 2 registres (1945-1952 ;… (2 dossiers)
+- 1945-1969 : [[Série R, boîte 42]] Registres d'inscriptions des élèves – Eugénie Cotton 1 registre… (2 dossiers)
 - 1945-1975 : [[2F 29]] Chambre de Commerce : bilan des activités (1971, 1975) ; assemblée commerciale (1971) ; comité d’exploitation du port…
 - 1946 : [[17Fi 80]] Plan topographique régulier – Sète La Ville
 - 1946 : [[17Fi 81]] Plan topographique régulier – Sète Le Port
@@ -1458,10 +1930,17 @@ tags:
 - 1946 : [[1K 95]] Référendum du 13 octobre 1946 : procès-verbaux des opérations électorales, circulaires administratives, J.O., affiches,…
 - 1946 : [[2K 146]] Personnel communal : indemnités supplémentaires, relèvement des salaires, augmentation et pécules…
 - 1946 : [[5E 49]] 1946.
+- 1946 : [[C16.E4.D11]] Logements : Commission du logement : année 1946
+- 1946 : [[C21.E8.D10]] Fêtes reception ceremonies : Fête locale 1946
 - 1946-1947 : [[2H 32]] 1946-1947
 - 1946-1948 : [[1D 85]] 27 décembre 1946-14 mai 1948.
 - 1946-1948 : [[7H 8]] Allocations militaires.
 - 1946-1949 : [[2F 28]] 1946-1949.
+- 1946-1960 : [[Versement des Services techniques, boîte 4]] Combustibles solides : documentations sur les chaudières et combustibles, cahiers des… (2 dossiers)
+- 1946-1962 : [[C13.E7.D1]] Associations ; Hygiene publique ; Office municipal du tourisme … (7 dossiers)
+- 1946-1964 : [[3W 1]] Registre d'archives de l'ancienne école Marceau ; Registre matricule des élèves admis à l'école (2 exemplaires vierges) (1946-1964)
+- 1946-1969 : [[C21.E7.D12]] Colonies de vacances ; Police (2 dossiers)
+- 1946-1969 : [[Série R, boîte 44]] Registres d'inscriptions des élèves – Langevin 6 registres (1946-1956 ; 1956-1969 ; Filles 1946-1962 ; Filles 1962-1969 ; Garçons 1946-1960 ; Garçons…
 - 1947 : [[18Fi 143]] La Salette de Saint Clair – Plan réservoir de 22 m3 et toiture
 - 1947 : [[18Fi 159]] Plan Bibliothèque Municipale – Rayons en bois
 - 1947 : [[18Fi 46]] Plan Ecole Jeanne d'Arc – Reconstruction de l'escalier d'entrée
@@ -1472,28 +1951,41 @@ tags:
 - 1947 : [[1K 77]] Listes d'émargement des votes de l'élection générale de 1947.
 - 1947 : [[2K 147]] Personnel communal : majoration des salaires du personnel, décrets et 1947 circulaires, attribution d’une allocation…
 - 1947 : [[5E 50]] 1947.
+- 1947 : [[C18.E7.D6]] Mutualite : Élections du 10 janvier 1947 Société dissoutes
+- 1947 : [[C19.E8.D8]] Fêtes reception ceremonies : Fête locale 1947
 - 1947-1949 : [[2K 148]] Personnel communal : traitement, rémunération, majoration…
 - 1947-1949 : [[7H 15]] Répertoire relatif au transfert dans la commune de Cette des militaires et victimes civiles de la guerre 1939-1945 (1)…
 - 1947-1953 : [[1D 573]] 1947-1953.
 - 1947-1953 : [[1D 574]] 1947-1953.
+- 1947-1955 : [[C6.E6.D7]] Fêtes reception ceremonies ; Oeuvres sociales ; Sports (3 dossiers)
 - 1947-1956 : [[7H 16]] Corps des militaires et victimes civiles de la guerre 1939-1945 transférés à Sète
+- 1947-1959 : [[C14.E7.D10]] Etablissements charitables ; Sports (2 dossiers)
 - 1947-1962 : [[1K 520-525]] Elections à la Sécurité Sociale et à la Caisse d'allocations familiales (1947-1962).
+- 1947-1963 : [[C13.E7.D20]] Administration / hygiene publique : Autorisations diverses de vente de sorbets et divers sur la voie publique. Années : 1947, 1949 à 1961 & 1963
 - 1947-1964 : [[3D 4]] 1947-1949 (Gestetmer), 1949-1964
 - 1947-1965 : [[2K 109]] Dossier G****** (1959) ; personnel communal (1947-1959) ; admissions dans les services municipaux : F
 - 1947-1968 : [[6E 6]] 1947, 1950-1968.
 - 1947-1969 : [[3G 17]] Service des instruments de mesure : vérification des poids et instruments de pesage (1961-1969) ; copie de l'arrêté…
 - 1947-1972 : [[2K 204]] Syndicat du personnel communal CGT, CGT-FO (1947-1953) ; dossier docteur André Astier, médecin de l’administration et…
+- 1947-1976 : [[Versement des Services techniques, chemise 2]] Usine hydraulique du quai des Moulins : construction d'un logement de fonction : devis, situations, pièces écrites… (1947-1976)
 - 1948 : [[18Fi 182]] Plan Construction d'une fosse à essence au Garage Municipal
 - 1948 : [[18Fi 47]] Plan Ecole Jeanne d'Arc – Reconstruction de l'escalier d'entrée
 - 1948 : [[1D 459]] 1948.
 - 1948 : [[2H 33]] 1948
 - 1948 : [[5E 51]] 1948.
+- 1948 : [[C19.E8.D5]] Theatre municipal : Saison 1948 / 49
+- 1948 : [[C19.E8.D7]] Fêtes reception ceremonies : Fête locale 1948
 - 1948-1950 : [[1D 86]] 22 juillet 1948-12 juin 1950.
+- 1948-1950 : [[C6.E2.D13]] Justice : Actes d'huissiers : Années 1948 – 1949 – 1950
 - 1948-1951 : [[7E 3]] Jugements de divorces, adoptions, rectifications d'état civil…
 - 1948-1952 : [[5E 1]] 1948, 1950-1952 (maternité, clinique St-Charles, clinique La Corniche).
+- 1948-1954 : [[C13.E7.D23]] Fêtes reception ceremonies : Arbre de Noël 1948 à 1954
 - 1948-1958 : [[3D 121]] Municipalité Escarguel (1953-1958) ; audiences de Monsieur le Maire (1948-1949).
 - 1948-1959 : [[1K 212]] Elections de délégués et suppléants en vue de l’élection de sénateurs membres du Conseil de la République : journal…
+- 1948-1966 : [[C6.E3.D11]] Associations ; Logements ; Societe d'amenagement du departement de l'herault … (4 dossiers)
+- 1948-1968 : [[C18.E8.D2]] Bâtiments & edifices communaux ; Biens communaux ; Police … (10 dossiers)
 - 1948-1975 : [[5E 1-17]] Bulletins de constatations de naissances COMMUNICABILITÉ RESTREINTE
+- 1948-1976 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 3]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1948-1976)
 - 1949 : [[18Fi 160]] Plan stèle du tombeau de Paul Valéry
 - 1949 : [[1D 460]] 1949.
 - 1949 : [[2H 34]] 1949
@@ -1505,10 +1997,19 @@ tags:
 - 1949 : [[9Fi 5]] 1 photographie France, Sète, La Plage
 - 1949 : [[9Fi 6]] 1 photographie France, Sète, La Corniche
 - 1949 : [[9Fi 7]] 1 photographie France, Sète, Vue intérieure de la Chapelle Notre Dame de La Salette
+- 1949 : [[C19.E8.D10]] Theatre municipal : Saison 1949 / 50
+- 1949 : [[C19.E8.D6]] Fêtes reception ceremonies : Fête locale 1949
+- 1949 : [[C6.E6.D6]] Reconstruction : Projet partiel de reconstruction 1949 des quartiers de la Consigne – Ramassis – La Peyrade
 - 1949-1951 : [[2K 149]] Personnel communal : majoration des traitements…
 - 1949-1952 : [[2K 150]] Personnel communal : tableaux de traitements, reclassement, indices…
 - 1949-1954 : [[2D 201]] 3 mai 1949-20 janvier 1954.
 - 1949-1955 : [[1K 249]] Elections au Conseil général des 20 et 27 mars 1949 : 4 feuilles de dépouillement, 2 procès-verbaux des opérations de…
+- 1949-1957 : [[Série R, registre 48]] Elèves scolarisés dans les écoles maternelles et primaires 1 répertoire (1949-1957)
+- 1949-1958 : [[C6.E5.D3]] Justice : Actes d'huissiers : Années 1958 – Registre de 1949 à 1957
+- 1949-1960 : [[C6.E6.D10]] Hygiene publique ; Instruction publique ; Port de sete (3 dossiers)
+- 1949-1968 : [[Documents divers, boîte 87]] Marchés publics – Bourse du Travail : aménagement, extension et parachèvement (1949-1963, 1966-1968)
+- 1949-1970 : [[Série R, boîte 5]] Avenant remboursable Ville-FC Sète (1949-1970)
+- 1949-1975 : [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers)
 
 ## 1950
 
@@ -1526,18 +2027,28 @@ tags:
 - 1950 : [[2H 35]] 1950
 - 1950 : [[32J 56]] Plan de Sète 1/2000 Ponts et chaussées 1950 164 X 89
 - 1950 : [[5E 53]] 1950.
+- 1950 : [[C18.E9.D3]] Theatre municipal : Saison 1950 / 51
+- 1950 : [[C19.E8.D9]] Fêtes reception ceremonies : Fête locale 1950
+- 1950 : [[C25.E4.D9]] Eaux : Eau et assainissement. Remise en état de la conduite d'Issanka, siphon de la Vène tronçon B & C 1950
 - 1950-1951 : [[27Fi 1]] Equipe de Football FC SETE Debouts : ROUS, DELAVILLE, GORENSTEIN, TOURROU, MAMBERTA, PIRONTI, BOMPIEYRE, FOIX, MIOUBI,…
 - 1950-1952 : [[1D 87]] 12 juillet 1950-22 décembre 1952.
 - 1950-1952 : [[3D 5]] 1950-1952.
+- 1950-1952 : [[C19.E9.D7]] Police municipale : Rapports années 1950 à 1952
+- 1950-1952 : [[C6.E5.D7]] Fêtes reception ceremonies : Années 1950, 1951, 1952
+- 1950-1952 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 4]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1950-1952)
 - 1950-1953 : [[1G 251-260]] Matrice générale, perception de Sète : contribution mobilière et taxe d'habitation ; contribution des patentes ; taxe…
 - 1950-1953 : [[3K 20]] Récompenses honorifiques, belles actions : remise de récompense à 2 ouvriers au titre de la prévention contre les…
+- 1950-1954 : [[C9.E5.D14]] Fêtes reception ceremonies (4 dossiers)
 - 1950-1955 : [[1K 453]] Révision des listes électorales consulaires (1950-1955).
+- 1950-1955 : [[C18.E9.D10]] Hygiene publique : Immondices : correspondance diverse 1950 / 1955
 - 1950-1959 : [[2K 129]] Tableaux d’avancement.
 - 1950-1959 : [[5E 104]] 1950-1959.
+- 1950-1959 : [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers)
 - 1950-1963 : [[2K 205]] Ordres et notes de services, correspondance diverse.
 - 1950-1963 : [[7F 40]] Syndicats : correspondance diverse.
 - 1950-1969 : [[5E 104-106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique)
 - 1950-1972 : [[3K 3]] Visite de son altesse la Bégum Aga Khan à l’occasion de la fête locale (1958) ; réception de Monsieur l’ambassadeur de…
+- 1950-1981 : [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers)
 - 1951 : [[17Fi 88]] Carte IGN Sète n° 3
 - 1951 : [[17Fi 89]] Carte IGN Sète n° 4
 - 1951 : [[17Fi 90]] Carte IGN Sète n° 5
@@ -1555,13 +2066,18 @@ tags:
 - 1951 : [[1K 169]] Elections législatives du 17 juin 1951 : circulaires et matériel électoral, tableau rectificatif de la liste des…
 - 1951 : [[2H 36]] 1951
 - 1951 : [[5E 54]] 1951.
+- 1951 : [[C15.E3.D13]] Fêtes reception ceremonies : Fête locale 1951
+- 1951 : [[C18.E9.D4]] Theatre municipal : Saison 1951 / 52
 - 1951-1952 : [[1K 48-1]] K48 Listes électorales
+- 1951-1952 : [[C6.E2.D14]] Justice : Actes d'huissiers : Années 1951 – 1952
+- 1951-1953 : [[C21.E5.D9]] Fêtes reception ceremonies : Fête du 14 juillet 1951 à 1953 Fête des Mères 1951 Distribution des prix aux écoles maternelles 1953.
 - 1951-1956 : [[3E 5]] 1951-1956
 - 1951-1958 : [[3D 122]] Administration Escarguel : divers
 - 1951-1959 : [[2F 35]] Dossiers divers (1951-1959).
 - 1951-1960 : [[2D 30]] 3 décembre 1951-16 mars 1960.
 - 1951-1963 : [[3D 13]] Séances officieuses du Conseil municipal de 14 février 1951 au sujet du m3 de gaz (1951) ; conseil municipal :…
 - 1951-1965 : [[2F 30]] Création d'une industrie de papier "la Cellulose" (1951) ; locaux industriels
+- 1951-1968 : [[C23.E2.D9]] Achats ; Salins du midi ; Voirie (2 dossiers)
 - 1951-1974 : [[2F 34-36]] Compagnie Nationale d'Aménagement de la région du Bas-Rhône et du Languedoc.
 - 1952 : [[18Fi 154]] Plan Abattoir – Coupe transversale des cabines d'abattage
 - 1952 : [[18Fi 63]] Plan école Voltaire
@@ -1571,10 +2087,17 @@ tags:
 - 1952 : [[1G 258]] 1952, tome III.
 - 1952 : [[2H 37]] 1952
 - 1952 : [[5E 55]] 1952.
+- 1952 : [[C15.E4.D15]] Fêtes reception ceremonies : Fête locale 1952
+- 1952 : [[C18.E9.D7]] Theatre municipal : Saison 1952 / 53
 - 1952-1953 : [[6H 74]] Guerre d'Indochine, 1946-1954
 - 1952-1955 : [[1D 88]] 22 décembre 1952-27 septembre 1955.
 - 1952-1955 : [[1G 234]] Contributions, débiteurs envers le Trésor : correspondance.
+- 1952-1955 : [[C15.E5.D16]] Biens communaux (2 dossiers)
 - 1952-1957 : [[7E 4]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1952-1959 : [[C11.E8.D11]] Police (6 dossiers)
+- 1952-1961 : [[C9.E5.D13]] Police (2 dossiers)
+- 1952-1962 : [[C11.E7.D1]] Constructions ; Immeubles menaçant ruines ; Urbanisme … (7 dossiers)
+- 1952-1965 : [[C5.E4.D3]] Associations / eaux / syndicats : Syndicat d'adduction d'eau de l'Hérault 1952 / 1959 Dossier N° 2 Important : Dossier provenant du Cabinet du Secrétaire…
 - 1952-1970 : [[7H 17]] Restitution des morts d'Algérie : dossiers des militaires décédés nés à Sète ou inhumés à Sète, inscription des noms…
 - 1952-1977 : [[7F 81]] Grèves : bâtiment (1952), administration (1954), problèmes du port
 - 1953 : [[17Fi 11]] Carte IGN Pézenas n° 7-8 - Comprend une partie de Marseillan
@@ -1592,11 +2115,19 @@ tags:
 - 1953 : [[24Fi 70]] Galeries souterraines de la Carrière du Py – Plan des abords
 - 1953 : [[2H 38]] 1953
 - 1953 : [[5E 56]] 1953.
+- 1953 : [[C15.E8.D11]] Fêtes reception ceremonies : Fête locale 1953
+- 1953 : [[C18.E6.D13]] Theatre municipal : Saison 1953 / 54
+- 1953 : [[C7.E6.D7]] Fêtes reception ceremonies (2 dossiers)
+- 1953 : [[C9.E7.D21]] Hygiene publique : Maladie du lapin (Myxomatose) correspondance diverse 1953
 - 1953-1954 : [[5E 2]] 1953-1954 (maternité, clinique La Corniche, clinique Ste-Thérèse).
+- 1953-1954 : [[C6.E3.D8]] Justice : Actes d'huissiers : Années 1953 – 1954
+- 1953-1954 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 5]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1953-1954)
 - 1953-1955 : [[1K 49]] Listes électorales.
+- 1953-1955 : [[C19.E9.D8]] Police municipale : Rapports années 1953 à 1955
 - 1953-1956 : [[3D 6]] 1953-1956.
 - 1953-1959 : [[1D 400]] 1953-1959.
 - 1953-1959 : [[1D 575]] 1953-1959 (municipalité Escarguel).
+- 1953-1959 : [[C13.E5.D21]] Police (2 dossiers)
 - 1953-1960 : [[3E 3]] Publications de mariages
 - 1953-1962 : [[2E 26]] Table de naissances.
 - 1953-1962 : [[2E 27]] Table de mariages.
@@ -1612,12 +2143,19 @@ tags:
 - 1954 : [[5Fi 2]] Photographie noir et blanc sur papier représentant le Môle de Sète (1954)
 - 1954 : [[5Fi 3]] Photographie noir et blanc sur papier représentant la Montée des Bédouins, Saint-Clair et le Phare Saint Louis (1954)
 - 1954 : [[5Fi 4]] Photographie noir et blanc sur papier représentant Saint-Clair, la Ville, prise de la Darse (1954)
+- 1954 : [[C15.E5.D8]] Theatre municipal : Saison 1954 / 55
 - 1954-1956 : [[18Fi 162]] Plan propriété M
 - 1954-1956 : [[2K 32]] Demandes d'emploi : divers.
 - 1954-1957 : [[3K 21]] Récompenses honorifiques : remise de la Croix de la Légion d’honneur à Monsieur Francis-Octave Balma par le préfet…
+- 1954-1957 : [[C15.E6.D16]] Biens communaux : Acquisition par la ville de la propriété Girard et rétrécissement de la Rue Molière 1954 à 1957 (école Gaston Baby)
+- 1954-1957 : [[C26.E11.D39]] Hygiene publique ; Justice (2 dossiers)
 - 1954-1958 : [[2D 202]] 1er février 1954-20 mai 1958.
+- 1954-1961 : [[C0.E3.D14]] Associations : Avant garde de Sète correspondance 1954 à 1961
+- 1954-1967 : [[Documents divers, chemise 185]] Registre situation travaux (1954-1967)
 - 1954-1975 : [[2K 3]] Textes législatifs, extraits du Journal Officiel : classement indiciaire, avancement de grade, conseil de discipline…
+- 1954-1976 : [[Série R, registre 12]] Registre : état des élèves, prix, concours (1954-1976)
 - 1954-1980 : [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980)
+- 1954-2017 : [[C6.E6.D9]] Bâtiments & edifices communaux ; Chasse ; Construction … (6 dossiers)
 - 1955 : [[18Fi 60]] Plan des lieux ancienne école Paul Langevin
 - 1955 : [[1D 466]] 28 janvier, 25 mars, 25 mai, 12 juillet, 27 septembre 1955.
 - 1955 : [[1Fi 296]] 34301
@@ -1625,9 +2163,18 @@ tags:
 - 1955 : [[1K 524]] Elections du 17 novembre 1955 : correspondance, scrutins…
 - 1955 : [[2H 40]] 1955
 - 1955 : [[5E 58]] 1955.
+- 1955 : [[C14.E8.D5]] Fêtes reception ceremonies : Fête locale 1955
+- 1955 : [[C15.E5.D9]] Theatre municipal : Saison 1955 / 56
+- 1955 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 6]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1955)
+- 1955-1957 : [[C13.E5.D17]] Police : Circulation : Arrêté du 12 mai 1955 et arrêtés modificatifs des 17 septembre 1955 – 30 mars 1956 – 2 août 1956 – 9 janvier 1957
+- 1955-1957 : [[C6.E5.D2]] Justice : Actes d'huissiers : Années 1955 – 1956 – 1957
 - 1955-1958 : [[5E 3]] 1955-1958 (maternité, clinique Ste-Thérèse).
+- 1955-1958 : [[C23.E2.D4]] Administration ; Voirie (5 dossiers)
+- 1955-1959 : [[Documents divers, boîte 15]] Dérogations (1955-1959)
+- 1955-1960 : [[C26.E11.D30]] Police locale ; Sinistrés (2 dossiers)
 - 1955-1968 : [[2K 110]] Personnel licencié, démissionnaire ou en maladie.
 - 1955-1974 : [[2F 34]] Bulletins d'information et revues (1955-1974).
+- 1955-1974 : [[C26.E11.D28]] Eaux : '-Syndicat du Bas Rhône Languedoc : PV de réunions Adhésion des communes d'Agde, Frontignan, Pignan, Fabrègues, Balaruc, & Murviel les Montpelliers.…
 - 1956 : [[17Fi 2]] Mer Méditerranée – Côte de France du Cap d'Agde à Palavas abords de Sète – Etang de Thau – Carte relevée en 1895 –…
 - 1956 : [[17Fi 3]] Mer Méditerranée – Côte de France du Cap d'Agde à Palavas abords de Sète – Etang de Thau – Carte relevée en 1895 –…
 - 1956 : [[17Fi 93]] Ministère de la Reconstruction et de l'Urbanisme – Plan topographique régulier – Planche n° 5 – Sète La Gare
@@ -1641,10 +2188,20 @@ tags:
 - 1956 : [[24Fi 62]] Plan ancienne propriété Casimir Baby (plan de masse et coupe des abris construits par les troupes d'occupation)
 - 1956 : [[2H 41]] 1956
 - 1956 : [[5E 59]] 1956.
+- 1956 : [[C14.E8.D6]] Fêtes reception ceremonies : Fête locale 1956
+- 1956 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 7]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1956)
 - 1956-1957 : [[1K 50]] Listes électorales.
+- 1956-1957 : [[C14.E7.D4]] Theatre municipal : Saison 1956 / 57 – 1957 / 58
 - 1956-1958 : [[1D 89]] 23 janvier 1956-4 juillet 1958.
+- 1956-1958 : [[C9.E5.D12]] Police (2 dossiers)
 - 1956-1959 : [[2K 59]] Concours pour le recrutement d’un commis (1956), trois ouvriers section maçonnerie (1958), deux rédacteurs (1959)…
+- 1956-1961 : [[2W 91]] Œuvre des Colonies de vacances des Ecoles Laïques de Sète : statuts, conseils d'administration, colonie de Lacaune (Tarn) : affaire Fusiès / Raffanel,…
+- 1956-1962 : [[C13.E5.D2…]] Police (2 dossiers)
+- 1956-1966 : [[C9.E6.D3]] Administration ; Associations ; Instruction publique … (7 dossiers)
+- 1956-1973 : [[Versement des Services techniques, chemise 8]] Ecoles Condorcet et Gaston Baby : étanchéité, plafonds… (2 dossiers)
 - 1956-1974 : [[2K 206]] Notes de service (1956-1974) ; conseil de discipline : affaire G
+- 1956-1975 : [[Série non identifiée, boîte 41]] Déclaration URSSAFF personnel municipal (1956-1975)
+- 1956-1975 : [[Série non identifiée, boîte 42]] Déclaration URSSAFF personnel municipal (1956-1975)
 - 1957 : [[12J 2]] Manuscrit autographe de Georges Brassens pour la chanson "Les Lilas" (antérieur à 1957)
 - 1957 : [[17Fi 17]] Plan topographique régulier – Tableau d'assemblage 1 et 2
 - 1957 : [[18Fi 10]] Plan Cimetière Marin agrandissement Cimetière C à l'ouest
@@ -1655,11 +2212,18 @@ tags:
 - 1957 : [[23Fi 42]] Plan réseau d'eau – Passage de canalisation au nouveau pont de La Peyrade coupe transversale
 - 1957 : [[28Fi 3]] 1 carte de visite Lucien GINTRAND, 10 quai de la Résistance
 - 1957 : [[5E 60]] 1957.
+- 1957 : [[C14.E6.D2]] Fêtes reception ceremonies : Fête locale 1957
+- 1957 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 8]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1957)
+- 1957 : [[Série non identifiée, chemise 40]] Caisse nationale des retraites pour la vieillesse agricole (1957)
 - 1957-1958 : [[2H 42]] 1957-1958
 - 1957-1958 : [[2K 33]] Demandes d'emploi : divers.
 - 1957-1958 : [[4E 3]] 8 avril 1957-26 septembre 1958
 - 1957-1960 : [[3D 7]] 1957-1960.
 - 1957-1962 : [[2K 60]] Concours pour le recrutement d’un chef jardinier, un professeur de dessin-peinture, des professeurs de musique…
+- 1957-1965 : [[C13.E5.D…]] Police (2 dossiers)
+- 1957-1968 : [[Série R, registre 49]] Elèves scolarisés dans les écoles maternelles et primaires 1 répertoire (1957-1968)
+- 1957-1970 : [[C26.E11.D14]] Constructions : Château Vert : Garantie de la ville à l'emprunt complémentaire à contracter par la Sté Coopérative de construction du Château Vert. Plans,…
+- 1957-1980 : [[Versement des Services techniques, boîte 14]] Bâtiments préfabriqués pour établissements scolaires : catalogue, correspondances… (4 dossiers)
 - 1958 : [[1D 469]] 24 février, 17 mars, 24 avril, 04 juillet, 10 octobre, 24 octobre, 07 novembre, 07 décembre, 22 décembre 1958.
 - 1958 : [[1K 142]] Séance officielle du dimanche 7 décembre 1958 : désignation des délégués et suppléants par le Conseil municipal.
 - 1958 : [[1K 172]] Elections législatives des 23 et 30 novembre 1958 : scrutin récapitulatif général des votes, instructions, circulaires,…
@@ -1672,11 +2236,19 @@ tags:
 - 1958 : [[23Fi 39]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte
 - 1958 : [[23Fi 40]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Profil en long
 - 1958 : [[5E 61]] 1958.
+- 1958 : [[C15.E6.D2]] Fêtes reception ceremonies : Fête locale 1958
+- 1958 : [[C26.E11.D13]] Constructions : Château Vert : Abandon de la fondation de la Sté immobilière du Château Vert (1958) Plans des bâtiments du Château Vert Centre d'organisation…
+- 1958 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 9]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1958)
 - 1958-1959 : [[3K 22]] Récompenses honorifiques.
 - 1958-1960 : [[1D 90]] 4 juillet 1958-20 juin 1960.
 - 1958-1960 : [[2D 203]] 20 mai 1958-15 février 1960.
 - 1958-1960 : [[4E 4]] 29 septembre 1958-11 février 1960
+- 1958-1961 : [[C25.E5.D1]] Eclairage electrique : Réseau Concession communale : Poste de transformation, E.D.F. avis d'exécution des branchements, raccordement réseau, énergie électrique…
+- 1958-1962 : [[Documents divers, boîte 90]] Marchés publics – Groupe scolaire Paul Langevin 3ème tranche (1958-1962)
 - 1958-1963 : [[7E 5]] COMMUNICABILITÉ RESTREINTE
+- 1958-1965 : [[C26.E11.D1]] Bâtiments & edifices communaux ; Voirie (2 dossiers)
+- 1958-1972 : [[Documents divers, boîte 47]] Château Vert – Voirie – Réseaux – Divers (1958-1972)
+- 1958-1976 : [[C26.E11.D55]] Associations : Amicale des clubs amateurs 1959 / 67 La Sétoise 1959 / 1964 Basket Ball de Sète jusqu'en 1961 Tournois Jouteurs Sétois 1965 Stade Olympien…
 - 1958-1981 : [[1K 142-148]] Elections présidentielles
 - 1958-1986 : [[32J 12]] Élections (voir D11 1929-1949) : 1/ 1958-1985 2/ 1986
 - 1958-1993 : [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,…
@@ -1692,17 +2264,38 @@ tags:
 - 1959 : [[3D 133]] Maire et adjoints.
 - 1959 : [[4E 5]] Registre d'enregistrement des demandes d'actes d'état civil (mars à octobre 1959)
 - 1959 : [[5E 62]] 1959.
+- 1959 : [[C14.E3.D8]] Port de sete : Transport et manutention des liquides inflammables : arrêté préfectoral du 25 juillet 1959
+- 1959 : [[C7.E3.D2]] Justice : Acte d'huissiers Années 1959
+- 1959 : [[Documents divers, boîte 48]] Château Vert – Plans (1959)
+- 1959 : [[Documents divers, boîte 49]] Château Vert – Plans et devis estimatifs (1959)
 - 1959-1960 : [[2H 43]] 1959-1960
+- 1959-1960 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 10]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1959-1960)
+- 1959-1960 : [[Série R, registre 50]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1959-1960)
 - 1959-1961 : [[1K 409]] Nomination des différentes commissions municipales et extra-municipales (1959) ; séance officielle du 22 mars 1959 :…
 - 1959-1961 : [[2K 34]] Demandes d'emploi : femmes de service, sténo-dactylos, emplois de bureau…
 - 1959-1961 : [[2K 35]] Demandes d'emploi : manœuvres, ouvriers spécialisés, mécaniciens, gardes et concierges…
 - 1959-1962 : [[1D 576]] 1959-1962 (municipalité Arraut).
 - 1959-1962 : [[5E 4]] 1959-1962 (maternité, clinique Ste-Thérèse).
 - 1959-1963 : [[1D 577]] 1959-1963 (municipalité Arraut).
+- 1959-1963 : [[C11.E8.D6]] Hygiene publique ; Police (2 dossiers)
+- 1959-1963 : [[C9.E8.D8]] Etablissements charitables : Centre Hospitalier : Correspondance diverse 1959 à 1963
 - 1959-1964 : [[3D 9]] 1959-1964, minutes de correspondance
+- 1959-1964 : [[Documents divers, boîte 96]] Marchés publics – Lycée Paul Valéry – Aménagement classes scientifiques physique-chimie (1959-1964)
+- 1959-1964 : [[Documents divers, boîte 97]] Marchés publics – Lycée Paul Valéry – Aménagement classes scientifiques physique-chimie (1959-1964)
+- 1959-1965 : [[C11.E8.D5]] Instruction publique ; Voirie (2 dossiers)
+- 1959-1965 : [[C11.E8.D9]] Domaines : Plages : Correspondance – affaires diverses- Concessions et autorisations Années 1959 à 1965. Arrêté préfectoral du 22 / 07 / 1964, interdisant les…
+- 1959-1965 : [[Documents divers, boîte 144]] Marchés publics – Foyer de pupilles 1ère et 2ème tranches – Construction cuisine, réfectoire, dortoirs et annexes (1959-1965)
+- 1959-1965 : [[Documents divers, boîte 145]] Marchés publics – Foyer de pupilles 1ère et 2ème tranches – Construction cuisine, réfectoire, dortoirs et annexes (1959-1965)
+- 1959-1966 : [[Documents divers, chemise 105]] Marchés publics – Transfert et extension école Lakanal (1959-1966)
+- 1959-1966 : [[Documents divers, chemise 106]] Marchés publics – Transfert et extension école Lakanal (1959-1966)
+- 1959-1966 : [[Documents divers, chemise 143]] Marchés publics – Equipements scolaires écoles et collèges (1959-1966)
 - 1959-1968 : [[3D 133-144]] Administration Arraut : correspondance.
+- 1959-1968 : [[C6.E9.D7]] Bâtiments & edifices communaux ; Eaux (2 dossiers)
+- 1959-1969 : [[C23.E2.D8]] Port de sete (6 dossiers)
 - 1959-1970 : [[1G 135]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : remembrement.
+- 1959-1972 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 11]] Lotissement Buonomo-Camélio (1959-1972)
 - 1959-1975 : [[2K 207]] Ordres et notes de service.
+- 1959-1976 : [[Lotissements et urbanisme, boîte 38]] Ventes et cessions de terrains par la Ville de Sète (1959-1976)
 - 1959-1980 : [[5H 8]] Défense du port contre l'incendie, parcours sportifs… (1959-1963) ; affectation de matériel : tenues de feu, véhicules…
 
 ## 1960
@@ -1726,16 +2319,55 @@ tags:
 - 1960 : [[27Fi 3]] Photographie Le Mariage de Figaro
 - 1960 : [[3D 134]] Maire et adjoints.
 - 1960 : [[5E 63]] 1960.
+- 1960 : [[C25.E1.D1]] Bâtiments & edifices communaux : Cité Technique : soumissions, plans 1960
+- 1960 : [[C25.E1.D12]] Bâtiments & edifices communaux : Cité Technique : Soumissions, devis 1960
+- 1960 : [[C25.E1.D13]] Bâtiments & edifices communaux : Cité Technique : soumissions, devis 1960
+- 1960 : [[C25.E1.D17]] Bâtiments & edifices communaux : Cité Technique : Soumission des entreprises 1960
+- 1960 : [[C25.E1.D19]] Bâtiments & edifices communaux : Cité Technique : Soumission entreprises (Serrurerie, ferronnerie) 1960
+- 1960 : [[C25.E1.D2]] Bâtiments & edifices communaux : Cité Technique : soumission des entreprises 1960
+- 1960 : [[C25.E1.D20]] Bâtiments & edifices communaux : Cité Technique : Lot N° 16, 25/16, 26/16 Chauffage central, concours 1960
+- 1960 : [[C25.E1.D23]] Bâtiments & edifices communaux : Collège Technique / Centre d'apprentissage Dossier d'adjudication, électricité (plans, schémas) documents généraux, divers…
+- 1960 : [[C25.E1.D26]] Bâtiments & edifices communaux : Cité Technique : soumissions, plans, équipements sportifs, électricité 1960
+- 1960 : [[C25.E1.D30]] Bâtiments & edifices communaux : Cité Technique : soumissions, appel d'offres 1960
+- 1960 : [[C25.E1.D34]] Bâtiments & edifices communaux : Collège Technique : soumission des entreprises (électricité) 1960
+- 1960 : [[C25.E1.D35]] Bâtiments & edifices communaux : Cité Technique : soumission des entreprises (Peintures & carrelages...) 1960
+- 1960 : [[C25.E1.D36]] Bâtiments & edifices communaux : Cité Technique : soumission des entreprises (chauffage central) 1960
+- 1960 : [[C25.E1.D38]] Bâtiments & edifices communaux : Collège Technique : Pièces écrites, devis divers 1960
+- 1960 : [[C25.E1.D39]] Bâtiments & edifices communaux : Cité Technique : soumission des entreprises 1960
+- 1960 : [[C25.E1.D4]] Bâtiments & edifices communaux : Cité Technique : Soumission des entreprises 1960
+- 1960 : [[C7.E3.D5]] Justice : Actes d'huissiers : Années 1960
+- 1960 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 12]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1960)
+- 1960-1961 : [[C25.E1.D24]] Bâtiments & edifices communaux : Collège Technique : chauffage central (lot N°16) Adjudications, devis divers 1960 / 1961
+- 1960-1961 : [[C25.E1.D9]] Bâtiments & edifices communaux : Collège Technique : devis descriptif lot N° 2 Terrassements complémentaires au lot N° 1 Maçonnerie, béton armé, divers et…
+- 1960-1961 : [[C25.E9.D7]] Theatre municipal : Chaudière : 2 devis ; mise en régie directe 1960 / 1961
 - 1960-1962 : [[1D 91]] 20 juin 1960-22 mars 1962.
 - 1960-1962 : [[3K 23]] Récompenses honorifiques.
+- 1960-1962 : [[C25.E1.D28]] Bâtiments & edifices communaux : Cité Technique : Lot N° 22, devis, soumissions, lot N° 1 1960 1962
+- 1960-1962 : [[Documents divers, boîte 12]] Dérogations (1960-1962)
+- 1960-1963 : [[C23.E2.D11]] Chemins de fer ; Hydrocarbures ; Manifestations … (6 dossiers)
+- 1960-1963 : [[C25.E1.D11]] Bâtiments & edifices communaux : Cité Technique : situation des travaux lot 6 & 7 Correspondance 1960 / 1963
 - 1960-1964 : [[3D 8]] 1960-1964.
+- 1960-1964 : [[Documents divers, chemise 162]] Marchés publics – Assainissement du Garrigou 1ère tranche 2ème tranche (1960-1964)
 - 1960-1965 : [[5E 105]] 1960-1965.
+- 1960-1965 : [[Documents divers, chemise 108]] Marchés publics – Groupe scolaire Ferdinand Buisson – Agrandissement aile gauche (1960-1965)
+- 1960-1965 : [[Documents divers, chemise 134]] Marchés publics – Ecole Arago grosses réparations – Stade Barrat aménagement – Groupe scolaire Ferdinand Buisson (1960-1965)
 - 1960-1967 : [[1D 401]] 1960-1967.
 - 1960-1967 : [[2D 31]] 16 mai 1960-5 septembre 1967.
 - 1960-1967 : [[2K 130]] Tableaux des effectifs, état nominatif, commission paritaire, avancement…
+- 1960-1967 : [[Documents divers, chemise 113]] Marchés publics – Ecole La Renaissance – Aménagement et extension (1960, 1966-1967)
+- 1960-1967 : [[ZI des Eaux Blanches, boîte 6]] 1 chemise : administration Arraut : décentralisation industrielle – dossiers… (2 dossiers)
+- 1960-1968 : [[Versement des Services techniques, boîte 12]] Théâtre de la Mer : aménagements divers, travaux, plans, projet Berthier… (1960-1963, 1968)
+- 1960-1969 : [[Versement des Services techniques, boîte 15]] Fourniture de bâtiments préfabriqués : base nautique, restaurant, écoles Langevin et Jean Moulin, centre aéré du Barrou, Club des Jeunes du Château Vert, école…
+- 1960-1970 : [[C26.E11.D54]] Theatre municipal : Règlement et correspondance 1960 / 1970
 - 1960-1971 : [[3K 5]] Jumelage Sète/West-Hartlepool : correspondance, presse… (1960-1962, 1969-1971) ; délégation West-Hartlepool pour la…
 - 1960-1972 : [[2F 36]] Dossiers divers (1960-1972).
 - 1960-1973 : [[3K 4]] Jumelage Sète/Rostov-sur-Don : correspondance, séjours, notes, divers (1960-1969) ; délégation soviétique pour la fête…
+- 1960-1975 : [[C25.E1.D32]] Bâtiments & edifices communaux : SPORT : Stade Jean Barrat Stade Georges Bayrou Stade François Maillol Stade municipal Aménagement, dépenses 1960 / 1975
+- 1960-1975 : [[Documents divers, boîte 22]] Démolitions (1960-1975)
+- 1960-1978 : [[Versement des Services techniques, boîte 10]] Aménagement équipements sportifs de la Ville de Sète : Stand J.B Marty… (7 dossiers)
+- 1960-1978 : [[Versement des Services techniques, boîte 13]] Théâtre de la Mer : aménagements divers, travaux, plans… (1960-1978)
+- 1960-1979 : [[C26.E11.D10]] Voirie : PONTS : Reconstruction et aménagement des ponts : Pont Neuf, aménagement du pont Sadi Carnot, Pont de la Gare (correspondance et presse), Pont d'Agde…
+- 1960-1979 : [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers)
 - 1960-1982 : [[1D 274-295]] Procès-verbaux du Conseil municipal.
 - 1961 : [[18Fi 161]] Plan SARL Warnery et Cie négociant en vins 13 quai Aspirant Herber
 - 1961 : [[1D 472]] 13 février, 10 mars, 17 avril, 24 avril, 30 juin, 10 août, 25 septembre, 19 octobre, 8 novembre, 27 décembre 1961.
@@ -1746,13 +2378,30 @@ tags:
 - 1961 : [[2H 44]] 1961
 - 1961 : [[3D 135]] Maire et adjoints.
 - 1961 : [[5E 64]] 1961.
+- 1961 : [[C25.E1.D16]] Bâtiments & edifices communaux : Cité Technique : Lot N° 12 et divers lots : peintures, nettoyage, vitrerie Lot N° 5 : menuiserie métallique 1961
+- 1961 : [[C25.E1.D21]] Bâtiments & edifices communaux : Lycée Paul Valéry : Classes scientifique : appel d'offres 1961 Lycée Technique : devis, plans
+- 1961 : [[C25.E10.D1]] Beaux arts : Musée Paul Valéry : construction Commission des candidats au concours 1961
+- 1961 : [[C7.E3.D6]] Justice : Actes d'huissiers : Années 1961
+- 1961 : [[Documents divers, boîte 32]] Colonie de vacances de Lacaune (1961)
+- 1961 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 13]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1961)
+- 1961 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 14]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1961)
+- 1961-1962 : [[C25.E1.D29]] Bâtiments & edifices communaux : Cité Technique : situations excédentaires 1961 / 1962
+- 1961-1962 : [[Documents divers, boîte 24]] Demandes de renseignements (1961-1962)
+- 1961-1964 : [[C25.E1.D27]] Bâtiments & edifices communaux : Cité Technique : Correspondance, minutes 1961 / 1964
+- 1961-1964 : [[C25.E1.D3]] Bâtiments & edifices communaux : Cité Technique : Honoraires, Divers, Correspondance diverse, ordre de reversement 1961-1964
 - 1961-1965 : [[3E 6]] 1961-1965
+- 1961-1965 : [[Documents divers, chemise 98]] Marchés publics – Lycée Paul Valéry – Grosses réparations et aménagement installations d'éducation physique et sportive (1961-1965)
+- 1961-1966 : [[C13.E7.D26]] Conseil general : Mandat Pierre ARRAUT Années 1961 à 1966
 - 1961-1967 : [[2K 220]] Bulletins des employés malades.
 - 1961-1968 : [[7F 6]] 1961-1968.
 - 1961-1969 : [[33J 14]] Saint-Louis 1961-1969 : programmes, copies de coupures de presse, journaux.
 - 1961-1969 : [[7E 8]] Mentions de jugements et rectifications
 - 1961-1972 : [[3K 6]] Union internationale des Villes et Pouvoirs Locaux : documentation, correspondance… ; jumelages et rencontres…
+- 1961-1972 : [[Documents divers, boîte 45]] Coopérative du Château Vert – VRD – Espaces verts – Projet de convention (1961-1972)
+- 1961-1972 : [[Documents divers, boîte 46]] Coopérative du Château Vert – VRD – Plans (1961-1972)
 - 1961-1973 : [[7F 6-7]] Extraits des délibérations municipales concernant l'emploi.
+- 1961-1973 : [[C26.E11.D24]] Voirie : Station d'épuration : 1961 à 1973
+- 1961-1975 : [[Série non identifiée, boîte 43]] IRCANTEC… (3 dossiers)
 - 1961-1982 : [[2K 186]] Dossiers de carrière : chauffeurs, collecteurs, fossoyeurs… (1961-1973, 1976-1982)
 - 1962 : [[17Fi 21]] Mer Méditerranée – Côte de France – Port de Sète – Service hydrographique de la Marine
 - 1962 : [[18Fi 183]] Plan projet de construction atelier et aménagement magasin pour le Service des Eaux ancien garage Janicot, impasse…
@@ -1768,14 +2417,34 @@ tags:
 - 1962 : [[3D 136]] Maire.
 - 1962 : [[3D 137]] Adjoints.
 - 1962 : [[5E 65]] 1962.
+- 1962 : [[C25.E4.D10]] Eaux : Dossier assainissement. Quartier de la Corniche. Extension des réseaux d'eau potable et assainissement 1962
+- 1962 : [[C7.E3.D11]] Justice ; Secours national (2 dossiers)
+- 1962 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 15]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1962)
+- 1962 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 16]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1962)
 - 1962-1963 : [[1D 92]] 22 mars 1962-16 octobre 1963.
 - 1962-1963 : [[3D 145]] Correspondance entre le Maire et le préfet (1962-1963) ; visite de M
+- 1962-1963 : [[C25.E3.D8]] Assainissement : Assainissement du quartier du GARRIGOU (2ème ranche). De la Corniche, Garrigou (règlement) 1962 / 1963
+- 1962-1963 : [[C25.E5.D3]] Eclairage electrique : Réseau Concession Communale : E.D.F. avis de branchements...(Métairies, Triolet, Caserne Vauban, Pointe Courte, Pointe Longue, Quai des…
+- 1962-1963 : [[Documents divers, boîte 160]] Marchés publics – Assainissement Z.U du Mont Saint Clair 1ère tranche 2ème tranche – Réseaux Château Vert (1962-1963)
+- 1962-1963 : [[Documents divers, boîte 169]] Marchés publics – Corniche extension réseaux eau et assainissement (1962-1963)
+- 1962-1963 : [[Documents divers, boîte 170]] Marchés publics – Corniche extension réseaux eau et assainissement (1962-1963)
+- 1962-1963 : [[Documents divers, boîte 25]] Demandes de renseignements (1962-1963)
+- 1962-1963 : [[Documents divers, chemise 122]] Morgue – Avant projet construction au cimetière Saint-Charles (1962-1963)
 - 1962-1964 : [[2F 31]] Relations commerciales avec l’Algérie : correspondance, états des principales marchandises importées d’Algérie,…
 - 1962-1964 : [[2K 36]] Demandes d'emploi : agents principaux, rédacteurs, chauffeurs, agents 1962-1964 techniques…
+- 1962-1964 : [[Série R, registre 51]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1962-1964)
 - 1962-1965 : [[2K 111]] Reclassement des rapatriés d’Algérie.
 - 1962-1965 : [[2K 37]] Demandes d'emploi : emplois de bureau, femmes de service école maternelle…
 - 1962-1965 : [[2K 38]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, divers…
 - 1962-1965 : [[2K 39]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, conducteurs auto, bureaux…
+- 1962-1965 : [[Documents divers, boîte 26]] Demandes de renseignements (1962-1965)
+- 1962-1965 : [[Documents divers, chemise 107]] Marchés publics – Groupe scolaire Ferdinand Buisson – Agrandissement aile droite (1962-1965)
+- 1962-1966 : [[C26.E11.D4]] Enquêtes diverses (2 dossiers)
+- 1962-1967 : [[Documents divers, boîte 128]] Marchés publics – Ecole Michelet – Grosses réparations et aménagements (1962-1967)
+- 1962-1967 : [[Documents divers, boîte 44]] Château Vert – Permis de construire bât J (1962-1967)
+- 1962-1967 : [[Documents divers, chemise 83]] Marchés publics – Reconstruction garage incendie sapeurs-pompiers 1ère tranche (1962-1967)
+- 1962-1967 : [[Documents divers, chemise 84]] Marchés publics – Reconstruction garage incendie sapeurs-pompiers 1ère tranche (1962-1967)
+- 1962-1971 : [[Documents divers, chemise 165]] Marchés publics – Z.U Saint Clair voies 12 et 16 1er tronçon et rue Caraussane (1962, 1969, 1971)
 - 1962-1972 : [[6H 75]] Guerre d'Algérie, 1954-1962
 - 1962-1975 : [[2K 151]] Personnel communal : classements indiciaires, correspondance, tableaux des effectifs…
 - 1962-1975 : [[5E 107]] Statistiques diverses sur l'état civil de la ville de Sète.
@@ -1786,18 +2455,32 @@ tags:
 - 1963 : [[1D 475]] 1963 (2ème semestre).
 - 1963 : [[2H 46]] 1963
 - 1963 : [[2K 61]] Concours pour le recrutement de professeurs de musique…
+- 1963 : [[2W 66]] Transformation du lycée technique municipal en lycée national (1963)
 - 1963 : [[3D 138]] Maire et adjoints.
 - 1963 : [[5E 66]] 1963.
+- 1963 : [[C25.E5.D5]] Eclairage electrique : Éclairage Public : Amélioration de la première tranche, appels d'offre, concours... 1963
+- 1963 : [[C9.E3.D…]] Lazaret protestant : Correspondance au sujet d'une certaine acquisition 1963
+- 1963 : [[Documents divers, boîte 95]] Marchés publics – Lycée Paul Valéry – Aménagement classes sciences naturelles (1963)
+- 1963 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 17]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1963)
+- 1963-1964 : [[C25.E1.D37]] Bâtiments & edifices communaux : Cité Technique : Modification des limites de parcelles de terrains pour la construction de la Cité Technique. Construction…
 - 1963-1965 : [[1D 578]] 1963-5 mars 1965.
 - 1963-1965 : [[1D 93]] 16 octobre 1963-5 mars 1965.
 - 1963-1965 : [[2K 221]] Bulletins des employés malades.
 - 1963-1965 : [[3D 107]] Mémento municipal "Orgeco".
 - 1963-1965 : [[3D 139]] Maire.
 - 1963-1965 : [[3K 24]] Récompenses honorifiques et promotions (médaille d’honneur du travail).
+- 1963-1965 : [[Documents divers, boîte 13]] Dérogations (1963-1965)
+- 1963-1965 : [[Documents divers, boîte 23]] Avant-projet morcellement et demandes de renseignements (1963-1965)
+- 1963-1965 : [[Documents divers, boîte 43]] Redevances d'équipement – Participations financières (1963-1965)
 - 1963-1967 : [[2K 112]] Nominations et divers
+- 1963-1970 : [[C26.E11.D21]] Bâtiments & edifices communaux : Chai Bisset : Aménagement des salles spécialisées Aménagement d'un centre sport et jeunesse dans l'ancien chai Bisset (1…
+- 1963-1970 : [[Documents divers, boîte 161]] Marchés publics – Assainissement Z.U du Mont Saint Clair 1ère tranche 2ème tranche – Réseaux Château Vert (1963-1970)
+- 1963-1970 : [[ZI des Eaux Blanches, boîte 2]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1963-1970)
 - 1963-1973 : [[32J 22]] Budget de la ville primitif 1970 et supplémentaire 1971
+- 1963-1975 : [[Documents divers, boîte 36]] Participation financière des constructeurs et lotisseurs (1963-1975)
 - 1963-1980 : [[16J 5]] Georges Brassens, préparation de chansons : deux textes remis par Pierre Onténiente, alias Gibraltar, à André Tillieu…
 - 1963-1980 : [[1G 261]] Impôts fonciers.
+- 1963-1981 : [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers)
 - 1963-1993 : [[33J 66]] Saint-Louis : journaux, coupures de presse et autres, 1980, 1982, 1993
 - 1963-1998 : [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995
 - 1964 : [[18Fi 118]] Plan Halles Centrales
@@ -1808,13 +2491,39 @@ tags:
 - 1964 : [[2H 47]] 1964
 - 1964 : [[5E 5]] 1964 (clinique St-Clair, clinique Ste-Thérèse).
 - 1964 : [[5E 67]] 1964.
+- 1964 : [[C11.E7.D5]] Constructions : Constructions publiques. Recensement des besoins et des équipements 1964
+- 1964 : [[C14.E5.D4]] Sapeurs pompiers : Résidence des Sapeurs Pompiers : Avant projet 1964 (dossier dépassé)
+- 1964 : [[C25.E5.D2]] Eclairage electrique : Réseau Concession Communale : E.D.F. avis de branchements, raccordements...au réseau, lettres, plans 1964
+- 1964 : [[Lotissements (versement de l'Urbanisme, 2008), boîte 18]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1964)
 - 1964-1965 : [[1K 410]] Election du maire et des adjoints, séance officielle du 21 mars 1965 : plaintes à propos de l'élection de 1965, tableau…
+- 1964-1965 : [[Documents divers, boîte 9]] Demandes d'accord préalable dont : (Projet construction usine Eaux Blanches Société Produits Chimiques d'Auby) (1964-1965)
+- 1964-1965 : [[ZI des Eaux Blanches, boîte 25]] 1 dossier : 1. SNCF : demande d'autorisation d'occupation par le syndicat d'une parcelle… (2 dossiers)
 - 1964-1966 : [[3D 10]] 1964-1966.
 - 1964-1966 : [[3D 140]] Maire.
 - 1964-1966 : [[3D 143]] Adjoints et conseillers municipaux délégués.
 - 1964-1966 : [[7E 6]] COMMUNICABILITÉ RESTREINTE
+- 1964-1967 : [[Documents divers, chemise 93]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1964-1967)
+- 1964-1968 : [[Documents divers, boîte 10]] Demandes d'accord préalable (1964, 1968)
+- 1964-1968 : [[Documents divers, boîte 109]] Marchés publics – Groupe scolaire Ferdinand Buisson – Agrandissement aile droite-gauche (1964-1968)
+- 1964-1968 : [[Documents divers, chemise 182]] Marchés publics – Eau potable Z.U Château Vert I (1964-1968)
+- 1964-1968 : [[Série R, registre 52]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1964-1968)
 - 1964-1969 : [[3D 146]] Invitations à Monsieur le Maire
+- 1964-1969 : [[Documents divers, boîte 139]] Marchés publics – Centre omnisports ex chais Bisset et stade Paul Langevin (1964-1969)
+- 1964-1969 : [[Documents divers, boîte 140]] Marchés publics – Centre omnisports ex chais Bisset et stade Paul Langevin (1964-1969)
 - 1964-1970 : [[1D 645]] 1964-1970.
+- 1964-1970 : [[Documents divers, boîte 141]] Marchés publics – Maison des Jeunes Centre médico-sportif ex chais Bisset (1964-1970)
+- 1964-1970 : [[Documents divers, chemise 135]] Marchés publics – Gymnase scolaire rue Baudin (1964-1970)
+- 1964-1970 : [[Documents divers, chemise 136]] Marchés publics – Gymnase scolaire rue Baudin (1964-1970)
+- 1964-1970 : [[Documents divers, chemise 146]] Marchés publics – Construction Foyer Vieux Travailleurs rue Henri Barbusse (1964-1970)
+- 1964-1970 : [[Documents divers, chemise 147]] Marchés publics – Construction Foyer Vieux Travailleurs rue Henri Barbusse (1964-1970)
+- 1964-1970 : [[Documents divers, chemise 148]] Marchés publics – Construction Foyer Vieux Travailleurs rue Henri Barbusse (1964-1970)
+- 1964-1972 : [[C23.E9.D9]] Port de sete : Activité du port : table ronde du 13 avril 1964. Trafic du port 1964 à 1972
+- 1964-1972 : [[C24.E1.D2]] Urbanisme : Z.U.P. du Barrou 1964 à 1972
+- 1964-1972 : [[Documents divers, boîte 168]] Marchés publics – Eclairage public 1ère 2ème 3ème 4ème 5ème 6ème 7ème tranches et fourniture matériel (1964-1972)
+- 1964-1976 : [[Documents divers, boîte 151]] Marchés publics – Construction du Musée Paul Valéry (1964-1976)
+- 1964-1976 : [[Documents divers, boîte 152]] Marchés publics – Construction du Musée Paul Valéry (1964-1976)
+- 1964-1976 : [[Documents divers, boîte 153]] Marchés publics – Construction du Musée Paul Valéry (1964-1976)
+- 1964-1978 : [[C26.E11.D38]] Halles & marches ; Hygiene publique (2 dossiers)
 - 1965 : [[16J 3]] Georges Brassens, préparation du 8e album : ensemble de textes de chansons confié à André Tillieu le 7 mai 1972 (20…
 - 1965 : [[1D 278]] Mercredi 10 février, vendredi 05 mars, dimanche 21 mars, mercredi 31 mars, vendredi 23 avril, lundi 14 juin, mardi 10…
 - 1965 : [[1D 478]] 1965 (1er semestre).
@@ -1833,12 +2542,38 @@ tags:
 - 1965 : [[2K 62]] Concours pour l'emploi de commis, d’un professeur d’art dramatique…
 - 1965 : [[5E 6]] 1965 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1965 : [[5E 68]] 1965.
+- 1965 : [[C5.E4.D1]] Associations / sports : Direction du Foot Ball Club de Sète Important : dossier provenant du Cabinet du Secrétaire Général. Ne doit être ni communiqué ni…
+- 1965 : [[C5.E4.D4]] Eaux : Cie national d'aménagement des Régions du bas Rhône et du Languedoc 01. Revues. Important : Dossier provenant du Cabinet du Secrétaire Général : il ne…
+- 1965 : [[C5.E4.D5]] Eaux : Cie nationale d'aménagement des Régions du bas Rhône et du Languedoc 02 Création Important : Dossier provenant du Cabinet du Secrétaire Général : il ne…
+- 1965 : [[Documents divers, boîte 137]] Marchés publics – Centre omnisports ex chais Bisset – Dossiers d'admission – 1er et 2ème temps demande de candidats (1965)
+- 1965 : [[Documents divers, boîte 138]] Marchés publics – Centre omnisports ex chais Bisset – Dossiers d'admission lots groupés (1965)
+- 1965 : [[Documents divers, boîte 35]] Stento Vincent : Projet de construction d'une villa d'habitation (1965)
+- 1965 : [[Documents divers, boîte 92]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1965)
+- 1965 : [[Documents divers, chemise 123]] Marchés publics – Création d'une Maison des Jeunes à La Corniche (1965)
+- 1965 : [[Documents divers, chemise 91]] Marchés publics – Groupe scolaire Paul Langevin – Terrain omnisport et piscine (1965)
+- 1965 : [[ZI des Eaux Blanches, boîte 19]] Syndicat mixte d'équipement de Sète – Bordereau général adjudication travaux de voirie… (2 dossiers)
 - 1965-1966 : [[1D 94]] 5 mars 1965-14 juin 1966.
+- 1965-1966 : [[C25.E5.D4]] Eclairage electrique : Réseau Concession Communale : E.D.F., avis de branchements, de raccordements...1965 / 1966
+- 1965-1966 : [[Lotissements et urbanisme, boîte 19]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1965-1966)
+- 1965-1967 : [[Documents divers, chemise 125]] Marchés publics – Construction école Château Vert (1965-1967)
+- 1965-1967 : [[ZI des Eaux Blanches, boîte 37]] Avant projet détaillé – Bordereau général travaux de voirie, réseaux divers… (2 dossiers)
+- 1965-1967 : [[ZI des Eaux Blanches, boîte 9]] Syndicat mixte : première acquisition de l'étang des Eaux Blanches… (2 dossiers)
 - 1965-1968 : [[1D 579]] 1965-14 février 1968.
+- 1965-1969 : [[C14.E3.D10]] Fêtes reception ceremonies : Jeux de Loto années 1965 à 1969
+- 1965-1969 : [[Documents divers, chemise 126]] Marchés publics – Construction école Château Vert (1965-1969)
+- 1965-1970 : [[C14.E4.D6]] Administration : Dossier M. Fouilly (adjoint) Circulation : règlementation diverse année 1965 à 1970
+- 1965-1970 : [[C14.E4…]] Police : Circulation (Dossier M.Pouilly – adjoint) Règlementation diverse années 1965 à 1970
+- 1965-1972 : [[C26.E11.D11]] Bâtiments & edifices communaux ; Voirie (2 dossiers)
+- 1965-1972 : [[Documents divers, boîte 102]] Marchés publics – Lycée Paul Valéry – Travaux déconcentrés installation électrique et réparation chaufferie lycée Joliot Curie (1965-1972)
+- 1965-1973 : [[ZI des Eaux Blanches, boîte 32]] Comptes de gestion 1966 à 1973… (7 dossiers)
+- 1965-1974 : [[Documents divers, registre 42]] Registre des Marchés (1965-1974)
 - 1965-1975 : [[5E 24]] Bulletins de constatations de mort-nés
+- 1965-1975 : [[Documents divers, boîte 7]] Réclamations (1965-1975)
 - 1965-1977 : [[1K 411]] Commission extra-municipale (1965-1969) ; élection d'un membre du Conseil municipal en remplacement d'un conseiller…
+- 1965-1977 : [[ZI des Eaux Blanches, boîte 30]] Syndicat mixte d'équipement de la zone industrielle des Etangs – Budget 1965 à 1977… (3 dossiers)
 - 1965-1978 : [[3D 12]] 1965-1969, 1971-1978.
 - 1965-1980 : [[2K 222]] Congés, commission de réforme
+- 1965-1984 : [[Questions (sans cote)]] Campings municipaux : convention d'exploitation entre la Ville de Sète et l'association «… (3 dossiers)
 - 1966 : [[12J 3]] Manuscrit autographe de Georges Brassens pour la chanson "Les Quatre bacheliers" (c.1966)
 - 1966 : [[1D 279]] Mercredi 19 janvier, jeudi 17 février, jeudi 03 mars, mercredi 23 mars, jeudi 12 mai, mardi 14 juin, mardi 21 juin,…
 - 1966 : [[1D 480]] 19 janvier, 17 février, 03 mars, 23 mars, 12 mai, 14 juin, 21 juin 1966.
@@ -1848,12 +2583,26 @@ tags:
 - 1966 : [[5E 69]] 1966 (1er semestre).
 - 1966 : [[5E 7]] 1966 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1966 : [[5E 70]] 1966 (2ème semestre).
+- 1966 : [[C11.E5.D38]] Voirie : Chemins vicinaux et ruraux : Reconnaissance des chemins ruraux N° 11, 12, 10, 15, 16, 20, 49, 86. [Dossier pris par les Services techniques le 14 mars…
+- 1966 : [[C25.E3.D13]] Assainissement : Assainissement de la zone à urbaniser dite : « Saint Clair » Adjudication du 24 novembre 1966
+- 1966 : [[Documents divers, boîte 4]] Situation n° 6 (Administrations) au 30/09/1966 ; situation n° 7 Turini EDF-GDF 1966 ; situation n° 8 Turini 1966 ; situation n° 9 Turini Administrations 1966…
+- 1966 : [[Documents divers, boîte 8]] Demandes d'accord préalable (1966)
+- 1966 : [[Documents divers, chemise 5]] Situation n° 1 Turini au 31/03/1966 ; n° 2 au 30/06/1966 ; n° 3 au 30/06/1966 ; n° 5 au 30/09/1966 (1966)
 - 1966-1967 : [[1D 95]] 11 juin 1966-29 novembre 1967.
 - 1966-1967 : [[2K 63]] Concours pour le recrutement de sténodactylos, d’agents de bureau, d’ouvriers spécialisés…
 - 1966-1967 : [[3D 141]] Maire.
+- 1966-1967 : [[Documents divers, boîte 52]] Travaux EDF-GDF-PTT – Travaux d'aménagement – Construction d'égouts – Chaussées – Trottoirs (1966-1967)
 - 1966-1969 : [[5E 106]] 1966-1967, 1969.
+- 1966-1969 : [[Documents divers, boîte 176]] Marchés publics – Travaux extension réseaux assainissement eau chaussées trottoirs – Fourniture enrobés (1966-1969)
+- 1966-1969 : [[Documents divers, boîte 20]] Demandes de renseignements (1966-1969)
+- 1966-1970 : [[Documents divers, boîte 183]] Marchés publics – Eau potable Z.U Château Vert II (1966-1970)
+- 1966-1970 : [[Documents divers, boîte 50]] Participations financières constructeur lotisseur (1966-1970)
+- 1966-1971 : [[Documents divers, boîte 60]] Travaux dans l'emprise des voies communales pour le compte des particuliers (1966-1968, 1970-1971)
 - 1966-1974 : [[7F 4]] Contrats d'apprentissage (résiliés) (1966-1969) ; contrats d’apprentissage (1967-1974).
 - 1966-1975 : [[3E 7]] Déclarations de régimes matrimoniaux
+- 1966-1975 : [[Documents divers, boîte 14]] Dérogations (1966-1975)
+- 1966-1975 : [[Documents divers, boîte 70]] Marchés publics (1966, 1969-1975)
+- 1966-1981 : [[Documents divers, boîte 27]] Notifications diverses (1966-1981)
 - 1966-2000 : [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,…
 - 1967 : [[1D 280]] Vendredi 13 janvier, vendredi 14 avril, vendredi 05 mai, mercredi 21 juin, jeudi 14 septembre, vendredi 06 octobre,…
 - 1967 : [[1D 482]] 13 janvier, 14 avril, 05 mai, 21 juin, 14 septembre, 06 octobre, 20 octobre, 29 novembre 1967.
@@ -1867,13 +2616,24 @@ tags:
 - 1967 : [[3D 142]] Député-Maire.
 - 1967 : [[5E 71]] 1967 (1er semestre).
 - 1967 : [[5E 72]] 1967 (2ème semestre).
+- 1967 : [[C9.E8.D9]] Administration / hygiene publique : Autorisations diverses année : 1967
+- 1967 : [[Documents divers, boîte 2]] Travaux pour le compte des particuliers – Situation Turini n° 6 au 30/09/1967 ; Turini situation n° 7 EDF-GDF 3ème trimestre 1967 ; n° 8 au 31/12/1967 ; n° 9…
+- 1967 : [[Documents divers, boîte 53]] Travaux à la charge de la commune (1967)
+- 1967 : [[Documents divers, chemise 3]] Turini situation n° 1 1967 ; situation n° 3 EDF-GDF 1967 ; situation n° 4 2ème trimestre 1967 ; situation n° 5 EDF-GDF 2ème trimestre 1967 (1967)
+- 1967 : [[Lotissements et urbanisme, boîte 20]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1967)
 - 1967-1968 : [[1D 96]] 9 janvier 1967-10 décembre 1968.
 - 1967-1968 : [[27Fi 2]] Equipe de Football FC SETE
 - 1967-1969 : [[3D 11]] 1967-1969.
 - 1967-1969 : [[7E 7]] 1967-1969 (dont contentieux) COMMUNICABILITÉ RESTREINTE
+- 1967-1969 : [[Documents divers, chemise 114]] Marchés publics – Ecole La Renaissance – Aménagement et extension (1967-1969)
 - 1967-1971 : [[3D 144]] Adjoints et conseillers municipaux délégués.
 - 1967-1971 : [[5E 8]] 1967, 1967-1971 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
 - 1967-1971 : [[7E 9]] Listes au Juge d'Instance et au Procureur de la République pour reconnaissance
+- 1967-1972 : [[Documents divers, boîte 112]] Marchés publics – Groupe scolaire Hespérides Jean Macé – Construction et plateau éducation physique (1967-1972)
+- 1967-1972 : [[Documents divers, boîte 51]] Travaux d'aménagement et d'extension des réseaux d'assainissement et de distribution d'eau potable des chaussées et trottoirs (1967-1972)
+- 1967-1974 : [[Documents divers, boîte 6]] Réclamations (1967-1974)
+- 1967-1975 : [[Série R, registre 19]] Registre : état des élèves, inscriptions (1967-1975)
+- 1967-1979 : [[Documents divers, boîte 41]] Autorisations de voirie (1967, 1976-1979)
 - 1968 : [[18Fi 174]] Plan d'ensemble Poste de Sapeurs Pompiers rez de chaussée 3 rue de la Liberté – 28 rue Montmorency
 - 1968 : [[18Fi 179]] Plan logement du chef du Garage Municipal 28 rue Montmorency
 - 1968 : [[1D 281]] Mardi 9 janvier, mercredi 14 février, mercredi 21 février, lundi 25 mars, vendredi 03 mai, mardi 09 juillet, lundi 22…
@@ -1886,13 +2646,31 @@ tags:
 - 1968 : [[5E 73]] 1968 (1er semestre).
 - 1968 : [[5E 74]] 1968 (2ème semestre).
 - 1968 : [[5E 9]] 1968 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1968 : [[Documents divers, boîte 1]] Travaux pour le compte des particuliers – Situation Turini n° 1 ; Décompte Turini EDF-GDF Situation n° 2 – 1er trimestre ; Situations Turini n° 3 au…
+- 1968 : [[Documents divers, boîte 54]] Travaux à la charge de la commune (1968)
+- 1968 : [[Documents divers, boîte 61]] Travaux pour le compte des particuliers – Situation (1968)
+- 1968 : [[Lotissements et urbanisme, boîte 21]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1968 A à C)
+- 1968 : [[Lotissements et urbanisme, boîte 22]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1968 D à Z)
 - 1968-1969 : [[33J 26]] Tournois de joutes saisons 1968-1969 : retranscriptions articles de presse, coupures de presse collées sur cahier n° 1
+- 1968-1969 : [[C26.E11.D19]] Territoire communal : Cession à l'État d'un terrain acquis par la ville de Sète à la CIE des Salins du Midi. Salins du Midi : - Évaluation immobilière -…
+- 1968-1969 : [[Documents divers, boîte 130]] Marchés publics – Construction école maternelle Mas Grenier (1968-1969)
+- 1968-1969 : [[Documents divers, chemise 85]] Marchés publics – Construction caserne (1968-1969)
+- 1968-1969 : [[Documents divers, chemise 86]] Marchés publics – Construction salle des fêtes (1968-1969)
+- 1968-1970 : [[C26.E11.D3]] Voirie : Délaissés divers : Aménagement d'un carrefour ; Demande Bonfils, Stento, Marchand. Voirie correspondance chemins ruraux. Aménagement du carrefour du…
+- 1968-1970 : [[Documents divers, chemise 127]] Marchés publics – Construction école Château Vert (1968-1970)
+- 1968-1970 : [[ZI des Eaux Blanches, boîte 38]] Implantation d'industries – Listes de demandeurs, dossiers pour les parcelles A18 à A72… (2 dossiers)
 - 1968-1971 : [[1D 580]] 1968-1971.
 - 1968-1971 : [[1D 581]] 1968-1971.
 - 1968-1971 : [[1K 480]] Listes électorales des chefs d’entreprise, radiations, correspondance…
+- 1968-1971 : [[Documents divers, chemise 158]] Marchés publics – Construction d'un garage et annexe 1ère tranche Service nettoiement (1968-1971)
 - 1968-1972 : [[2K 223]] Congés (1 répertoire) ; congés-maladie (1 répertoire).
+- 1968-1972 : [[C26.E11.D18]] Constructions h.l.m. : Protocole d'accord de la ville de Sète (OPHLM 1968/1972) Démission de M. Molle (1971/1972) Réclamation Domenech au Mas Grenier…
+- 1968-1972 : [[Documents divers, boîte 11]] Demandes d'accord préalable (1968-1972)
 - 1968-1973 : [[7F 7]] 1968-1973 : documents complémentaires.
 - 1968-1975 : [[1D 402]] 1968-1975.
+- 1968-1976 : [[Documents divers, chemise 88]] Marchés publics – Aménagements campings municipaux (1968-1976)
+- 1968-1979 : [[ZI des Eaux Blanches, boîte 3]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1968-1979)
+- 1968-1981 : [[C26.E11.D2]] Emprunts ; Voirie (2 dossiers)
 - 1968-2000 : [[33J 10]] Programmes tournois sociétés de joutes : Jeune Lance Sétoise, 1968, 1971, 1973-1976, 1980-1986, 1987, 1989, 1992, 1995,…
 - 1969 : [[12J 4]] Manuscrit autographe de Georges Brassens pour la chanson "Jean rentre au village" (antérieur à 1969).
 - 1969 : [[12J 5]] Manuscrits autographes de Georges Brassens pour la chansons "La Religieuse", travail préparatoire (c
@@ -1911,10 +2689,26 @@ tags:
 - 1969 : [[5E 10]] 1969 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1969 : [[5E 75]] 1969 (1er semestre).
 - 1969 : [[5E 76]] 1969 (2ème semestre).
+- 1969 : [[C26.E11.D40]] Affaires civiles et militaires ; Police (2 dossiers)
+- 1969 : [[C6.E9.D1]] Refugies & sinistres : Sinistrés des 22 & 23 mars 1969 Doubles de déclarations de sinistre (dossier 1)
+- 1969 : [[C6.E9.D2]] Refugies & sinistres (2 dossiers)
+- 1969 : [[C6.E9.D3]] Refugies & sinistres : Sinistrés des 22 & 23 mars 1969 Demandes des intéressés et convocations
+- 1969 : [[Documents divers, boîte 37]] Construction de 12 logements Résidence Le Vauban (1969)
+- 1969 : [[Documents divers, boîte 55]] Travaux à la charge de la commune (1969)
+- 1969 : [[Lotissements et urbanisme, boîte 23]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1969)
+- 1969-1970 : [[C25.E6.D1]] Urbanisme : Z.U.P. du Barrou : Avant projet, plans. Estimation des travaux 1969 / 1970
+- 1969-1970 : [[Documents divers, boîte 154]] Marchés publics – Station d'épuration 1ère tranche (1969-1970)
+- 1969-1970 : [[Documents divers, boîte 40]] Elargissement de la rue Caraussane 2ème tranche et aménagements du carrefour du Château Vert (1969-1970)
+- 1969-1970 : [[ZI des Eaux Blanches, boîte 20]] Achèvement du remblaiement de l'étang des Eaux Blanches – Marché de gré à gré entreprise Marc Frères (1969-1970)
 - 1969-1971 : [[2K 131]] Promotions, tableaux des effectifs…
+- 1969-1971 : [[C26.E11.D20]] Bâtiments & edifices communaux : Musée Paul Valéry : 1 dossier (4 plans & notices) d'aménagement du Musée Paul Valéry-2 exemplaires 1 dossier (4 plans &…
 - 1969-1972 : [[1D 97]] 14 janvier 1969-14 décembre 1972.
 - 1969-1973 : [[7F 5]] Contrats d'apprentissage.
+- 1969-1974 : [[Documents divers, boîte 21]] Demandes de renseignements (Avant projet de lotissement) (1969-1974)
 - 1969-1975 : [[7E 11]] Jugements de divorces, séparations de corps, adoptions (1973-1974) ; répertoire civil : rectifications (1969-1975)
+- 1969-1976 : [[2W 62]] Sète : station touristique balnéaire (1969-1976)
+- 1969-1976 : [[Documents divers, chemise 188]] Travaux pour tiers (1969-1976)
+- 1969-1981 : [[ZI des Eaux Blanches, boîte 21]] Enlèvement du gypse – adjudication – marché de gré à gré avec Et. Bec (Clermont Ferrand)… (2 dossiers)
 
 ## 1970
 
@@ -1923,13 +2717,32 @@ tags:
 - 1970 : [[5E 11]] 1970 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1970 : [[5E 77]] 1970 (1er semestre).
 - 1970 : [[5E 78]] 1970 (2ème semestre).
+- 1970 : [[Documents divers, boîte 56]] Travaux à la charge de la commune (1970)
+- 1970 : [[Lotissements et urbanisme, chemise 24]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1970)
 - 1970-1971 : [[2H 51]] 1970-1971
+- 1970-1971 : [[Documents divers, chemise 104]] Marchés publics – CES Victor Hugo 2 classes (1970-1971)
+- 1970-1971 : [[Documents divers, chemise 133]] Marchés publics – Construction d'un restaurant scolaire au groupe des Hespérides (1970-1971)
+- 1970-1971 : [[ZI des Eaux Blanches, boîte 33]] Zone Industrielle : Remblaiement de l'étang – 2. Un dossier : emprunt supplémentaire de… (2 dossiers)
+- 1970-1971 : [[ZI des Eaux Blanches, boîte 39]] Syndicat mixte d'Equipement de la Zone Industrielle des Etangs des Eaux Blanches… (2 dossiers)
 - 1970-1972 : [[7E 10]] Jugements de divorces, séparations de corps, adoptions, rectifications d'actes
+- 1970-1972 : [[Documents divers, boîte 177]] Marchés publics – Travaux extension réseaux assainissement eau chaussées trottoirs – Fourniture enrobés (1970-1972)
+- 1970-1972 : [[Documents divers, boîte 178]] Marchés publics – Travaux extension réseaux assainissement eau chaussées trottoirs – Fourniture enrobés (1970-1972)
 - 1970-1973 : [[1K 56]] Listes électorales.
+- 1970-1973 : [[Documents divers, chemise 159]] Marchés publics – Construction garage municipal 3ème tranche (1970-1973)
+- 1970-1973 : [[Documents divers, chemise 181]] Marchés publics – Travaux voirie urbaine – Construction chaussées et trottoirs (1970-1973)
+- 1970-1973 : [[Versement des Services techniques, boîte 1]] Construction d'un garage municipal et annexes : adjudication, devis, plans, correspondance… (1970-1973)
 - 1970-1974 : [[2F 33]] A.P.R.I.L (Association Promotion Industrielle du Languedoc-Roussillon).
+- 1970-1974 : [[ZI des Eaux Blanches, boîte 23]] Marché SOMEC (Société marseillaise d'entreprise et de construction)… (3 dossiers)
+- 1970-1975 : [[Documents divers, boîte 149]] Marchés publics – Aménagement Théâtre de la Mer (1970-1975)
+- 1970-1975 : [[Documents divers, boîte 150]] Marchés publics – Aménagement Théâtre de la Mer (1970-1975)
+- 1970-1976 : [[Documents divers, chemise 155]] Marchés publics – Station d'épuration 1ère tranche (1970-1976)
+- 1970-1978 : [[Documents divers, boîte 121]] Services techniques – Fiches d'engagement annulées (1970-1978)
+- 1970-1978 : [[Documents divers, chemise 166]] Marchés publics – Elargissement C.V n° 34 (ex C.V.O n° 4) (1970-1978)
+- 1970-1978 : [[ZI des Eaux Blanches, boîte 22]] Compagnie Française de l'Azote (Cofaz) – 5 chemises : collecteur d'évacuation des eaux… (2 dossiers)
 - 1970-1979 : [[33J 15]] Saint-Louis 1970-1979 : programmes, copies de coupures de presse, journaux, photos et négatifs.
 - 1970-1982 : [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au…
 - 1970-1989 : [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie)
+- 1970-1990 : [[Série R, registre 32]] Registre : divers et manifestations artistiques du Conservatoire, programmes, personnel, examens, élections (1970-1990)
 - 1970-1993 : [[14J 14]] Programmes et catalogues d'expositions : Programme Théâtre municipal de Sète janvier – juin 1982 Association pour un…
 - 1970-2000 : [[33J 3]] Programme de la Saint-Louis 1970-1986, 1993-2000
 - 1971 : [[1D 284]] Mercredi 13 janvier, jeudi 25 février, vendredi 02 avril, vendredi 07 mai, jeudi 17 juin, lundi 05 juillet, vendredi 06…
@@ -1945,15 +2758,34 @@ tags:
 - 1971 : [[5E 13]] 1971 (clinique Ste-Thérèse, Nid St-Louis).
 - 1971 : [[5E 79]] 1971 (1er semestre).
 - 1971 : [[5E 80]] 1971 (2ème semestre).
+- 1971 : [[C25.E6.D2]] Urbanisme : Z.U.P. du Barrou : gaz, téléphone, répartition des logements, desserte primaire 1971
+- 1971 : [[Documents divers, boîte 38]] Reconstruction du Marché Parking (1971)
+- 1971 : [[Documents divers, boîte 39]] Aménagement du Théâtre de la Mer – Dossier d'exécution – Commission de sécurité (1971)
+- 1971 : [[Documents divers, boîte 57]] Travaux à la charge de la commune (1971)
+- 1971 : [[Lotissements et urbanisme, boîte 25]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1971)
 - 1971-1972 : [[2D 32]] 1er septembre 1971-20 décembre 1972.
 - 1971-1972 : [[2K 65]] Concours pour le recrutement de rédacteurs, de sténodactylos…
 - 1971-1972 : [[2K 66]] Concours pour le recrutement d’un bibliothécaire 2ème catégorie, d’un directeur du Conservatoire, de rédacteurs, de…
+- 1971-1972 : [[Documents divers, chemise 163]] Marchés publics – Assainissement quartier du Ponceau (rue Paul Bousquet-Boulevard de Verdun) (1971-1972)
+- 1971-1972 : [[ZI des Eaux Blanches, boîte 34]] Caisse des Dépôts et Consignations Prêt de 1. 000… (3 dossiers)
 - 1971-1973 : [[1G 136]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : rural.
 - 1971-1973 : [[1G 58-134]] Etats de sections
 - 1971-1973 : [[1K 412]] Election du maire et des adjoints : démissions, délégation aux fonctions d’officier d’Etat civil, presse,…
+- 1971-1973 : [[Documents divers, chemise 129]] Marchés publics – Travaux école Paul Bert (1971-1973)
+- 1971-1974 : [[Documents divers, chemise 110]] Marchés publics – Cuisine Centrale – Groupe scolaire Hespérides (1971-1974)
+- 1971-1974 : [[Documents divers, chemise 99]] Marchés publics – Lycée Paul Valéry – Aménagement + chauffage central et foyer socio-éducatif (1971-1974)
+- 1971-1975 : [[4W 30]] CES Victor Hugo : nationalisation du collège : convention Ville de Sète/Ministre de l'Education nationale (1974-1975) ; traité constitutif (1971-1972)…
+- 1971-1975 : [[Documents divers, chemise 94]] Marchés publics – Piscine Langevin – Couverture – Chauffage (1971-1975)
+- 1971-1976 : [[Documents divers, boîte 101]] Marchés publics – Lycée Paul Valéry – Rénovation et aménagements (1971-1976)
+- 1971-1976 : [[Documents divers, boîte 157]] Marchés publics – Travaux entretien bâtiments communaux (1971-1976)
+- 1971-1976 : [[Documents divers, chemise 100]] Marchés publics – Lycée Paul Valéry – Rénovation et aménagements (1971-1976)
+- 1971-1977 : [[Documents divers, boîte 111]] Marchés publics – Cuisine Centrale – Groupe scolaire Hespérides (1971-1977)
 - 1971-1978 : [[1G 215-216]] Registre des états de sections des propriétés non bâties.
+- 1971-1978 : [[ZI des Eaux Blanches, boîte 36]] Syndicat mixte – Factures réglées (1971-1978)
 - 1971-1979 : [[2K 113]] Auxiliaires remerciés (1971-1973) ; titularisation du personnel stagiaire (1972-1979).
 - 1971-1981 : [[1D 515]] 1971-1981.
+- 1971-1981 : [[ZI des Eaux Blanches, boîte 10]] Vente à la S.A Garage du Sud est de lots (M. Tabut)… (4 dossiers)
+- 1971-1981 : [[ZI des Eaux Blanches, boîte 4]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1971-1981)
 - 1971-1982 : [[1D 106]] Conseil municipal : commission des finances ; commission paritaire ; du personnel communal ; des Travaux Publics ;…
 - 1971-1982 : [[1D 515-516]] Comptes rendus du bureau municipal.
 - 1971-1995 : [[32J 45]] F
@@ -1967,9 +2799,16 @@ tags:
 - 1972 : [[5E 14]] 1972 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1972 : [[5E 81]] 1972 (1er semestre).
 - 1972 : [[5E 82]] 1972 (2ème semestre).
+- 1972 : [[Documents divers, boîte 58]] Travaux à la charge de la commune (1972)
+- 1972 : [[Lotissements et urbanisme, boîte 26]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1972)
+- 1972-1973 : [[ZI des Eaux Blanches, boîte 40]] Syndicat mixte – Instances… (2 dossiers)
 - 1972-1975 : [[3D 157]] 1972-1975.
 - 1972-1979 : [[3D 157-162]] Correspondance du Maire.
+- 1972-1979 : [[ZI des Eaux Blanches, boîte 7]] Syndicat mixte d'équipement de la Z.I Correspondance avec diverses sociétés industrielles… (2 dossiers)
+- 1972-1981 : [[Documents divers, chemise 172]] Marchés publics – Construction d'un émissaire entre le Cap de Sète et le boulevard de Verdun (1972-1981)
+- 1972-1981 : [[ZI des Eaux Blanches, boîte 29]] ZI : Eclairage public des voies – 1. Marché Roger-Sogetralec… (4 dossiers)
 - 1972-1982 : [[7E 14]] Reconnaissances : Juges d'Instance, reconnaissances, reconnaissances antérieures à la naissance
+- 1972-1983 : [[ZI des Eaux Blanches, boîte 18]] Actes de vente notariés : aux Et Affre à Sète des lots 44, 46 et 47… (5 dossiers)
 - 1972-1992 : [[32J 8]] Le musée Paul Valéry, Espace Brassens: Catalogue musée municipal par la Commission fondatrice et Toussaint Roussy…
 - 1972-1995 : [[32J 11]] Archéologie et préhistoire : - La voie Domitienne : Coupures de presse (1984-1989)
 - 1973 : [[18Fi 157]] Plan aménagement de l'ancien Abattoir – Installation d'une Gare Routière – Déplacement du Marché aux Primeurs
@@ -1985,9 +2824,23 @@ tags:
 - 1973 : [[5E 15]] 1973 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1973 : [[5E 83]] 1973 (1er semestre).
 - 1973 : [[5E 84]] 1973 (2ème semestre).
+- 1973 : [[Documents divers, boîte 34]] Lotissement Perrette – Voirie et réseaux divers – Electrification (1973)
+- 1973 : [[Documents divers, boîte 62]] Travaux pour le compte des particuliers – Situation (1973)
+- 1973 : [[Documents divers, boîte 63]] Travaux pour le compte des particuliers – Situation (1973)
+- 1973 : [[Lotissements et urbanisme, boîte 27]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1973)
 - 1973-1974 : [[2K 69]] Concours pour le recrutement de rédacteurs, de sténodactylos.
+- 1973-1974 : [[C21.E4.D8]] Police : Rapports de police années 1973 en partie Et année 1974
+- 1973-1974 : [[Documents divers, boîte 59]] Travaux à la charge de la commune (1973-1974)
+- 1973-1974 : [[Documents divers, chemise 89]] Marchés publics – Stade Bayrou – Eclairage (1973-1974)
+- 1973-1975 : [[Documents divers, boîte 179]] Marchés publics – Travaux extension réseaux assainissement eau chaussées trottoirs – Fourniture enrobés (1973-1975)
+- 1973-1975 : [[Documents divers, chemise 174]] Marchés publics – Construction émissaire terrestre entre le Cap de Sète et le boulevard de Verdun 1ère tranche I (1973-1975)
+- 1973-1976 : [[Documents divers, chemise 167]] Marchés publics – Voirie urbaine – Elargissement et aménagements de voies urbaines rue Paul Bousquet (1973-1976)
 - 1973-1977 : [[1D 98]] 30 janvier 1973-28 décembre 1977.
 - 1973-1977 : [[3D 158]] 1973-1977.
+- 1973-1978 : [[Documents divers, boîte 187]] Traités de gré à gré (1973-1978)
+- 1973-1978 : [[Documents divers, chemise 103]] Marchés publics – Lycée technique Joliot Curie – Travaux divers (1973-1978)
+- 1973-1978 : [[ZI des Eaux Blanches, boîte 35]] 1. Subvention exceptionnelle de 100M d'anciens francs + bilan de la Zone Industrielle… (3 dossiers)
+- 1973-1979 : [[Documents divers, chemise 186]] Echanges aliénations cessions (1973-1979)
 - 1973-1997 : [[33J 70]] Programme Tricentenaire de la Ville de Sète et foire d’exposition 1973
 - 1974 : [[1D 287]] Vendredi 25 janvier, mardi 19 février, mardi 16 avril, vendredi 07 juin, lundi 16 septembre, vendredi 18 octobre, mardi…
 - 1974 : [[1K 57-59]] Listes électorales
@@ -2000,8 +2853,19 @@ tags:
 - 1974 : [[5E 16]] 1974 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
 - 1974 : [[5E 85]] 1974 (1er semestre).
 - 1974 : [[5E 86]] 1974 (2ème semestre).
+- 1974 : [[Documents divers, boîte 64]] Travaux pour le compte des particuliers – Situation (1974)
+- 1974 : [[Documents divers, boîte 65]] Travaux pour le compte des particuliers – Situation (1974)
+- 1974 : [[Lotissements et urbanisme, chemise 28]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1974)
+- 1974 : [[ZI des Eaux Blanches, boîte 24]] 1 chemise zone de gypse : Liste des acquéreurs I plan II autorisation donnée au président de signer les actes de vente ; 1 chemise nouveau plan parcellaire du…
 - 1974-1975 : [[2K 224]] Bulletins des employés malades, accidents du travail.
+- 1974-1975 : [[ZI des Eaux Blanches, boîte 11]] Actes de vente notariés : aux Ets Larosa des lots 13 et 14… (4 dossiers)
+- 1974-1976 : [[Documents divers, chemise 131]] Marchés publics – Construction d'un groupe scolaire Ile de Thau (1974-1976)
+- 1974-1976 : [[Documents divers, chemise 132]] Marchés publics – Construction d'un groupe scolaire Ile de Thau (1974-1976)
+- 1974-1977 : [[ZI des Eaux Blanches, boîte 15]] Actes de vente notariés : à la société Albaracin des lots 90, 91 et 95… (4 dossiers)
 - 1974-1979 : [[2K 114]] Mouvement du personnel communal (1974-1979) ; état du personnel communal : cantines, écoles primaires et maternelles,…
+- 1974-1980 : [[Lotissements et urbanisme, boîte 36]] POS : correspondance, groupe de travail… (1974-1980)
+- 1974-1982 : [[ZI des Eaux Blanches, boîte 27]] Alimentation en énergie électrique – Convention avec EDF… (6 dossiers)
+- 1974-1984 : [[ZI des Eaux Blanches, boîte 8]] Non respect du cahier des charges des sociétés Albaracin/Delmas/SCI Parc… (5 dossiers)
 - 1974-1999 : [[32J 13]] Famille DOUMET : historique par LANNEAU, arbre généalogique, plaquette sur l’arboretum de Balaine (Doumet – Adanson…
 - 1974-2000 : [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d
 - 1975 : [[17Fi 22]] Plan de la Ville de Sète – Office du Tourisme
@@ -2018,11 +2882,22 @@ tags:
 - 1975 : [[5E 17]] 1975 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
 - 1975 : [[5E 87]] 1975 (1er semestre) (et consulats).
 - 1975 : [[5E 88]] 1975 (2ème semestre) (et médaillés militaires).
+- 1975 : [[Documents divers, chemise 33]] Assainissement de la Pointe Longue de la Bordigue – Appel d'offres restreint (1975)
+- 1975 : [[Lotissements et urbanisme, boîte 29]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1975)
 - 1975-1976 : [[2D 39]] 4 novembre 1975-1 décembre 1976.
 - 1975-1976 : [[7E 12]] Jugements de divorces, séparations de corps et de biens, légitimations, actes provisoires, adoptions, pupilles de la…
+- 1975-1977 : [[Documents divers, chemise 164]] Marchés publics – Assainissement quartier de la Plagette – Pointe Longue de la Bordigue (1975-1977)
+- 1975-1977 : [[ZI des Eaux Blanches, boîte 14]] Actes de vente : à la Méridionale des Bois du lot 79… (4 dossiers)
+- 1975-1977 : [[ZI des Eaux Blanches, boîte 26]] Aménagement des V.R.D de la zone de gypse… (2 dossiers)
+- 1975-1978 : [[Documents divers, boîte 175]] Marchés publics – Emissaire terrestre Cap de Sète boulevard de Verdun 1ère tranche II (1975-1978)
+- 1975-1978 : [[Documents divers, chemise 124]] Marchés publics – Groupe scolaire Ile de Thau 2ème tranche (1975-1978)
+- 1975-1978 : [[Série R (sans cote)]] Convention Ville de Sète/Association cantine scolaire pour la gestion des cantines… (2 dossiers)
 - 1975-1979 : [[1G 137-179]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : feuillets annulés.
+- 1975-1979 : [[ZI des Eaux Blanches, boîte 28]] Syndicat mixte d'équipement : Finition des chaussées – Marché – Délibération 1979… (2 dossiers)
 - 1975-1981 : [[7E 13]] Annulations de mariages
+- 1975-1981 : [[Série R, registre 33]] Registre : état des élèves anciens et nouveaux (1975-1981)
 - 1975-1982 : [[2D 39-49]] Registres des arrêtés municipaux
+- 1975-1986 : [[Lotissements et urbanisme, chemise 34]] Centre commercial du Barrou – ZU du Barrou : plans (1975-1986)
 - 1976 : [[1D 289]] Vendredi 13 février, mercredi 03 mars, vendredi 26 mars, mercredi 21 avril, jeudi 01 juillet, jeudi 14 octobre,…
 - 1976 : [[1G 141]] Propriétés bâties et non bâties, + 2 à A 798 (1976).
 - 1976 : [[1G 142]] Propriétés bâties, B 5 à B 1111 (1976).
@@ -2037,10 +2912,19 @@ tags:
 - 1976 : [[2K 73]] Concours pour le recrutement d’un auxiliaire de bureau, d’un ouvrier horticole, d’un mécanicien diéseliste ; stages…
 - 1976 : [[32J 30]] COLBERT Canal du Midi et Beaucaire 1789 : documents, copies
 - 1976 : [[3D 159]] 1976.
+- 1976 : [[Lotissements et urbanisme, boîte 30]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1976)
+- 1976 : [[ZI des Eaux Blanches, boîte 12]] Actes de vente notariés : à M. J.C François Sète des lots 48 et 49… (3 dossiers)
+- 1976 : [[ZI des Eaux Blanches, boîte 13]] Actes de vente notariés : à la société Barbaud et Cie du lot 85… (3 dossiers)
 - 1976-1978 : [[1K 60-64]] Listes générales
 - 1976-1978 : [[2D 40]] 8 décembre 1976-26 janvier 1978.
+- 1976-1978 : [[Documents divers, boîte 28]] Permis de démolir (1976-1978)
 - 1976-1979 : [[34J 4]] Albums de coupures de presse et divers : - 2 albums de coupures de presse, photos, courriers pour le livre « Paix des…
+- 1976-1979 : [[Documents divers, boîte 190]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979)
+- 1976-1979 : [[Documents divers, chemise 189]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979)
+- 1976-1980 : [[Documents divers, boîte 171]] Marchés publics – Aménagement quartier du Barrou, extension réseaux, assainissement et eau potable (1976-1980)
+- 1976-1980 : [[Documents divers, chemise 142]] Marchés publics – Cimetière Le Py – Agrandissement du cimetière – Construction de caveaux (1976-1980)
 - 1976-1982 : [[1D 403]] 1976-1982.
+- 1976-1990 : [[Série R, registre 21]] Registre : palmarès (1976-1990)
 - 1977 : [[17Fi 104]] Plan Camping Municipal des Quilles
 - 1977 : [[17Fi 4]] Carte Côtes de France de Sète à Marseille
 - 1977 : [[18Fi 189]] Plan de situation et plan d'ensemble du projet d'aménagement de courts de tennis au Stade Barrat
@@ -2065,7 +2949,11 @@ tags:
 - 1977 : [[2K 75]] Concours pour le recrutement d’un ouvrier professionnel électro-mécanicien, de quatre ouvriers professionnels…
 - 1977 : [[33J 33]] Tournois de joutes saisons 1977 : coupures de presse collées sur cahier n° 12.
 - 1977 : [[3D 160]] 1977.
+- 1977 : [[Lotissements et urbanisme, boîte 31]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1977)
+- 1977 : [[Lotissements et urbanisme, boîte 33]] Construction de 104 logements HLM – Grande Rue Haute : correspondance, devis, plans, tableau des surfaces… (1977)
 - 1977-1978 : [[3D 163]] Intervention du Maire au Conseil général
+- 1977-1979 : [[ZI des Eaux Blanches, boîte 16]] Actes de vente notariés : à la So.Lu.Co (société luzienne de conserve) de la parcelle de… (5 dossiers)
+- 1977-1980 : [[ZI des Eaux Blanches, boîte 17]] Actes de vente notariés : à la Miroiterie Sétoise, M. Mimiaudex des lots 40 et 41… (5 dossiers)
 - 1977-1981 : [[1G 235]] Réforme de la fiscalité.
 - 1977-1982 : [[1D 516]] 1977-1982.
 - 1978 : [[16J 4]] Georges Brassens, préparation de l'album Jazz : ensemble de textes pour la chanson "Elégie pour un rat de cave" remis à…
@@ -2090,8 +2978,15 @@ tags:
 - 1978 : [[2K 77]] Concours pour le recrutement de six agents de bureau dactylographes, d’un ouvrier maçon… COMMUNICABILITÉ RESTREINTE
 - 1978 : [[33J 34]] Tournois de joutes saisons 1978 : coupures de presse collées sur cahier n° 13.
 - 1978 : [[3D 161]] 1978.
+- 1978 : [[Documents divers, boîte 16]] Zone d'Intervention Foncière (1978)
+- 1978 : [[Documents divers, boîte 17]] Zone d'Intervention Foncière (1978)
+- 1978 : [[Documents divers, boîte 71]] Marché Turini (1978)
+- 1978 : [[Documents divers, boîte 73]] Marchés publics (1978)
+- 1978 : [[Lotissements et urbanisme, boîte 32]] Lotissements (correspondance, ventes de parcelles, ventes de terrains, plans…) (1978)
 - 1978-1979 : [[2D 42]] 1er décembre 1978-28 juin 1979.
+- 1978-1979 : [[Documents divers, chemise 173]] Marchés publics – Assainissement émissaire terrestre lot voirie 1/78 (1978-1979)
 - 1978-1981 : [[2K 115]] Nominations et titularisations : service nettoiement.
+- 1978-1982 : [[ZI des Eaux Blanches, boîte 31]] Syndicat mixte d'équipement – Budget de 1978 à 1982 (1978-1982)
 - 1978-2000 : [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois
 - 1979 : [[1D 292]] Mardi 30 janvier, jeudi 10 mai, mercredi 20 juin, mercredi 11 juillet, mardi 21 août, mardi 27 novembre, mardi 04…
 - 1979 : [[1Fi 288]] SOUVENIR de SÈTE-VUES DE SÈTE
@@ -2117,7 +3012,12 @@ tags:
 - 1979 : [[2K 78]] Concours pour le recrutement de trois aides ouvriers professionnels-secteur voirie, de deux ouvriers professionnels…
 - 1979 : [[3D 162]] 1979.
 - 1979 : [[6J 1]] Fac similé du recueil édité le 29 juillet 1666 par Jean MARTEL - Relation du Port de Saint-Louis au Cap de Sète en…
+- 1979 : [[Documents divers, boîte 74]] Marchés publics (1979)
+- 1979 : [[Documents divers, chemise 180]] Marchés publics – Travaux extension réseaux assainissement eau chaussées trottoirs – Fourniture enrobés (1979)
 - 1979-1980 : [[2D 43]] 29 juin 1979-30 mai 1980.
+- 1979-1980 : [[Série non identifiée, chemise 37]] Accidents du travail : bulletin de maladie et accident du travail (1979-1980)
+- 1979-1980 : [[Série non identifiée, chemise 38]] Accidents du travail : bulletin de maladie et accident du travail (1979-1980)
+- 1979-1983 : [[Documents divers, boîte 76]] Bons de commandes – Sacs polyéthylène (1979-1983)
 - 1979-1986 : [[6J 2]] Livre relié des bulletins de la CCI (Chambre de Commerce et d'Industrie) Chambre de Commerce de Sète : 1979-1982 - 26,7…
 - 1979-1991 : [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :…
 
@@ -2130,7 +3030,15 @@ tags:
 - 1980 : [[2K 40]] Demandes d'emploi : chauffeurs mécaniciens, ouvriers spécialisés, femmes de service, restaurants scolaires,…
 - 1980 : [[2K 79]] Concours pour le recrutement d’un dessinateur
 - 1980 : [[32J 18]] Répertoire A.M Sète
+- 1980 : [[Documents divers, boîte 18]] Zone d'Intervention Foncière (1980)
+- 1980 : [[Documents divers, boîte 19]] Zone d'Intervention Foncière (1980)
+- 1980 : [[Documents divers, boîte 72]] Marchés publics, documentation (1980)
+- 1980 : [[Documents divers, boîte 78]] Construction caveaux cimetière Le Py (1980)
+- 1980 : [[Documents divers, boîte 79]] Marchés publics (1980)
+- 1980 : [[Documents divers, boîte 80]] Marchés publics (1980)
+- 1980-1981 : [[Documents divers, boîte 75]] Travaux d'assainissement, réseaux eau, chaussées, trottoirs (1980-1981)
 - 1980-1982 : [[2K 208]] Ordres et notes de service.
+- 1980-1982 : [[Documents divers, boîte 77]] Informatique : marchés + contrats (1980, 1982)
 - 1980-1989 : [[33J 16]] Saint-Louis 1980-1989 : programmes, copies de coupures de presse, journaux, photos + légendes.
 - 1980-1989 : [[33J 59]] Saint-Louis Journaux et coupures de presse 1980-1989
 - 1981 : [[17Fi 23]] Plan de la Ville de Sète
@@ -2143,9 +3051,14 @@ tags:
 - 1981 : [[23Fi 30]] Plan Cadastral section AO
 - 1981 : [[25J 1]] Ensemble de 13 photographies de Michel CADIOT réalisées lors du tournage du documentaire "Escale en Languedoc"…
 - 1981 : [[2D 45]] 5 janvier 1981-23 juillet 1981.
+- 1981 : [[Documents divers, boîte 69]] Centre omnisport du Barrou – Construction d'un gymnase (1981)
+- 1981 : [[Documents divers, boîte 81]] Marchés publics (1981)
+- 1981 : [[Documents divers, boîte 82]] Marchés publics (1981)
+- 1981 : [[Documents divers, chemise 156]] Marchés publics – Zup du Barrou – Construction d'une école maternelle Ile de Thau (17978-1981) [Date telle qu'écrite dans l'original (« 17978-1981 »),…
 - 1981-1982 : [[2D 46]] 27 juillet 1981-18 janvier 1982.
 - 1981-1982 : [[2K 80]] Centre de Formation des personnels communaux : états de présences, frais de déplacements cours.
 - 1981-1991 : [[14J 16]] Journaux Parti Communiste Français : - Le Travailleur en Languedoc fédération de l’Hérault 1982, 1983, 1986, 1991
+- 1981-1992 : [[Série R, registre 35]] Registre : état des anciens élèves, inscriptions (1981-1992)
 - 1982 : [[1D 295]] Mardi 30 mars, lundi 19 avril, lundi 03 mai, mercredi 12 mai, mardi 22 juin, mardi 13 juillet, jeudi 23 septembre,…
 - 1982 : [[1D 520]] Dossiers de préparation des Conseils municipaux (23 Septembre, 18 Octobre, 15 Novembre, 09 Décembre 1982)
 - 1982 : [[1G 217-224]] Taxes foncières sur les propriétés bâties et non bâties : copie de la Matrice.
@@ -2156,9 +3069,22 @@ tags:
 - 1982 : [[2D 48]] 2 février 1982-2 juillet 1982.
 - 1982 : [[2D 49]] 13 mai 1982-29 septembre 1982.
 - 1982 : [[2K 91-115]] Mouvement du personnel : nominations, mouvements internes, révocations, conseil de discipline… (An IX-1982).
+- 1982 : [[Documents divers, boîte 115]] Marchés publics (1982)
+- 1982 : [[Documents divers, boîte 116]] Marchés publics (1982)
+- 1982 : [[Documents divers, boîte 117]] Marchés publics (1982)
+- 1982 : [[Documents divers, boîte 120]] Subventions – Soldées (1982)
+- 1982 : [[Documents divers, boîte 68]] Marché 23/81 : Construction école primaire III Ile de Thau (1982)
+- 1982 : [[Documents divers, chemise 118]] Marchés publics (1982)
+- 1982 : [[Documents divers, chemise 119]] Marchés publics (1982)
+- 1982 : [[Série non identifiée, boîte 36]] Accidents du travail – Personnel communal M à Y (1982)
 - 1982-1983 : [[2K 41]] Candidatures pour demande d’emploi temporaire
+- 1982-1983 : [[Lotissements et urbanisme, chemise 37]] ZAC des Métairies : aménagement (1982-1983)
+- 1982-1984 : [[Lotissements et urbanisme, chemise 35]] Souras Bas : étude de réalisation + photos maquette (1982-1984)
 - 1983 : [[20Fi 2]] Fête de la Saint Louis
 - 1983 : [[21Fi 49]] Musée Paul Valéry
+- 1983 : [[Documents divers, boîte 66]] Travaux pour le compte des particuliers – Situation (1983)
+- 1983 : [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,…
+- 1983-1984 : [[ZI des Eaux Blanches, boîte 5]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1983-1984)
 - 1983-1989 : [[33J 5]] Coupures de Presse Joutes manque 1988, 1983-1989
 - 1984 : [[16Fi 1]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
 - 1984 : [[16Fi 2]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
@@ -2167,6 +3093,9 @@ tags:
 - 1984 : [[17Fi 24]] Plan de la Ville de Sète – Office du Tourisme
 - 1984 : [[20Fi 3]] Fête de la Saint Louis
 - 1984 : [[21Fi 2]] Journées Internationales Georges Brassens
+- 1984 : [[Documents divers, boîte 29]] Marchés 15/1984 Travaux d'aménagement de construction et d'extension des réseaux d'assainissement et de distribution d'eau potable des chaussées et trottoirs –…
+- 1984 : [[Documents divers, boîte 30]] Marchés 15/1984 Travaux d'aménagement de construction et d'extension des réseaux d'assainissement et de distribution d'eau potable des chaussées et trottoirs –…
+- 1984 : [[Documents divers, boîte 67]] Travaux pour le compte des particuliers – Situation (1984)
 - 1984-1985 : [[28Fi 40]] Album de 174 photographies noir et blanc construction du parking sous le canal 1984-1985 photos CAUMET.
 - 1985 : [[18Fi 192]] Plan démolition partielle Hôpital St Charles – Rez de chaussée
 - 1985 : [[18Fi 193]] Plan démolition partielle Hôpital St Charles – façades et coupes existantes
@@ -2222,6 +3151,7 @@ tags:
 - 1993 : [[20Fi 25]] Lithographie Peintre Gilles-Marie DUPUY
 - 1993 : [[28Fi 15]] Spectacles de la Saint Louis août 1993
 - 1993 : [[28Fi 16]] Fêtes de la Saint Louis 1993
+- 1993-2013 : [[Série W (sans cote)]] Construction d'un pont sur le canal de La Peyrade – Marché 2/93 (1993) — 1 chemise à… (2 dossiers)
 - 1994 : [[1Fi 281]] PENA DEL SOL-21, Lot
 - 1994 : [[20Fi 14]] Fête de la Saint Louis
 - 1994 : [[20Fi 15]] Fête de la Saint Louis

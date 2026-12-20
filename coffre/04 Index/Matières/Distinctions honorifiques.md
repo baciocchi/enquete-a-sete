@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 24
+nb_cotes: 26
 tags:
   - index/matière
 ---
@@ -34,6 +34,8 @@ tags:
 - [[3K 24]] Récompenses honorifiques et promotions (médaille d’honneur du travail). (1963-1965)
 - [[28Fi 31]] 1 négatif photo Médaille de la Ville (photo DELGADO) (s.d.)
 - [[33J 70]] Programme Tricentenaire de la Ville de Sète et foire d’exposition 1973 (1973-1997)
+- [[C11.E4.D7]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (5 dossiers) (1925-1963)
+- [[C21.E6.D9]] Instruction publique (3 dossiers) (1930-1940)
 
 ## Mes annotations
 

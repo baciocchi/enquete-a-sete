@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 43
+nb_cotes: 46
 tags:
   - index/lieu
 ---
@@ -53,6 +53,9 @@ tags:
 - [[19Fi 2]] Compagnie du Chemin de Fer du Midi et du Canal latéral à la Garonne (1864)
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
 - [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers) (1856-1894)
+- [[C9.E4.D8]] Eclairage (2 dossiers) (1878-1918)
+- [[C26.E11.D10]] Voirie : PONTS : Reconstruction et aménagement des ponts : Pont Neuf, aménagement du pont Sadi Carnot, Pont de la Gare (correspondance et presse), Pont d'Agde… (1960-1979)
 
 ## Mes annotations
 

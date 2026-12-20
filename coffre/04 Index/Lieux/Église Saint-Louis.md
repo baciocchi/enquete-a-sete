@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 25
+nb_cotes: 29
 tags:
   - index/lieu
 ---
@@ -35,6 +35,10 @@ tags:
 - [[14Fi 8]] Cliché négatif sur plaque de verre représentant un bateau dans la ville, en fond la décanale 6 X 4,4 cm (s.d.)
 - [[14Fi 75]] Cliché négatif sur plaque de verre représentant une vue du quai avec la décanale en fond 12 X 9 cm (s.d.)
 - [[21Fi 15]] Tricentenaire de l'Eglise Saint Louis de Sète (2003)
+- [[C9.E6.D32]] Bâtiments & edifices communaux ; Cultes (3 dossiers) (1863-1917)
+- [[C14.E8.D10]] Bâtiments & edifices communaux ; Halles & marches (4 dossiers) (1889-1931)
+- [[Documents divers, boîte 190]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979) (1976-1979)
+- [[Documents divers, chemise 189]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979) (1976-1979)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 27
+nb_cotes: 30
 tags:
   - index/lieu
 ---
@@ -37,6 +37,9 @@ tags:
 - [[14Fi 113]] Cliché négatif sur plaque de verre représentant une tempête au pied du Fort Saint Pierre 12 X 9 cm (s.d.)
 - [[18Fi 7]] Plan projeté du cimetière de Sette situé entre le Fort Saint Pierre et la vigne de M ([1790])
 - [[15J 1]] Illustrations, cartes postales : carnet "Le Languedoc, Sète" comportant 10 cartes, Les éditions d'Art Yvon (1937)
+- [[C6.E2.D1]] Octroi (8 dossiers) (1876-1925)
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[C27.E1.D3]] Cimetieres (2 dossiers) (1835-1893)
 
 ## Mes annotations
 

@@ -91,6 +91,7 @@ tags:
 - 1807-1837 : [[1G 238]] Patentes : réclamations.
 - 1807-1840 : [[1H 39]] Désertion, armement, équipement militaire…
 - 1807-1872 : [[1G 236-239]] Patentes.
+- 1807-1872 : [[C5.E1.D1]] Octroi (2 dossiers)
 - 1807-1940 : [[1G 262-266]] Pétitions, dégrèvements (1807-1940).
 - 1807-1960 : [[2D 170-203]] Répertoires des Actes soumis à l'enregistrement.
 - 1808 : [[1A 224]] 25 nov
@@ -131,6 +132,7 @@ tags:
 - 1813-1815 : [[2D 69]] 21 avril 1813-2 septembre 1815.
 - 1813-1815 : [[4H 7]] Etats et contrôles relatifs aux officiers et gardes nationaux, registres de comptabilité, délibérations du conseil de…
 - 1813-1816 : [[4F 16]] 1813-1816.
+- 1813-1962 : [[C15.E6.D7]] Eaux (4 dossiers)
 - 1814-1816 : [[2E 107]] 1814-1816.
 - 1814-1856 : [[1D 641]] Adresses du Conseil municipal aux rois, renseignements politiques.
 - 1814-1896 : [[3D 92]] Divers documents relatifs aux armoiries.
@@ -144,9 +146,11 @@ tags:
 - 1815-1817 : [[2D 70]] 2 septembre 1815-11 août 1817.
 - 1815-1818 : [[4F 21]] 1815-1818.
 - 1815-1841 : [[1E 5]] Lettres relatives aux actes de mariages.
+- 1815-1895 : [[C15.E5.D13]] Police municipale : Commission d'enquête 1895 Années 1815 à 1869
 - 1815-1973 : [[3K 1-6]] Réceptions officielles de souverains, de membres du gouvernement, de hautes notabilités, de préfets…, visites et…
 - 1816 : [[3D 91]] Ordonnance du Roi qui met la ville de Cette au rang de bonnes villes du royaume, lui accorde des armoiries et décore M
 - 1816-1858 : [[1K 443]] Elections au Tribunal de Commerce : listes de notables commerçants et correspondance.
+- 1816-1877 : [[C13.E6.D1]] Instruction publique (3 dossiers)
 - 1816-1955 : [[1K 443-453]] Elections au Tribunal consulaire (1816-1955).
 - 1816-1979 : [[1K 443-525]] Elections socioprofessionnelles (1816-1979).
 - 1817-1820 : [[2E 108]] 1817-1820.
@@ -155,6 +159,7 @@ tags:
 - 1817-1821 : [[2D 71]] 11 août 1817-7 mars 1821.
 - 1817-1824 : [[4F 17]] 1817-1824.
 - 1817-1826 : [[1G 236]] Patentes : états.
+- 1817-1888 : [[C9.E9.D15]] Voirie (5 dossiers)
 - 1818-1826 : [[1D 16]] 12 janvier 1818-22 novembre 1826.
 - 1818-1827 : [[1B 31]] 1818-1827.
 - 1818-1830 : [[2D 4]] 11 juin 1818-13 novembre 1830.
@@ -173,6 +178,9 @@ tags:
 - 1820-1837 : [[1G 233]] Contributions directes : envois d'avis.
 - 1820-1837 : [[1G 263]] Contributions directes : réclamations des contribuables.
 - 1820-1850 : [[2E 2]] Table de naissances.
+- 1820-1874 : [[C11.E9.D27]] Plans divers (12 dossiers)
+- 1820-1934 : [[Cartons non trouvés (série H), C3E8D…]] Registres de recensement des classes (1820-1934) [Cote suivie d'un point d'interrogation dans l'original]
+- 1820-1946 : [[C4.E1.D1]] Affaires civiles et militaires (2 dossiers)
 - 1821-1823 : [[2D 72]] 7 mars 1821-8 juillet 1823.
 - 1821-1824 : [[2E 109]] 1821-1824.
 - 1821-1824 : [[2E 307]] 1821-1824.
@@ -185,6 +193,7 @@ tags:
 - 1823-1828 : [[4F 23]] 1823-1828.
 - 1823-1830 : [[1K 405]] Lettres relatives aux élections communales.
 - 1823-1834 : [[2F 3]] Commerce et industrie : pièces diverses : lettre du ministère de l'Intérieur, Bureau du commerce au préfet au sujet de…
+- 1823-1875 : [[C13.E6.D2]] Instruction publique (8 dossiers)
 - 1824 : [[1K 3]] Listes relatives au renouvellement des Conseils municipaux.
 - 1824 : [[23Fi 10]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 3ème…
 - 1824 : [[23Fi 11]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 4ème…
@@ -221,6 +230,7 @@ tags:
 - 1827 : [[3D 93]] Parchemin : lettre patente de Charles X
 - 1827-1832 : [[1D 17]] 6 février 1827-7 septembre 1832.
 - 1827-1869 : [[3H 1]] Génie : adjudications par affermage et par expertise de terrains et bâtiments militaires : fort Saint-Louis, magasins……
+- 1827-1884 : [[C15…]] Police municipale (2 dossiers)
 - 1827-1954 : [[3H 1-5]] Génie, bâtiments et terrains militaires, champ de tir et de manœuvres, troupes en garnison, aviation.
 - 1828 : [[1H 66]] Place de Cette
 - 1828 : [[4F 31]] Dossier relatif au blé avarié arrivé de Marseille à l'adresse de M
@@ -250,12 +260,14 @@ tags:
 - 1830-1900 : [[32J 14]] Délibérations municipales copies, copies de lettres, copies des actes de 1830-1900.
 - 1830-1948 : [[7H 1-8]] Assistance militaire, pensions et secours.
 - 1831-1839 : [[1K 6]] Arrêtés préfectoraux et listes générales du grand jury…
+- 1831-1858 : [[C20.E4.D10]] Domaines : Plages : Années 1831 à 1858
 - 1832-1834 : [[2D 76]] 1 février 1832-4 octobre 1834.
 - 1832-1834 : [[4F 25]] 1832-1834.
 - 1832-1835 : [[1D 18]] 13 octobre 1832-18 août 1835.
 - 1832-1841 : [[1G 8]] Livre des mutations de propriétés foncières dans les communes cadastrées
 - 1832-1841 : [[4H 10]] Conseil de discipline, armement de la garde nationale, corps de musique et de sapeurs porte
 - 1832-1853 : [[2K 94]] Personnel de l’octroi.
+- 1832-1873 : [[C3.E1.D8]] Theatre (7 dossiers)
 - 1833-1834 : [[4H 11]] Lettres, citations, registre de réception des pièces, jugements et significations en conseil de discipline.
 - 1833-1835 : [[3G 5]] 1833-1835.
 - 1833-1837 : [[7H 2]] Demandes de prêts d'honneur, de prêts professionnels, de restitution de carte du combattant…
@@ -275,9 +287,12 @@ tags:
 - 1835-1839 : [[2D 6]] 19 juillet 1835-8 août 1839.
 - 1835-1844 : [[1D 640]] 1835-1844 et sans date.
 - 1835-1850 : [[2D 172]] 15 novembre 1835-31 juillet 1850.
+- 1835-1867 : [[C15.E9.D10]] Voirie (22 dossiers)
 - 1835-1872 : [[2F 4]] Commerce et industrie : pièces diverses : contient droits de courtage, courtiers, renouvellement de la Chambre de…
+- 1835-1893 : [[C27.E1.D3]] Cimetieres (2 dossiers)
 - 1836 : [[1F 37]] Recensement de la population (32 livrets).
 - 1836 : [[1F 38]] 1836.
+- 1836-1837 : [[C11.E10.D3]] Jeux de ballon : Pétitions 1836 / 1837
 - 1836-1838 : [[2D 78]] 25 juin 1836-31 mars 1838.
 - 1836-1897 : [[2K 95]] Personnel de l’octroi, de l’abattoir.
 - 1836-1936 : [[1F 38-57]] Registres de recensements quinquennaux de la population.
@@ -286,12 +301,18 @@ tags:
 - 1837-1839 : [[2E 113]] 1837-1839.
 - 1837-1839 : [[2E 311]] 1837-1839.
 - 1837-1841 : [[1D 20]] 5 septembre 1837-18 février 1841.
+- 1837-1869 : [[C11.E10.D1]] Consulats : Années diverses de 1837 à 1869
+- 1837-1885 : [[C17.E6.D3]] Biens communaux ; Voirie (2 dossiers)
+- 1837-1922 : [[C25.E1.D6]] Bâtiments & edifices communaux : Église St. Louis, Église St. Joseph, Église des Pénitents, Église St. Pierre Plans, réparations, agrandissements, entretien,…
 - 1837-1960 : [[3G 14-17]] Poids et mesures.
+- 1837-1965 : [[C13.E8.D23]] Bâtiments & edifices communaux ; Fêtes reception ceremonies ; Postes telegraphes (3 dossiers)
 - 1838 : [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
 - 1838-1839 : [[2D 79]] 1er avril 1838-11 juin 1839.
 - 1838-1840 : [[2E 510]] 1838-1840.
 - 1838-1840 : [[3E 2]] Extraits des registres de publications de mariages.
 - 1838-1845 : [[4F 28]] Cours du marché de Cette.
+- 1838-1895 : [[C6.E4.D17]] Etablissements charitables (2 dossiers)
+- 1838-1910 : [[C7.E6.D15]] Caisse d'epargne : Années 1908, 1909, 1910, Ordonnance 1838 Pièces diverses de 1870 à 1874
 - 1839 : [[1A 226]] 20 mars, 24 juin (m-a)
 - 1839 : [[1D 518]] Propositions à communiquer au Conseil municipal.
 - 1839 : [[1H 26]] Tirage au sort, conseil de révision, recrutement… An VII-1839
@@ -300,6 +321,7 @@ tags:
 - 1839-1841 : [[1K 7]] Arrêtés préfectoraux et listes générales du grand jury…
 - 1839-1843 : [[2D 7]] 12 août 1839-21 septembre 1843.
 - 1839-1843 : [[4F 27]] 1839-1843.
+- 1839-1866 : [[C9.E2.D11]] Voirie (4 dossiers)
 - 1839-1869 : [[2F 6]] Lettres et papiers divers relatifs aux courtiers.
 - 1839-1890 : [[2H 12]] 1839, 1861-1890.
 - 1839-1975 : [[2H 12-58]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à…
@@ -309,11 +331,14 @@ tags:
 - 1840-1841 : [[2D 81]] 26 juin 1840-6 septembre 1841.
 - 1840-1841 : [[2E 114]] 1840-1841.
 - 1840-1841 : [[2E 312]] 1840-1841.
+- 1840-1875 : [[C9.E2.D7]] Voirie : Années 1840 / 1875
+- 1840-1930 : [[C17.E7.D5]] Bâtiments & edifices communaux ; Entrepôt reel des douanes ; Etablissements charitables (5 dossiers)
 - 1841 : [[1F 39]] 1841.
 - 1841-1842 : [[2D 82]] 6 septembre 1841-15 décembre 1842.
 - 1841-1843 : [[1D 21]] 19 février 1841-26 septembre 1843.
 - 1841-1843 : [[1K 9]] Listes par section des électeurs censitaires de la commune et tableau de rectification.
 - 1841-1843 : [[2E 511]] 1841-1843.
+- 1841-1910 : [[C4.E3.D1]] Administration (2 dossiers)
 - 1841-1928 : [[2K 198]] Poids public : commission d’enquête (1896-1898) ; abattoir (1879-1881, 1889) ; correspondance diverse : octroi, poids…
 - 1842 : [[17Fi 55]] Plan du Port de Cette après l'interruption des travaux des jetées
 - 1842 : [[17Fi 56]] Plan d'une partie de la Ville de Cette, sur lequel on a indiqué la nouvelle rue qu'on propose d'ouvrir par les lettres…
@@ -321,34 +346,49 @@ tags:
 - 1842-1844 : [[2D 83]] 16 décembre 1842-27 janvier 1844.
 - 1842-1844 : [[2E 115]] 1842-1844.
 - 1842-1844 : [[2E 313]] 1842-1844.
+- 1842-1877 : [[C6.E4.D16]] Etablissements charitables : HÔPITAL : Dortoir des orphelins 1877. Travaux 1874. Métré des travaux 1842 à 1858.
 - 1843-1845 : [[1D 22]] 26 septembre 1843-22 août 1845.
 - 1843-1847 : [[2D 8]] 7 octobre 1843-22 octobre 1847.
+- 1843-1897 : [[C9.E8.D20]] Voirie (4 dossiers)
 - 1844 : [[1H 23]] Ecole révolutionnaire de navigation et de canonnage à Cette
 - 1844-1845 : [[2D 84]] 27 janvier 1844-21 mars 1845.
 - 1844-1845 : [[2E 512]] 1844-1845.
+- 1844-1920 : [[C7.E8.D10]] Refugies & sinistres ; Souscriptions secours (3 dossiers)
 - 1845 : [[32J 40]] F
 - 1845-1846 : [[2D 85]] 21 mars 1845-27 novembre 1846.
 - 1845-1846 : [[2E 116]] 1845-1846.
 - 1845-1846 : [[2E 314]] 1845-1846.
 - 1845-1847 : [[1D 23]] 22 octobre 1845-4 juin 1847.
+- 1845-1896 : [[C7.E1.D1]] Biens communaux ; Voirie (2 dossiers)
+- 1845-1898 : [[C11.E3.D4]] Eaux : Projet de l'eau de l'Hérault et étude comparative des projets de l'Hérault et d'Issanka Commission spéciale 1845 et divers projets 1898
+- 1845-1948 : [[C20.E4.D6]] Eaux (6 dossiers)
+- 1845-1984 : [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers…
 - 1846 : [[17Fi 57]] Plan général du quartier de l'Esplanade sur lequel se trouve le Théâtre projeté
 - 1846 : [[1F 40]] 1846.
 - 1846-1847 : [[2E 513]] 1846-1847.
 - 1846-1848 : [[2D 86]] 27 novembre 1846-16 mars 1848.
 - 1846-1869 : [[3H 3]] Champ de tir et de manœuvres : terrain Vivarez à Frontignan (1846, 1856-1857), terrain du Lazaret (1868-1869),…
+- 1846-1885 : [[C9.E9.D17]] Hygiene publique (5 dossiers)
 - 1847 : [[17Fi 58]] Plan du projet de brassillage du Port de Cette
 - 1847-1848 : [[2E 117]] 1847-1848.
 - 1847-1848 : [[2E 315]] 1847-1848.
 - 1847-1849 : [[1D 24]] 4 juin 1847-16 octobre 1849.
 - 1847-1851 : [[2D 9]] 29 octobre 1847-28 janvier 1851.
+- 1847-1906 : [[C9.E8.D5]] Voirie : Années 1847, 1857, 1860 à 1863, 1875, 1893 à 1896, 1900, 1904 à 1906.
 - 1848 : [[17Fi 59]] Plan du Port de Cette après l'interruption des travaux des jetées
 - 1848-1849 : [[2E 514]] 1848-1849.
 - 1848-1850 : [[2D 87]] 16 mars 1848-16 avril 1850.
 - 1848-1851 : [[2F 8]] Comptoir d'Escompte national.
 - 1848-1884 : [[1K 326]] Elections des conseillers municipaux le 30 juillet 1848 : 6 procès-verbaux des opérations de vote, affiches…
+- 1848-1888 : [[Meuble à plans 4, tiroir 8]] Plans de la Ville de Sète (intitulé… (9 dossiers)
+- 1848-1890 : [[C3.E8.D27]] Voirie (3 dossiers)
+- 1848-1898 : [[C6.E4.D3]] Etablissements charitables (6 dossiers)
+- 1848-1899 : [[C17.E5.D7]] Voirie (6 dossiers)
+- 1848-1961 : [[Versement des Services techniques, chemise 5]] Tavaux Publics : circulaires diverses pour travaux des communes (1848-1961)
 - 1849 : [[2E 118]] 1849.
 - 1849-1850 : [[2E 316]] 1849-1850.
 - 1849-1853 : [[1D 25]] 15 octobre 1849-4 février 1853.
+- 1849-1938 : [[C18.E8.D5]] Hygiene publique (7 dossiers)
 
 ## 1850
 
@@ -356,6 +396,8 @@ tags:
 - 1850-1851 : [[2D 88]] 17 avril 1850-22 décembre 1851.
 - 1850-1851 : [[2E 515]] 1850-1851.
 - 1850-1852 : [[2D 173]] 30 novembre 1850-8 décembre 1852.
+- 1850-1882 : [[C11.E6.D20]] Bâtiments & edifices communaux ; Instruction publique (6 dossiers)
+- 1850-1888 : [[C18.E2.D1]] Biens communaux : Titres de propriétés années 1850 à 1888
 - 1851 : [[1F 41]] 1851 (Tomes 1 et 2).
 - 1851 : [[2E 120]] 1851.
 - 1851-1852 : [[2E 317]] 1851-1852.
@@ -363,14 +405,19 @@ tags:
 - 1851-1854 : [[2D 10]] 28 janvier 1851-17 avril 1854.
 - 1851-1890 : [[2E 3]] Table de naissances.
 - 1851-1890 : [[2E 6]] Table de décès.
+- 1851-1899 : [[C6.E4.D6]] Etablissements charitables (2 dossiers)
+- 1852 : [[C6.E4.D18]] Etablissements charitables : HÔPITAL : Plans 1852
 - 1852-1853 : [[2E 121]] 1852-1853.
 - 1852-1853 : [[2E 516]] 1852-1853.
 - 1852-1856 : [[2D 174]] 10 décembre 1852-3 janvier 1856.
+- 1853 : [[C7.E4.D20]] Chemins de fer / transports : Dossier de la création des chemins de fer à Cette en 1853
 - 1853-1854 : [[2D 90]] 25 janvier 1853-29 juin 1854.
 - 1853-1854 : [[2E 318]] 1853-1854.
 - 1853-1856 : [[1D 26]] 4 février 1853-22 juillet 1856.
 - 1853-1859 : [[4F 90]] Boulangerie.
 - 1853-1862 : [[2E 13]] Table de naissances, mariages et décès.
+- 1853-1877 : [[Série R, boîte 1]] Admission école primaire Saint-Louis… (3 dossiers)
+- 1853-1877 : [[Série R, boîte 2]] Admission école primaire Dames de St Maur… (3 dossiers)
 - 1853-1906 : [[1F 5]] Mouvement de la population.
 - 1854-1855 : [[2E 122]] 1854-1855.
 - 1854-1855 : [[2E 517]] 1854-1855.
@@ -390,7 +437,9 @@ tags:
 - 1856-1858 : [[2D 175]] 18 janvier 1856-10 novembre 1858.
 - 1856-1858 : [[2D 92]] 21 juin 1856-10 avril 1858.
 - 1856-1859 : [[1D 27]] 22 juillet 1856-6 septembre 1859.
+- 1856-1894 : [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers)
 - 1856-1901 : [[31J 1]] 7 Partitions musicales diverses harmonie de Cette
+- 1856-1903 : [[C9.E9.D12]] Voirie : Chemins vicinaux et ruraux. Années 1856 à 1873 – 1894 – 1897 / 1898 – 1903
 - 1857 : [[17Fi 62]] Plan des Ville et Port de Cette avec entrepôt et rue projetée
 - 1857 : [[17Fi 63]] Plan des Ville et Port de Cette
 - 1857 : [[17Fi 64]] Plan des Ville et Port de Cette
@@ -400,6 +449,7 @@ tags:
 - 1857 : [[23Fi 20]] Plan cadastral Ville de Cette avec annotation
 - 1857 : [[2E 124]] 1857.
 - 1857-1858 : [[2E 320]] 1857-1858.
+- 1857-1912 : [[C7.E8.D11]] Canaux ; Instruction publique ; Port de sete (8 dossiers)
 - 1858 : [[18Fi 9]] Projet d'agrandissement du cimetière catholique de l'Hospice
 - 1858 : [[19Fi 1]] Etablissement des Bains de Mer à Cette (Tarif)
 - 1858 : [[2E 125]] 1858.
@@ -411,7 +461,9 @@ tags:
 - 1858-1970 : [[7H 9-17]] Distinctions honorifiques, associations d’anciens combattants, journées nationales de bienfaisance, hommage, cérémonies…
 - 1859 : [[2E 126]] 1859.
 - 1859 : [[2E 321]] 1859.
+- 1859 : [[C11.E5.D42]] Eaux : Amenée des eaux de l'Hérault. Étude, expertise de la canalisation existante 1859
 - 1859-1863 : [[1D 28]] 6 septembre 1859-7 mars 1863.
+- 1859-1887 : [[C17.E5.D5]] Voirie (6 dossiers)
 
 ## 1860
 
@@ -421,16 +473,27 @@ tags:
 - 1860-1862 : [[2D 13]] 22 août 1860-30 décembre 1862.
 - 1860-1862 : [[2D 177]] 3 août 1860-27 janvier 1862.
 - 1860-1862 : [[2D 94]] 2 août 1860-20 juin 1862.
+- 1860-1866 : [[C9.E2.D8]] Voirie : Tableau généraux des chemins. 1860 / 1861 & 1866
+- 1860-1879 : [[C15.E9.D14]] Eaux : Projets divers. Fournitures diverses 1860-1861 Fourniture d'eau au Pavillon du Génie 1879
+- 1860-1881 : [[C11.E5.D5]] Theatre municipal : Relevé des représentations 1860 à 1881
+- 1860-1893 : [[C7.E9.D25]] Eaux (5 dossiers)
+- 1860-1904 : [[C11.E10.D22]] Voirie (8 dossiers)
+- 1860-1932 : [[C15.E7.D2]] Voirie (6 dossiers)
 - 1861 : [[1F 43]] 1861.
 - 1861 : [[2E 128]] 1861.
 - 1861 : [[2E 323]] 1861.
 - 1861 : [[2E 521]] 1861.
+- 1861-1900 : [[C11.E9.D31]] Tramways electriques ; Voirie (4 dossiers)
+- 1861-1909 : [[C10.E2.D8]] Voirie (3 dossiers)
 - 1862 : [[17Fi 9]] 17FI9-1 Carte routière et vicinale du département de l'Hérault – Arrondissement de Montpellier Feuille n° 7 et n° 1 -…
 - 1862 : [[2E 129]] 1862.
 - 1862 : [[2E 324]] 1862.
 - 1862 : [[2E 522]] 1862.
+- 1862 : [[C11.E3.D1]] Eaux : Distribution des eaux de la source d'Issanka. Entreprise et correspondance 1862
 - 1862-1863 : [[2D 178]] 3 février 1862-30 septembre 1863.
 - 1862-1864 : [[2D 95]] 21 juin 1862-9 mars 1864.
+- 1862-1874 : [[C9.E4.D16]] Hygiene publique : Établissements dangereux et insalubres Vacheries – ateliers de salaisons – Entrepôts de chiffons – triperies – machines à vapeur –…
+- 1862-1912 : [[C3.E8.D16]] Domaines : Plages : Bains de mer 1862 à 1867 1875 / 1876 – 1907 / 1912
 - 1862-1961 : [[5J 1]] 5J1-1 à 5J1-3 1-Une feuille dactylographiée (recto verso) de 27 x 21 cm, faisant état d’un récapitulatif de notes…
 - 1863 : [[18Fi 12]] Plan Boulevard de l'Hospice – Projet d'un quai supérieur, d'une promenade de dégagement et d'une rue au devant de…
 - 1863 : [[18Fi 13]] Plan Boulevard de l'Hospice – Elévation de la façade principale de l'Hôpital avec projet de mur de soutènement avec…
@@ -443,12 +506,19 @@ tags:
 - 1863-1872 : [[2E 14]] Table de naissances.
 - 1863-1872 : [[2E 15]] Table de mariages.
 - 1863-1872 : [[2E 16]] Table de décès.
+- 1863-1888 : [[C25.E2.D5]] Voirie : Chemin vicinal N° 1 : agrandissement et redressement (ancien C9.E3.D7) 1877 – 1888 Chemin vicinal N° 3 : Travaux d'empierrement (ancien C9.E7.D20)…
+- 1863-1917 : [[C9.E6.D32]] Bâtiments & edifices communaux ; Cultes (3 dossiers)
+- 1863-1966 : [[C9.E7.D20]] Voirie (2 dossiers)
 - 1864 : [[18Fi 14]] Boulevard de l’Hospice
 - 1864 : [[19Fi 2]] Compagnie du Chemin de Fer du Midi et du Canal latéral à la Garonne
 - 1864 : [[2E 131]] 1864.
 - 1864 : [[2E 326]] 1864.
 - 1864 : [[2E 524]] 1864.
 - 1864-1865 : [[2D 96]] 9 mars 1864-25 octobre 1865.
+- 1864-1890 : [[C13.E3.D11]] Instruction publique (2 dossiers)
+- 1864-1911 : [[C13.E8.D20]] Biens communaux ; Voirie (3 dossiers)
+- 1864-1911 : [[C17.E6.D4]] Poids public (2 dossiers)
+- 1864-1911 : [[C9.E4.D9]] Depot de fumier ; Hygiene publique (4 dossiers)
 - 1864-1946 : [[10J 1]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
 - 1864-1946 : [[10J 2]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
 - 1864-1946 : [[10J 3]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
@@ -461,6 +531,7 @@ tags:
 - 1865-1867 : [[2D 180]] 14 juin 1865-9 novembre 1867.
 - 1865-1867 : [[2D 97]] 25 octobre 1865-9 mai 1867.
 - 1865-1870 : [[4H 12]] Garde nationale mobile, mobilisée, sédentaire.
+- 1865-1889 : [[C11.E10.D21]] Eaux (2 dossiers)
 - 1866 : [[1F 44]] 1866.
 - 1866 : [[2E 328]] 1866.
 - 1866 : [[2E 526]] 1866.
@@ -468,6 +539,7 @@ tags:
 - 1867 : [[2E 134]] 1867.
 - 1867 : [[2E 329]] 1867.
 - 1867 : [[2E 527]] 1867.
+- 1867 : [[C3.E7.D7]] Cultes (3 dossiers)
 - 1867-1869 : [[2D 181]] 13 novembre 1867-29 novembre 1869.
 - 1867-1869 : [[2D 98]] 10 mai 1867-6 janvier 1869.
 - 1867-1888 : [[1K 492]] Listes des électeurs : ouvriers, maçons, plâtriers, menuisiers, tonneliers cercleurs, constructeurs de navires,…
@@ -475,43 +547,72 @@ tags:
 - 1868 : [[2E 330]] 1868.
 - 1868 : [[2E 528]] 1868.
 - 1868-1875 : [[2D 15]] 6 avril 1868-1er février 1875.
+- 1868-1913 : [[C7.E1.D4]] Hygiene publique (24 dossiers)
 - 1868-1915 : [[2H 13]] Répertoires des classes 1868-1895, 1895-1911, 1906-1915.
+- 1868-1968 : [[C15.E6.D11]] Biens communaux ; Voirie (7 dossiers)
 - 1869 : [[2E 136]] 1869.
 - 1869 : [[2E 331]] 1869.
 - 1869 : [[2E 529]] 1869.
 - 1869-1870 : [[2D 99]] 6 janvier 1869-9 décembre 1870.
 - 1869-1872 : [[2D 182]] 30 novembre 1869-28 juin 1872.
 - 1869-1882 : [[1K 71]] Répertoire : incapacités électorales.
+- 1869-1886 : [[C27.E1.D2]] Cimetieres : Concession dans les cimetières 1869 à 1886
 - 1869-1889 : [[1K 161]] Election de 8 représentants du peuple à l'Assemblée nationale : correspondance et matériel électoral, procès-verbaux…
+- 1869-1899 : [[C17.E5.D12]] Voirie (3 dossiers)
+- 1869-1919 : [[C11.E6.D14]] Fêtes reception ceremonies ; Spectacles concerts (2 dossiers)
 
 ## 1870
 
 - 1870 : [[2E 137]] 1870.
 - 1870 : [[2E 332]] 1870.
 - 1870 : [[2E 530]] 1870.
+- 1870 : [[C11.E2.D22]] Eaux : Établissement d'une machine hydraulique dans le moulin de Roucairol 1870
 - 1870-1871 : [[1K 10]] Listes électorales.
 - 1870-1872 : [[2D 100]] 9 décembre 1870-30 décembre 1872.
 - 1870-1873 : [[1D 31]] 28 mars 1870-19 février 1873.
+- 1870-1874 : [[C7.E9.D21]] Eaux : Avances pour canalisations 1870 à 1874
+- 1870-1874 : [[C9.E9.D9]] Voirie (2 dossiers)
+- 1870-1876 : [[C13.E4.D12]] Biens communaux : Baux divers 1870 à 1876
+- 1870-1876 : [[C15.E2.D8]] Police municipale : Divers années 1870 à 1876
+- 1870-1877 : [[C9.E7.D13]] Souscriptions secours : Années 1870 – 1872 – 1873 – 1876 – 1877
+- 1870-1878 : [[C13.E1.D9]] Instruction publique (4 dossiers)
 - 1870-1879 : [[2F 10]] 1870-1879.
 - 1870-1879 : [[2H 4]] 1870-1879.
 - 1870-1880 : [[17Fi 74]] Plan général du Terre plein de la Bordigue
+- 1870-1880 : [[C11.E7.D33]] Voirie : Terrains de la Bordigue : Expropriation pour percement de rues 1870 / 1880
+- 1870-1880 : [[C11.E8.D1]] Voirie : Terrains de la Bordigue : Expropriation pour percement de rues 1870 à 1880
+- 1870-1880 : [[C13.E6.D8]] Port de sete : Enquêtes 1870 à 1880
 - 1870-1884 : [[1K 11]] Listes électorales (1870-1871) ; listes électorales pour les élections municipales (1884).
 - 1870-1884 : [[1K 289]] Elections au Conseil d'arrondissement du 12 juin 1870 : correspondance administrative, matériel électoral, un…
+- 1870-1884 : [[C3.E1.D9]] Theatre : Correspondance diverse 1870 / 1879 – 1882/1884
+- 1870-1885 : [[C3.E6.D7]] Domaines : Années 1870 à 1872 – 1874/1875 – 1878/1885
 - 1870-1887 : [[3H 6]] Plans, convention arrêtée entre le département de la Guerre et la ville de Cette, rapport de l'architecte L
+- 1870-1887 : [[C17.E5.D8]] Voirie (11 dossiers)
+- 1870-1888 : [[C3.E8.D19]] Biens communaux (2 dossiers)
+- 1870-1888 : [[C7.E10.D6]] Eclairage : Gaz-Fournitures correspondance 1870 à 1873 – 1880 à 1888
 - 1870-1889 : [[3H 7]] Plans, ameublement, expropriations : dossiers Altazin, veuve Arnal, Courtois-Dussol-Chavasse et consorts, veuve…
 - 1870-1899 : [[3H 6-13]] Construction de la caserne et de ses dépendances
+- 1870-1906 : [[C17.E5.D6]] Voirie (9 dossiers)
+- 1870-1909 : [[C9.E9.D13]] Voirie (2 dossiers)
 - 1870-1911 : [[2F 10-14]] Commerce et industrie : dossiers annuels.
 - 1870-1922 : [[1K 407]] Nominations, démissions, dissolutions, procès-verbaux, matériel électoral…
 - 1870-1925 : [[1K 289-292]] Elections au Conseil d'arrondissement (1870-1925).
+- 1870-1925 : [[C13.E3.D1…]] Instruction publique (2 dossiers)
 - 1870-1945 : [[1K 93]] Plébiscite du 8 mai 1870 : affiches préfectorales, tableau rectificatif de la liste des électeurs de la commune et les…
 - 1870-1969 : [[1Fi 116]] Construction du Pont de la Gare de CETTE – [1908]
+- 1870-1976 : [[C13.E5.D18]] Cimetieres ; Cultes (3 dossiers)
 - 1871 : [[2E 138]] 1871.
 - 1871 : [[2E 333]] 1871.
 - 1871 : [[2E 531]] 1871.
 - 1871-1877 : [[4E 1]] Registre de copies de lettres de l'état civil.
 - 1871-1878 : [[3G 10]] Correspondance
+- 1871-1878 : [[C11.E2.D8]] Postes telegraphes : Correspondance – Télégrammes 1871 à 1878.
+- 1871-1880 : [[C5.E2.D2]] Octroi (2 dossiers)
+- 1871-1880 : [[C9.E4.D13]] Hygiene publique : Service sanitaire 1871 à 1880
+- 1871-1893 : [[C3.E7.D17]] Domaines : Années 1871-1873 à 1877 – 1891 à 1893
 - 1871-1895 : [[2K 96]] Police : nominations (1871-1873), dossier Lacroix Joseph (1892), affaire C*** L*** (1895).
 - 1871-1897 : [[1K 243]] Elections au Conseil général du 8 octobre 1871 : un procès-verbal de recensement pour le canton de Cette et un…
+- 1871-1921 : [[C13.E3.D17]] Bâtiments & edifices communaux ; Instruction publique (11 dossiers)
 - 1871-1982 : [[1K 243-258]] Elections au Conseil général (1871-1982).
 - 1872 : [[18Fi 17]] Reconstruction du Temple de l'Eglise Réformée de Cette – Coupe transversale représentant l'intérieur du Temple par…
 - 1872 : [[1F 45]] 1872.
@@ -521,15 +622,25 @@ tags:
 - 1872 : [[2E 334]] 1872.
 - 1872 : [[2E 532]] 1872.
 - 1872-1874 : [[2D 183]] 28 juin 1872-15 août 1874.
+- 1872-1878 : [[C15.E9.D13]] Eaux : Canalisations. Entreprise Soulier. 1872-1873. 1877-1878
 - 1872-1880 : [[1K 447]] Elections au Tribunal de Commerce.
+- 1872-1881 : [[C7.E2.D1]] Biens communaux ; Eaux ; Etablissements charitables … (7 dossiers)
+- 1872-1884 : [[C9.E9.D16]] Hygiene publique : Nettoiement des rues : 1872 – 1884
+- 1872-1899 : [[C6.E2.D2]] Associations (10 dossiers)
+- 1872-1899 : [[C6.E2.D3]] Associations (7 dossiers)
 - 1872-1901 : [[1K 444]] Listes des notables commerçants (1872-1873) et listes électorales du ressort du Tribunal consulaire de Cette (1901).
+- 1872-1910 : [[C9.E1.D8]] Cimetieres ; Ventes (2 dossiers)
 - 1873 : [[1D 519]] Rapport de la commission nommée pour faire le relevé des délibérations du Conseil qui n’ont pas été mises en exécution.
 - 1873 : [[2E 140]] 1873.
 - 1873 : [[2E 335]] 1873.
 - 1873 : [[2E 533]] 1873.
+- 1873 : [[C12.E2.D9]] Fêtes reception ceremonies : Fête locale : années 1873, 74, 75, 76, 77, 78, 79.
 - 1873-1874 : [[1D 32]] 13 mars 1873-9 novembre 1874.
 - 1873-1874 : [[2D 101]] 1er janvier 1873-6 juin 1874.
+- 1873-1878 : [[C13.E3.D7]] Instruction publique : Écoles primaires : Années 1873 / 1874 – 1877 / 1878
+- 1873-1878 : [[C7.E10.D18]] Domaines : Concessions de terrains Années 1873-1875-1878
 - 1873-1882 : [[2E 17]] Table de naissances, mariages et décès.
+- 1873-1891 : [[C17.E5.D4]] Voirie (6 dossiers)
 - 1874 : [[17Fi 68]] Plan du projet d'alignement pour le terre plein de La Bordigue et 1er lotissement
 - 1874 : [[2D 102]] 6 juin 1874-18 décembre 1874.
 - 1874 : [[2E 141]] 1874.
@@ -538,18 +649,44 @@ tags:
 - 1874-1876 : [[1D 33]] 11 novembre 1874-8 novembre 1876.
 - 1874-1876 : [[2D 103]] 18 décembre 1874-18 mars 1876.
 - 1874-1876 : [[2D 184]] 3 septembre 1874-7 juin 1876.
+- 1874-1878 : [[C3.E8.D23]] Eclairage : Années 1874 / 1875 – 1877 / 1878
+- 1874-1885 : [[C11.E7.D13]] Travaux publics : Années 1874 à 1885
+- 1874-1886 : [[C13.E2.D8]] Bâtiments & edifices communaux (9 dossiers)
 - 1874-1889 : [[1K 12]] Registre d’inscription sur les listes électorales (10 août 1874 - 4 février 1889).
+- 1874-1890 : [[C6.E4.D10]] Etablissements charitables (2 dossiers)
+- 1874-1893 : [[C9.E6.D30]] Cimetieres (3 dossiers)
+- 1874-1896 : [[C13.E4.D3]] Instruction publique : Collège : années 1874 – 1878 – 1879 – 1896
+- 1874-1901 : [[C15.E8.D8]] Ventes ; Voirie (5 dossiers)
+- 1874-1909 : [[C11.E1.D15]] Consulats : Années 1874 à 1909
+- 1874-1912 : [[C11.E7.D11]] Travaux publics (2 dossiers)
 - 1874-1922 : [[3G 6]] Règlements de l'entrepôt réel des Douanes (1874, 1922) ; entrepôt réel des Douanes : délibérations municipales diverses…
+- 1874-1925 : [[C13.E10.D1]] Ventes (5 dossiers)
 - 1874-1946 : [[3G 6-8]] Douanes.
+- 1874-1976 : [[Série R, boîte 10]] Instruction publique : délibérations diverses approuvées… (4 dossiers)
 - 1875 : [[17Fi 1]] Carte Commerciale et Douanière de France 47,5 X 64,5
 - 1875 : [[2E 142]] 1875.
 - 1875 : [[2E 337]] 1875.
 - 1875 : [[2E 535]] 1875.
+- 1875 : [[C11.E6.D18]] Fêtes reception ceremonies : Concours de musique 1875 Affiches & règlements
+- 1875 : [[C7.E1.D17]] Canaux : Canal d'irrigation du Rhône. Projet Dumont 1875
+- 1875 : [[C9.E7.D18]] Voirie : Égouts : Construction d'un égout au chemin de Saint Clair : 1875
+- 1875-1876 : [[C11.E2.D14]] Refugies & sinistres / souscriptions secours : Inondations 1875 / 1876 Subventions, distributions diverses approuvées
 - 1875-1877 : [[2D 16]] 5 février 1875-22 décembre 1877.
+- 1875-1881 : [[C7.E4.D15]] Biens communaux : Dossiers divers des terrains Bordigue 1875 à 1881
+- 1875-1885 : [[C10.E2.D3]] Hygiene publique (4 dossiers)
+- 1875-1885 : [[C9.E7.D6]] Voirie (3 dossiers)
+- 1875-1887 : [[C9.E3.D12]] Police : Prostitution – Maisons de tolérance 1875 à 1887
 - 1875-1889 : [[2K 97]] Personnel communal : nominations, révocations, mouvements administratifs…
+- 1875-1892 : [[C7.E9.D22]] Eaux : Avances pour canalisations 1875 à 1892
 - 1875-1896 : [[1D 642]] 1875-1896.
+- 1875-1904 : [[C11.E2.D17]] Pompes funebres : Contrats – règlements. Commissions municipales. Divers : 1875 / 1876. 1884 / 1885. 1889 / 1891. 1897 à 1902, et 1904.
+- 1875-1906 : [[C13.E6.D5]] Canaux ; Port de sete (3 dossiers)
+- 1875-1912 : [[C13.E10.D9]] Bâtiments & edifices communaux ; Biens communaux ; Voirie (5 dossiers)
+- 1875-1912 : [[C9.E4.D18]] Hygiene publique (2 dossiers)
 - 1875-1923 : [[1K 464]] Listes d’inscriptions et listes d’émargement des électeurs de la Chambre de Commerce.
+- 1875-1929 : [[C11.E6.D1…]] Fêtes reception ceremonies (3 dossiers)
 - 1875-1931 : [[1K 72]] Révision des listes électorales : correspondance (1875-1889) ; Révision des listes électorales, 1er tableau de…
+- 1875-1949 : [[C15.E2.D1]] Cimetieres ; Cultes ; Police municipale (3 dossiers)
 - 1875-1953 : [[1K 464-467]] Elections à la Chambre de Commerce (1875-1953).
 - 1875-1953 : [[1K 465]] Elections consulaires : listes d’émargement et listes des électeurs, procès-verbaux, correspondance…
 - 1875-1960 : [[3G 15]] Documents divers concernant les vérifications (avis de passage des vérificateurs, états de vérification,…
@@ -561,47 +698,108 @@ tags:
 - 1876 : [[2E 338]] 1876.
 - 1876 : [[2E 536]] 1876.
 - 1876 : [[2F 9]] Hauts fourneaux : projet à établir dans les Eaux Blanches (abandonné) : procès-verbal de la conférence, statuts de la…
+- 1876 : [[C9.E7.D4]] Biens communaux ; Voirie (2 dossiers)
 - 1876-1877 : [[2D 105]] 28 novembre 1876-21 juillet 1877.
+- 1876-1877 : [[C13.E2.D2]] Instruction publique : Collège : fournitures : pain – viande 1876 – 1877
 - 1876-1878 : [[1D 34]] 10 novembre 1876-12 février 1878.
 - 1876-1878 : [[2D 185]] 7 juin 1876-20 mars 1878.
+- 1876-1879 : [[C3.E1.D3]] Theatre : Saison 1876 à 1879
+- 1876-1891 : [[C9.E6.D20]] Voirie (3 dossiers)
 - 1876-1897 : [[5H 2]] Pompes à incendie, habillement… (1876-1888, 1894-1897).
 - 1876-1900 : [[32J 29]] Bulletins de la Société Languedocienne de Géographie contenant de longs articles sur Cette 1(888-1892)
+- 1876-1901 : [[C17.E7.D2]] Biens communaux ; Voirie (5 dossiers)
+- 1876-1907 : [[C3.E7.D13]] Eclairage : Années 1876 à 1907
 - 1876-1909 : [[7F 43]] Bureau de placement : dossiers divers (1876-1899, 1903-1909).
+- 1876-1914 : [[C13.E10.D10]] Fêtes reception ceremonies (5 dossiers)
+- 1876-1920 : [[C25.E1.D8]] Bâtiments & edifices communaux : École Paul Bert : Plans, projet de construction de l'école St. Louis, devis estimatifs, adjudications, transformation de…
+- 1876-1925 : [[C13.E8.D3]] Poids public (5 dossiers)
+- 1876-1925 : [[C6.E2.D1]] Octroi (8 dossiers)
+- 1876-1932 : [[C17.E6.D6]] Hygiene publique (4 dossiers)
 - 1876-1963 : [[7F 28-46]] Syndicats, Bourse du travail, Bureau de placement, Prud'hommes, Conseil Supérieur du Travail, Congrès.
+- 1876-1966 : [[C9.E3.D5]] Voirie (2 dossiers)
+- 1876-1968 : [[C7.E9.D5]] Biens communaux ; Ventes ; Voirie (12 dossiers)
+- 1876-1976 : [[C9.E9.D26]] Cimetieres : Concessions de terrains 1876 / 1887 Dossier complet pris par M. ZAMBRANO (Conservateur) le 2 juin 1976 pour être joint à ses propres archives.
 - 1876-2002 : [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888
 - 1877 : [[2E 144]] 1877.
 - 1877 : [[2E 339]] 1877.
 - 1877 : [[2E 537]] Registres des actes de décès
+- 1877 : [[C11.E5.D13]] Bâtiments & edifices communaux (7 dossiers)
+- 1877 : [[C13.E10.D6]] Voirie : Rues nouvelles : Création d'un quartier nouveau à La Bordigue : 1877
+- 1877 : [[C9.E7.D10]] Cimetieres : Cimetière le PY 1877
 - 1877-1878 : [[2D 106]] 28 juillet 1877-18 mai 1878.
 - 1877-1880 : [[2D 17]] 22 décembre 1877-14 octobre 1880.
+- 1877-1880 : [[C13.E6.D6]] Port de sete : Brochures relatives au port de Sète et à des règlementations diverses 1877 à 1880
+- 1877-1880 : [[C15.E2.D9]] Police municipale : Divers années 1877 à 1880
+- 1877-1883 : [[C7.E4.D16]] Biens communaux : Terrain Bordigue 1877 à 1883
+- 1877-1887 : [[C7.E3.D17]] Domaines : Terrains de la Bordigue Concession amiables par notaires Années 1877 à 1879 & 1887
+- 1877-1888 : [[C9.E4.D11]] Voirie (2 dossiers)
+- 1877-1888 : [[C9.E4.D12]] Voirie (2 dossiers)
+- 1877-1889 : [[C3.E7.D8]] Cimetieres : Travaux d'établissement des cimetières 1877 Agrandissement cimetière de l'Hospice 1883 Enquête concernant le choix d'un terrain pour annexe…
+- 1877-1889 : [[C7.E4.D11]] Biens communaux : Terrains Bordigue. Main levée d'hypothèques 1877 à 1889
 - 1877-1899 : [[2K 180]] Feuilles signalétiques et états de service des employés communaux : agents de police (1877-1878, 1881-1899).
 - 1877-1899 : [[3H 8]] Pièces de l'enquête pour l'extension du casernement, plans, projet de construction
+- 1877-1910 : [[C6.E4.D1]] Etablissements charitables : Bureau de bienfaisance : Registre des délibérations de 1881 à 1888. Comptabilité 1877 à 1882 – 1883 à 1910
 - 1877-1911 : [[1D 105]] Extraits des délibérations municipales : délibérations diverses approuvées.
+- 1877-1913 : [[C13.E10.D2]] Bâtiments & edifices communaux ; Ventes ; Voirie (5 dossiers)
+- 1877-1914 : [[C7.E1.D3]] Hygiene publique (13 dossiers)
 - 1877-1924 : [[3H 14]] Déclarations de chevaux, juments, mulets et mules, classement des chevaux, juments et mulets susceptibles d'être requis…
+- 1877-1924 : [[C9.E6.D19]] Voirie (6 dossiers)
 - 1877-1939 : [[2K 199]] Personnel communal : délibérations diverses approuvées (1877-1882) ; usine quai des Moulins : affaire Blanc (1893-1899)…
 - 1877-1940 : [[3H 14-17]] Transports militaires et communication
+- 1877-1966 : [[C9.E3.D7]] Voirie (2 dossiers)
 - 1877-1982 : [[2K 180-186]] Carrière : fiches de présence, fiches de carrière, feuilles signalétiques et états de service du personnel communal…
 - 1878 : [[2E 145]] 1878.
 - 1878 : [[2E 340]] 1878.
 - 1878 : [[2E 538]] 1878.
 - 1878 : [[2F 18]] Exposition universelle (délégation ouvrière).
+- 1878 : [[C9.E6.D14]] Voirie : Égouts : 1878 Pétition pour la construction d'un égout à la Route de Montpellier. (Partie comprise entre la fonderie Seguinau et la rue d'Arghalier)
 - 1878-1879 : [[1D 35]] 12 février 1878-4 février 1879.
 - 1878-1879 : [[2D 107]] 18 mai 1878-23 février 1879.
 - 1878-1879 : [[2D 186]] 20 mars 1878-17 mai 1879.
+- 1878-1884 : [[C17.E7.D7]] Cultes (2 dossiers)
+- 1878-1885 : [[C13.E10.D22]] Poids public : Années 1878 à 1885 Voir Série L – 2L
+- 1878-1887 : [[C2.E9.D10]] Voirie : Chemins vicinaux et ruraux 1878, 1880, 1884, 1887
+- 1878-1887 : [[C3.E3.D7]] Bâtiments & edifices communaux / theatre municipal : Projet de construction d'un Théâtre Projet Bertrand : 1878 Projet Rizzo : 1885 Projet Dussol : 1887 Projet…
+- 1878-1889 : [[C13.E7.D2]] Souscriptions secours : Dossiers 1878 à 1889 Manquant
 - 1878-1890 : [[3H 9]] Champ de tir et de manœuvres : champ de manœuvres des Métairies (1878, 1888-1890), expropriations : dossiers Basty,…
+- 1878-1890 : [[C11.E10.D4]] Bâtiments & edifices communaux ; Instruction publique (2 dossiers)
+- 1878-1901 : [[C11.E8.D7]] Hygiene publique (7 dossiers)
+- 1878-1907 : [[C15.E2.D5]] Mutualite (2 dossiers)
+- 1878-1908 : [[C7.E7.D12]] Eaux : '- Fournitures diverses 1891 à 1908 '- Achat, réparations du bateau citerne 1878-1897
+- 1878-1910 : [[C11.E9.D11]] Instruction publique (5 dossiers)
+- 1878-1912 : [[C13.E4.D8]] Bâtiments & edifices communaux (5 dossiers)
+- 1878-1918 : [[C9.E4.D8]] Eclairage (2 dossiers)
+- 1878-1927 : [[C15.E3.D12]] Gardes champetres (4 dossiers)
+- 1878-1958 : [[C6.E9.D9]] Domaines ; Port de sete (2 dossiers)
 - 1879 : [[1D 36]] 4 février 1879-11 novembre 1879.
 - 1879 : [[2D 108]] 4 mars 1879-1er décembre 1879.
 - 1879 : [[2E 146]] 1879.
 - 1879 : [[2E 341]] 1879.
 - 1879 : [[2E 539]] 1879.
+- 1879 : [[C11.E7.D4]] Eaux : Construction, installation d'une machine à Issanka 1879.
+- 1879 : [[C9.E9.D21]] Halles & marches : Établissement provisoire d'une halle sur le terrain de la Bordigue 1879
 - 1879-1880 : [[2D 109]] 1er décembre 1879-19 août 1880.
 - 1879-1880 : [[2D 187]] 20 mai 1879-11 août 1880.
 - 1879-1881 : [[1D 37]] 11 novembre 1879-11 février 1881.
 - 1879-1884 : [[3H 10]] Pavillon du génie : avant-métré et devis estimatif, plans, adjudication, prix et sous-détail, acquisitions d'un terrain…
 - 1879-1887 : [[3H 11]] Arsenal d'artillerie : adjudication des travaux, achèvement des travaux : 1er lot : menuiserie, 5ème lot : serrurerie,…
+- 1879-1887 : [[C6.E2.D6]] Hygiene publique : Assainissement de la ville : Adjudication pour la construction d'un égout sous le sol du Ch. V. N° 1 1879. Adjudication pour la construction…
+- 1879-1888 : [[C3.E8.D5]] Bâtiments & edifices communaux ; Cultes (2 dossiers)
+- 1879-1890 : [[C13.E2.D9]] Instruction publique : Cours secondaires années 1879 à 1890
+- 1879-1894 : [[C7.E5.D5]] Instruction publique : Écoles Nationales : Concours Bourses – École Polytechnique – École Normale. 1879 / 1894
+- 1879-1895 : [[C9.E8.D11]] Voirie : Droits de voirie : 1879 / 1895.
 - 1879-1896 : [[2K 53]] Concours pour le recrutement d’un jardinier (1896), d’un mesureur-jaugeur adjoint (1879), vacance à l’emploi…
+- 1879-1896 : [[C3.E1.D15]] Theatre ; Theatre municipal (4 dossiers)
+- 1879-1896 : [[C9.E3.D6]] Biens communaux : Années 1879 à 1896
 - 1879-1897 : [[2F 15]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1879, 1884, 1892-1897).
+- 1879-1898 : [[C11.E2.D4]] Postes telegraphes (4 dossiers)
+- 1879-1904 : [[C9.E8.D21]] Voirie (4 dossiers)
+- 1879-1908 : [[C9.E9.D19]] Beaux arts ; Consulats ; Voirie (3 dossiers)
+- 1879-1912 : [[C13.E3.D16]] Instruction publique (3 dossiers)
 - 1879-1932 : [[3G 12]] Services postaux entre la France et l'Algérie (1879) ; P.T.T
+- 1879-1935 : [[C17.E5.D9]] Biens communaux ; Domaines ; Voirie (4 dossiers)
+- 1879-1956 : [[C19.E4.D9]] Eaux ; Urbanisme (5 dossiers)
+- 1879-1958 : [[C11.E4.D5]] Associations ; Voirie (4 dossiers)
 
 ## 1880
 
@@ -616,25 +814,51 @@ tags:
 - 1880 : [[2E 540]] 1880.
 - 1880-1881 : [[2D 110]] 20 août 1880-26 mai 1881.
 - 1880-1882 : [[2D 188]] 11 août 1880-18 octobre 1882.
+- 1880-1882 : [[C13.E3.D5]] Instruction publique : Écoles primaires : Années 1880 à 1882
+- 1880-1882 : [[C13.E4.D7]] Bâtiments & edifices communaux (2 dossiers)
 - 1880-1883 : [[2F 11]] 1880-1883.
 - 1880-1885 : [[2D 18]] 16 août 1880-5 janvier 1885.
 - 1880-1887 : [[3H 12]] Bâtiment des lits militaires : plans, avant-métré et détail estimatif, convention entre la Ville et la Guerre,…
+- 1880-1887 : [[C3.E2.D4]] Theatre : Saison 1880 à 1882 – 1884 à 1887
 - 1880-1888 : [[2H 5]] 1880-1883, 1885-1888.
+- 1880-1888 : [[C13.E1.D10]] Instruction publique : Collège : correspondance – comptabilité 1880 à 1888
+- 1880-1890 : [[C9.E6.D8]] Hygiene publique : Établissements insalubres et dangereux : Distillerie de soufre Julien père & fils. Entrepôts des pétroles verdier Caen et Guernin ; Enquête…
+- 1880-1893 : [[C7.E7.D23]] Canaux / port de sete / port de sete : Canal des deux mers : Rapport 1887 Commission spéciale locale 1893 Vœux pour la rachat du Canal du Midi 1892 / 94 Canal…
+- 1880-1897 : [[C13.E10.D7]] Bâtiments & edifices communaux ; Etablissements charitables (5 dossiers)
+- 1880-1899 : [[C7.E8.D7]] Domaines ; Port de sete ; Tramways electriques (2 dossiers)
+- 1880-1900 : [[C13.E6.D9]] Canaux ; Port de sete (8 dossiers)
+- 1880-1903 : [[C2.E9.D11]] Voirie : Chemins vicinaux et ruraux : CVO N° 1 (Tour de montagne) Construction 1903 ; Enquêtes 1880 / 1882. Expropriations 1888. Règlement indemnités 1891.…
 - 1880-1906 : [[7F 30]] 1880-1906.
+- 1880-1912 : [[C7.E3.D1]] Associations ; Biens communaux (2 dossiers)
 - 1880-1929 : [[7F 30-35]] Syndicats de diverses corporations.
+- 1880-1930 : [[C15.E4.D4]] Hygiene publique (6 dossiers)
+- 1880-2015 : [[C9.E6.D17]] Beaux arts ; Bibliotheque ; Instruction publique (4 dossiers)
 - 1881 : [[1F 47]] 1881 (Tomes 1 et 2).
 - 1881 : [[2E 148]] 1881.
 - 1881 : [[2E 343]] 1881.
 - 1881 : [[2E 541]] 1881.
 - 1881 : [[3D 1]] Inscription des mots : Liberté-Egalité-Fraternité sur les établissements publics.
+- 1881 : [[C17.E5.D3]] Voirie : Travaux d'appropriation des rues Auriol N° 1 à 6 - 1881
 - 1881-1882 : [[1D 38]] 11 février 1881-28 février 1882.
 - 1881-1882 : [[2D 111]] 26 mai 1881-13 février 1882.
+- 1881-1882 : [[C11.E7.D3]] Eaux : Travaux d'établissement de canalisation aux Métairies, Rue Neuve du Nord, Rue Auriol, Lazaret 1881-1882
+- 1881-1882 : [[C14.E8.D7]] Eaux (4 dossiers)
+- 1881-1882 : [[C15.E2.D10]] Police municipale : Divers années 1881 / 1882
 - 1881-1885 : [[1D 158]] 7 février-23 décembre 1881, 26 janvier-19 décembre 1884, 13 janvier-29 décembre 1885.
+- 1881-1885 : [[C13.E6.D7]] Port de sete : Enquêtes 1881/1885
+- 1881-1886 : [[C13.E2.D11]] Instruction publique : Écoles Libres – années 1881 à 1886
 - 1881-1887 : [[2K 14]] Demandes d'emploi : bureaux de la mairie, police, octroi...
+- 1881-1889 : [[C5.E2.D3]] Octroi : 1881 à 1889 : autorisation à la ville d'installer des baraques dans la cour de la gare
+- 1881-1893 : [[C9.E7.D17]] Voirie (2 dossiers)
 - 1881-1901 : [[1D 158-173]] Procès-verbaux en minutes des affaires soumises au Conseil municipal.
 - 1881-1901 : [[2D 51]] Arrêtés divers (affiches) : fermeture des portes d'immeubles, interdiction de processions, échenillage, carnaval…
+- 1881-1901 : [[C17.E5.D10]] Biens communaux ; Domaines ; Halles & marches (2 dossiers)
+- 1881-1901 : [[C25.E2.D8]] Voirie : Chemin vicinal N° 2 (ancien C9.E3.D5) Chemins ruraux N° 27, 2, 41 (ancien C7.E1.D15) 1881 – 1901
 - 1881-1903 : [[7F 76]] Grèves et conflits : ouvriers menuisiers, charpentiers, boulangers (1881), ouvriers du port (1898), boulangers,…
+- 1881-1909 : [[C3.E1.D13]] Theatre (2 dossiers)
+- 1881-1919 : [[C7.E1.D21]] Poids public (5 dossiers)
 - 1881-1959 : [[2K 235]] Habillement des agents de la sûreté (1881) ; achat de vêtements de travail, 1881-1959 correspondance et échantillonnage…
+- 1881-1960 : [[Série R, boîte 7]] Collège de garçons : livre de détails recettes et dépenses… (3 dossiers)
 - 1881-1977 : [[7F 67-81]] Chômage, conflits, grèves
 - 1881-1983 : [[2K 14-41]] Demandes d'emploi (1881-1983).
 - 1882 : [[18Fi 19]] Projet de reconstruction du Collège Communal – Elévation sur la cour d'honneur et sur les préaux – Architecte ROSIÈS
@@ -643,13 +867,25 @@ tags:
 - 1882 : [[2E 149]] 1882.
 - 1882 : [[2E 344]] 1882.
 - 1882 : [[2E 542]] 1882.
+- 1882 : [[C13.E5.D12]] Instruction publique : Écoles primaires : année 1882
 - 1882-1883 : [[1D 40]] 21 Décembre 1882-28 décembre 1883.
 - 1882-1883 : [[2D 113]] 15 novembre 1882-25 août 1883.
 - 1882-1884 : [[2D 189]] 18 octobre 1882-18 novembre 1884.
+- 1882-1884 : [[C7.E3.D18]] Voirie : Terrains Bordigue : Terrepleins 1882. Branchements particuliers 1884
+- 1882-1888 : [[C9.E8.D19]] Voirie : Dénomination des rues : 1882 à 1888
 - 1882-1889 : [[8E 5]] 1882-1889.
+- 1882-1890 : [[C3.E8.D28]] Voirie : Chemins vicinaux et ruraux. Années 1882, 1884, 1887, 1889, 1890
+- 1882-1890 : [[C3.E8.D30]] Voirie : Chemins vicinaux et ruraux. Années 1882, 1884, 1889, 1890
 - 1882-1895 : [[1G 10-14]] 1G 10* Références n°1 à 1320
 - 1882-1898 : [[1K 448]] Elections au Tribunal de Commerce.
 - 1882-1898 : [[2K 98]] Personnel de l'octroi.
+- 1882-1898 : [[C11.E2.D23]] Eaux : Projet de grande canalisation 1882 – 1884 Projet de nouvelle canalisation 1883 – 1884 Rapport sur la canalisation 1887 – 1898
+- 1882-1902 : [[C7.E5.D10]] Fêtes reception ceremonies : Fête locale 1882 / 1902
+- 1882-1902 : [[C9.E4.D17]] Hygiene publique (2 dossiers)
+- 1882-1905 : [[C17.E5.D1]] Bâtiments & edifices communaux ; Voirie (6 dossiers)
+- 1882-1909 : [[C10.E2.D20]] Voirie (3 dossiers)
+- 1882-1920 : [[C25.E1.D22]] Bâtiments & edifices communaux : École Victor Hugo : plans divers, projet de construction de l 'école, projets divers, agrandissement, aménagements 1882 / 1920
+- 1882-1934 : [[C12.E2.D8]] Bâtiments & edifices communaux ; Fêtes reception ceremonies ; Instruction publique (2 dossiers)
 - 1882-1947 : [[3K 2]] Visite à Sète de l’escadre de Réserve de la Méditerranée à l’occasion des fêtes de gymnastique (1898) ; visite de…
 - 1882-1962 : [[8E 5-8]] Registres de naturalisations.
 - 1882-1970 : [[1G 10-31]] Matrice cadastrale des propriétés bâties : registres.
@@ -665,14 +901,27 @@ tags:
 - 1883 : [[3H 13]] Comptes détaillés approuvés par le Conseil municipal relatifs à la caserne, à l'arsenal d'artillerie, au pavillon du…
 - 1883-1884 : [[2D 114]] 25 août 1883-6 juillet 1884.
 - 1883-1885 : [[1D 41]] 28 décembre 1883-13 février 1885.
+- 1883-1890 : [[C13.E3.D4]] Instruction publique : Écoles primaires : Années 1883 – 1885 – 1887 - 1890
 - 1883-1892 : [[2E 18]] Table de naissances, mariages et décès.
+- 1883-1897 : [[C11.E4.D16]] Eaux (2 dossiers)
+- 1883-1897 : [[C13.E2.D10]] Instruction publique (4 dossiers)
+- 1883-1899 : [[C11.E4.D18]] Eaux (3 dossiers)
 - 1883-1903 : [[5J 7]] Plans et dessin au crayon noir de M
+- 1883-1914 : [[C13.E4.D2]] Instruction publique : Distribution de prix : 1883 / 1884 – 1898 – 1908 à 1910 – 1912 à 1914
+- 1883-1929 : [[C19.E9.D3]] Voirie (3 dossiers)
 - 1883-1994 : [[32J 42]] L’Avenir MARITIME 15 janvier 1883 journaux (2) très abîmés
 - 1884 : [[2E 151]] 1884.
 - 1884 : [[2E 346]] 1884.
 - 1884 : [[2E 544]] 1884.
 - 1884-1885 : [[2D 115]] 6 juillet 1884-30 avril 1885.
 - 1884-1886 : [[2D 190]] 20 novembre 1884-9 décembre 1886.
+- 1884-1886 : [[C13.E2.D6]] Instruction publique (2 dossiers)
+- 1884-1889 : [[C12.E2.D10]] Fêtes reception ceremonies : Fête locale 1884 à 1889
+- 1884-1889 : [[C2.E2.D7]] Armee : Entretien des armes du Bataillon Scolaire 1886 – 1889 Et réorganisation 1884
+- 1884-1890 : [[C13.E1.D3]] Fêtes reception ceremonies : Fête locale 1884 à 1890
+- 1884-1898 : [[C6.E2.D7]] Hygiene publique : Assainissement de la ville : Années 1884 à 1888 – 1890 à 1898
+- 1884-1899 : [[C11.E4.D12]] Halles & marches (2 dossiers)
+- 1884-1907 : [[C9.E4.D19]] Hygiene publique (2 dossiers)
 - 1884-1913 : [[2K 181]] Feuilles signalétiques : appariteurs, état civil, personnel civil et militaire, secrétariat et finances, service des…
 - 1884-1917 : [[2K 99]] Personnel de l'octroi ; entrepôt réel des douanes : affaire Maurel Simon, comptable…
 - 1884-1963 : [[2K 1]] Textes législatifs, extraits du Journal Officiel, Recueil des Actes administratifs et plaquettes sur les conditions de…
@@ -687,11 +936,23 @@ tags:
 - 1885 : [[2E 347]] 1885.
 - 1885 : [[2E 545]] 1885.
 - 1885 : [[32J 15]] Pages d’histoire locale : 1926-1976 - tome 1 photocopies Journal de Cette vers 1896 page 1 à 71 et notes
+- 1885 : [[C13.E10.D17]] Fêtes reception ceremonies : Inauguration des nouvelles casernes 1885
+- 1885 : [[C13.E10.D5]] Bâtiments & edifices communaux ; Halles & marches (2 dossiers)
+- 1885 : [[C25.E2.D10]] Voirie : Projet d'aménagement d'une Esplanade, projet de construction d'une Esplanade. 1885
+- 1885 : [[C9.E7.D16]] Voirie : Chemins vicinaux et ruraux : Année 1885
 - 1885-1886 : [[1D 42]] 13 février 1885-13 mai 1886.
 - 1885-1886 : [[2D 116]] 1er mai 1885-20 mai 1886.
+- 1885-1886 : [[C15.E2.D11]] Police municipale : Divers années 1885 / 1886
 - 1885-1889 : [[2D 19]] 5 janvier 1885-8 juin 1889.
 - 1885-1891 : [[2F 12]] 1885-1891.
 - 1885-1899 : [[3K 8]] Belles actions, récompenses honorifiques.
+- 1885-1902 : [[C3.E6.D6]] Hygiene publique : Nettoiement des rues 1885, 1886, 1897, 1898, 1901, 1902
+- 1885-1926 : [[C26.E11.D6]] Voirie : Baux en cours 1885 / 1895.Bail aux domaines de divers terrains. Redevance de 1 franc, autorisation d'établir sur les terrains domaniaux à becs de gaz…
+- 1885-1929 : [[C7.E7.D4]] Hygiene publique : Logements insalubres 1885 à 1929
+- 1885-1944 : [[C4.E2.D1]] Assistance (2 dossiers)
+- 1885-1948 : [[C25.E3.D4]] Assainissement : Égouts : plaque, grille pour les Halles ; État des dépenses pour le nettoiement des bouches et caniveaux. Pièces diverses, construction d'un…
+- 1885-1955 : [[C2.E3.D10]] Police ; Voirie (6 dossiers)
+- 1885-1976 : [[Série R, boîte 25]] Règlement du Conservatoire (modifications, règlement intérieur 1885…) 1885, 1861-1862, 1964-1965, 1969-1970, 1976 (1885-1976) [MANQUANT]
 - 1886 : [[18Fi 20]] Plan construction d'un parloir au Collège Communal
 - 1886 : [[18Fi 28]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ plan des 1ère et 2ème volées
 - 1886 : [[18Fi 29]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ élévation développée
@@ -700,12 +961,24 @@ tags:
 - 1886 : [[2E 153]] 1886.
 - 1886 : [[2E 348]] 1886
 - 1886 : [[2E 546]] 1886.
+- 1886 : [[C25.E1.D33]] Bâtiments & edifices communaux : Collège Paul Valéry : Plans, lettres, constructions diverses, chauffage, cantine scolaire 1886
 - 1886-1887 : [[1D 43]] 13 mai 1886-10 juin 1887.
 - 1886-1887 : [[2D 117]] 26 mai 1886-16 juin 1887.
+- 1886-1887 : [[C9.E6.D21]] Voirie : Années 1886 / 1887
 - 1886-1890 : [[1D 159]] 1886-1890.
 - 1886-1890 : [[2D 191]] 14 décembre 1886-14 mai 1890.
+- 1886-1890 : [[C11.E2.D1]] Eaux : Nouvelles adductions – Entreprises 1886 / 1890
+- 1886-1890 : [[Série R, boîte 28]] Harmonie de Cette : correspondance : concours de musique, fêtes… (1886-1890)
+- 1886-1893 : [[C13.E5.D5]] Mutualite : Secours mutuels : 1886 / 1893
+- 1886-1895 : [[C11.E7.D14]] Travaux publics : Correspondance 1886 / 1895
+- 1886-1899 : [[C7.E8.D12]] Instruction publique / port de sete : École d'apprentissage maritime Paul Bousquet : Années 1886 à 1893 – 1895 à 1899
+- 1886-1907 : [[C13.E4.D4]] Instruction publique : Délibérations commission scolaire : 1886 à 1907
 - 1886-1910 : [[1K 466]] Renouvellement partiel de la Chambre de Commerce, procès-verbaux des opérations électorales, feuilles de dépouillement…
+- 1886-1912 : [[C3.E6.D11]] Domaines : 1886-1890-1894-1912
+- 1886-1925 : [[C6.E5.D10]] Tramways electriques (7 dossiers)
+- 1886-1926 : [[C13.E3.D2]] Instruction publique (5 dossiers)
 - 1886-1951 : [[3H 4]] Logement militaire chez l'habitant (1886-1888) ; casernement des troupes coloniales : bataillon de zouaves (1895-1896,…
+- 1886-2016 : [[C9.E2.D4]] Voirie : Projet de construction de la partie du chemin rural N° 1, comprise entre Ramassis et le chemin rural de Sète à Agde. Enquête 1886. [Dossier pris par…
 - 1887 : [[18Fi 216]] Plan construction d'une Halle n° 1 – Croquis de la disposition des toitures pour commande des bois du plancheyage
 - 1887 : [[18Fi 76]] 18FI76-1 Plan projet de Halle
 - 1887 : [[18Fi 77]] Plan construction d'une Halle n° 1 – Boiseries principales des séparations des étaux
@@ -728,9 +1001,24 @@ tags:
 - 1887 : [[2E 154]] 1887.
 - 1887 : [[2E 349]] 1887.
 - 1887 : [[2E 547]] 1887.
+- 1887 : [[C11.E7.D24]] Halles & marches : Construction d'une halle centrale 1887
+- 1887 : [[C11.E7.D25]] Halles & marches : Construction d'une halle couverte. Adjudication en 6 lots 1887
+- 1887 : [[C15.E2.D12]] Police municipale : Année 1887
 - 1887-1888 : [[1D 44]] 16 juin 1887-26 juillet 1888.
+- 1887-1889 : [[C18.E2.D2]] Biens communaux : Titres de propriétés années 1887 à 1889
+- 1887-1890 : [[C3.E2.D5]] Theatre : Saison 1887 à 1890
+- 1887-1891 : [[C11.E7.D26]] Halles & marches (4 dossiers)
+- 1887-1892 : [[Série R, registre 18]] Registre : état des élèves, cours… (1887-1892)
+- 1887-1893 : [[C10.E2.D4]] Beaux arts : Musée : Années 1887, 1891 à 1893 (Introuvable)
+- 1887-1893 : [[C13.E8.D4]] Poids public : Dossiers 1887 à 1891 & 1893 Voir Série L – 2L
+- 1887-1899 : [[C11.E1.D25]] Entrepôt reel des douanes ; Entrepot reel des douanes (2 dossiers)
 - 1887-1900 : [[1D 296]] 1887-1900.
+- 1887-1904 : [[C3.E3.D8]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers)
+- 1887-1904 : [[C9.E8.D10]] Voirie (3 dossiers)
+- 1887-1906 : [[C13.E1.D11]] Instruction publique (3 dossiers)
 - 1887-1915 : [[1D 296-297]] Cahiers des séances du Conseil municipal.
+- 1887-1921 : [[C15.E7.D1]] Voirie (2 dossiers)
+- 1887-1924 : [[C15.E5.D1]] Ventes ; Voirie (3 dossiers)
 - 1887-1946 : [[1K 211]] Elections sénatoriales de 1887 : nominations de délégués et suppléants, procès-verbaux de notification des…
 - 1887-1959 : [[1K 211-212]] Elections sénatoriales, élections au Conseil de la République (1887-1959).
 - 1888 : [[17Fi 75]] Expropriation PUECH et CAFFAREL – Plan général des lieux – Projet d’ouverture d’une rue à l’Esplanade
@@ -754,10 +1042,19 @@ tags:
 - 1888 : [[2E 155]] 1888.
 - 1888 : [[2E 350]] 1888.
 - 1888 : [[2E 548]] 1888.
+- 1888 : [[C7.E3.D16]] Eaux : Expropriations, ventes amiables, paiement des terrains 1888
+- 1888 : [[C9.E3.D8]] Voirie : Chemins vicinaux et ruraux : 1888
+- 1888 : [[C9.E8.D13]] Voirie : Chemin vicinal ordinaire N° 1. Vente amiable des immeubles expropriés. 1888
 - 1888-1889 : [[1D 45]] 26 juillet 1888-3 septembre 1889.
 - 1888-1889 : [[2K 15]] Demandes d'emploi : octroi, gardes, surveillants, concierges, police...
+- 1888-1889 : [[C15.E3.D11]] Police municipale : Prisons 1888 – 1889
 - 1888-1892 : [[1K 327]] Elections municipales des 6 et 13 mai 1888 : procès-verbaux des opérations électorales, une affiche de proclamation des…
+- 1888-1894 : [[C2.E9.D8]] Bâtiments & edifices communaux ; Hygiene publique ; Voirie (6 dossiers)
+- 1888-1896 : [[C13.E8.D8]] Instruction publique (3 dossiers)
 - 1888-1898 : [[7F 28]] Chambres syndicales.
+- 1888-1899 : [[C11.E9.D30]] Voirie (3 dossiers)
+- 1888-1904 : [[C9.E5.D8]] Police : Prostitution – 1888 à 1904
+- 1888-1936 : [[C25.E8.D3]] Halles & marches : Construction d'un perron autour de la halle, peinture, projets divers, réparations, réfection de la lanterne, projet de halle provisoire au…
 - 1889 : [[18Fi 100]] Plan perron d'accès aux abords de la Halle à la rue du Jeu de Mail – Base du candélabre
 - 1889 : [[18Fi 106]] Plan construction d'une Halle – Joint d'appareil du dallage en ciment
 - 1889 : [[18Fi 108]] Croquis horloge Halle de Cette
@@ -767,11 +1064,22 @@ tags:
 - 1889 : [[2E 156]] 1889.
 - 1889 : [[2E 351]] 1889.
 - 1889 : [[2E 549]] 1889.
+- 1889 : [[C13.E2.D1]] Bâtiments & edifices communaux : Reconstruction du collège 1889 (adjudication)
+- 1889 : [[C13.E4.D6]] Bâtiments & edifices communaux : Construction d'une école au Jardin des Fleurs Entreprise 1889
+- 1889 : [[C25.E8.D1]] Halles & marches : Projet de construction des halles, plans, coupes, lettres... 1889
+- 1889 : [[C9.E7.D1]] Voirie (2 dossiers)
+- 1889 : [[C9.E9.D14]] Voirie : Places et promenades. Projet de remaniement de l'Esplanade 1889
 - 1889-1890 : [[1D 46]] 3 septembre 1889-5 décembre 1890.
 - 1889-1894 : [[2H 6]] 1889, 1891-1894.
 - 1889-1895 : [[2D 20]] 11 mai 1889-9 avril 1895.
+- 1889-1895 : [[C15.E4.D14]] Eclairage : Mémoires 1889 à 1893, 1895
 - 1889-1896 : [[1K 290]] Elections au Conseil d'arrondissement des 28 juillet et 4 août 1889 : correspondance électorale, procès-verbal des…
 - 1889-1900 : [[2F 19]] Expositions universelles : comité départemental, membres de la localité (1889-1900) ; exposition universelle : banquet…
+- 1889-1901 : [[C6.E4.D11]] Etablissements charitables (2 dossiers)
+- 1889-1925 : [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers)
+- 1889-1931 : [[C14.E8.D10]] Bâtiments & edifices communaux ; Halles & marches (4 dossiers)
+- 1889-1941 : [[C25.E1.D7]] Bâtiments & edifices communaux : Collège Technique (École pratique de commerce et d'industrie) Devis, plans, minutes, projets divers 1889 / 1941
+- 1889-1947 : [[C25.E4.D11]] Eaux : Eau potable, conduite d'Issanka, Plans, nouvelle alimentation d'eau, canalisation, station de pompage provisoire et Balaruc, réparation du siphon du…
 
 ## 1890
 
@@ -782,50 +1090,102 @@ tags:
 - 1890 : [[2E 157]] 1890.
 - 1890 : [[2E 352]] 1890.
 - 1890 : [[2E 550]] 1890.
+- 1890 : [[C25.E2.D3]] Voirie : Chemin rural N° 1 à 9 (1890)
 - 1890-1891 : [[1D 47]] 5 décembre 1890-29 décembre 1891.
 - 1890-1891 : [[2K 16]] Demandes d'emploi : bureaux de la mairie, cantonniers, travaux publics, concierges, police...
+- 1890-1892 : [[C12.E2.D11]] Fêtes reception ceremonies : Fête locale 1890 à 1892
+- 1890-1892 : [[C15.E2.D13]] Police municipale : Années 1890 à 1892
 - 1890-1895 : [[2D 192]] 14 mai 1890-1er février 1895.
+- 1890-1895 : [[C3.E2.D6]] Theatre : Saison 1890 à 1895
 - 1890-1903 : [[1K 493]] Listes des électeurs : tonneliers en vieux, rabatteurs et soutireurs, cordonniers, bourreliers, boulangers, chapeliers,…
 - 1890-1906 : [[8E 9]] Dossiers de naturalisations.
 - 1890-1909 : [[2K 100]] Personnel communal : nominations.
 - 1890-1911 : [[8E 1]] 1890-1911.
 - 1890-1911 : [[8E 6]] 1890-1911.
+- 1890-1922 : [[C3.E4.D5]] Theatre ; Theatre municipal (3 dossiers)
 - 1890-1948 : [[8E 1-4]] Répertoires de naturalisations.
+- 1890-2016 : [[C9.E2.D9]] Voirie : Chemin vicinal ordinaire N° 1. Tableau des offres d'indemnités aux propriétaires et copie des jugements 1890 [Manquant le 17 novembre 2016]
 - 1891 : [[1D 160]] 1891.
 - 1891 : [[1F 49]] 1891.
 - 1891 : [[2E 158]] 1891.
 - 1891 : [[2E 353]] 1891.
 - 1891 : [[2E 551]] 1891.
 - 1891 : [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie
+- 1891 : [[C11.E1.D9]] Eclairage : Demande d'autorisation de construire des lignes pour l'éclairage électrique des particuliers 1891
+- 1891 : [[C3.E7.D16]] Bâtiments & edifices communaux : Bourse du Travail Construction, adjudication des travaux 1891
 - 1891-1892 : [[1D 48]] 20 janvier 1891-24 octobre 1892.
+- 1891-1892 : [[C9.E9.D18]] Hygiene publique / voirie : Construction d'un égout dans les rues contournant les Halles. adjudication 1891 / 1892
+- 1891-1896 : [[C11.E2.D24]] Eaux : Adduction d'eau. Entreprise Thorraud. Expropriation. Acquisition des machines Bermond 1891-1896
+- 1891-1897 : [[C9.E4.D14]] Hygiene publique : Établissements dangereux et insalubres : Dépôt d'hydrocarbures 1891 à 1897
+- 1891-1903 : [[Série R, boîte 29]] Harmonie de Cette : correspondance : concours de musique, fêtes… (1891-1903)
+- 1891-1904 : [[C7.E1.D15]] Voirie (3 dossiers)
+- 1891-1907 : [[C3.E7.D14]] Beaux arts : Musée : Années 1894 / 1907 Catalogue Musée 1891
 - 1891-1909 : [[2H 14]] 1891-1909.
+- 1891-1912 : [[C10.E2.D9]] Voirie : Années 1891 à 1912
+- 1891-1913 : [[C9.E3.D4]] Hygiene publique (3 dossiers)
 - 1891-1922 : [[3G 16]] Affiches concernant les vérifications des poids et mesures.
+- 1891-1928 : [[C14.E9.D1]] Voirie (5 dossiers)
 - 1892 : [[1D 161]] 1892.
 - 1892 : [[2E 159]] 1892.
 - 1892 : [[2E 354]] 1892.
 - 1892 : [[2E 552]] 1892.
 - 1892 : [[3D 104]] Situation financière de la ville au 21 juillet 1892.
+- 1892 : [[C9.E9.D10]] Voirie : Chemins vicinaux et ruraux : Année 1892
 - 1892-1893 : [[1D 49]] 24 octobre 1892-10 novembre 1893.
 - 1892-1893 : [[2K 17]] Demandes d'emploi : concierges, octroi, police, gardes, cantonniers, travaux publics, appariteurs, eaux et citernes,…
+- 1892-1895 : [[C13.E1.D12]] Instruction publique : Correspondance comptabilité collège 1892 à 1895
+- 1892-1895 : [[C13.E3.D6]] Instruction publique (2 dossiers)
+- 1892-1896 : [[C9.E7.D2]] Biens communaux (2 dossiers)
 - 1892-1898 : [[7F 29]] Fédération des Chambres syndicales.
+- 1892-1898 : [[C13.E2.D4]] Instruction publique (2 dossiers)
+- 1892-1901 : [[C11.E10.D25]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (3 dossiers)
+- 1892-1901 : [[C15.E4.D1]] Hygiene publique : Établissements insalubres (Vacheries, porcheries) 1892 à 1901
+- 1892-1902 : [[C10.E2.D10]] Voirie (2 dossiers)
 - 1892-1903 : [[2F 13]] 1892-1903 dont bourse du commerce (1899)
+- 1892-1923 : [[C25.E2.D2]] Voirie : Chemin vicinaux & ruraux : N° 3, 73, 13, 7, 72 (ancien C9.E2.D1) Chemins ruraux : N° 77, 71, 8, 44 (ancien C9.E1.D14) Chemins ruraux : N° 30, 70…
 - 1892-1926 : [[31J 2]] 11 Partitions musicales diverses harmonie de Cette
 - 1892-1939 : [[3F 12]] Statistique agricole décennale (1892) ; crise viticole (1907) ; démission du Conseil municipal par suite de la crise…
+- 1892-1941 : [[C6.E5.D8]] Tramways electriques (9 dossiers)
+- 1892-1966 : [[C9.E9.D6]] Voirie (2 dossiers)
 - 1893 : [[1D 162]] 1893.
 - 1893 : [[2E 160]] 1893.
 - 1893 : [[2E 355]] 1893.
 - 1893 : [[2E 553]] 1893.
+- 1893-1894 : [[Série R, registre 14]] Registre : état des élèves, examens (1893-1894)
 - 1893-1895 : [[1D 50]] 24 novembre 1893-8 avril 1895.
+- 1893-1895 : [[C13.E1.D5]] Fêtes reception ceremonies : Fête locale 1893 à 1895
+- 1893-1895 : [[C15.E3.D2]] Police municipale : Années 1893 à 1895 Manque année 1893 & 1894 dans carton
+- 1893-1898 : [[C3.E7.D15]] Bâtiments & edifices communaux : Bourse du Travail Projet de construction 1893 / 1897 / 1898 + Plan 1893
 - 1893-1902 : [[2E 19]] Table de naissances, mariages et décès.
+- 1893-1903 : [[C14.E6.D7]] Etablissements charitables : HÔPITAL : Projet de construction d'une buanderie 1893. Projet de sanatorium 1901 / 1903 Projet d'agrandissement 1893
+- 1893-1908 : [[C3.E8.D18]] Domaines (3 dossiers)
 - 1893-1920 : [[3G 11]] Correspondance
+- 1893-1922 : [[C25.E2.D9]] Voirie : Chemins ruraux N° : 33, 38, 83, 84, 32, 30, 39, 34, 31, 88. Chemins ruraux N° : 18, 78, 79, 27, 28, 29, 31, 38, 83, 84, 39. 1893 – 1922
+- 1893-1925 : [[C13.E3.D10]] Instruction publique (5 dossiers)
 - 1893-1933 : [[2H 15]] 1893-1904, 1906-1907, 1909-1912, 1914, 1922-1927, 1930-1933.
+- 1893-1966 : [[C9.E6.D23]] Voirie (2 dossiers)
 - 1894 : [[2E 161]] 1894.
 - 1894 : [[2E 356]] 1894.
 - 1894 : [[2E 554]] 1894.
+- 1894 : [[C11.E3.D3]] Eaux : Projet de construction et d'immersion d'un siphon au Pont Régy 1894
+- 1894 : [[C15.E2.D14]] Police municipale : Année 1894
+- 1894 : [[C9.E7.D12]] Souscriptions secours : Souscription publique pour l'achat d'une couronne pour les obsèques du Président Carnot. Achat d'un buste du Président pour le Musée…
 - 1894-1895 : [[1K 328]] Elections municipales complémentaires des 12 et 19 août 1894 : tableau rectificatif des électeurs de la commune,…
+- 1894-1896 : [[C15.E6.D10]] Voirie : Entretien des rues : années 1894 à 1896
+- 1894-1897 : [[C13.E2.D15]] Instruction publique : Cours secondaires – années 1894 à 1897
+- 1894-1899 : [[C15.E7.D3]] Voirie : Places & promenades : Années 1894 à 1896 – 1898 à 1899.
+- 1894-1899 : [[C2.E9.D7]] Bâtiments & edifices communaux ; Hygiene publique ; Postes telegraphes … (5 dossiers)
+- 1894-1901 : [[C13.E1.D13]] Instruction publique : Collège : traité constitutif 1894 à 1901
+- 1894-1903 : [[C17.E7.D4]] Poids public (2 dossiers)
+- 1894-1904 : [[C9.E7.D3]] Biens communaux (3 dossiers)
 - 1894-1906 : [[2D 118]] 1894-1906.
+- 1894-1906 : [[C15.E7.D10]] Voirie : Location de chaises : 1894 – 1903 – 1906
+- 1894-1908 : [[C13.E5.D4]] Mutualite : Secours mutuels : années 1894 à 1908
 - 1894-1911 : [[1K 494]] Installations des présidents et vice-présidents au Conseil des Prud’hommes, révisions des listes des électeurs,…
+- 1894-1920 : [[C11.E9.D29]] Postes telegraphes (7 dossiers)
+- 1894-1922 : [[C3.E4.D6]] Spectacles concerts (3 dossiers)
 - 1894-1995 : [[32J 44]] Plans et guides pratique de Sète office du tourisme : 1929,1960,1966, 1969, 1972-1979, 1981, 1982,1984, 1991,…
+- 1894-2017 : [[C9.E6.D27]] Cultes : Années 1894 à 1900 Manquant le 03 mai 2017
 - 1895 : [[18Fi 130]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
 - 1895 : [[1D 163]] Janvier à octobre 1895.
 - 1895 : [[1D 164]] Octobre à décembre 1895.
@@ -833,9 +1193,18 @@ tags:
 - 1895 : [[2E 357]] 1895.
 - 1895 : [[2E 555]] 1895.
 - 1895-1896 : [[1D 51]] 21 mai 1895-8 août 1896.
+- 1895-1896 : [[C10.E2.D13]] Voirie : Ventes : terrains de la Butte Ronde 1895 / 1896
+- 1895-1899 : [[C7.E4.D2]] Biens communaux : Location de terrains Butte Ronde 1895 / 1899
+- 1895-1900 : [[C3.E2.D7]] Theatre : Saison 1895 à 1900
 - 1895-1901 : [[2D 193]] 1er février 1895-1er juillet 1901.
 - 1895-1901 : [[2D 21]] 11 avril 1895-28 mai 1901.
 - 1895-1902 : [[2H 7]] 1895-1902.
+- 1895-1910 : [[C13.E3.D8]] Instruction publique (2 dossiers)
+- 1895-1913 : [[C13.E5.D11]] Instruction publique : Écoles primaires : Distribution des prix : 1895 – 1897 – 1901 à 1909 & 1913
+- 1895-1916 : [[C7.E2.D14]] Hygiene publique ; Voirie (2 dossiers)
+- 1895-1918 : [[C12.E3.D6]] Fêtes reception ceremonies : Fête nationale années 1895 à 1906, 1909 à 1914, 1916 à 1918
+- 1895-1919 : [[C7.E1.D8]] Beaux arts (3 dossiers)
+- 1895-1925 : [[Série non identifiée, chemise 45]] Assistance publique : protection des enfants du 1er âge… (2 dossiers)
 - 1895-1993 : [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc
 - 1896 : [[18Fi 131]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
 - 1896 : [[1D 165]] Janvier à novembre 1896.
@@ -846,19 +1215,41 @@ tags:
 - 1896 : [[3D 119]] Administration municipale : correspondance
 - 1896-1897 : [[1D 166]] Novembre 1896 à décembre 1897.
 - 1896-1897 : [[1D 52]] 8 août 1896-29 septembre 1897.
+- 1896-1897 : [[C13.E1.D6]] Fêtes reception ceremonies : Fête locale 1896 – 1897
+- 1896-1899 : [[C6.E6.D2]] Tramways electriques (5 dossiers)
+- 1896-1900 : [[C13.E1.D8]] Instruction publique : Collège : correspondance – comptabilité 1896 – 1900
 - 1896-1901 : [[2K 18]] Demandes d'emploi : police, tramways, concierges, bureaux de la mairie, gardes, service des eaux…
+- 1896-1902 : [[C13.E5.D6]] Mutualite : Sociétés diverses de secours mutuels : Années 1896 à 1902
+- 1896-1903 : [[C11.E5.D39]] Travaux publics : Années 1896 à 1903
+- 1896-1905 : [[C15.E9.D9]] Eclairage : Mémoires de 1896 à 1905
 - 1896-1911 : [[1G 15-18]] 1G 15* Références n°1 à 1200
+- 1896-1914 : [[Série R, boîte 8]] Sète-station climatique : demande de classement, correspondance et rapports divers, séances officieuses du Conseil municipal, correspondance avec les…
+- 1896-1918 : [[C3.E1.D10]] Theatre : Correspondance diverse 1896 – 1899 – 1901 à 1903 – 1907 – 1909 – 1911 & 1912 – 1915 à 1918
+- 1896-1923 : [[C7.E9.D23]] Eaux : Avances pour canalisations 1896 à 1923
+- 1896-1926 : [[Série R, registre 16]] Registre : état des élèves de l'Ecole Nationale de musique, concours (1896-1926)
 - 1896-1939 : [[2H 16]] Liste des exemptés et réformés des classes 1896-1914, ajournés des classes 1904-1912, exemptés et ajournés des classes…
 - 1896-1958 : [[3K 9]] Médaille d’honneur communale : attributions (1921-1930) ; personnel communal : remises de la médaille d’honneur…
+- 1896-1962 : [[C13.E4.D5]] Oeuvres sociales ; Urbanisme (5 dossiers)
 - 1896-1963 : [[7H 10]] Association du Groupe des combattants 1870-1871 de Cette (1896-1897) ; association Rhin et Danube (1948, 1951) ;…
+- 1896-1966 : [[C9.E1.D14]] Voirie (2 dossiers)
 - 1896-1978 : [[3D 119-122, 133-146]] Cabinet du Maire et adjoints 155-163
 - 1897 : [[18Fi 129]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
 - 1897 : [[18Fi 36]] Ville de Cette – Projet de construction d'un théâtre – Façade principale – Architecte de la Ville GOUR
 - 1897 : [[2E 164]] 1897.
 - 1897 : [[2E 359]] 1897.
 - 1897 : [[2E 557]] 1897.
+- 1897 : [[C7.E1.D29]] Halles & marches : Création d'un marché aux fleurs 1897
 - 1897-1899 : [[1D 53]] 29 septembre 1897-3 février 1899.
+- 1897-1899 : [[C15.E3.D3]] Police municipale : Années 1897 à 1899
+- 1897-1903 : [[C9.E6.D11]] Biens communaux : Année 1897 à 1903
+- 1897-1904 : [[C13.E2.D5]] Instruction publique : Écoles nationales - Bourses années 1897 à 1904
+- 1897-1904 : [[C13.E3.D9]] Instruction publique : Écoles primaires : Années 1897 à 1904
+- 1897-1905 : [[C9.E3.D2]] Hygiene publique : Envoi de malades à l'institut antirabique Pasteur 1897, 1899 à 1905
+- 1897-1907 : [[C11.E3.D5]] Eaux : Achat d'un nouveau bateau citerne 1897-1899 Vente du bateau Geisha 1907. Pétition pour l'établissement d'une borne fontaine au quartier des eaux…
+- 1897-1914 : [[C12.E3.D4]] Fêtes reception ceremonies : Fête du Travail 1897 à 1914
 - 1897-1925 : [[1D 643]] 1897-1925.
+- 1897-1927 : [[C11.E5.D32]] Voirie (2 dossiers)
+- 1897-1930 : [[C25.E9.D4]] Theatre municipal : Installation sonnerie électrique, paratonnerre, menuiserie, électricité aérienne pour tramways, revêtement en marbre pour escaliers, projet…
 - 1897-1953 : [[2F 20]] Projet d'exposition internationale industrielle et commerciale à Cette (1897) ; exposition de chrysanthèmes et fleurs…
 - 1898 : [[1D 167]] 1898.
 - 1898 : [[1Fi 845]] Les Joûtes
@@ -867,18 +1258,52 @@ tags:
 - 1898 : [[2E 360]] 1898.
 - 1898 : [[2E 558]] 1898.
 - 1898 : [[7Fi 1]] 1 tirage photographique sur papier à partie d'une photographie stéréoscopique sur plaque de verre 8,6 X 16,9 cm…
+- 1898 : [[C11.E3.D14]] Poids public : Installation d'un pont à bascule à l'abattoir 1898
+- 1898 : [[C3.E2.D11]] Bâtiments & edifices communaux / theatre municipal : Théâtre municipal (construction 1898) Travaux supplémentaires Charpente, Zinguerie, Menuiserie,…
+- 1898 : [[C3.E3.D10]] Bâtiments & edifices communaux / theatre municipal : Théâtre municipal Adjudication : 1er lot : Maçonnerie 1898
+- 1898 : [[C3.E3.D11]] Bâtiments & edifices communaux ; Theatre municipal (7 dossiers)
+- 1898 : [[C3.E3.D12]] Bâtiments & edifices communaux / theatre municipal : Théâtre municipal : (construction) 1898 Travaux de sculpture Éclairage électrique Décoration scénique…
+- 1898 : [[C3.E3.D9]] Bâtiments & edifices communaux / theatre municipal : Théâtre municipal (construction) Plans, Devis général, Rapports 1898
+- 1898 : [[C3.E8.D8]] Accidents du travail : Loi du 9 avril 1898 sur les accidents du travail
+- 1898-1899 : [[C13.E1.D7]] Fêtes reception ceremonies : Fête locale 1898 / 1899
+- 1898-1901 : [[C11.E2.D6]] Biens communaux (3 dossiers)
+- 1898-1902 : [[C9.E7.D5]] Biens communaux (3 dossiers)
+- 1898-1904 : [[C25.E9.D1]] Theatre municipal : 7ème lot : peinture vitrerie 6ème lot : serrurerie 5ème lot : menuiserie 4ème lot : zinguerie 1898 – 1904
+- 1898-1904 : [[C25.E9.D3]] Theatre municipal : Plans divers & devis. Lettres, croquis divers 1898 – 1904
 - 1898-1905 : [[1K 244]] Elections au Conseil général du 31 juillet 1898 : tableau rectificatif de la liste des électeurs de la commune,…
+- 1898-1905 : [[C3.E8.D20]] Bâtiments & edifices communaux ; Biens communaux (2 dossiers)
 - 1898-1910 : [[1K 162]] Elections législatives du 8 mai 1898 : affiches, correspondance et matériel électoral, procès-verbaux des opérations de…
+- 1898-1914 : [[C13.E8.D12]] Instruction publique : Distribution des prix : 1898 – 1904 – 1912 à 1914
+- 1898-1917 : [[C13.E4.D1]] Instruction publique : Collège : fourniture de livres classiques. Années 1898 – 1901- 1902- 1907- 1911 à 1917
+- 1898-1920 : [[C6.E4.D4]] Etablissements charitables (6 dossiers)
 - 1898-1924 : [[7F 38]] Syndicats dissous (1898-1924) ; conflits entre les syndicats ouvriers (1913).
+- 1898-1928 : [[C15.E5.D5]] Mutualite (3 dossiers)
+- 1898-1947 : [[C25.E9.D2]] Theatre municipal : Chauffage et ventilation, pompe à incendie, Correspondance, plans : 1898 – 1947
+- 1898-1949 : [[C13.E4.D10]] Jeux kursaal (6 dossiers)
 - 1899 : [[1D 168]] 3 février-20 juillet 1899.
 - 1899 : [[1D 169]] Août à décembre 1899.
 - 1899 : [[1Fi 844]] Le Fort St-Pierre
 - 1899 : [[2E 166]] 1899.
 - 1899 : [[2E 361]] 1899.
 - 1899 : [[2E 559]] 1899.
+- 1899 : [[C11.E7.D21]] Bâtiments & edifices communaux : Agrandissement École Renaissance 1899
 - 1899-1900 : [[1D 54]] 3 février 1899-13 juillet 1900.
+- 1899-1902 : [[C13.E4.D9]] Bâtiments & edifices communaux ; Instruction publique (2 dossiers)
 - 1899-1903 : [[1K 449]] Elections au Tribunal de Commerce.
+- 1899-1903 : [[C13.E2.D14]] Instruction publique : Cours secondaires – années 1899 à 1903
+- 1899-1903 : [[C13.E2.D18]] Instruction publique : École pratique : années 1899 à 1903
 - 1899-1904 : [[7F 36]] Statuts de divers syndicats.
 - 1899-1904 : [[7F 37]] Statuts de divers syndicats.
+- 1899-1905 : [[C9.E1.D6]] Souscriptions secours : Demande de souscription pour l'érection de divers monuments 1899 / 1905
+- 1899-1907 : [[C11.E7.D12]] Travaux publics ; Voirie (2 dossiers)
+- 1899-1908 : [[C13.E2.D19]] Instruction publique : École pratique : Directeurs 1899 à 1908
 - 1899-1909 : [[7F 46]] Election au Conseil Supérieur du Travail
+- 1899-1911 : [[Série R, boîte 3]] Station zoologique… (2 dossiers)
+- 1899-1916 : [[C7.E2.D15]] Voirie : Dossiers travaux publics : 1899 à 1916
 - 1899-1919 : [[2F 21]] Vins
+- 1899-1919 : [[C11.E9.D6]] Eaux ; Fêtes reception ceremonies (2 dossiers)
+- 1899-1919 : [[C7.E2.D13]] Hygiene publique ; Voirie (2 dossiers)
+- 1899-1921 : [[C11.E6.D4]] Mutualite : Secours mutuels – Coopératives - Correspondance 1899 / 1921
+- 1899-1924 : [[C6.E6.D3]] Tramways electriques (6 dossiers)
+- 1899-1930 : [[C7.E4.D13]] Voirie : Dossiers travaux publics : 1899 – 1923 à 1930
+- 1899-1946 : [[Série R, registre 13]] Registre : procès verbaux de la commission administrative de l'Ecole Nationale de Musique, budget, subvention de l'Etat et de la Ville (1899-1946)

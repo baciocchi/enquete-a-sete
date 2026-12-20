@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 235
+nb_cotes: 272
 tags:
   - index/matière
 ---
@@ -245,6 +245,43 @@ tags:
 - [[32J 44]] Plans et guides pratique de Sète office du tourisme : 1929,1960,1966, 1969, 1972-1979, 1981, 1982,1984, 1991,… (1894-1995)
 - [[32J 57]] Plan de Cette vers 1840 plan 16 copies, 21 x 29.7
 - [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d (1974-2000)
+- [[C3.E4.D6]] Spectacles concerts (3 dossiers) (1894-1922)
+- [[C3.E8.D2]] Hygiene publique (8 dossiers) (1907-1917)
+- [[C3.E8.D16]] Domaines : Plages : Bains de mer 1862 à 1867 1875 / 1876 – 1907 / 1912 (1862-1912)
+- [[C3.E8.D18]] Domaines (3 dossiers) (1893-1908)
+- [[C6.E2.D2]] Associations (10 dossiers) (1872-1899)
+- [[C6.E2.D3]] Associations (7 dossiers) (1872-1899)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C6.E6.D10]] Hygiene publique ; Instruction publique ; Port de sete (3 dossiers) (1949-1960)
+- [[C6.E9.D9]] Domaines ; Port de sete (2 dossiers) (1878-1958)
+- [[C9.E4.D5]] Domaines ; Poids public (6 dossiers) (1920-1960)
+- [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers) (1928-1960)
+- [[C11.E4.D3]] Instruction publique (3 dossiers) (1943-1954)
+- [[C11.E7.D1]] Constructions ; Immeubles menaçant ruines ; Urbanisme … (7 dossiers) (1952-1962)
+- [[C11.E8.D9]] Domaines : Plages : Correspondance – affaires diverses- Concessions et autorisations Années 1959 à 1965. Arrêté préfectoral du 22 / 07 / 1964, interdisant les… (1959-1965)
+- [[C11.E8.D11]] Police (6 dossiers) (1952-1959)
+- [[C11.E9.D36]] Colonies de vacances ; Urbanisme (4 dossiers) (1910-1950)
+- [[C13.E4.D5]] Oeuvres sociales ; Urbanisme (5 dossiers) (1896-1962)
+- [[C13.E7.D1]] Associations ; Hygiene publique ; Office municipal du tourisme … (7 dossiers) (1946-1962)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E4.D7]] Hygiene publique (2 dossiers) (1902-1930)
+- [[C19.E9.D10]] Domaines ; Port de sete (3 dossiers) (1941-1955)
+- [[C20.E4.D10]] Domaines : Plages : Années 1831 à 1858 (1831-1858)
+- [[C26.E11.D1]] Bâtiments & edifices communaux ; Voirie (2 dossiers) (1958-1965)
+- [[C26.E11.D17]] Voirie : WC : propriété Di Schino. 1 chemise Kiosque. 1 chemise places et promenades, jeu de ballon. WC place Aristide Briand. Correspondance. Location de…
+- [[C26.E11.D30]] Police locale ; Sinistrés (2 dossiers) (1955-1960)
+- [[C26.E11.D33]] Associations ; Bâtiments & edifices communaux (2 dossiers)
+- [[C26.E11.D34]] Port de sete : Projet de complexe portuaire et balnéaire du Lazaret. 1 dossier, 9 palans, 7 notices de présentation de l'avant projet. Architecte J. Lecouteur…
+- [[C26.E11.D36]] Office municipal du tourisme : 7 chemises de l'Office Municipal du Tourisme 1 chemise Syndicat d'Initiative 1 chemise Tourisme
+- [[2W 62]] Sète : station touristique balnéaire (1969-1976) (1969-1976)
+- [[2W 90]] Tourisme : correspondance (1939-1961) ; comité touristique de la Corniche (1958) (1939-1961) (1939-1961)
+- [[Documents divers, chemise 164]] Marchés publics – Assainissement quartier de la Plagette – Pointe Longue de la Bordigue (1975-1977) (1975-1977)
+- [[Questions (sans cote)]] Campings municipaux : convention d'exploitation entre la Ville de Sète et l'association «… (3 dossiers) (1965-1984)
+- [[Série R, boîte 8]] Sète-station climatique : demande de classement, correspondance et rapports divers, séances officieuses du Conseil municipal, correspondance avec les… (1896-1914)
+- [[Série R, boîte 9]] Sète-station climatique : enquête sur la demande de classement, vœux divers tendant à la reconnaissance, correspondance et divers (1910-1949) (1910-1949)
+- [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,… (1983)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
 
 ## Mes annotations
 

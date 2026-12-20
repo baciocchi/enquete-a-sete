@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 83
+nb_cotes: 122
 tags:
   - index/matière
 ---
@@ -93,6 +93,45 @@ tags:
 - [[32J 21]] Études de monsieur A
 - [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[C3.E8.D1]] Hygiene publique : Bureau d'hygiène : années 1907, 1909, 1914, 1915, & 1918 (1907-1918)
+- [[C3.E8.D2]] Hygiene publique (8 dossiers) (1907-1917)
+- [[C4.E2.D1]] Assistance (2 dossiers) (1885-1944)
+- [[C6.E4.D5]] Etablissements charitables (7 dossiers) (1920-1938)
+- [[C6.E4.D8]] Etablissements charitables (7 dossiers) (1910-1928)
+- [[C6.E4.D17]] Etablissements charitables (2 dossiers) (1838-1895)
+- [[C7.E1.D4]] Hygiene publique (24 dossiers) (1868-1913)
+- [[C7.E1.D5]] Hygiene publique (4 dossiers) (1904-1929)
+- [[C7.E9.D9]] Cantines scolaires ; Etablissements charitables ; Instruction publique … (7 dossiers) (1939-2017)
+- [[C7.E10.D15]] Hygiene publique : Vaccinations 1920 à 1923 (1920-1923)
+- [[C7.E10.D16]] Hygiene publique : Vaccinations 1917 à 1919 (1917-1919)
+- [[C9.E3.D…]] Lazaret protestant : Correspondance au sujet d'une certaine acquisition 1963 (1963)
+- [[C9.E3.D3]] Hygiene publique : Bureau d'hygiène : Vaccination, revaccination 1910, 1912, 1913 (1910-1913)
+- [[C9.E4.D9]] Depot de fumier ; Hygiene publique (4 dossiers) (1864-1911)
+- [[C9.E4.D15]] Hygiene publique : Bureau d'hygiène 1910 / 1912 (1910-1912)
+- [[C9.E4.D18]] Hygiene publique (2 dossiers) (1875-1912)
+- [[C9.E4.D19]] Hygiene publique (2 dossiers) (1884-1907)
+- [[C9.E7.D14]] Hygiene publique (11 dossiers) (1920-1958)
+- [[C9.E9.D17]] Hygiene publique (5 dossiers) (1846-1885)
+- [[C11.E7.D3]] Eaux : Travaux d'établissement de canalisation aux Métairies, Rue Neuve du Nord, Rue Auriol, Lazaret 1881-1882 (1881-1882)
+- [[C13.E8.D7]] Hygiene publique (2 dossiers) (1920-1925)
+- [[C13.E8.D20]] Biens communaux ; Voirie (3 dossiers) (1864-1911)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C15.E4.D5]] Hygiene publique : Vaccinations 1924 à 1925 (1924-1925)
+- [[C15.E4.D6]] Hygiene publique : Vaccinations 1926 à 1929 (1926-1929)
+- [[C15.E4.D7]] Hygiene publique (2 dossiers) (1902-1930)
+- [[C15.E8.D2]] Hygiene publique : Bureau d'hygiène : comptabilité 1910 à 1925 (1910-1925)
+- [[C15.E8.D3]] Hygiene publique : Bureau d'hygiène : comptabilité 1926 à 1929 (1926-1929)
+- [[C17.E5.D8]] Voirie (11 dossiers) (1870-1887)
+- [[C17.E5.D12]] Voirie (3 dossiers) (1869-1899)
+- [[C17.E6.D6]] Hygiene publique (4 dossiers) (1876-1932)
+- [[C17.E7.D5]] Bâtiments & edifices communaux ; Entrepôt reel des douanes ; Etablissements charitables (5 dossiers) (1840-1930)
+- [[C18.E8.D5]] Hygiene publique (7 dossiers) (1849-1938)
+- [[C23.E2.D5]] Administration ; Associations ; Colonies de vacances … (18 dossiers) (1913-1955)
+- [[C25.E3.D10]] Assainissement : Chemise N° 8 : normalisations, cartes industrielles, microfilms... Chemise N° 9 : Assainissement, hygiène, fosses septiques... Chemise N° 10 :… (1940-1950)
+- [[C26.E11.D22]] Port de sete : Aménagement du port de pêche, construction d'une criée. Suppression du bâtiment de la Santé (dossier complet avec plan) Criée aux poissons.…
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[C26.E11.D34]] Port de sete : Projet de complexe portuaire et balnéaire du Lazaret. 1 dossier, 9 palans, 7 notices de présentation de l'avant projet. Architecte J. Lecouteur…
+- [[Meuble à plans 4, tiroir 8]] Plans de la Ville de Sète (intitulé… (9 dossiers) (1848-1888)
 
 ## Mes annotations
 

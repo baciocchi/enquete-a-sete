@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 69
+nb_cotes: 76
 tags:
   - index/lieu
 ---
@@ -79,6 +79,13 @@ tags:
 - [[32J 45]] F (1971-1995)
 - [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d (1974-2000)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
+- [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers) (1856-1894)
+- [[C9.E2.D4]] Voirie : Projet de construction de la partie du chemin rural N° 1, comprise entre Ramassis et le chemin rural de Sète à Agde. Enquête 1886. [Dossier pris par… (1886-2016)
+- [[C9.E2.D11]] Voirie (4 dossiers) (1839-1866)
+- [[C11.E10.D12]] Fêtes reception ceremonies (2 dossiers) (1927)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C26.E11.D10]] Voirie : PONTS : Reconstruction et aménagement des ponts : Pont Neuf, aménagement du pont Sadi Carnot, Pont de la Gare (correspondance et presse), Pont d'Agde… (1960-1979)
+- [[C26.E11.D28]] Eaux : '-Syndicat du Bas Rhône Languedoc : PV de réunions Adhésion des communes d'Agde, Frontignan, Pignan, Fabrègues, Balaruc, & Murviel les Montpelliers.… (1955-1974)
 
 ## Mes annotations
 

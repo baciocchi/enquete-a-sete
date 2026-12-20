@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 6
+nb_cotes: 7
 tags:
   - index/lieu
 ---
@@ -16,6 +16,7 @@ tags:
 - [[24Fi 47]] Plan Abri 7 boulevard de l'Hospice Propriétaire M ([1940])
 - [[24Fi 48]] Plan tranchée abri boulevard de l'Hospice (1939)
 - [[24Fi 55]] Plan Abri 18 rue des Postes et 1 boulevard de l'Hospice ([1940])
+- [[Meuble à plans 4, tiroir 8]] Plans de la Ville de Sète (intitulé… (9 dossiers) (1848-1888)
 
 ## Mes annotations
 

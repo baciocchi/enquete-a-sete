@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 15
+nb_cotes: 31
 tags:
   - index/lieu
 ---
@@ -25,6 +25,22 @@ tags:
 - [[24Fi 64]] Construction d'un abri souterrain Usine quai des Moulins (1939)
 - [[24Fi 65]] Construction d'un abri souterrain Usine du quai des Moulins (1939)
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C7.E9.D20]] Eaux (2 dossiers) (1920-1921)
+- [[C9.E2.D1]] Voirie (3 dossiers) (1917-2016)
+- [[C9.E7.D3]] Biens communaux (3 dossiers) (1894-1904)
+- [[C9.E8.D3]] Associations ; Port de sete ; Sports … (4 dossiers) (1903-1964)
+- [[C11.E4.D11]] Eaux (10 dossiers) (1914-1951)
+- [[C11.E5.D4]] Achats ; Bâtiments & edifices communaux ; Baux … (7 dossiers) (1929-1954)
+- [[C11.E6.D33]] Bâtiments & edifices communaux (3 dossiers) (1934-1935)
+- [[C11.E9.D3]] Bâtiments & edifices communaux ; Instruction publique (4 dossiers) (1903-1906)
+- [[C13.E8.D16]] Eaux (3 dossiers) (1910-1920)
+- [[C15.E2.D15]] Voirie : Réparation de la passerelle du quai des Moulins 1921 (1921)
+- [[C20.E4.D4]] Reconstruction ; Urbanisme ; Voirie (8 dossiers) (1929-1960)
+- [[C25.E5.D3]] Eclairage electrique : Réseau Concession Communale : E.D.F. avis de branchements...(Métairies, Triolet, Caserne Vauban, Pointe Courte, Pointe Longue, Quai des… (1962-1963)
+- [[Versement des Services techniques, boîte 6]] Echange de terrain entre la Ville de Sète et l'Electricité de France au quai des Moulins… (3 dossiers) (1936-1959)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[Versement des Services techniques, chemise 2]] Usine hydraulique du quai des Moulins : construction d'un logement de fonction : devis, situations, pièces écrites… (1947-1976) (1947-1976)
 
 ## Mes annotations
 

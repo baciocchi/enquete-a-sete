@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 185
+nb_cotes: 194
 tags:
   - index/matière
 ---
@@ -195,6 +195,15 @@ tags:
 - [[34J 3]] 4 Albums de coupure de presse sur Jacques ROURÉ, photos, copie d'un courrier 1984-2004 d'Agnès VARDA du 27/11/1956,…
 - [[34J 4]] Albums de coupures de presse et divers : - 2 albums de coupures de presse, photos, courriers pour le livre « Paix des… (1976-1979)
 - [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,… (1958-1993)
+- [[C5.E4.D4]] Eaux : Cie national d'aménagement des Régions du bas Rhône et du Languedoc 01. Revues. Important : Dossier provenant du Cabinet du Secrétaire Général : il ne… (1965)
+- [[C9.E3.D15]] Fêtes reception ceremonies ; Theatre municipal ; Theatre de lamer (8 dossiers) (1921-1963)
+- [[C9.E7.D11]] Bâtiments & edifices communaux ; Eaux ; Ventes (5 dossiers) (1930-1958)
+- [[C26.E11.D10]] Voirie : PONTS : Reconstruction et aménagement des ponts : Pont Neuf, aménagement du pont Sadi Carnot, Pont de la Gare (correspondance et presse), Pont d'Agde… (1960-1979)
+- [[C26.E11.D11]] Bâtiments & edifices communaux ; Voirie (2 dossiers) (1965-1972)
+- [[C26.E11.D22]] Port de sete : Aménagement du port de pêche, construction d'une criée. Suppression du bâtiment de la Santé (dossier complet avec plan) Criée aux poissons.…
+- [[C26.E11.D34]] Port de sete : Projet de complexe portuaire et balnéaire du Lazaret. 1 dossier, 9 palans, 7 notices de présentation de l'avant projet. Architecte J. Lecouteur…
+- [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers) (1960-1979)
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
 
 ## Mes annotations
 

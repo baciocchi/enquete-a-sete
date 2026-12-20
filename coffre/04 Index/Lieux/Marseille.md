@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 10
+nb_cotes: 11
 tags:
   - index/lieu
 ---
@@ -20,6 +20,7 @@ tags:
 - [[17J 1]] Acte de vente notarié « Coulon-Guglielmi » pour la vente une pièce de terre au quartier de la Craque, le 31 mars 1884 ;… (1884-1966)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
 - [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995 (1963-1998)
+- [[C11.E9.D29]] Postes telegraphes (7 dossiers) (1894-1920)
 
 ## Mes annotations
 

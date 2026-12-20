@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 1218
+nb_cotes: 1222
 tags:
   - index/matière
 ---
@@ -1228,6 +1228,10 @@ tags:
 - [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995 (1963-1998)
 - [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
 - [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
+- [[C25.E4.D2]] Eaux : Projet d'assainissement : Pièce N° 3 : note de calculs Pièce N° 4 : Dessins Pièce N° 5 : Devis particulier Pièce N° 6 : Avant métré Pièce N° 7 :… (1933)
+- [[C26.E11.D20]] Bâtiments & edifices communaux : Musée Paul Valéry : 1 dossier (4 plans & notices) d'aménagement du Musée Paul Valéry-2 exemplaires 1 dossier (4 plans &… (1969-1971)
+- [[C26.E11.D25]] Bâtiments & edifices communaux : Transformation du Collège communal Paul Valéry en Collège National. Délibération du C.M. annulant une précédente délibération…
+- [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,… (1983)
 
 ## Mes annotations
 

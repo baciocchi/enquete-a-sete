@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 52
+nb_cotes: 69
 tags:
   - index/lieu
 ---
@@ -62,6 +62,23 @@ tags:
 - [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre (1987-1994)
 - [[5J 1]] 5J1-1 à 5J1-3 1-Une feuille dactylographiée (recto verso) de 27 x 21 cm, faisant état d’un récapitulatif de notes… (1862-1961)
 - [[14J 1]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Quartiers de la…
+- [[C2.E9.D8]] Bâtiments & edifices communaux ; Hygiene publique ; Voirie (6 dossiers) (1888-1894)
+- [[C7.E7.D16]] Voirie (3 dossiers) (1903-1929)
+- [[C9.E7.D1]] Voirie (2 dossiers) (1889)
+- [[C9.E8.D20]] Voirie (4 dossiers) (1843-1897)
+- [[C9.E9.D14]] Voirie : Places et promenades. Projet de remaniement de l'Esplanade 1889 (1889)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C11.E9.D31]] Tramways electriques ; Voirie (4 dossiers) (1861-1900)
+- [[C11.E10.D22]] Voirie (8 dossiers) (1860-1904)
+- [[C13.E8.D15]] Hygiene publique ; Justice ; Sports (3 dossiers) (1930-1947)
+- [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers) (1889-1925)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E7.D1]] Voirie (2 dossiers) (1887-1921)
+- [[C17.E5.D1]] Bâtiments & edifices communaux ; Voirie (6 dossiers) (1882-1905)
+- [[C17.E5.D8]] Voirie (11 dossiers) (1870-1887)
+- [[C17.E5.D12]] Voirie (3 dossiers) (1869-1899)
+- [[C23.E2.D5]] Administration ; Associations ; Colonies de vacances … (18 dossiers) (1913-1955)
+- [[C25.E2.D10]] Voirie : Projet d'aménagement d'une Esplanade, projet de construction d'une Esplanade. 1885 (1885)
 
 ## Mes annotations
 

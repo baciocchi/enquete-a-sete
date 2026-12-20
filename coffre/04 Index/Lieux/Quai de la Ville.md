@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 14
+nb_cotes: 15
 tags:
   - index/lieu
 ---
@@ -24,6 +24,7 @@ tags:
 - [[1Fi 906]] Hérault-204-CETTE, Promenade en canot, Quai de la Ville ([Colorisée-1905])
 - [[1Fi 923]] Hérault-204-CETTE, Promenade en canot, Quai de la Ville ([1905])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C11.E9.D29]] Postes telegraphes (7 dossiers) (1894-1920)
 
 ## Mes annotations
 

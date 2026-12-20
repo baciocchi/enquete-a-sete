@@ -109,5 +109,204 @@ Points relevés lors de la fusion des inventaires. Chaque fiche concernée a une
 - [[2K 113]] : date hors du groupe, dates 1971-1979 hors de celles du groupe 2K 91-115 (1982-1982)
 - [[2K 114]] : date hors du groupe, dates 1974-1979 hors de celles du groupe 2K 91-115 (1982-1982)
 - [[2K 115]] : date hors du groupe, dates 1978-1981 hors de celles du groupe 2K 91-115 (1982-1982)
+- [[C0.E3.D14]] : cote suspecte, casier 0 : probable erreur de saisie dans l'inventaire
+- [[C2.E3.D10]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C2.E9.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E1.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E2.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D10]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D12]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D13]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E3.D15]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E4.D2]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C3.E7.D7]] : cote corrigée ou incomplète, cote normalisée (source : « C3E7D7 »)
+- [[C3.E8.D27]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C5.E4.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C5.E4.D2]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C5.E4.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C6.E2.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C6.E3.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C6.E4.D4]] : cote corrigée ou incomplète, Cote normalisée (source : « C6.E4.D4. »)
+- [[C6.E6.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C6.E6.D11]] : cote corrigée ou incomplète, Cote normalisée (source : « C6.E6.D11. »)
+- [[C6.E9.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E1.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E1.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E1.D15]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E3.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E3.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E3.D15]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E4.D20]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E6.D15]] : cote corrigée ou incomplète, cote reconstituée d'après casier/étagère/dossier (source : « C7.E6.D15 (ou C11.E4.D27) »)
+- [[C7.E7.D23]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E8.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E8.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E8.D12]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E9.D3]] : cote corrigée ou incomplète, cote normalisée (source : « C7E9D3 »)
+- [[C7.E9.D5]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C7.E9.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E1.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E1.D12]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E1.D14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E2.D1]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E2.D2]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D3]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D4]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E2.D5]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D9]] : dossier manquant, dossier signalé manquant
+- [[C9.E2.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E3.D…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C9.E3.D… »)
+- [[C9.E3.D…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C9.E3.D13]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E3.D14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E3.D15]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E4.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E4.D12]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E4.D16]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E5.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E5.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E5.D13]] : cote corrigée ou incomplète, cote normalisée (source : « C9E5D13 »)
+- [[C9.E6.D17]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E6.D19]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E6.D20]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E6.D23]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E6.D32]] : cote corrigée ou incomplète, cote normalisée (source : « C9.E6.32 »)
+- [[C9.E7.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E7.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E7.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E7.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E7.D17]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E8.D2]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E8.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E8.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E8.D11]] : cote corrigée ou incomplète, Cote normalisée (source : « C9.E8.D11. »)
+- [[C9.E8.D13]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E8.D21]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E9.D6]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E9.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C9.E9.D18]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E1.D15]] : cote corrigée ou incomplète, Cote normalisée (source : « C11.E1.D15. »)
+- [[C11.E2.D14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E2.D23]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E4.D5]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E4.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E5.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E5.D3]] : cote corrigée ou incomplète, cote normalisée (source : « D11.E5.D3 »)
+- [[C11.E5.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E5.D13]] : cote corrigée ou incomplète, cote normalisée (source : « C11E5D13 »)
+- [[C11.E5.D38]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E6.D1…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C11.E6.D1… »)
+- [[C11.E6.D1…]] : cote corrigée ou incomplète, Cote possiblement coupée en bord de photo
+- [[C11.E6.D1…]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E6.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E6.D11]] : cote corrigée ou incomplète, Cote possiblement coupée en bord de photo
+- [[C11.E6.D12]] : cote corrigée ou incomplète, Cote possiblement coupée en bord de photo
+- [[C11.E6.D13]] : cote corrigée ou incomplète, Cote possiblement coupée en bord de photo
+- [[C11.E6.D14]] : cote corrigée ou incomplète, Cote possiblement coupée en bord de photo
+- [[C11.E7.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E9.D4]] : cote corrigée ou incomplète, cote normalisée (source : « C11E9D4 »)
+- [[C11.E9.D6]] : dossier manquant, dossier signalé manquant
+- [[C11.E9.D26]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E10.D6]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C11.E10.D6]] : cote corrigée ou incomplète, cote normalisée (source : « C11E10D6 »)
+- [[C12.E2.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E1.D5]] : cote corrigée ou incomplète, Cote normalisée (source : « C13.E1.D5. »)
+- [[C13.E2.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E2.D6]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E3.D1…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C13.E3.D1… »)
+- [[C13.E3.D1…]] : cote corrigée ou incomplète, Cote coupée à la prise de vue (« C13.E3.D1 » visible)
+- [[C13.E3.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E3.D12]] : cote corrigée ou incomplète, Cote coupée à la prise de vue (« C13.E3.D12 » probable)
+- [[C13.E3.D12]] : cote corrigée ou incomplète, Cote coupée à la prise de vue
+- [[C13.E3.D17]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E4.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E4.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E4.D10]] : cote corrigée ou incomplète, Cote imprimée « C13 .E4.D10 »
+- [[C13.E5.D…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C13.E5.D… »)
+- [[C13.E5.D…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C13.E5.D2…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C13.E5.D2… »)
+- [[C13.E5.D2…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C13.E5.D17]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E5.D21]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E6.D2]] : cote corrigée ou incomplète, Cote normalisée (source : « C13. E6. D2 »)
+- [[C13.E6.D5]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E6.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E7.D6]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E7.D20]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E7.D26]] : cote corrigée ou incomplète, cote normalisée (source : « D13.E7.D26 »)
+- [[C13.E8.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E8.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E8.D17]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E8.D20]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E9.D13]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E10.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E10.D2]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C13.E10.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E4…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C14.E4… »)
+- [[C14.E4…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C14.E5.D1]] : cote corrigée ou incomplète, Cote normalisée (source : « C14.E5.D1. »)
+- [[C14.E5.D8]] : cote corrigée ou incomplète, cote normalisée (source : « C14.E5.D8. »)
+- [[C14.E5.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E6.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E6.D1]] : cote corrigée ou incomplète, Cote normalisée (source : « C14.E6.D1. »)
+- [[C14.E6.D6]] : cote corrigée ou incomplète, Cote normalisée (source : « C14.E6.D6. »)
+- [[C14.E6.D6]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E7.D5]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E8.D10]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E8.D12]] : cote corrigée ou incomplète, cote normalisée (source : « C14.E8.12 »)
+- [[C14.E8.D12]] : cote corrigée ou incomplète, cote normalisée (source : « C14.E8.E12 »)
+- [[C14.E8.D14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E9…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C14.E9… »)
+- [[C14.E9…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C14.E9.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E9.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C14.E9.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C15…]] : cote corrigée ou incomplète, Cote incomplète dans la source (« C15.… »)
+- [[C15…]] : cote corrigée ou incomplète, Cote coupée sur la photo (bord de page)
+- [[C15.E2.D6]] : cote corrigée ou incomplète, cote normalisée (source : « C15E2D6 »)
+- [[C15.E3.D16]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C15.E4.D4]] : cote corrigée ou incomplète, Cote normalisée (source : « C15.E4.D4. »)
+- [[C15.E6.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C15.E6.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C15.E6.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C15.E9.D10]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C16.E5.D7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D1]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D3]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D5]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E5.D9]] : cote corrigée ou incomplète, cote normalisée (source : « C17.E5.D9. »)
+- [[C17.E5.D10]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C17.E7.D2]] : cote corrigée ou incomplète, cote normalisée (source : « C17E7D2 »)
+- [[C18.E8.D2]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C18.E8.D2]] : cote corrigée ou incomplète, Cote normalisée (source : « C18.E8.D2. »)
+- [[C23.E2.D4]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C23.E2.D5]] : cote corrigée ou incomplète, Cote normalisée (source : « C23.E2D5 »)
+- [[C23.E2.D9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C23.E2.D11]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[C25.E9.D7]] : cote corrigée ou incomplète, Cote normalisée (source : « C25.E9.D7. »)
+- [[C26.E11.D16]] : cote corrigée ou incomplète, Cote normalisée (source : « C26E11.D16 »)
+- [[C26.E11.D27]] : cote corrigée ou incomplète, Cote normalisée (source : « C26.E11.D27. »)
+- [[Meuble à plans 4, tiroir 8]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[Questions (sans cote)]] : cote corrigée ou incomplète, dossier sans cote dans l'inventaire
+- [[Série R (sans cote)]] : cote corrigée ou incomplète, dossier sans cote dans l'inventaire
+- [[Série R, boîte 37]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[Série W (sans cote)]] : cote corrigée ou incomplète, dossier sans cote dans l'inventaire
+- [[Série non identifiée, chemise 40]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[Versement des Services techniques, boîte 7]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[Versement des Services techniques, boîte 9]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[ZI des Eaux Blanches, boîte 13]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[ZI des Eaux Blanches, boîte 14]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[ZI des Eaux Blanches, boîte 15]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[ZI des Eaux Blanches, boîte 27]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[ZI des Eaux Blanches, boîte 33]] : doublon interne, doublon dans l'inventaire : description la plus détaillée conservée
+- [[Cartons non trouvés (série H), C3E8D…]] : cote corrigée ou incomplète, cote atypique (« C3E8D ? »)
 
-Fiches sans date : 327 (propriété `controle` contenant « sans date »).
+Fiches sans date : 356 (propriété `controle` contenant « sans date »).

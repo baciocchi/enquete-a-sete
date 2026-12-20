@@ -1,0 +1,48 @@
+---
+tags:
+  - archives/sous-serie
+---
+# CED - ZI des Eaux Blanches
+
+> [[Fonds CED]]
+
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
+- [[ZI des Eaux Blanches, boîte 10]] Vente à la S.A Garage du Sud est de lots (M. Tabut)… (4 dossiers) (1971-1981)
+- [[ZI des Eaux Blanches, boîte 11]] Actes de vente notariés : aux Ets Larosa des lots 13 et 14… (4 dossiers) (1974-1975)
+- [[ZI des Eaux Blanches, boîte 12]] Actes de vente notariés : à M. J.C François Sète des lots 48 et 49… (3 dossiers) (1976)
+- [[ZI des Eaux Blanches, boîte 13]] Actes de vente notariés : à la société Barbaud et Cie du lot 85… (3 dossiers) (1976)
+- [[ZI des Eaux Blanches, boîte 14]] Actes de vente : à la Méridionale des Bois du lot 79… (4 dossiers) (1975-1977)
+- [[ZI des Eaux Blanches, boîte 15]] Actes de vente notariés : à la société Albaracin des lots 90, 91 et 95… (4 dossiers) (1974-1977)
+- [[ZI des Eaux Blanches, boîte 16]] Actes de vente notariés : à la So.Lu.Co (société luzienne de conserve) de la parcelle de… (5 dossiers) (1977-1979)
+- [[ZI des Eaux Blanches, boîte 17]] Actes de vente notariés : à la Miroiterie Sétoise, M. Mimiaudex des lots 40 et 41… (5 dossiers) (1977-1980)
+- [[ZI des Eaux Blanches, boîte 18]] Actes de vente notariés : aux Et Affre à Sète des lots 44, 46 et 47… (5 dossiers) (1972-1983)
+- [[ZI des Eaux Blanches, boîte 19]] Syndicat mixte d'équipement de Sète – Bordereau général adjudication travaux de voirie… (2 dossiers) (1965)
+- [[ZI des Eaux Blanches, boîte 2]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1963-1970) (1963-1970)
+- [[ZI des Eaux Blanches, boîte 20]] Achèvement du remblaiement de l'étang des Eaux Blanches – Marché de gré à gré entreprise Marc Frères (1969-1970) (1969-1970)
+- [[ZI des Eaux Blanches, boîte 21]] Enlèvement du gypse – adjudication – marché de gré à gré avec Et. Bec (Clermont Ferrand)… (2 dossiers) (1969-1981)
+- [[ZI des Eaux Blanches, boîte 22]] Compagnie Française de l'Azote (Cofaz) – 5 chemises : collecteur d'évacuation des eaux… (2 dossiers) (1970-1978)
+- [[ZI des Eaux Blanches, boîte 23]] Marché SOMEC (Société marseillaise d'entreprise et de construction)… (3 dossiers) (1970-1974)
+- [[ZI des Eaux Blanches, boîte 24]] 1 chemise zone de gypse : Liste des acquéreurs I plan II autorisation donnée au président de signer les actes de vente ; 1 chemise nouveau plan parcellaire du… (1974)
+- [[ZI des Eaux Blanches, boîte 25]] 1 dossier : 1. SNCF : demande d'autorisation d'occupation par le syndicat d'une parcelle… (2 dossiers) (1964-1965)
+- [[ZI des Eaux Blanches, boîte 26]] Aménagement des V.R.D de la zone de gypse… (2 dossiers) (1975-1977)
+- [[ZI des Eaux Blanches, boîte 27]] Alimentation en énergie électrique – Convention avec EDF… (6 dossiers) (1974-1982)
+- [[ZI des Eaux Blanches, boîte 28]] Syndicat mixte d'équipement : Finition des chaussées – Marché – Délibération 1979… (2 dossiers) (1975-1979)
+- [[ZI des Eaux Blanches, boîte 29]] ZI : Eclairage public des voies – 1. Marché Roger-Sogetralec… (4 dossiers) (1972-1981)
+- [[ZI des Eaux Blanches, boîte 3]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1968-1979) (1968-1979)
+- [[ZI des Eaux Blanches, boîte 30]] Syndicat mixte d'équipement de la zone industrielle des Etangs – Budget 1965 à 1977… (3 dossiers) (1965-1977)
+- [[ZI des Eaux Blanches, boîte 31]] Syndicat mixte d'équipement – Budget de 1978 à 1982 (1978-1982) (1978-1982)
+- [[ZI des Eaux Blanches, boîte 32]] Comptes de gestion 1966 à 1973… (7 dossiers) (1965-1973)
+- [[ZI des Eaux Blanches, boîte 33]] Zone Industrielle : Remblaiement de l'étang – 2. Un dossier : emprunt supplémentaire de… (2 dossiers) (1970-1971)
+- [[ZI des Eaux Blanches, boîte 34]] Caisse des Dépôts et Consignations Prêt de 1. 000… (3 dossiers) (1971-1972)
+- [[ZI des Eaux Blanches, boîte 35]] 1. Subvention exceptionnelle de 100M d'anciens francs + bilan de la Zone Industrielle… (3 dossiers) (1973-1978)
+- [[ZI des Eaux Blanches, boîte 36]] Syndicat mixte – Factures réglées (1971-1978) (1971-1978)
+- [[ZI des Eaux Blanches, boîte 37]] Avant projet détaillé – Bordereau général travaux de voirie, réseaux divers… (2 dossiers) (1965-1967)
+- [[ZI des Eaux Blanches, boîte 38]] Implantation d'industries – Listes de demandeurs, dossiers pour les parcelles A18 à A72… (2 dossiers) (1968-1970)
+- [[ZI des Eaux Blanches, boîte 39]] Syndicat mixte d'Equipement de la Zone Industrielle des Etangs des Eaux Blanches… (2 dossiers) (1970-1971)
+- [[ZI des Eaux Blanches, boîte 4]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1971-1981) (1971-1981)
+- [[ZI des Eaux Blanches, boîte 40]] Syndicat mixte – Instances… (2 dossiers) (1972-1973)
+- [[ZI des Eaux Blanches, boîte 5]] Comptes rendus des réunions du Comité Syndical de la ZI des Eaux Blanches (P.V) (1983-1984) (1983-1984)
+- [[ZI des Eaux Blanches, boîte 6]] 1 chemise : administration Arraut : décentralisation industrielle – dossiers… (2 dossiers) (1960-1967)
+- [[ZI des Eaux Blanches, boîte 7]] Syndicat mixte d'équipement de la Z.I Correspondance avec diverses sociétés industrielles… (2 dossiers) (1972-1979)
+- [[ZI des Eaux Blanches, boîte 8]] Non respect du cahier des charges des sociétés Albaracin/Delmas/SCI Parc… (5 dossiers) (1974-1984)
+- [[ZI des Eaux Blanches, boîte 9]] Syndicat mixte : première acquisition de l'étang des Eaux Blanches… (2 dossiers) (1965-1967)

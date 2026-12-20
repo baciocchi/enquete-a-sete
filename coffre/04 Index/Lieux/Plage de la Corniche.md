@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 27
+nb_cotes: 31
 tags:
   - index/lieu
 ---
@@ -37,6 +37,10 @@ tags:
 - [[1Fi 917]] 9 ([Colorisée-avant 1928])
 - [[1Fi 918]] 8-CETTE, Station Climatique et Balnéaire-Vue générale de la Plage de la Corniche-Villa « Caramba », Baraquettes et… ([Colorisée-avant 1928])
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C9.E4.D5]] Domaines ; Poids public (6 dossiers) (1920-1960)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C26.E11.D17]] Voirie : WC : propriété Di Schino. 1 chemise Kiosque. 1 chemise places et promenades, jeu de ballon. WC place Aristide Briand. Correspondance. Location de…
+- [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,… (1983)
 
 ## Mes annotations
 

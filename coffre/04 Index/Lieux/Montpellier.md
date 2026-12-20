@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 56
+nb_cotes: 69
 tags:
   - index/lieu
 ---
@@ -66,6 +66,19 @@ tags:
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
 - [[33J 71]] Affiches Saint-Louis, animations et divers : 1987-2000 - Fête de la Saint Louis 1987 - Fête de la Saint Louis 1994 -… (s.d.)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers) (1934-1966)
+- [[C9.E3.D13]] Achats ; Bâtiments & edifices communaux ; Biens communaux … (7 dossiers) (1928-1948)
+- [[C9.E4.D18]] Hygiene publique (2 dossiers) (1875-1912)
+- [[C9.E6.D14]] Voirie : Égouts : 1878 Pétition pour la construction d'un égout à la Route de Montpellier. (Partie comprise entre la fonderie Seguinau et la rue d'Arghalier) (1878)
+- [[C9.E8.D1]] Eclairage ; Hygiene publique ; Urbanisme (11 dossiers) (1938-1966)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C26.E11.D7]] Jugement ; Voirie (3 dossiers) (1941-1963)
+- [[C26.E11.D56]] Instruction publique : Collège Technique : Commission du conseil de perfectionnement du collège technique de garçons. Commission de perfectionnement du centre…
+- [[Questions (sans cote)]] Campings municipaux : convention d'exploitation entre la Ville de Sète et l'association «… (3 dossiers) (1965-1984)
+- [[Série R, boîte 10]] Instruction publique : délibérations diverses approuvées… (4 dossiers) (1874-1976)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[ZI des Eaux Blanches, boîte 14]] Actes de vente : à la Méridionale des Bois du lot 79… (4 dossiers) (1975-1977)
 
 ## Mes annotations
 

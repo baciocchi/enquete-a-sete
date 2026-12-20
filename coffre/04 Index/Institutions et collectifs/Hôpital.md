@@ -1,6 +1,6 @@
 ---
 type: institution
-nb_cotes: 40
+nb_cotes: 49
 tags:
   - index/institution
 ---
@@ -50,6 +50,15 @@ tags:
 - [[14J 4]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Musée…
 - [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
 - [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[C6.E4.D8]] Etablissements charitables (7 dossiers) (1910-1928)
+- [[C6.E4.D17]] Etablissements charitables (2 dossiers) (1838-1895)
+- [[C7.E9.D9]] Cantines scolaires ; Etablissements charitables ; Instruction publique … (7 dossiers) (1939-2017)
+- [[C13.E8.D20]] Biens communaux ; Voirie (3 dossiers) (1864-1911)
+- [[C17.E5.D8]] Voirie (11 dossiers) (1870-1887)
+- [[C17.E5.D12]] Voirie (3 dossiers) (1869-1899)
+- [[C17.E7.D5]] Bâtiments & edifices communaux ; Entrepôt reel des douanes ; Etablissements charitables (5 dossiers) (1840-1930)
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[Meuble à plans 4, tiroir 8]] Plans de la Ville de Sète (intitulé… (9 dossiers) (1848-1888)
 
 ## Mes annotations
 

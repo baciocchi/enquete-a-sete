@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 15
+nb_cotes: 17
 tags:
   - index/lieu
 ---
@@ -25,6 +25,8 @@ tags:
 - [[24Fi 37]] Plan Abri 24 rue Alsace Lorraine (1939)
 - [[28Fi 3]] 1 carte de visite Lucien GINTRAND, 10 quai de la Résistance (1957)
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[C7.E5.D15]] Voirie : Entretien des Rues : Pavage Grande rue Haute, Halles, Rue Alsace Lorraine, Neuve du Nord, Longuyon, Savonnerie, Paul Bousquet etc. : 1923 / 1927 (1923-1927)
+- [[C9.E7.D5]] Biens communaux (3 dossiers) (1898-1902)
 
 ## Mes annotations
 

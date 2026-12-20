@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 25
+nb_cotes: 34
 tags:
   - index/matière
 ---
@@ -35,6 +35,15 @@ tags:
 - [[3K 14]] Diplômes aux Morts de la Grande Guerre 1914-1918 (1921-1928). (1921-1928)
 - [[1Fi 903]] 95-CETTE-Le Monument aux Enfants morts pour la Patrie ([avant 1928])
 - [[4J 1]] 3 lettres de l'épouse du grand-père du donateur Pierre François PLANCHON et 2 enveloppes (1915)
+- [[C7.E3.D15]] Instruction publique (4 dossiers) (1938-1972)
+- [[C9.E4.D2]] Associations ; Bâtiments & edifices communaux ; Instruction publique (15 dossiers) (1922-1962)
+- [[C26.E11.D6]] Voirie : Baux en cours 1885 / 1895.Bail aux domaines de divers terrains. Redevance de 1 franc, autorisation d'établir sur les terrains domaniaux à becs de gaz… (1885-1926)
+- [[Documents divers, boîte 144]] Marchés publics – Foyer de pupilles 1ère et 2ème tranches – Construction cuisine, réfectoire, dortoirs et annexes (1959-1965) (1959-1965)
+- [[Documents divers, boîte 145]] Marchés publics – Foyer de pupilles 1ère et 2ème tranches – Construction cuisine, réfectoire, dortoirs et annexes (1959-1965) (1959-1965)
+- [[Série R, registre 50]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1959-1960) (1959-1960)
+- [[Série R, registre 51]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1962-1964) (1962-1964)
+- [[Série R, registre 52]] Attribution des bourses, pensions pupilles, aides et secours, indemnités… (1964-1968) (1964-1968)
+- [[Série non identifiée, boîte 39]] Pupilles de la nation (1933-1946) (1933-1946)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 7
+nb_cotes: 8
 tags:
   - index/lieu
 ---
@@ -17,6 +17,7 @@ tags:
 - [[17J 2]] Ensemble de livres : - BRASSENS Georges, Premières chansons (1942-1949), préface de Gabriel Garcia Marquez¸ Paris,… (2000-2016)
 - [[19J 4]] 14 reproductions photographies noir et blanc + articles de presse saison 1953-1954 (1953-1997)
 - [[32J 45]] F (1971-1995)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
 
 ## Mes annotations
 

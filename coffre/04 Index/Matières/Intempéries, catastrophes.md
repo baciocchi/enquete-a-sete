@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 23
+nb_cotes: 29
 tags:
   - index/matière
 ---
@@ -33,6 +33,12 @@ tags:
 - [[12J 1]] Manuscrit autographe de Georges Brassens pour la chanson « L’Orage » (c.1960) (1960)
 - [[14J 5]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Tempête…
 - [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[C4.E3.D1]] Administration (2 dossiers) (1841-1910)
+- [[C7.E8.D10]] Refugies & sinistres ; Souscriptions secours (3 dossiers) (1844-1920)
+- [[C9.E4.D7]] Refugies & sinistres (5 dossiers) (1933-1956)
+- [[C11.E2.D14]] Refugies & sinistres / souscriptions secours : Inondations 1875 / 1876 Subventions, distributions diverses approuvées (1875-1876)
+- [[C11.E4.D11]] Eaux (10 dossiers) (1914-1951)
+- [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,… (1983)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 135
+nb_cotes: 175
 tags:
   - index/matière
 ---
@@ -145,6 +145,46 @@ tags:
 - [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au… (1970-1982)
 - [[32J 22]] Budget de la ville primitif 1970 et supplémentaire 1971 (1963-1973)
 - [[32J 39]] F (s.d.)
+- [[C3.E8.D2]] Hygiene publique (8 dossiers) (1907-1917)
+- [[C3.E8.D27]] Voirie (3 dossiers) (1848-1890)
+- [[C4.E3.D3]] Administration (3 dossiers) (1920-1928)
+- [[C6.E4.D1]] Etablissements charitables : Bureau de bienfaisance : Registre des délibérations de 1881 à 1888. Comptabilité 1877 à 1882 – 1883 à 1910 (1877-1910)
+- [[C6.E4.D2]] Etablissements charitables : Bureau de bienfaisance : Comptabilité de 1910 à 1923 & 1925 à 1938 (1910-1938)
+- [[C6.E4.D7]] Etablissements charitables : HÔPITAL : Nomination des membres de la commission administrative : 1900, 1902 à 1904, 1906 à 1909. Laïcisation 1900 à 1903.… (1900-1909)
+- [[C6.E4.D10]] Etablissements charitables (2 dossiers) (1874-1890)
+- [[C6.E4.D11]] Etablissements charitables (2 dossiers) (1889-1901)
+- [[C6.E4.D12]] Etablissements charitables : HÔPITAL : Comptabilité de 1901 à 1919. (1901-1919)
+- [[C6.E4.D13]] Etablissements charitables : HÔPITAL : Comptabilité de 1920 à 1929. (1920-1929)
+- [[C6.E4.D14]] Etablissements charitables : HÔPITAL : Comptabilité de 1930 à 1940. (1930-1940)
+- [[C6.E4.D15]] Etablissements charitables : HÔPITAL : Comptabilité de 1940 à 1945. (1940-1945)
+- [[C7.E9.D2]] Etablissements charitables (3 dossiers) (1939-1957)
+- [[C7.E9.D10]] Etablissements charitables : Comptabilité 1943 à 1958 (1943-1958)
+- [[C9.E8.D20]] Voirie (4 dossiers) (1843-1897)
+- [[C13.E1.D8]] Instruction publique : Collège : correspondance – comptabilité 1896 – 1900 (1896-1900)
+- [[C13.E1.D9]] Instruction publique (4 dossiers) (1870-1878)
+- [[C13.E1.D10]] Instruction publique : Collège : correspondance – comptabilité 1880 à 1888 (1880-1888)
+- [[C13.E1.D11]] Instruction publique (3 dossiers) (1887-1906)
+- [[C13.E1.D12]] Instruction publique : Correspondance comptabilité collège 1892 à 1895 (1892-1895)
+- [[C13.E1.D14]] Instruction publique : Collège comptabilité 1900 à 1907 (1900-1907)
+- [[C13.E1.D15]] Instruction publique (4 dossiers) (1901-1916)
+- [[C13.E2.D3]] Instruction publique (2 dossiers) (1907-1912)
+- [[C13.E3.D15]] Instruction publique (2 dossiers) (1911-1925)
+- [[C15.E8.D2]] Hygiene publique : Bureau d'hygiène : comptabilité 1910 à 1925 (1910-1925)
+- [[C15.E8.D3]] Hygiene publique : Bureau d'hygiène : comptabilité 1926 à 1929 (1926-1929)
+- [[C17.E7.D5]] Bâtiments & edifices communaux ; Entrepôt reel des douanes ; Etablissements charitables (5 dossiers) (1840-1930)
+- [[C26.E11.D2]] Emprunts ; Voirie (2 dossiers) (1968-1981)
+- [[C26.E11.D14]] Constructions : Château Vert : Garantie de la ville à l'emprunt complémentaire à contracter par la Sté Coopérative de construction du Château Vert. Plans,… (1957-1970)
+- [[C26.E11.D15]] Constructions : Fort des Crans : Accession à la propriété-questionnaire à remplir par les chefs de famille. Correspondance diverse. ZH du Barrou ; Fort des…
+- [[C26.E11.D18]] Constructions h.l.m. : Protocole d'accord de la ville de Sète (OPHLM 1968/1972) Démission de M. Molle (1971/1972) Réclamation Domenech au Mas Grenier… (1968-1972)
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[Série R, boîte 7]] Collège de garçons : livre de détails recettes et dépenses… (3 dossiers) (1881-1960)
+- [[Série R, registre 13]] Registre : procès verbaux de la commission administrative de l'Ecole Nationale de Musique, budget, subvention de l'Etat et de la Ville (1899-1946) (1899-1946)
+- [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers) (1950-1981)
+- [[ZI des Eaux Blanches, boîte 30]] Syndicat mixte d'équipement de la zone industrielle des Etangs – Budget 1965 à 1977… (3 dossiers) (1965-1977)
+- [[ZI des Eaux Blanches, boîte 31]] Syndicat mixte d'équipement – Budget de 1978 à 1982 (1978-1982) (1978-1982)
+- [[ZI des Eaux Blanches, boîte 33]] Zone Industrielle : Remblaiement de l'étang – 2. Un dossier : emprunt supplémentaire de… (2 dossiers) (1970-1971)
+- [[ZI des Eaux Blanches, boîte 35]] 1. Subvention exceptionnelle de 100M d'anciens francs + bilan de la Zone Industrielle… (3 dossiers) (1973-1978)
+- [[ZI des Eaux Blanches, boîte 37]] Avant projet détaillé – Bordereau général travaux de voirie, réseaux divers… (2 dossiers) (1965-1967)
 
 ## Mes annotations
 

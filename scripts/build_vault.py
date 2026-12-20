@@ -22,6 +22,7 @@ SRC = {
     "J": ("Série J archives privées", "Série J"),
     "Fi": ("Série Fi documents figurés", "Série Fi"),
     "CP": ("Inventaire cartes postales 1 Fi", "Série Fi"),
+    "CED": ("Inventaire du fonds CED", "Fonds CED"),
 }
 SRC_DESC = {
     "anc": "Répertoire des archives de la commune de Sète antérieures à 1790, d'après l'inventaire sommaire d'Eugène Thomas, archiviste de l'Hérault. Séries AA à II. Contient une table analytique, reprise dans [[Table analytique (E. Thomas)]].",
@@ -29,10 +30,12 @@ SRC_DESC = {
     "J": "Série J : entrées extraordinaires, archives privées (1J à 34J).",
     "Fi": "Série Fi : documents figurés (photographies, plaques de verre, plans, affiches…). La sous-série 1 Fi y est décrite globalement ; le détail est dans l'inventaire des cartes postales.",
     "CP": "Inventaire des cartes postales, cote 1 Fi (Armoire bureau Direction), 5 albums.",
+    "CED": "Inventaire du fonds CED (classeur Excel). Feuille « Inventaire C.E.D » : inventaire thématique par rubriques, cotes topographiques Casier.Étagère.Dossier (ex. C9.E3.D13), un même dossier-cote regroupant souvent plusieurs affaires. Feuille « Séries modernes » : sections (Série R, Série S, Série W, ZI des Eaux Blanches, lotissements, versements des Services techniques, documents divers…) cotées par numéros de boîte, de chemise ou de registre. Une fiche par cote ; l'ordre thématique d'origine est conservé dans [[Table thématique du fonds CED]].",
 }
 SRC_PDF = {"anc": "Répertoire archives communales antérieures à 1790_vSDL_20221028.pdf",
            "mod": "Répertoire archives communales - séries modernes_vdiff.pdf", "J": "1J-34J.pdf",
-           "Fi": "Série_Fi.pdf", "CP": "Inventaire Cartes Postales.pdf"}
+           "Fi": "Série_Fi.pdf", "CP": "Inventaire Cartes Postales.pdf",
+           "CED": "Inventaire_fonds_CED_Archives_Sete_complet.xlsx"}
 
 
 def safe(name):
@@ -100,11 +103,14 @@ for k, v in MOD_SERIES.items():
     SERIE_TITRES.setdefault(("mod", k), v)
 SERIE_TITRES[("J", "J")] = "Entrées extraordinaires, archives privées"
 SERIE_TITRES[("Fi", "Fi")] = "Documents figurés"
+SERIE_TITRES[("CED", "CED")] = "Inventaire topographique et thématique"
 
 
 def serie_note(r):
     src = "Fi" if r["source"] == "CP" else r["source"]
     s = r["serie"]
+    if src == "CED":
+        return "Fonds CED"
     return safe(f"Série {s}" + (" (avant 1790)" if src == "anc" else "") + f" - {SERIE_TITRES.get((src, s), '')}".rstrip(" -"))
 
 
@@ -112,6 +118,8 @@ def ss_note(r):
     if not r.get("sous_serie"):
         return None
     t = r.get("sous_serie_titre")
+    if r["source"] == "CED":
+        return safe(f"CED - {r['sous_serie']}")
     return safe(f"{r['sous_serie']} - {t}" if t else r["sous_serie"])
 
 
@@ -154,6 +162,9 @@ for r in recs:
         lines.append(f"{t}:" + ylist([f"[[{n}]]" for n in sorted(L.get(t, []))]))
     ctl = [a["type"] for a in anom_by.get(c, [])]
     lines.append("controle:" + ylist(sorted(set(ctl))))
+    if r["source"] == "CED":
+        lines.append("rubriques_ced:" + ylist(r.get("rubriques") or []))
+        lines.append(f"nb_dossiers: {r.get('nb_dossiers') or 1}")
     lines += ["tags:", "  - archives/sete", f"  - serie/{r['serie']}", "---", ""]
     lines.append(f"# {c}" + (f" — {titre}" if titre else ""))
     lines.append("")
@@ -291,6 +302,27 @@ for e in index["table_analytique"]:
     T.append(f"{ind}- **{term}** : {e['texte']}{lk}")
 write(V / "04 Index" / "Table analytique (E. Thomas).md", "\n".join(T) + "\n")
 
+# ------------------------------------------------------------------ table thématique du fonds CED
+thp = Path(sys.argv[2]).parent / "ced_thematique.json"
+if thp.exists():
+    th = json.load(open(thp, encoding="utf-8"))
+    T = ["---", "tags:", "  - archives/index", "---", "# Table thématique du fonds CED", "",
+         "Ordre d'origine de l'[[Inventaire du fonds CED]] (feuille « Inventaire C.E.D »), par rubrique. Chaque dossier renvoie à sa cote ; les renvois « Voir… » de l'inventaire sont conservés.", ""]
+    cur = None
+    for rub in th:
+        fl = first_letter(rub["rubrique"] or "#")
+        if fl != cur:
+            T += ["", f"## {fl}", ""]
+            cur = fl
+        T += [f"### {rub['rubrique'].capitalize()}", ""]
+        for e in rub["entrees"]:
+            if e["cote"]:
+                T.append(f"- {e['texte']} → [[{safe(e['cote'])}]]")
+            else:
+                T.append(f"- {e['texte']}" + (f" ({e['renvoi']})" if e.get("renvoi") else "") + " _(sans cote)_")
+        T.append("")
+    write(V / "04 Index" / "Table thématique du fonds CED.md", "\n".join(T) + "\n")
+
 # ------------------------------------------------------------------ annotations (dynamique)
 A = ["---", "tags:", "  - archives/index", "---", "# Index de mes annotations", "",
      "Cette page recense automatiquement toutes les notes où quelque chose est écrit sous « Mes annotations ».",
@@ -373,7 +405,7 @@ counts = defaultdict(int)
 for r in recs:
     counts[SRC[r["source"]][0]] += 1
 H = ["---", "tags:", "  - archives/accueil", "---", "# Archives municipales de Sète : inventaires réunis", "",
-     f"Ce coffre réunit {len(recs)} fiches issues de cinq inventaires des Archives municipales de Sète, une note par cote.", "",
+     f"Ce coffre réunit {len(recs)} fiches issues de six inventaires des Archives municipales de Sète, une note par cote.", "",
      "## Sources", ""] + [f"- [[{n}]] ({counts[n]} fiches)" for n, _ in SRC.values()] + [
      "", "## Cadre de classement", ""] + [f"- [[{sn}]]" for sn in order_series] + [
      "", "## Index", "",
@@ -383,6 +415,7 @@ H = ["---", "tags:", "  - archives/accueil", "---", "# Archives municipales de S
      f"- [[Index des institutions et collectifs]] ({len(index['institutions'])})",
      "- [[Index chronologique]]",
      "- [[Table analytique (E. Thomas)]] (index d'origine du répertoire antérieur à 1790)",
+     "- [[Table thématique du fonds CED]] (ordre d'origine de l'inventaire CED, par rubriques)",
      "- [[Index de mes annotations]]",
      "- Vue tableau filtrable : `Fiches.base` (module Bases)",
      "", "## Contrôle", "", "- [[Contrôle de la fusion]]", "",

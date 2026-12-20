@@ -1,0 +1,52 @@
+---
+tags:
+  - archives/sous-serie
+---
+# CED - Casier 14
+
+> [[Fonds CED]]
+
+- [[C14.E3.D8]] Port de sete : Transport et manutention des liquides inflammables : arrêté préfectoral du 25 juillet 1959 (1959)
+- [[C14.E3.D10]] Fêtes reception ceremonies : Jeux de Loto années 1965 à 1969 (1965-1969)
+- [[C14.E4…]] Police : Circulation (Dossier M.Pouilly – adjoint) Règlementation diverse années 1965 à 1970 (1965-1970)
+- [[C14.E4.D6]] Administration : Dossier M. Fouilly (adjoint) Circulation : règlementation diverse année 1965 à 1970 (1965-1970)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers) (1950-1959)
+- [[C14.E5.D4]] Sapeurs pompiers : Résidence des Sapeurs Pompiers : Avant projet 1964 (dossier dépassé) (1964)
+- [[C14.E5.D8]] Bâtiments & edifices communaux ; Biens communaux ; Ventes … (7 dossiers) (1901-1926)
+- [[C14.E5.D9]] Bâtiments & edifices communaux : Acquisition de l'immeuble BERTIN-SANS École Renaissance 1924 (1924)
+- [[C14.E5.D10]] Hygiene publique (3 dossiers) (1914-1930)
+- [[C14.E5.D11]] Hygiene publique (4 dossiers) (1909-1930)
+- [[C14.E5.D12]] Transports : Cars Urbains : affaires diverses 1937 à 1942 (1937-1942)
+- [[C14.E6.D1]] Voirie (4 dossiers) (1922-1931)
+- [[C14.E6.D2]] Fêtes reception ceremonies : Fête locale 1957 (1957)
+- [[C14.E6.D4]] Fêtes reception ceremonies : Fournitures pour la fête publique 1920-1922 et 1931 (1920-1931)
+- [[C14.E6.D6]] Voirie (4 dossiers) (1916-1928)
+- [[C14.E6.D7]] Etablissements charitables : HÔPITAL : Projet de construction d'une buanderie 1893. Projet de sanatorium 1901 / 1903 Projet d'agrandissement 1893 (1893-1903)
+- [[C14.E6.D10]] Voirie : Droits de voirie 1926 à 1932 (1926-1932)
+- [[C14.E6.D11]] Voirie : Entretien des rues : Divers 1920 à 1925 (1920-1925)
+- [[C14.E6.D12]] Hygiene publique : Désinfection 1926 à 1933 (1926-1933)
+- [[C14.E6.D13]] Beaux arts ; Bibliotheque (2 dossiers) (1938-1943)
+- [[C14.E7.D1]] Hygiene publique : Désinfection 1916, 1917, 1919 à 1925 (1916-1925)
+- [[C14.E7.D2]] Hygiene publique : Capture de chiens – hydrophobie 1911 à 1929 (1911-1929)
+- [[C14.E7.D3]] Hygiene publique : Plaintes 1921 / 1924 (1921-1924)
+- [[C14.E7.D4]] Theatre municipal : Saison 1956 / 57 – 1957 / 58 (1956-1957)
+- [[C14.E7.D5]] Bâtiments & edifices communaux / biens communaux : Legs par Mlle Catherine Françon de l'immeuble 28 Rue de l'Hospice (voir la rubrique « Dons & Legs ») Série L
+- [[C14.E7.D10]] Etablissements charitables ; Sports (2 dossiers) (1947-1959)
+- [[C14.E8.D3]] Bâtiments & edifices communaux ; Fêtes reception ceremonies (2 dossiers) (1916-1954)
+- [[C14.E8.D5]] Fêtes reception ceremonies : Fête locale 1955 (1955)
+- [[C14.E8.D6]] Fêtes reception ceremonies : Fête locale 1956 (1956)
+- [[C14.E8.D7]] Eaux (4 dossiers) (1881-1882)
+- [[C14.E8.D8]] Voirie : Autorisations : 1920 à 1924 – 1926 à 1929 (1920-1929)
+- [[C14.E8.D10]] Bâtiments & edifices communaux ; Halles & marches (4 dossiers) (1889-1931)
+- [[C14.E8.D11]] Biens communaux (4 dossiers) (1906-1916)
+- [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers) (1889-1925)
+- [[C14.E8.D13]] Bâtiments & edifices communaux ; Biens communaux (5 dossiers) (1907-1916)
+- [[C14.E8.D14]] Biens communaux ; Voirie (4 dossiers) (1904-1966)
+- [[C14.E9…]] Police municipale : Correspondance 1928 / 1929 (1928-1929)
+- [[C14.E9.D1]] Voirie (5 dossiers) (1891-1928)
+- [[C14.E9.D4]] Bâtiments & edifices communaux ; Instruction publique (3 dossiers) (1900-1920)
+- [[C14.E9.D6]] Fêtes reception ceremonies : Fête nationale de Jeanne d'Arc 1921 à 1930 (1921-1930)
+- [[C14.E9.D9]] Fêtes reception ceremonies (3 dossiers) (1922-1930)
+- [[C14.E9.D10]] Fêtes reception ceremonies (2 dossiers) (1930)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)

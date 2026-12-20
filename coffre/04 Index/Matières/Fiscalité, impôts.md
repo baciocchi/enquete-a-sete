@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 403
+nb_cotes: 418
 tags:
   - index/matière
 ---
@@ -413,6 +413,21 @@ tags:
 - [[32J 21]] Études de monsieur A
 - [[32J 52]] 11 Cartes de départements avec annotation sur la bataille de la Marne 7 sans date septembre 1914. (s.d.)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C4.E4.D1]] Octroi : Construction d'un bureau à la Corniche 1935 / 1939 (1935-1939)
+- [[C5.E1.D1]] Octroi (2 dossiers) (1807-1872)
+- [[C5.E2.D2]] Octroi (2 dossiers) (1871-1880)
+- [[C5.E2.D3]] Octroi : 1881 à 1889 : autorisation à la ville d'installer des baraques dans la cour de la gare (1881-1889)
+- [[C6.E2.D1]] Octroi (8 dossiers) (1876-1925)
+- [[C6.E4.D5]] Etablissements charitables (7 dossiers) (1920-1938)
+- [[C9.E7.D11]] Bâtiments & edifices communaux ; Eaux ; Ventes (5 dossiers) (1930-1958)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C13.E10.D2]] Bâtiments & edifices communaux ; Ventes ; Voirie (5 dossiers) (1877-1913)
+- [[C14.E5.D8]] Bâtiments & edifices communaux ; Biens communaux ; Ventes … (7 dossiers) (1901-1926)
+- [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers) (1889-1925)
+- [[C14.E8.D13]] Bâtiments & edifices communaux ; Biens communaux (5 dossiers) (1907-1916)
+- [[C14.E8.D14]] Biens communaux ; Voirie (4 dossiers) (1904-1966)
+- [[C26.E11.D7]] Jugement ; Voirie (3 dossiers) (1941-1963)
+- [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers… (1845-1984)
 
 ## Mes annotations
 

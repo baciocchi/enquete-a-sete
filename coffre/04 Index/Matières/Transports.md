@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 97
+nb_cotes: 143
 tags:
   - index/matière
 ---
@@ -107,6 +107,52 @@ tags:
 - [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
 - [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
+- [[C3.E3.D14]] Bâtiments & edifices communaux ; Theatre municipal (2 dossiers) (1901-1904)
+- [[C3.E4.D3]] Theatre municipal : Éclairage électrique Branchement particulier (traité avec la Cie des Tramways)
+- [[C3.E7.D2]] Domaines ; Territoire communal (3 dossiers) (1856-1894)
+- [[C3.E8.D2]] Hygiene publique (8 dossiers) (1907-1917)
+- [[C5.E2.D3]] Octroi : 1881 à 1889 : autorisation à la ville d'installer des baraques dans la cour de la gare (1881-1889)
+- [[C6.E2.D1]] Octroi (8 dossiers) (1876-1925)
+- [[C6.E3.D10]] Associations (5 dossiers) (1902-1961)
+- [[C6.E5.D8]] Tramways electriques (9 dossiers) (1892-1941)
+- [[C6.E5.D9]] Tramways electriques (2 dossiers) (1910-1927)
+- [[C6.E5.D10]] Tramways electriques (7 dossiers) (1886-1925)
+- [[C6.E5.D11]] Tramways electriques : Traités, avenants N° 7 au 22 Correspondance 1923 à 1938 (1923-1938)
+- [[C6.E5.D12]] Tramways electriques : Plans d'exécution 1900 / 1902 (1900-1902)
+- [[C6.E6.D1]] Tramways electriques : Projets et plans d'exécution 1900 / 1902 (1900-1902)
+- [[C6.E6.D2]] Tramways electriques (5 dossiers) (1896-1899)
+- [[C6.E6.D3]] Tramways electriques (6 dossiers) (1899-1924)
+- [[C6.E6.D4]] Tramways electriques (9 dossiers) (1904-1936)
+- [[C6.E6.D5]] Tramways electriques (7 dossiers) (1932-1934)
+- [[C6.E6.D11]] Hygiene publique (10 dossiers) (1938-1958)
+- [[C7.E1.D4]] Hygiene publique (24 dossiers) (1868-1913)
+- [[C7.E1.D15]] Voirie (3 dossiers) (1891-1904)
+- [[C7.E3.D3]] Tramways electriques : Arrêtés municipaux (voitures ...) 10/09/1921 (1921)
+- [[C7.E4.D20]] Chemins de fer / transports : Dossier de la création des chemins de fer à Cette en 1853 (1853)
+- [[C7.E6.D5]] Hygiene publique ; Voirie (2 dossiers) (1926-1928)
+- [[C7.E8.D7]] Domaines ; Port de sete ; Tramways electriques (2 dossiers) (1880-1899)
+- [[C7.E9.D5]] Biens communaux ; Ventes ; Voirie (12 dossiers) (1876-1968)
+- [[C7.E9.D7]] Petitions ; Territoire communal ; Voirie (9 dossiers) (1934-1966)
+- [[C7.E9.D11]] Transports (6 dossiers) (1930-1961)
+- [[C9.E4.D8]] Eclairage (2 dossiers) (1878-1918)
+- [[C9.E8.D2]] Achats ; Biens communaux ; Hygiene publique … (16 dossiers) (1928-1960)
+- [[C11.E8.D11]] Police (6 dossiers) (1952-1959)
+- [[C11.E9.D31]] Tramways electriques ; Voirie (4 dossiers) (1861-1900)
+- [[C11.E10.D19]] Tramways electriques : Années 1905 à 1919 (1905-1919)
+- [[C13.E5.D20]] Police (8 dossiers) (1933-1965)
+- [[C13.E7.D25]] Cie nationale du rhône ; Eclairage (4 dossiers) (1925-1951)
+- [[C14.E3.D8]] Port de sete : Transport et manutention des liquides inflammables : arrêté préfectoral du 25 juillet 1959 (1959)
+- [[C14.E5.D12]] Transports : Cars Urbains : affaires diverses 1937 à 1942 (1937-1942)
+- [[C14.E6.D1]] Voirie (4 dossiers) (1922-1931)
+- [[C17.E7.D6]] Transports : Voitures de place Modification au règlement 1921 (1921)
+- [[C18.E8.D2]] Bâtiments & edifices communaux ; Biens communaux ; Police … (10 dossiers) (1948-1968)
+- [[C19.E9.D1]] Tramways electriques (2 dossiers)
+- [[C23.E2.D4]] Administration ; Voirie (5 dossiers) (1955-1958)
+- [[C25.E9.D4]] Theatre municipal : Installation sonnerie électrique, paratonnerre, menuiserie, électricité aérienne pour tramways, revêtement en marbre pour escaliers, projet… (1897-1930)
+- [[C26.E11.D10]] Voirie : PONTS : Reconstruction et aménagement des ponts : Pont Neuf, aménagement du pont Sadi Carnot, Pont de la Gare (correspondance et presse), Pont d'Agde… (1960-1979)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers) (1950-1981)
+- [[ZI des Eaux Blanches, boîte 16]] Actes de vente notariés : à la So.Lu.Co (société luzienne de conserve) de la parcelle de… (5 dossiers) (1977-1979)
 
 ## Mes annotations
 

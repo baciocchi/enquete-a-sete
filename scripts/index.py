@@ -43,7 +43,10 @@ def add(kind, name, cote, src="auto"):
 
 def text_of(r):
     parts = [r.get("intitule") or "", r.get("description") or ""]
-    return " ".join(p for p in parts if p)
+    t = " ".join(p for p in parts if p)
+    t = re.sub(r"\bSt[ée]s?\b\.?", "Société", t)
+    t = re.sub(r"\bCie\b", "Compagnie", t)
+    return t.replace("**", "")
 
 
 PRENOM = r"[A-ZÉ][a-zéèëïç]+(?:-[A-ZÉ][a-zéèëïç]+)?"
@@ -201,7 +204,7 @@ COMMUNES = ["Frontignan", "Agde", "Marseillan", "Mèze", "Balaruc", "Bouzigues",
             "Carcassonne", "Toulouse", "Marseille", "Lunel", "Pézenas", "Paris", "Lyon", "Perpignan", "Nîmes",
             "Aigues-Mortes", "Gignac", "Toulon", "Alger", "Mireval", "Vic-la-Gardiole", "Poussan", "Gigean", "Loupian",
             "Castres", "Bordeaux", "Nice", "Lodève", "Lattes", "Palavas", "Arles", "Avignon", "Brest", "Rochefort"]
-ODO = re.compile(r"\b((?:[Rr]ue|[Qq]uai|[Pp]lace|[Aa]venue|[Bb]oulevard|[Bb]d|[Cc]hemin|[Ii]mpasse|[Gg]rand[' ]?[Rr]ue|[Pp]romenade|[Pp]ont|[Pp]asserelle|[Jj]et[ée]e|[Dd]igue|[Mm]ont[ée]e|[Cc]ours|[Pp]lage|[Ss]quare|[Jj]ardin)\s+(?:de la |du |des |de l'|de l’|d'|d’|de |à la )?(?:(?:(?:Saint|St|Sainte|Ste)[- ])?[A-ZÉÈ][a-zéèêçëï'’]+(?:-[A-ZÉÈ][a-zéèêçëï'’]+)*(?:\s(?!(?:Rue|Quai|Place|Plage|Avenue|Boulevard|Pont|Hérault|Cette|Sète|Station|Vue|Le|La|Les)\b)(?:(?:de |du |des |de la |d')?[A-ZÉÈ][a-zéèêçëï'’]+(?:-[A-ZÉÈ][a-zéèêçëï'’]+)*)){0,2}|[A-ZÉ]\. ?[A-ZÉÈ][a-zéèêç]+))")
+ODO = re.compile(r"\b((?:[Rr]ue|[Qq]uai|[Pp]lace|[Aa]venue|[Bb]oulevard|[Bb]d|[Cc]hemin|[Ii]mpasse|[Gg]rand[' ]?[Rr]ue|[Pp]romenade|[Pp]ont|[Pp]asserelle|[Jj]et[ée]e|[Dd]igue|[Mm]ont[ée]e|[Cc]ours|[Pp]lage|[Ss]quare|[Jj]ardin)\s+(?:de la |du |des |de l'|de l’|d'|d’|de |à la )?(?:(?:(?:Saint|St|Sainte|Ste)[- ])?[A-ZÉÈ][a-zéèêçëï'’]+(?:-[A-ZÉÈ][a-zéèêçëï'’]+)*(?:\s(?!(?:Rue|Quai|Place|Plage|Avenue|Boulevard|Pont|Hérault|Cette|Sète|Station|Vue|Le|La|Les|Propriétaire|Correspondance|Modification|Projet|Travaux)\b)(?:(?:de |du |des |de la |d')?[A-ZÉÈ][a-zéèêçëï'’]+(?:-[A-ZÉÈ][a-zéèêçëï'’]+)*)){0,2}|[A-ZÉ]\. ?[A-ZÉÈ][a-zéèêç]+))")
 STOP_ODO = {"Place", "Pont", "Cours", "Jardin", "Plage", "Montée"}
 
 
@@ -225,9 +228,9 @@ INST = [
     r"Directoire (?:du département|du district)?", r"[Aa]dm(?:inistration|\.) du district", r"[Aa]dm(?:inistration|\.) du départ(?:ement|\.)",
     r"Garde nationale", r"[Ss]apeurs?[- ][Pp]ompiers", r"Bureau de (?:bienfaisance|charité|santé|Santé)", r"Bureau de Charité",
     r"[Hh][ôo]pital(?: Saint[- ]Charles| militaire| civil)?", r"Amirauté", r"[ÉE]tats (?:généraux|provinciaux de Languedoc|de Languedoc)",
-    r"Chambre de [Cc]ommerce", r"Office (?:du|de) [Tt]ourisme", r"Croix[- ]Rouge", r"[ÉE]cole (?:navale|d'hydrographie|de la marine|Municipale des Beaux[- ]Arts|des Beaux[- ]Arts|Condorcet|[A-Z][\w\-]+)",
+    r"Chambre de [Cc]ommerce", r"Office (?:du|de) [Tt]ourisme", r"Croix[- ]Rouge", r"[ÉE]cole (?:navale|d'hydrographie|de la marine|Municipale des Beaux[- ]Arts|des Beaux[- ]Arts|Condorcet|[A-Z][\w\-]+(?: [A-Z][a-zé\-]+)?)",
     r"Collège(?: de Sète| Paul Valéry)?", r"Lycée(?: Paul Valéry| de garçons| de jeunes filles)?",
-    r"(?:Soci[ée]t[ée]|Association|Amicale|Comit[ée]|Commission|Compagnie|Syndicat|Union|F[ée]d[ée]ration|Club|Cercle|Confr[ée]rie|Coop[ée]rative|Mutuelle|Fanfare|Harmonie|Chorale|Ligue|Office|Caisse|Prud'?homie)\s+(?:(?:des|de la|du|de l'|de l’|d'|de|pour la|pour le|nationale?|r[ée]gionale?|municipale?|sportive|nautique|générale)\s+)*[«\"]?\s?[A-ZÉ\w][\w'’\-éèêç]+(?:[ ](?:d[eu']|des|la|le|les|et|pour|en|[A-ZÉa-zé][a-zéèêç'’\-]+)){0,6}?(?=\s*[,.;:(»\"]|\s+\d|\s+-|\s+[A-ZÉ]{2,}|\s+(?:sans|représentée|par|lors|avec|sur)\b|$)",
+    r"(?:Soci[ée]t[ée]|Association|Amicale|Comit[ée]|Commission|Compagnie|Syndicat|Union|F[ée]d[ée]ration|Club|Cercle|Confr[ée]rie|Coop[ée]rative|Mutuelle|Fanfare|Harmonie|Chorale|Ligue|Office|Caisse|Prud'?homie)\s+(?:(?:des|de la|du|de l'|de l’|d'|de|pour la|pour le|nationale?|r[ée]gionale?|municipale?|sportive|nautique|générale)\s+)*[«\"]?\s?[A-ZÉ\w][\w'’\-éèêç]+(?:[ ](?:d[eu']|des|la|le|les|et|pour|en|[A-ZÉa-zé][a-zéèêç'’\-]+)){0,6}?(?=\s*[,.;:(»\"]|\s+\d|\s+-|\s+[A-ZÉ]{2,}|\s+(?:sans|représentée|par|lors|avec|sur|contre|d'une|d'un|Correspondance|correspondance|travaux|en cours)\b|$)",
     r"Soci[ée]t[ée] S\.A\.G\. [«\"]\s?LA CETTOISE\s?[»\"]|LA CETTOISE|La Cettoise|LA SÉTOISE|La Sétoise",
     r"Les Autobus Sétois", r"Midi[- ]Libre", r"La Marseillaise", r"L'Illustration", r"Pays de France", r"La Guerre documentée",
     r"Ordre de Picpus|religieux de l'ordre de Picpus", r"[Rr]eligieuses de Sainte[- ]Marie(?: d'Agde)?", r"Miséricorde",
@@ -254,7 +257,7 @@ NOT_PRENOM = {"Don", "Dons", "Fonds", "Plan", "Photo", "Carte", "Cliché", "Albu
               "Etat", "État", "Lettre", "Lettres", "Programme", "Affiche", "Atlas", "Section", "Avenue", "Rue", "Quai", "Place", "Port",
               "Coup", "Entrée", "Chapelle", "Eglise", "Église", "Ecole", "École", "Maison", "Villa", "Hôtel", "Café", "Tournoi", "Tournois",
               "Concours", "Championnat", "Union", "Association", "Comité", "Amicale", "Cinquantenaire", "Centenaire", "Souvenir",
-              "Monument", "Théâtre", "Famille", "Ministre", "Propriétaire", "Fort", "Industrie", "Assurance", "Hérault", "Namur", "Lattre", "Montpellier", "France", "Grands", "Avenir", "Monseigneur", "Ville", "Pays", "Cartes", "Photographie", "Architecte", "Commandant", "Héritiers", "Exposition", "Reportages", "Copie", "Copies", "Registres", "Dossier", "Divers", "Joutes", "Bateaux"}
+              "Monument", "Théâtre", "Tarn", "Gard", "Aude", "Belgique", "Espagne", "Italie", "Aveyron", "Lozère", "Ardèche", "Var", "Vaucluse", "Différent", "Statuaire", "Cofaz", "Civette", "Francon", "Portet", "Arraut", "Famille", "Ministre", "Propriétaire", "Fort", "Industrie", "Assurance", "Hérault", "Namur", "Lattre", "Montpellier", "France", "Grands", "Avenir", "Monseigneur", "Ville", "Pays", "Cartes", "Photographie", "Architecte", "Commandant", "Héritiers", "Exposition", "Reportages", "Copie", "Copies", "Registres", "Dossier", "Divers", "Joutes", "Bateaux"}
 NOT_P3 = {"Hérault", "Gard", "Aude", "Belgique", "Espagne", "Cette", "Sète", "Paris", "Montpellier", "Agde"}
 
 
@@ -346,6 +349,8 @@ for r in recs:
             continue
         if re.match(r"^(?:[Pp]lace|[Pp]ont|[Cc]ours|[Jj]ardin|[Pp]lage) (?:de |d')?(?:la |du )?(?:Ville|Saint|Royal)$", s):
             pass
+        if re.search(r"\b(?:Dr|Ch|St|Ste|Gal|Mal)$", s) or re.search(r"\s(?:Modification|Correspondance|Projet|Travaux|Aménagement|Acquisition|Vente)\b", s):
+            continue
         add("lieux", norm_place(s), c)
     # institutions
     for m in INST_RX.finditer(t):

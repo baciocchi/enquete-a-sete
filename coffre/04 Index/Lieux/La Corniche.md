@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 78
+nb_cotes: 110
 tags:
   - index/lieu
 ---
@@ -88,6 +88,38 @@ tags:
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
 - [[14J 1]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Quartiers de la…
 - [[32J 10]] Les Halles : coupures de presse, notes (1918-1985)
+- [[C4.E4.D1]] Octroi : Construction d'un bureau à la Corniche 1935 / 1939 (1935-1939)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C7.E3.D9]] Biens communaux ; Cimetieres ; Voirie (2 dossiers) (1914-1930)
+- [[C7.E9.D5]] Biens communaux ; Ventes ; Voirie (12 dossiers) (1876-1968)
+- [[C7.E9.D20]] Eaux (2 dossiers) (1920-1921)
+- [[C9.E3.D11]] Postes telegraphes (7 dossiers) (1932-1958)
+- [[C9.E4.D5]] Domaines ; Poids public (6 dossiers) (1920-1960)
+- [[C9.E9.D7]] Voirie (3 dossiers) (1902-1966)
+- [[C13.E4.D10]] Jeux kursaal (6 dossiers) (1898-1949)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers) (1950-1959)
+- [[C14.E5.D8]] Bâtiments & edifices communaux ; Biens communaux ; Ventes … (7 dossiers) (1901-1926)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E8.D8]] Ventes ; Voirie (5 dossiers) (1874-1901)
+- [[C23.E2.D4]] Administration ; Voirie (5 dossiers) (1955-1958)
+- [[C25.E3.D2]] Assainissement : Projet d'épuration des eaux d'égouts, assainissement Souras Haut et installation d'une fosse septique. Assainissement Souras Bas et Grand 'Rue… (1933-1940)
+- [[C25.E3.D3]] Assainissement : Réseau de collecte : Corniche, Métairies, Souras Bas, Bordigue, Dossiers reçus, plans, devis... 1933 / 1938 (1933-1938)
+- [[C25.E3.D8]] Assainissement : Assainissement du quartier du GARRIGOU (2ème ranche). De la Corniche, Garrigou (règlement) 1962 / 1963 (1962-1963)
+- [[C25.E4.D10]] Eaux : Dossier assainissement. Quartier de la Corniche. Extension des réseaux d'eau potable et assainissement 1962 (1962)
+- [[C26.E11.D1]] Bâtiments & edifices communaux ; Voirie (2 dossiers) (1958-1965)
+- [[C26.E11.D17]] Voirie : WC : propriété Di Schino. 1 chemise Kiosque. 1 chemise places et promenades, jeu de ballon. WC place Aristide Briand. Correspondance. Location de…
+- [[C26.E11.D18]] Constructions h.l.m. : Protocole d'accord de la ville de Sète (OPHLM 1968/1972) Démission de M. Molle (1971/1972) Réclamation Domenech au Mas Grenier… (1968-1972)
+- [[2W 90]] Tourisme : correspondance (1939-1961) ; comité touristique de la Corniche (1958) (1939-1961) (1939-1961)
+- [[Documents divers, boîte 169]] Marchés publics – Corniche extension réseaux eau et assainissement (1962-1963) (1962-1963)
+- [[Documents divers, boîte 170]] Marchés publics – Corniche extension réseaux eau et assainissement (1962-1963) (1962-1963)
+- [[Documents divers, chemise 123]] Marchés publics – Création d'une Maison des Jeunes à La Corniche (1965) (1965)
+- [[Versement des Services techniques, boîte 10]] Aménagement équipements sportifs de la Ville de Sète : Stand J.B Marty… (7 dossiers) (1960-1978)
+- [[Versement des Services techniques, boîte 14]] Bâtiments préfabriqués pour établissements scolaires : catalogue, correspondances… (4 dossiers) (1957-1980)
+- [[Versement des Services techniques, boîte 16]] O.P.H.L.M : construction de logements à loyer modéré à la Corniche…… (3 dossiers) (1940-1996)
+- [[Versement des Services techniques, boîte 3]] Plage de la Corniche : réinstallation des restaurants sinistrés par la tempête du 6 et 7 novembre 1982 : appels d'offres pour location de modules préfabriqués,… (1983)
+- [[Versement des Services techniques, boîte 7]] Acquisition d'un immeuble appartenant à M. WIGER… (37 dossiers) (1949-1975)
+- [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers) (1950-1981)
 
 ## Mes annotations
 

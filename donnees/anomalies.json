@@ -3398,5 +3398,1829 @@
   "page": 120,
   "detail": "aucune date dans l'inventaire",
   "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C3.E4.D3",
+  "source": "CED",
+  "page": "130",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C9.E7.D7",
+  "source": "CED",
+  "page": "150",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C14.E7.D5",
+  "source": "CED",
+  "page": "20, 31",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C15.E2.D6",
+  "source": "CED",
+  "page": "53",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C18.E9.D14",
+  "source": "CED",
+  "page": "22",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C19.E9.D1",
+  "source": "CED",
+  "page": "136",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C25.E1.D10",
+  "source": "CED",
+  "page": "23",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C25.E2.D11",
+  "source": "CED",
+  "page": "168",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C25.E3.D7",
+  "source": "CED",
+  "page": "5",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D5",
+  "source": "CED",
+  "page": "54",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D8",
+  "source": "CED",
+  "page": "169",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D9",
+  "source": "CED",
+  "page": "103, 170",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D12",
+  "source": "CED",
+  "page": "38",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D15",
+  "source": "CED",
+  "page": "38",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D16",
+  "source": "CED",
+  "page": "170",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D17",
+  "source": "CED",
+  "page": "171",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D22",
+  "source": "CED",
+  "page": "118",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D23",
+  "source": "CED",
+  "page": "33",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D25",
+  "source": "CED",
+  "page": "26",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D27",
+  "source": "CED",
+  "page": "50, 54",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D29",
+  "source": "CED",
+  "page": "84",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D33",
+  "source": "CED",
+  "page": "14, 25",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D34",
+  "source": "CED",
+  "page": "118",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D35",
+  "source": "CED",
+  "page": "39, 101",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D36",
+  "source": "CED",
+  "page": "105",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D52",
+  "source": "CED",
+  "page": "71",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "C26.E11.D56",
+  "source": "CED",
+  "page": "99",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "Documents divers, boîte 184",
+  "source": "CED",
+  "page": "52",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "Série non identifiée, registre 44",
+  "source": "CED",
+  "page": "26",
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "cote suspecte",
+  "cote": "C0.E3.D14",
+  "source": "CED",
+  "page": "11",
+  "detail": "casier 0 : probable erreur de saisie dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C2.E3.D10",
+  "source": "CED",
+  "page": "108, 140",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C2.E9.D8",
+  "source": "CED",
+  "page": "14, 71, 141",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E1.D8",
+  "source": "CED",
+  "page": "127",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E2.D11",
+  "source": "CED",
+  "page": "15, 128",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D7",
+  "source": "CED",
+  "page": "15, 131",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D8",
+  "source": "CED",
+  "page": "15, 128, 131",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D9",
+  "source": "CED",
+  "page": "15, 128",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D10",
+  "source": "CED",
+  "page": "15, 128",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D12",
+  "source": "CED",
+  "page": "15, 128",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D13",
+  "source": "CED",
+  "page": "15, 129",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D14",
+  "source": "CED",
+  "page": "16, 129",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E3.D15",
+  "source": "CED",
+  "page": "16, 129",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E4.D2",
+  "source": "CED",
+  "page": "130",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C3.E7.D7",
+  "source": "CED",
+  "page": "40, 53",
+  "detail": "cote normalisée (source : « C3E7D7 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C3.E8.D27",
+  "source": "CED",
+  "page": "141",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C5.E4.D1",
+  "source": "CED",
+  "page": "6, 123",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C5.E4.D2",
+  "source": "CED",
+  "page": "6, 43, 125",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C5.E4.D3",
+  "source": "CED",
+  "page": "6, 43, 125",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C6.E2.D1",
+  "source": "CED",
+  "page": "104",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C6.E3.D11",
+  "source": "CED",
+  "page": "10, 102, 123, 138",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C6.E4.D4",
+  "source": "CED",
+  "page": "55, 56",
+  "detail": "Cote normalisée (source : « C6.E4.D4. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C6.E6.D9",
+  "source": "CED",
+  "page": "16, 35, 38, 72, 85, 118",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C6.E6.D11",
+  "source": "CED",
+  "page": "72, 73",
+  "detail": "Cote normalisée (source : « C6.E6.D11. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C6.E9.D9",
+  "source": "CED",
+  "page": "41, 114",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E1.D1",
+  "source": "CED",
+  "page": "28, 141",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E1.D4",
+  "source": "CED",
+  "page": "74, 75, 76",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E1.D15",
+  "source": "CED",
+  "page": "141, 142",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E3.D3",
+  "source": "CED",
+  "page": "136",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E3.D9",
+  "source": "CED",
+  "page": "28, 35, 142",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E3.D15",
+  "source": "CED",
+  "page": "85",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E4.D20",
+  "source": "CED",
+  "page": "35, 136",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C7.E6.D15",
+  "source": "CED",
+  "page": "34",
+  "detail": "cote reconstituée d'après casier/étagère/dossier (source : « C7.E6.D15 (ou C11.E4.D27) »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E7.D23",
+  "source": "CED",
+  "page": "34, 114",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E8.D4",
+  "source": "CED",
+  "page": "137, 143",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E8.D7",
+  "source": "CED",
+  "page": "41, 114, 133",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E8.D12",
+  "source": "CED",
+  "page": "86, 115",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C7.E9.D3",
+  "source": "CED",
+  "page": "50, 54",
+  "detail": "cote normalisée (source : « C7E9D3 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E9.D5",
+  "source": "CED",
+  "page": "28, 139, 143, 144",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C7.E9.D7",
+  "source": "CED",
+  "page": "106, 126, 144",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E1.D8",
+  "source": "CED",
+  "page": "35, 139",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E1.D12",
+  "source": "CED",
+  "page": "144, 145",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E1.D14",
+  "source": "CED",
+  "page": "145",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D1",
+  "source": "CED",
+  "page": "145",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E2.D1",
+  "source": "CED",
+  "page": "145",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D2",
+  "source": "CED",
+  "page": "145",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D3",
+  "source": "CED",
+  "page": "146",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D4",
+  "source": "CED",
+  "page": "146",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E2.D4",
+  "source": "CED",
+  "page": "146",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D5",
+  "source": "CED",
+  "page": "146",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C9.E2.D9",
+  "source": "CED",
+  "page": "146",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E2.D11",
+  "source": "CED",
+  "page": "146",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C9.E3.D…",
+  "source": "CED",
+  "page": "101",
+  "detail": "Cote incomplète dans la source (« C9.E3.D… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C9.E3.D…",
+  "source": "CED",
+  "page": "101",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E3.D13",
+  "source": "CED",
+  "page": "1, 16, 28, 29, 44",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E3.D14",
+  "source": "CED",
+  "page": "1, 11, 69, 147",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E3.D15",
+  "source": "CED",
+  "page": "60, 131, 133",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E4.D4",
+  "source": "CED",
+  "page": "35, 36",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E4.D12",
+  "source": "CED",
+  "page": "147",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E4.D16",
+  "source": "CED",
+  "page": "77",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E5.D9",
+  "source": "CED",
+  "page": "60, 86, 87",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E5.D11",
+  "source": "CED",
+  "page": "60, 78, 87",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C9.E5.D13",
+  "source": "CED",
+  "page": "109, 54",
+  "detail": "cote normalisée (source : « C9E5D13 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E6.D17",
+  "source": "CED",
+  "page": "26, 33, 87",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E6.D19",
+  "source": "CED",
+  "page": "147, 148",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E6.D20",
+  "source": "CED",
+  "page": "147, 148",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E6.D23",
+  "source": "CED",
+  "page": "148",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C9.E6.D32",
+  "source": "CED",
+  "page": "17, 40",
+  "detail": "cote normalisée (source : « C9.E6.32 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E7.D3",
+  "source": "CED",
+  "page": "29",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E7.D4",
+  "source": "CED",
+  "page": "29, 149",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E7.D7",
+  "source": "CED",
+  "page": "150",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E7.D11",
+  "source": "CED",
+  "page": "17, 44, 139",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E7.D17",
+  "source": "CED",
+  "page": "151",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E8.D2",
+  "source": "CED",
+  "page": "1, 2, 29, 30, 79, 87, 136, 151",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E8.D3",
+  "source": "CED",
+  "page": "12, 115, 123, 124, 138",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E8.D9",
+  "source": "CED",
+  "page": "3, 79",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C9.E8.D11",
+  "source": "CED",
+  "page": "149",
+  "detail": "Cote normalisée (source : « C9.E8.D11. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E8.D13",
+  "source": "CED",
+  "page": "149",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E8.D21",
+  "source": "CED",
+  "page": "150",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E9.D6",
+  "source": "CED",
+  "page": "150",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E9.D7",
+  "source": "CED",
+  "page": "150, 152",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C9.E9.D18",
+  "source": "CED",
+  "page": "80, 152",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E1.D15",
+  "source": "CED",
+  "page": "39",
+  "detail": "Cote normalisée (source : « C11.E1.D15. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E2.D14",
+  "source": "CED",
+  "page": "122, 123",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E2.D23",
+  "source": "CED",
+  "page": "45",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E4.D5",
+  "source": "CED",
+  "page": "13, 153",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E4.D11",
+  "source": "CED",
+  "page": "45, 46",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E5.D3",
+  "source": "CED",
+  "page": "26, 27, 33",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E5.D3",
+  "source": "CED",
+  "page": "26, 27, 33",
+  "detail": "cote normalisée (source : « D11.E5.D3 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E5.D4",
+  "source": "CED",
+  "page": "2, 17, 24, 30, 88, 124, 153",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E5.D13",
+  "source": "CED",
+  "page": "17, 54",
+  "detail": "cote normalisée (source : « C11E5D13 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E5.D38",
+  "source": "CED",
+  "page": "154",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D1…",
+  "source": "CED",
+  "page": "61",
+  "detail": "Cote incomplète dans la source (« C11.E6.D1… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D1…",
+  "source": "CED",
+  "page": "61",
+  "detail": "Cote possiblement coupée en bord de photo",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E6.D1…",
+  "source": "CED",
+  "page": "61",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E6.D9",
+  "source": "CED",
+  "page": "36, 139",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D11",
+  "source": "CED",
+  "page": "61",
+  "detail": "Cote possiblement coupée en bord de photo",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D12",
+  "source": "CED",
+  "page": "61",
+  "detail": "Cote possiblement coupée en bord de photo",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D13",
+  "source": "CED",
+  "page": "61, 68",
+  "detail": "Cote possiblement coupée en bord de photo",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E6.D14",
+  "source": "CED",
+  "page": "61, 124",
+  "detail": "Cote possiblement coupée en bord de photo",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E7.D1",
+  "source": "CED",
+  "page": "38, 99, 138, 154",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E9.D4",
+  "source": "CED",
+  "page": "53",
+  "detail": "cote normalisée (source : « C11E9D4 »)",
+  "decision": null
+ },
+ {
+  "type": "dossier manquant",
+  "cote": "C11.E9.D6",
+  "source": "CED",
+  "page": "46, 67",
+  "detail": "dossier signalé manquant",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E9.D26",
+  "source": "CED",
+  "page": "154, 155",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C11.E10.D6",
+  "source": "CED",
+  "page": "110, 54",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C11.E10.D6",
+  "source": "CED",
+  "page": "110, 54",
+  "detail": "cote normalisée (source : « C11E10D6 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C12.E2.D8",
+  "source": "CED",
+  "page": "19, 62, 89",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E1.D5",
+  "source": "CED",
+  "page": "63",
+  "detail": "Cote normalisée (source : « C13.E1.D5. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E2.D4",
+  "source": "CED",
+  "page": "90, 91",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E2.D6",
+  "source": "CED",
+  "page": "91",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E3.D1…",
+  "source": "CED",
+  "page": "93",
+  "detail": "Cote incomplète dans la source (« C13.E3.D1… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E3.D1…",
+  "source": "CED",
+  "page": "93",
+  "detail": "Cote coupée à la prise de vue (« C13.E3.D1 » visible)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E3.D11",
+  "source": "CED",
+  "page": "93",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E3.D12",
+  "source": "CED",
+  "page": "93",
+  "detail": "Cote coupée à la prise de vue (« C13.E3.D12 » probable)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E3.D12",
+  "source": "CED",
+  "page": "93",
+  "detail": "Cote coupée à la prise de vue",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E3.D17",
+  "source": "CED",
+  "page": "19, 94, 95",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E4.D8",
+  "source": "CED",
+  "page": "19",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E4.D9",
+  "source": "CED",
+  "page": "19, 95",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E4.D10",
+  "source": "CED",
+  "page": "99, 100",
+  "detail": "Cote imprimée « C13 .E4.D10 »",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E5.D…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote incomplète dans la source (« C13.E5.D… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E5.D…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E5.D2…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote incomplète dans la source (« C13.E5.D2… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E5.D2…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E5.D17",
+  "source": "CED",
+  "page": "110",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E5.D21",
+  "source": "CED",
+  "page": "111",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E6.D2",
+  "source": "CED",
+  "page": "95, 96",
+  "detail": "Cote normalisée (source : « C13. E6. D2 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E6.D5",
+  "source": "CED",
+  "page": "34, 116",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E6.D11",
+  "source": "CED",
+  "page": "96, 116",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E7.D6",
+  "source": "CED",
+  "page": "125",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E7.D20",
+  "source": "CED",
+  "page": "3, 81",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C13.E7.D26",
+  "source": "CED",
+  "page": "37",
+  "detail": "cote normalisée (source : « D13.E7.D26 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E8.D3",
+  "source": "CED",
+  "page": "107",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E8.D8",
+  "source": "CED",
+  "page": "96",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E8.D17",
+  "source": "CED",
+  "page": "64",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E8.D20",
+  "source": "CED",
+  "page": "30, 156",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E9.D13",
+  "source": "CED",
+  "page": "97",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E10.D1",
+  "source": "CED",
+  "page": "140",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E10.D2",
+  "source": "CED",
+  "page": "20, 140, 156, 157",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C13.E10.D9",
+  "source": "CED",
+  "page": "20, 30, 31, 157",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E4…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote incomplète dans la source (« C14.E4… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E4…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E5.D1",
+  "source": "CED",
+  "page": "157, 158",
+  "detail": "Cote normalisée (source : « C14.E5.D1. »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E5.D8",
+  "source": "CED",
+  "page": "20, 31, 140, 158",
+  "detail": "cote normalisée (source : « C14.E5.D8. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E5.D8",
+  "source": "CED",
+  "page": "20, 31, 140, 158",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E6.D1",
+  "source": "CED",
+  "page": "158",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E6.D1",
+  "source": "CED",
+  "page": "158",
+  "detail": "Cote normalisée (source : « C14.E6.D1. »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E6.D6",
+  "source": "CED",
+  "page": "158, 159",
+  "detail": "Cote normalisée (source : « C14.E6.D6. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E6.D6",
+  "source": "CED",
+  "page": "158, 159",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E7.D5",
+  "source": "CED",
+  "page": "20, 31",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E8.D10",
+  "source": "CED",
+  "page": "21, 70",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E8.D12",
+  "source": "CED",
+  "page": "20, 21, 31",
+  "detail": "cote normalisée (source : « C14.E8.12 »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E8.D12",
+  "source": "CED",
+  "page": "20, 21, 31",
+  "detail": "cote normalisée (source : « C14.E8.E12 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E8.D14",
+  "source": "CED",
+  "page": "32, 159",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E9…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote incomplète dans la source (« C14.E9… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C14.E9…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E9.D1",
+  "source": "CED",
+  "page": "159, 160",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E9.D4",
+  "source": "CED",
+  "page": "21, 97",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C14.E9.D9",
+  "source": "CED",
+  "page": "65",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C15…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote incomplète dans la source (« C15.… »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C15…",
+  "source": "CED",
+  "page": "111",
+  "detail": "Cote coupée sur la photo (bord de page)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C15.E2.D6",
+  "source": "CED",
+  "page": "53",
+  "detail": "cote normalisée (source : « C15E2D6 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C15.E3.D16",
+  "source": "CED",
+  "page": "32, 36, 117, 160",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C15.E4.D4",
+  "source": "CED",
+  "page": "82",
+  "detail": "Cote normalisée (source : « C15.E4.D4. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C15.E6.D4",
+  "source": "CED",
+  "page": "97",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C15.E6.D7",
+  "source": "CED",
+  "page": "47, 48",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C15.E6.D11",
+  "source": "CED",
+  "page": "32, 160, 161",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C15.E9.D10",
+  "source": "CED",
+  "page": "162, 163",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C16.E5.D7",
+  "source": "CED",
+  "page": "66, 68",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D1",
+  "source": "CED",
+  "page": "21, 163",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D3",
+  "source": "CED",
+  "page": "163, 164",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D4",
+  "source": "CED",
+  "page": "164",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D5",
+  "source": "CED",
+  "page": "164",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D8",
+  "source": "CED",
+  "page": "165, 166",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C17.E5.D9",
+  "source": "CED",
+  "page": "32, 42, 166",
+  "detail": "cote normalisée (source : « C17.E5.D9. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C17.E5.D10",
+  "source": "CED",
+  "page": "32, 42, 70",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C17.E7.D2",
+  "source": "CED",
+  "page": "32, 166, 54",
+  "detail": "cote normalisée (source : « C17E7D2 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C18.E8.D2",
+  "source": "CED",
+  "page": "21, 22, 32, 108, 113, 167",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C18.E8.D2",
+  "source": "CED",
+  "page": "21, 22, 32, 108, 113, 167",
+  "detail": "Cote normalisée (source : « C18.E8.D2. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C23.E2.D4",
+  "source": "CED",
+  "page": "3, 167",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C23.E2.D5",
+  "source": "CED",
+  "page": "3, 4, 14, 37, 49, 52, 59, 84, 99, 117, 167",
+  "detail": "Cote normalisée (source : « C23.E2D5 »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C23.E2.D9",
+  "source": "CED",
+  "page": "2, 122, 168",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "C23.E2.D11",
+  "source": "CED",
+  "page": "35, 71, 102, 120, 123, 124, 139",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C25.E9.D7",
+  "source": "CED",
+  "page": "133",
+  "detail": "Cote normalisée (source : « C25.E9.D7. »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C26.E11.D16",
+  "source": "CED",
+  "page": "170",
+  "detail": "Cote normalisée (source : « C26E11.D16 »)",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "C26.E11.D27",
+  "source": "CED",
+  "page": "50, 54",
+  "detail": "Cote normalisée (source : « C26.E11.D27. »)",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "Meuble à plans 4, tiroir 8",
+  "source": "CED",
+  "page": "32",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "Questions (sans cote)",
+  "source": "CED",
+  "page": "54",
+  "detail": "dossier sans cote dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "Série R (sans cote)",
+  "source": "CED",
+  "page": "31",
+  "detail": "dossier sans cote dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "Série R, boîte 37",
+  "source": "CED",
+  "page": "29",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "Série W (sans cote)",
+  "source": "CED",
+  "page": "53",
+  "detail": "dossier sans cote dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "Série non identifiée, chemise 40",
+  "source": "CED",
+  "page": "26",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "Versement des Services techniques, boîte 7",
+  "source": "CED",
+  "page": "39, 40, 41",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "Versement des Services techniques, boîte 9",
+  "source": "CED",
+  "page": "42",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "ZI des Eaux Blanches, boîte 13",
+  "source": "CED",
+  "page": "34",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "ZI des Eaux Blanches, boîte 14",
+  "source": "CED",
+  "page": "34",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "ZI des Eaux Blanches, boîte 15",
+  "source": "CED",
+  "page": "35",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "ZI des Eaux Blanches, boîte 27",
+  "source": "CED",
+  "page": "36",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "doublon interne",
+  "cote": "ZI des Eaux Blanches, boîte 33",
+  "source": "CED",
+  "page": "37",
+  "detail": "doublon dans l'inventaire : description la plus détaillée conservée",
+  "decision": null
+ },
+ {
+  "type": "cote corrigée ou incomplète",
+  "cote": "Cartons non trouvés (série H), C3E8D…",
+  "source": "CED",
+  "page": "53",
+  "detail": "cote atypique (« C3E8D ? »)",
+  "decision": null
  }
 ]

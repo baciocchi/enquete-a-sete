@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 53
+nb_cotes: 56
 tags:
   - index/matière
 ---
@@ -63,6 +63,9 @@ tags:
 - [[32J 19]] Languedoc Méditerranéen et Roussillon d’hier et d’aujourd’hui ouvrage publié 1920-1955 sous la direction de M
 - [[32J 21]] Études de monsieur A
 - [[34J 2]] Ouvrages : 1958-2001 - Étang de Thau, Étang de rêves, Jacques ROURÉ, 2004 (s.d.)
+- [[C7.E1.D4]] Hygiene publique (24 dossiers) (1868-1913)
+- [[C9.E5.D14]] Fêtes reception ceremonies (4 dossiers) (1950-1954)
+- [[Versement des Services techniques, boîte 9]] Voirie automobile : délivrance de vignettes afférentes aux véhicules de la commune… (6 dossiers) (1950-1981)
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 18
+nb_cotes: 24
 tags:
   - index/lieu
 ---
@@ -28,6 +28,12 @@ tags:
 - [[1Fi 907]] 8 ([avant 1928])
 - [[28Fi 10]] Festival de Jazz Château d'Eau juillet 1987 - 10 photographies couleur (1987)
 - [[28Fi 15]] Spectacles de la Saint Louis août 1993 (1993)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C14.E9.D13]] Associations (16 dossiers) (1938-1966)
+- [[C15.E7.D2]] Voirie (6 dossiers) (1860-1932)
+- [[C15.E9.D10]] Voirie (22 dossiers) (1835-1867)
+- [[C17.E5.D4]] Voirie (6 dossiers) (1873-1891)
+- [[C26.E11.D17]] Voirie : WC : propriété Di Schino. 1 chemise Kiosque. 1 chemise places et promenades, jeu de ballon. WC place Aristide Briand. Correspondance. Location de…
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 198
+nb_cotes: 200
 tags:
   - index/matière
 ---
@@ -208,6 +208,8 @@ tags:
 - [[32J 45]] F (1971-1995)
 - [[32J 50]] Autres notes de recherches : sans date (s.d.)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C7.E9.D25]] Eaux (5 dossiers) (1860-1893)
+- [[ZI des Eaux Blanches, boîte 24]] 1 chemise zone de gypse : Liste des acquéreurs I plan II autorisation donnée au président de signer les actes de vente ; 1 chemise nouveau plan parcellaire du… (1974)
 
 ## Mes annotations
 

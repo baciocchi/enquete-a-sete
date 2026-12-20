@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 138
+nb_cotes: 152
 tags:
   - index/lieu
 ---
@@ -148,6 +148,20 @@ tags:
 - [[32J 43]] Ville et port de Sète avant 1666 -1976 (copies) (s.d.)
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
 - [[32J 50]] Autres notes de recherches : sans date (s.d.)
+- [[C9.E8.D3]] Associations ; Port de sete ; Sports … (4 dossiers) (1903-1964)
+- [[C11.E4.D8]] Consulats ; Port de sete (10 dossiers) (1927-1958)
+- [[C11.E9.D27]] Plans divers (12 dossiers) (1820-1874)
+- [[C13.E6.D6]] Port de sete : Brochures relatives au port de Sète et à des règlementations diverses 1877 à 1880 (1877-1880)
+- [[C13.E6.D9]] Canaux ; Port de sete (8 dossiers) (1880-1900)
+- [[C13.E7.D1]] Associations ; Hygiene publique ; Office municipal du tourisme … (7 dossiers) (1946-1962)
+- [[C14.E5.D3]] Associations ; Eclairage ; Hommage public … (8 dossiers) (1950-1959)
+- [[C14.E9.D1]] Voirie (5 dossiers) (1891-1928)
+- [[C17.E6.D3]] Biens communaux ; Voirie (2 dossiers) (1837-1885)
+- [[C23.E2.D10]] Associations ; Fond d'investissement routier (3 dossiers) (1933-1964)
+- [[C23.E9.D9]] Port de sete : Activité du port : table ronde du 13 avril 1964. Trafic du port 1964 à 1972 (1964-1972)
+- [[C26.E11.D22]] Port de sete : Aménagement du port de pêche, construction d'une criée. Suppression du bâtiment de la Santé (dossier complet avec plan) Criée aux poissons.…
+- [[C26.E11.D37]] Commerce industrie & port de sete ; Poids public (2 dossiers) (1960-1979)
+- [[Meuble à plans 4, tiroir 8]] Plans de la Ville de Sète (intitulé… (9 dossiers) (1848-1888)
 
 ## Mes annotations
 

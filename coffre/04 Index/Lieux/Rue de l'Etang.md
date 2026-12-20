@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 1
+nb_cotes: 2
 tags:
   - index/lieu
 ---
@@ -11,6 +11,7 @@ tags:
 ## Cotes
 
 - [[3G 13]] Correspondance
+- [[C9.E3.D11]] Postes telegraphes (7 dossiers) (1932-1958)
 
 ## Mes annotations
 

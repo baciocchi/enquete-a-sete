@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 20
+nb_cotes: 25
 tags:
   - index/lieu
 ---
@@ -30,6 +30,11 @@ tags:
 - [[1Fi 888]] Lazaret Catholique de SÈTE (Hérault)-La grande Allée ([Edit. Grand Mercure-1931])
 - [[18Fi 126]] Plan Etablissement Héliomarin de Sète – Un pavillon au Lazaret (1928)
 - [[32J 21]] Études de monsieur A
+- [[C9.E3.D…]] Lazaret protestant : Correspondance au sujet d'une certaine acquisition 1963 (1963)
+- [[C9.E9.D17]] Hygiene publique (5 dossiers) (1846-1885)
+- [[C11.E7.D3]] Eaux : Travaux d'établissement de canalisation aux Métairies, Rue Neuve du Nord, Rue Auriol, Lazaret 1881-1882 (1881-1882)
+- [[C14.E5.D1]] Voirie (12 dossiers) (1905-1931)
+- [[C26.E11.D34]] Port de sete : Projet de complexe portuaire et balnéaire du Lazaret. 1 dossier, 9 palans, 7 notices de présentation de l'avant projet. Architecte J. Lecouteur…
 
 ## Mes annotations
 

@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 34
+nb_cotes: 44
 tags:
   - index/matière
 ---
@@ -44,6 +44,16 @@ tags:
 - [[33J 70]] Programme Tricentenaire de la Ville de Sète et foire d’exposition 1973 (1973-1997)
 - [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
 - [[33J 73]] Livre Vincent et Joseph à la Fête par Andrée Vilar ( vitrine archives) . (s.d.)
+- [[C3.E2.D2]] Theatre municipal (2 dossiers) (1904-1959)
+- [[C6.E3.D10]] Associations (5 dossiers) (1902-1961)
+- [[C9.E4.D4]] Cimetieres : Entretien des sépultures militaires Correspondance diverse 1929 à 1957 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour… (1929-1976)
+- [[C9.E6.D28]] Cimetieres : Années 1901 à 1906 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour être joint à ses propres archives. (1901-1976)
+- [[C9.E9.D26]] Cimetieres : Concessions de terrains 1876 / 1887 Dossier complet pris par M. ZAMBRANO (Conservateur) le 2 juin 1976 pour être joint à ses propres archives. (1876-1976)
+- [[C13.E5.D18]] Cimetieres ; Cultes (3 dossiers) (1870-1976)
+- [[C15.E3.D16]] Biens communaux ; Cimetieres ; Port de sete … (3 dossiers) (1919-1976)
+- [[C15.E6.D7]] Eaux (4 dossiers) (1813-1962)
+- [[C19.E3.D2]] Cimetieres : Ouverture des caveaux années 1937 à 1940 Dossier complet pris par M. ZAMBRANO (Conservateur) le 20 août 1976 pour être joint à ses propres… (1937-1976)
+- [[3W 1]] Registre d'archives de l'ancienne école Marceau ; Registre matricule des élèves admis à l'école (2 exemplaires vierges) (1946-1964) (1946-1964)
 
 ## Mes annotations
 

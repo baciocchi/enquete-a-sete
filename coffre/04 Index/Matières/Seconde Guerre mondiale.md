@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 96
+nb_cotes: 118
 tags:
   - index/matière
 ---
@@ -106,6 +106,28 @@ tags:
 - [[32J 45]] F (1971-1995)
 - [[32J 49]] Registres des actes GRANGENT, RATYÉ et ARTAUD (1780-1815) copies (s.d.)
 - [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[C3.E1.D15]] Theatre ; Theatre municipal (4 dossiers) (1879-1896)
+- [[C4.E2.D1]] Assistance (2 dossiers) (1885-1944)
+- [[C6.E4.D1]] Etablissements charitables : Bureau de bienfaisance : Registre des délibérations de 1881 à 1888. Comptabilité 1877 à 1882 – 1883 à 1910 (1877-1910)
+- [[C6.E4.D3]] Etablissements charitables (6 dossiers) (1848-1898)
+- [[C7.E2.D1]] Biens communaux ; Eaux ; Etablissements charitables … (7 dossiers) (1872-1881)
+- [[C9.E1.D8]] Cimetieres ; Ventes (2 dossiers) (1872-1910)
+- [[C9.E3.D11]] Postes telegraphes (7 dossiers) (1932-1958)
+- [[C13.E1.D9]] Instruction publique (4 dossiers) (1870-1878)
+- [[C13.E4.D4]] Instruction publique : Délibérations commission scolaire : 1886 à 1907 (1886-1907)
+- [[C18.E6.D10]] Beaux arts : Musée – Bibliothèque 1933 à 1937 Délibérations diverses approuvées (1933-1937)
+- [[C19.E5.D1]] Eclairage : '- Arrêt du courant 1911 à 1931 '- Délibérations diverses approuvées '- Divers années : 1943 à 1946 (1911-1946)
+- [[C19.E9.D9]] Domaine public (occupation) : Années 1942 à 1955 (1942-1955)
+- [[C26.E11.D19]] Territoire communal : Cession à l'État d'un terrain acquis par la ville de Sète à la CIE des Salins du Midi. Salins du Midi : - Évaluation immobilière -… (1968-1969)
+- [[C26.E11.D25]] Bâtiments & edifices communaux : Transformation du Collège communal Paul Valéry en Collège National. Délibération du C.M. annulant une précédente délibération…
+- [[C26.E11.D26]] Affaires civiles et militaires ; Bâtiments & edifices communaux ; Dons & legs (3 dossiers) (1914-1967)
+- [[C26.E11.D30]] Police locale ; Sinistrés (2 dossiers) (1955-1960)
+- [[Série R, boîte 10]] Instruction publique : délibérations diverses approuvées… (4 dossiers) (1874-1976)
+- [[ZI des Eaux Blanches, boîte 1]] Syndicat mixte d'équipement de la zone industrielle de l'étang des Eaux Blanches (S.M) –… (3 dossiers) (1963-1981)
+- [[ZI des Eaux Blanches, boîte 24]] 1 chemise zone de gypse : Liste des acquéreurs I plan II autorisation donnée au président de signer les actes de vente ; 1 chemise nouveau plan parcellaire du… (1974)
+- [[ZI des Eaux Blanches, boîte 25]] 1 dossier : 1. SNCF : demande d'autorisation d'occupation par le syndicat d'une parcelle… (2 dossiers) (1964-1965)
+- [[ZI des Eaux Blanches, boîte 28]] Syndicat mixte d'équipement : Finition des chaussées – Marché – Délibération 1979… (2 dossiers) (1975-1979)
+- [[ZI des Eaux Blanches, boîte 8]] Non respect du cahier des charges des sociétés Albaracin/Delmas/SCI Parc… (5 dossiers) (1974-1984)
 
 ## Mes annotations
 

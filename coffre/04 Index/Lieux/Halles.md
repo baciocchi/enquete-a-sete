@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 43
+nb_cotes: 66
 tags:
   - index/lieu
 ---
@@ -53,6 +53,29 @@ tags:
 - [[18Fi 119]] Plan Halles Centrales sans date (s.d.)
 - [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
 - [[32J 10]] Les Halles : coupures de presse, notes (1918-1985)
+- [[C3.E7.D3]] Beaux arts ; Halles & marches (2 dossiers) (1905-1911)
+- [[C7.E1.D29]] Halles & marches : Création d'un marché aux fleurs 1897 (1897)
+- [[C7.E5.D15]] Voirie : Entretien des Rues : Pavage Grande rue Haute, Halles, Rue Alsace Lorraine, Neuve du Nord, Longuyon, Savonnerie, Paul Bousquet etc. : 1923 / 1927 (1923-1927)
+- [[C9.E7.D1]] Voirie (2 dossiers) (1889)
+- [[C9.E7.D2]] Biens communaux (2 dossiers) (1892-1896)
+- [[C9.E9.D18]] Hygiene publique / voirie : Construction d'un égout dans les rues contournant les Halles. adjudication 1891 / 1892 (1891-1892)
+- [[C9.E9.D21]] Halles & marches : Établissement provisoire d'une halle sur le terrain de la Bordigue 1879 (1879)
+- [[C11.E4.D12]] Halles & marches (2 dossiers) (1884-1899)
+- [[C11.E5.D35]] Halles & marches : Adjudication partielle des étaux de la halle 1909, 1915, 1916, 1917 Voir Série L – 2L (1909-1917)
+- [[C11.E5.D36]] Halles & marches : Adjudication générale des étaux 1900 & 1905 Voir Série L – 2L (1900-1905)
+- [[C11.E7.D24]] Halles & marches : Construction d'une halle centrale 1887 (1887)
+- [[C11.E7.D25]] Halles & marches : Construction d'une halle couverte. Adjudication en 6 lots 1887 (1887)
+- [[C11.E7.D26]] Halles & marches (4 dossiers) (1887-1891)
+- [[C13.E8.D2]] Halles & marches (3 dossiers) (1920-1930)
+- [[C13.E10.D5]] Bâtiments & edifices communaux ; Halles & marches (2 dossiers) (1885)
+- [[C14.E8.D10]] Bâtiments & edifices communaux ; Halles & marches (4 dossiers) (1889-1931)
+- [[C14.E8.D12]] Bâtiments & edifices communaux ; Biens communaux (6 dossiers) (1889-1925)
+- [[C17.E5.D10]] Biens communaux ; Domaines ; Halles & marches (2 dossiers) (1881-1901)
+- [[C25.E3.D4]] Assainissement : Égouts : plaque, grille pour les Halles ; État des dépenses pour le nettoiement des bouches et caniveaux. Pièces diverses, construction d'un… (1885-1948)
+- [[C25.E8.D1]] Halles & marches : Projet de construction des halles, plans, coupes, lettres... 1889 (1889)
+- [[C25.E8.D2]] Halles & marches : Halle à poisson (Quai Général Durand), construction d'un marché couvert sur la place de la poissonnerie. Projet de construction d'une halle… (1934-1942)
+- [[C25.E8.D3]] Halles & marches : Construction d'un perron autour de la halle, peinture, projets divers, réparations, réfection de la lanterne, projet de halle provisoire au… (1888-1936)
+- [[C26.E11.D38]] Halles & marches ; Hygiene publique (2 dossiers) (1964-1978)
 
 ## Mes annotations
 

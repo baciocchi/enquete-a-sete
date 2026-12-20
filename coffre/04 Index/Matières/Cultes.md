@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 153
+nb_cotes: 178
 tags:
   - index/matière
 ---
@@ -163,6 +163,31 @@ tags:
 - [[32J 39]] F (s.d.)
 - [[32J 45]] F (1971-1995)
 - [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[C3.E7.D7]] Cultes (3 dossiers) (1867)
+- [[C3.E8.D5]] Bâtiments & edifices communaux ; Cultes (2 dossiers) (1879-1888)
+- [[C6.E2.D4]] Associations (10 dossiers) (1900-1909)
+- [[C6.E3.D10]] Associations (5 dossiers) (1902-1961)
+- [[C9.E3.D…]] Lazaret protestant : Correspondance au sujet d'une certaine acquisition 1963 (1963)
+- [[C9.E4.D3]] Cultes : Séparation des églises et de l'état : inventaire des biens. Affection ou location des presbytères communaux. Loi & correspondance et affaires… (1906-1926)
+- [[C9.E6.D13]] Bâtiments & edifices communaux : Réparation des dégâts causés à l'Église S. Joseph par l'incendie du 11 décembre 1909 (1909)
+- [[C9.E6.D27]] Cultes : Années 1894 à 1900 Manquant le 03 mai 2017 (1894-2017)
+- [[C9.E6.D32]] Bâtiments & edifices communaux ; Cultes (3 dossiers) (1863-1917)
+- [[C11.E6.D20]] Bâtiments & edifices communaux ; Instruction publique (6 dossiers) (1850-1882)
+- [[C11.E9.D11]] Instruction publique (5 dossiers) (1878-1910)
+- [[C13.E2.D8]] Bâtiments & edifices communaux (9 dossiers) (1874-1886)
+- [[C13.E5.D18]] Cimetieres ; Cultes (3 dossiers) (1870-1976)
+- [[C13.E8.D23]] Bâtiments & edifices communaux ; Fêtes reception ceremonies ; Postes telegraphes (3 dossiers) (1837-1965)
+- [[C14.E8.D10]] Bâtiments & edifices communaux ; Halles & marches (4 dossiers) (1889-1931)
+- [[C15.E2.D1]] Cimetieres ; Cultes ; Police municipale (3 dossiers) (1875-1949)
+- [[C15.E8.D23]] Bâtiments & edifices communaux : Agrandissement de l'église Saint Joseph Donation par la Sté anonyme Catholique à la ville de Cette de terrains. 1927 (1927)
+- [[C17.E7.D5]] Bâtiments & edifices communaux ; Entrepôt reel des douanes ; Etablissements charitables (5 dossiers) (1840-1930)
+- [[C17.E7.D7]] Cultes (2 dossiers) (1878-1884)
+- [[C25.E1.D6]] Bâtiments & edifices communaux : Église St. Louis, Église St. Joseph, Église des Pénitents, Église St. Pierre Plans, réparations, agrandissements, entretien,… (1837-1922)
+- [[C27.E1.D3]] Cimetieres (2 dossiers) (1835-1893)
+- [[Documents divers, boîte 190]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979) (1976-1979)
+- [[Documents divers, boîte 191]] Instruction publique écoles diverses – Salle d'asile Saint-Pierre – Ecoles dans la propriété Rousson – Plans construction de la Société des Tonneliers… (1845-1984)
+- [[Documents divers, chemise 189]] Marchés publics – Marché 12/76 – Construction C.E.S Jean Moulin + Restauration du grand orgue de la décanale Saint Louis 1978 (1976-1979) (1976-1979)
+- [[Série W (sans cote)]] Construction d'un pont sur le canal de La Peyrade – Marché 2/93 (1993) — 1 chemise à… (2 dossiers) (1993-2013)
 
 ## Mes annotations
 

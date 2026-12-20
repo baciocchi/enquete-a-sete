@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 152
+nb_cotes: 158
 tags:
   - index/matière
 ---
@@ -162,6 +162,12 @@ tags:
 - [[2K 224]] Bulletins des employés malades, accidents du travail. (1974-1975)
 - [[2K 235]] Habillement des agents de la sûreté (1881) ; achat de vêtements de travail, 1881-1959 correspondance et échantillonnage…
 - [[3K 9]] Médaille d’honneur communale : attributions (1921-1930) ; personnel communal : remises de la médaille d’honneur… (1896-1958)
+- [[C6.E4.D4]] Etablissements charitables (6 dossiers) (1898-1920)
+- [[C6.E4.D5]] Etablissements charitables (7 dossiers) (1920-1938)
+- [[C26.E11.D27]] Eaux ; Enquêtes diverses (2 dossiers)
+- [[C26.E11.D29]] Hygiene publique (2 dossiers)
+- [[C26.E11.D39]] Hygiene publique ; Justice (2 dossiers) (1954-1957)
+- [[Série non identifiée, boîte 36]] Accidents du travail – Personnel communal M à Y (1982) (1982)
 
 ## Mes annotations
 

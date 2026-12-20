@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 7
+nb_cotes: 8
 tags:
   - index/lieu
 ---
@@ -17,6 +17,7 @@ tags:
 - [[28Fi 1]] 1 photographie noir et blanc de Gaston ESCARGUEL à son bureau du 22 décembre 1934-2003 1934
 - [[28Fi 15]] Spectacles de la Saint Louis août 1993 (1993)
 - [[14J 4]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Musée…
+- [[C26.E11.D17]] Voirie : WC : propriété Di Schino. 1 chemise Kiosque. 1 chemise places et promenades, jeu de ballon. WC place Aristide Briand. Correspondance. Location de…
 
 ## Mes annotations
 

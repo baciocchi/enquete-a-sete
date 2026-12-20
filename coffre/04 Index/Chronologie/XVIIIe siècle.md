@@ -88,6 +88,7 @@ tags:
 - 1726-1727 : [[CC 34]] Recettes et dépenses
 - 1726-1731 : [[CC 132-134]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
 - 1726-1757 : [[FF 2]] Procès divers soutenus par la ville de Cette
+- 1726-1958 : [[C7.E9.D4]] Voirie (5 dossiers)
 - 1729-1730 : [[CC 133]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
 - 1729-1730 : [[CC 35]] Recettes et dépenses
 - 1729-1770 : [[CC 105]] Droits de subvention sur le vin et sur la viande
@@ -451,6 +452,7 @@ tags:
 - 1788-1790 : [[BB 21]] Délibérations communales
 - 1789 : [[32J 27]] Sète chronologie coupures de presse et notes : des origines au début de notre sans date ère
 - 1789 : [[3D 102]] Tableau des citoyens qui ont géré les affaires de la commune de Sète depuis l’année 1789 jusqu’à l’An X
+- 1789-1932 : [[C12.E3.D12]] Fêtes reception ceremonies (15 dossiers)
 - 1789-1965 : [[3D 97-108]] Mémoires sur l'histoire de la ville, livre d'or
 
 ## 1790

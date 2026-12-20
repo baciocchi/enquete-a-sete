@@ -1,6 +1,6 @@
 ---
 type: lieu
-nb_cotes: 13
+nb_cotes: 14
 tags:
   - index/lieu
 ---
@@ -23,6 +23,7 @@ tags:
 - [[1Fi 916]] 9-CETTE-Filets séchant sur le Môle, et vue sur le Stand ([avant 1928])
 - [[18Fi 190]] Plan façade Sud-est Stand de Tir sans date (s.d.)
 - [[18Fi 191]] Plan façade Nord-est Stand de Tir sans date (s.d.)
+- [[Versement des Services techniques, boîte 10]] Aménagement équipements sportifs de la Ville de Sète : Stand J.B Marty… (7 dossiers) (1960-1978)
 
 ## Mes annotations
 

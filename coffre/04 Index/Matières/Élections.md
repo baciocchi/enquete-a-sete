@@ -1,6 +1,6 @@
 ---
 type: matière
-nb_cotes: 211
+nb_cotes: 215
 tags:
   - index/matière
 ---
@@ -221,6 +221,10 @@ tags:
 - [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie) (1970-1989)
 - [[32J 12]] Élections (voir D11 1929-1949) : 1/ 1958-1985 2/ 1986 (1958-1986)
 - [[32J 39]] F (s.d.)
+- [[C11.E6.D3]] Mutualite (2 dossiers) (1903-1920)
+- [[C15.E5.D5]] Mutualite (3 dossiers) (1898-1928)
+- [[C18.E7.D6]] Mutualite : Élections du 10 janvier 1947 Société dissoutes (1947)
+- [[Série R, registre 32]] Registre : divers et manifestations artistiques du Conservatoire, programmes, personnel, examens, élections (1970-1990) (1970-1990)
 
 ## Mes annotations
 

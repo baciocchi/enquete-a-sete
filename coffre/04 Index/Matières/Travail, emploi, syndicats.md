@@ -1,0 +1,163 @@
+---
+type: matière
+nb_cotes: 148
+tags:
+  - index/matière
+---
+# Travail, emploi, syndicats
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[CC 7]] Impôts divers (1689-1789)
+- [[CC 8]] Impôts divers (1703-1770)
+- [[CC 9]] Impôts divers (1771-1789)
+- [[DD 35]] Eclairage public sinistres (1757-1758)
+- [[HH 13]] Manufactures (1736-1784)
+- [[1A 10-13]] 1, 6, 21, 28 avril (i-m.) (1791)
+- [[1A 17-21]] 3, 15, 17, 23, 26, 30 juin (i) (1791)
+- [[1A 159]] 26 fruc (1794)
+- [[3A 7]] 3 therm (1794)
+- [[3D 145]] Correspondance entre le Maire et le préfet (1962-1963) ; visite de M (1962-1963)
+- [[3F 14]] Enquête agricole de printemps et d'automne (1944) ; enquête agricole de printemps et d'automne (1945) ; inscriptions… (1944-1946)
+- [[3F 15]] Commission sanitaire locale agricole (1936) ; commission locale des allocations familiales agricoles (1940) ; comité… (1936-1972)
+- [[7F 1-7]] Législation et réglementation du travail. (1900-1973)
+- [[7F 1]] Fermeture des magasins le dimanche (1900) ; conditions de travail des ouvriers du port (1908). (1900-1908)
+- [[7F 2]] Conventions collectives du travail : imprimés accord Matignon, correspondance, corporations (de Alimentation à… (1936-1939)
+- [[7F 3]] Conventions collectives du travail : corporations (de Commerce de détail à Transport en commun). (1936-1939)
+- [[7F 4]] Contrats d'apprentissage (résiliés) (1966-1969) ; contrats d’apprentissage (1967-1974). (1966-1974)
+- [[7F 5]] Contrats d'apprentissage. (1969-1973)
+- [[7F 6-7]] Extraits des délibérations municipales concernant l'emploi. (1961-1973)
+- [[7F 6]] Extraits des délibérations municipales concernant l'emploi : 1961-1968
+- [[7F 7]] 1968-1973 : documents complémentaires.
+- [[7F 28-46]] Syndicats, Bourse du travail, Bureau de placement, Prud'hommes, Conseil Supérieur du Travail, Congrès. (1876-1963)
+- [[7F 28]] Chambres syndicales. (1888-1898)
+- [[7F 29]] Fédération des Chambres syndicales. (1892-1898)
+- [[7F 30-35]] Syndicats de diverses corporations. (1880-1929)
+- [[7F 30]] Syndicats de diverses corporations : 1880-1906
+- [[7F 31]] Syndicats de diverses corporations : 1900-1905
+- [[7F 32]] Syndicats de diverses corporations : 1904-1906
+- [[7F 33]] Syndicats de diverses corporations : 1907-1910
+- [[7F 34]] Syndicats de diverses corporations : 1911-1919
+- [[7F 35]] Syndicats de diverses corporations : 1920-1929
+- [[7F 36]] Statuts de divers syndicats. (1899-1904)
+- [[7F 37]] Statuts de divers syndicats. (1899-1904)
+- [[7F 38]] Syndicats dissous (1898-1924) ; conflits entre les syndicats ouvriers (1913). (1898-1924)
+- [[7F 39]] Syndicats : résolutions diverses (1945-1949) ; correspondance diverse (1947-1949). (1945-1949)
+- [[7F 40]] Syndicats : correspondance diverse. (1950-1963)
+- [[7F 41]] Bourse du travail : dossiers annuels (1901-1910) ; règlements (1902) ; paiement des subventions (1909-1911) ;… (1901-1919)
+- [[7F 42]] Bourse du travail : correspondance diverse (1922-1951) ; règlement (vers 1960) (1922-1960)
+- [[7F 43]] Bureau de placement : dossiers divers (1876-1899, 1903-1909). (1876-1909)
+- [[7F 44]] Bureau de placement : projets, règlement (1910-1919) ; dossiers divers (1926-1927, 1931). (1910-1931)
+- [[7F 45]] Bureau de placement : caisse de chômage… (1927-1942)
+- [[7F 46]] Election au Conseil Supérieur du Travail (1899 -1909)
+- [[7F 67-81]] Chômage, conflits, grèves (1881-1977)
+- [[7F 67]] Réunion organisée par les unitaires au sujet du chômage (1933-1938)
+- [[7F 68]] Chômeurs, allocation : registres de contrôle des chômeurs admis au bénéfice de l'allocation de chômage. (1936-1939)
+- [[7F 69]] Chômeurs, inscriptions : registres. (1936-1940)
+- [[7F 70]] Chômeurs : répertoires. (1936-1939)
+- [[7F 71-73]] Chômeurs : feuilles d'émargements. (1936-1939)
+- [[7F 71]] Chômeurs : feuilles d'émargements : 1936
+- [[7F 72]] Chômeurs : feuilles d'émargements : 1937
+- [[7F 73]] Chômeurs : feuilles d'émargements : 1938-1939
+- [[7F 74]] Chômage : état de roulement des chantiers communaux (1934-1939) ; demandes d'admissions (1939). (1934-1939)
+- [[7F 75]] Caisse de chômage (1940-1941) ; chômage : correspondance et divers (1932-1945). (1932-1945)
+- [[7F 76]] Grèves et conflits : ouvriers menuisiers, charpentiers, boulangers (1881), ouvriers du port (1898), boulangers,… (1881-1903)
+- [[7F 77]] Grèves et conflits : grève générale, fédération nationale du tonneau, charbonniers, Compagnie Fraissinet, tramways… (1904-1905)
+- [[7F 78]] Grèves et conflits : matelot de l'art traînant, ouvriers de l'ameublement du Bois du Nord et sapins, des Bois merrains… (1906-1919)
+- [[7F 79]] Grèves et conflits : diverses affiches (1920-1930), documents sur les grèves (1920-1934), mouvement gréviste de Mai… (1920-1934)
+- [[7F 80]] Grèves et conflits : ouvriers dockers (1924), ouvriers soutireurs, foudriers, pêcheurs (1925), boulangers, conflit… (1924-1938)
+- [[7F 81]] Grèves : bâtiment (1952), administration (1954), problèmes du port (1952-1977)
+- [[1G 212]] Office Public H.L.M
+- [[1G 262-266]] Pétitions, dégrèvements (1807-1940).
+- [[1G 265]] Demande de dégrèvement de la charge d'imposition. (1872)
+- [[1G 266]] Impositions et dégrèvements en cours. (1938-1940)
+- [[1H 37]] Colonne d'élite, garde nationale sédentaire, prix de la journée de travail… An V-An XIII
+- [[1H 48]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte (1791-1830)
+- [[1H 65]] Quarantaine au port de Cette, inscription maritime, liste des marins et ouvriers de Sette pour la Marine, prisonniers…
+- [[6H 19]] Etat des personnes désirant recevoir des militaires légèrement blessés, des réfugiés ou évacués belges ou français…… (1914-1919)
+- [[6H 44]] Réquisitions allemandes et italiennes : affaire Marius Destand (1940, 1945-1946) ; raffineries du Midi, raffineries de… (1940-1946)
+- [[6H 71]] Parc auto : essence, travail journalier, état nominatif du personnel… (1944-1945)
+- [[1K 492]] Listes des électeurs : ouvriers, maçons, plâtriers, menuisiers, tonneliers cercleurs, constructeurs de navires,… (1867-1888)
+- [[1K 495]] Listes des électeurs : ouvriers et patrons. (1909-1911)
+- [[2K 14-41]] Demandes d'emploi (1881-1983).
+- [[2K 14]] Demandes d'emploi : bureaux de la mairie, police, octroi... (1881-1887)
+- [[2K 15]] Demandes d'emploi : octroi, gardes, surveillants, concierges, police... (1888-1889)
+- [[2K 16]] Demandes d'emploi : bureaux de la mairie, cantonniers, travaux publics, concierges, police... (1890-1891)
+- [[2K 17]] Demandes d'emploi : concierges, octroi, police, gardes, cantonniers, travaux publics, appariteurs, eaux et citernes,… (1892-1893)
+- [[2K 18]] Demandes d'emploi : police, tramways, concierges, bureaux de la mairie, gardes, service des eaux… (1896-1901)
+- [[2K 19]] Demandes d'emploi : cantonniers, gardes-champêtres, gardes de la Halle, police, bureaux de la mairie, fontainier,… (1900-1908)
+- [[2K 20]] Demandes d'emploi : jardinier, cantonnier, professeur de gymnastique, police, entrepôt des douanes, poids et mesures,… (1902-1908)
+- [[2K 21]] Demandes d'emploi : octroi, garde à l’Esplanade centrale, musée, divers… (1914-1921)
+- [[2K 22]] Demandes d'emploi : police municipale, octroi, divers… (1921-1924)
+- [[2K 23]] Demandes d'emploi : bureaux de la mairie, appariteurs, cantonniers, service des eaux, police… (1925-1928)
+- [[2K 24]] Demandes d'emploi : bureaux de la mairie, divers… (1929-1930)
+- [[2K 25]] Demandes d'emploi : receveur des établissements charitables, service des eaux, voirie… (1931)
+- [[2K 26]] Demandes d'emploi : travaux publics, appariteurs, fontainiers, divers… (1932)
+- [[2K 27]] Demandes d'emploi : cantonniers, service des eaux, garage, octroi, bureaux de la mairie, police municipale… (1933)
+- [[2K 28]] Demandes d'emploi : servantes dans les écoles, octroi, cantonniers, appariteurs, service des eaux, police municipale… (1934-1941)
+- [[2K 29]] Demandes d'emploi : cantonniers, appariteurs, gardes, bureaux de la mairie, servantes, service des eaux, garage… (1936)
+- [[2K 30]] Demandes d'emploi : servantes, cantonniers, appariteurs, bureaux de la mairie, police municipale, gardes… (1937-1938)
+- [[2K 31]] Demandes d'emploi : servantes, concierges, femmes de ménage, directeurs et directrices d’école… (1940-1941)
+- [[2K 32]] Demandes d'emploi : divers. (1954-1956)
+- [[2K 33]] Demandes d'emploi : divers. (1957-1958)
+- [[2K 34]] Demandes d'emploi : femmes de service, sténo-dactylos, emplois de bureau… (1959-1961)
+- [[2K 35]] Demandes d'emploi : manœuvres, ouvriers spécialisés, mécaniciens, gardes et concierges… (1959-1961)
+- [[2K 36]] Demandes d'emploi : agents principaux, rédacteurs, chauffeurs, agents 1962-1964 techniques…
+- [[2K 37]] Demandes d'emploi : emplois de bureau, femmes de service école maternelle… (1962-1965)
+- [[2K 38]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, divers… (1962-1965)
+- [[2K 39]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, conducteurs auto, bureaux… (1962-1965)
+- [[2K 40]] Demandes d'emploi : chauffeurs mécaniciens, ouvriers spécialisés, femmes de service, restaurants scolaires,… (1980)
+- [[2K 41]] Candidatures pour demande d’emploi temporaire (1982-1983)
+- [[2K 53]] Concours pour le recrutement d’un jardinier (1896), d’un mesureur-jaugeur adjoint (1879), vacance à l’emploi… (1879-1896)
+- [[2K 57]] Concours pour quelques emplois temporaires de dames auxiliaires dans les services municipaux, un emploi de… (1940)
+- [[2K 58]] Concours police municipale, sténodactylo auxiliaire, trois emplois de commis (1941) ; un commis d’ordre, un emploi de… (1941-1952)
+- [[2K 59]] Concours pour le recrutement d’un commis (1956), trois ouvriers section maçonnerie (1958), deux rédacteurs (1959)… (1956-1959)
+- [[2K 62]] Concours pour l'emploi de commis, d’un professeur d’art dramatique… (1965)
+- [[2K 63]] Concours pour le recrutement de sténodactylos, d’agents de bureau, d’ouvriers spécialisés… (1966-1967)
+- [[2K 73]] Concours pour le recrutement d’un auxiliaire de bureau, d’un ouvrier horticole, d’un mécanicien diéseliste ; stages… (1976)
+- [[2K 74]] Concours pour le recrutement de deux aides ouvriers professionnels, d’un employé de bibliothèque… COMMUNICABILITÉ… (1977)
+- [[2K 75]] Concours pour le recrutement d’un ouvrier professionnel électro-mécanicien, de quatre ouvriers professionnels… (1977)
+- [[2K 76]] Concours pour le recrutement d’un ouvrier professionnel photographe offsetiste, de sténodactylos (1978)
+- [[2K 77]] Concours pour le recrutement de six agents de bureau dactylographes, d’un ouvrier maçon… COMMUNICABILITÉ RESTREINTE (1978)
+- [[2K 78]] Concours pour le recrutement de trois aides ouvriers professionnels-secteur voirie, de deux ouvriers professionnels… (1979)
+- [[2K 203]] Correspondance diverse : demandes d’emploi, classification, tableaux d’avancement, mouvement du personnel… (1942-1945)… (1942-1948)
+- [[2K 204]] Syndicat du personnel communal CGT, CGT-FO (1947-1953) ; dossier docteur André Astier, médecin de l’administration et…
+- [[2K 206]] Notes de service (1956-1974) ; conseil de discipline : affaire G
+- [[2K 224]] Bulletins des employés malades, accidents du travail. (1974-1975)
+- [[2K 235]] Habillement des agents de la sûreté (1881) ; achat de vêtements de travail, 1881-1959 correspondance et échantillonnage…
+- [[3K 20]] Récompenses honorifiques, belles actions : remise de récompense à 2 ouvriers au titre de la prévention contre les… (1950-1953)
+- [[3K 24]] Récompenses honorifiques et promotions (médaille d’honneur du travail). (1963-1965)
+- [[1Fi 316]] Georges Brassens (1921-1981) vécut et travailla au 8, impasse Florimont de 1944 à 1966 ([Couleur])
+- [[14Fi 98]] Cliché négatif sur plaque de verre représentant des ouvriers construisant un caveau au Cimetière Marin 6 X 4,5 cm (s.d.)
+- [[17Fi 33]] Plan de la Ville de Sète – Syndicat d'Initiative 22,5 X 50 sans date (s.d.)
+- [[23Fi 55]] Plan Syndicat du Bas Languedoc – Regard sous chaussée pour compteur – sans date Coffrage (s.d.)
+- [[28Fi 5]] 4 reproductions de photographies noir et blanc d'ouvriers de tonnellerie (1914)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[6J 4]] Documents photocopiés : La presse sétoise de 1819 à 1875 par Roland ANDRÉANI 1820-1995 - 24,5 X 16 cm (s.d.)
+- [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau (1918-2010)
+- [[6J 9]] 1 chemise : Chambre de Commerce – Elections CCI – 1962 – Règlement intérieur 1962-1998 1962, 1969 (s.d.)
+- [[11J 1]] DON DE M (1805-2005)
+- [[12J 5]] Manuscrits autographes de Georges Brassens pour la chansons "La Religieuse", travail préparatoire (c (1969)
+- [[14J 6]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Vie…
+- [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie) (1970-1989)
+- [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au… (1970-1982)
+- [[14J 16]] Journaux Parti Communiste Français : - Le Travailleur en Languedoc fédération de l’Hérault 1982, 1983, 1986, 1991 (1981-1991)
+- [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
+- [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration (1940-1971)
+- [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
+- [[32J 10]] Les Halles : coupures de presse, notes (1918-1985)
+- [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
+- [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents (1985-1988)
+- [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[32J 37]] F (s.d.)
+- [[32J 39]] F (s.d.)
+- [[32J 48]] Archives administratives de la Société d’Étude Historique et Scientifique de sans date Sète : - Liste des membres (s.d.)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc (1895-1993)
+- [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,… (1958-1993)
+
+## Mes annotations
+

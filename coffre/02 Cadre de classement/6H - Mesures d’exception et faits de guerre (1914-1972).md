@@ -1,0 +1,94 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 6H - Mesures d’exception et faits de guerre (1914-1972)
+
+> [[Série H - Affaires militaires]]
+
+- [[6H 1-25]] Première Guerre mondiale, 1914-1918. (1914-1929)
+  - [[6H 1]] Bulletin des communes (1914-1915)
+  - [[6H 2]] Croix Rouge et hôpitaux temporaires : arrivée de trains sanitaires, réquisition de bâtiments de l'école Victor Hugo…… (1914-1918)
+  - [[6H 3]] Engagements volontaires, économie de charbon, transports commerciaux et de voyageurs, réquisitions… (1914-1918)
+  - [[6H 4]] Permissions agricoles. (1915-1916)
+  - [[6H 5]] Recrutement, sursis agricoles, service de police (1914-1920)
+  - [[6H 6]] Fiches de renseignements pour obtenir une exonération des loyers non payés pendant la période de guerre pour cause de… (1919-1920)
+  - [[6H 7]] Adoption de la commune de Longuyon (Meurthe-et-Moselle), cité détruite au cours de la guerre : cartes postales de la… (1919-1929)
+  - [[6H 8-11]] Réquisitions (1914-1923)
+  - [[6H 8]] Cantonnement des troupes de passage venues d'Algérie et du Maroc : état des hommes de troupe cantonnés dans la commune,… (1914-1920)
+  - [[6H 9]] Logements, automobiles, vins, wagons-réservoirs, futailles, denrées alimentaires… (1914-1916, 1918-1920). (1914-1920)
+  - [[6H 10]] Etats nominatifs (modèle A et A bis) des habitants de la commune ayant droit au payement par suite de réquisitions… (1914-1921)
+  - [[6H 11]] Vins : état des propriétaires, instructions générales, Compagnie des Salins du Midi : domaine du Castellas et château… (1916-1923)
+  - [[6H 12-16]] Œuvres de guerre, dons, nouvelles des militaires. (1914-1921)
+  - [[6H 12]] Comité local de l'œuvre des vêtements de laine pour les soldats aux armées : liste des personnes nécessiteuses désirant… (1914-1916)
+  - [[6H 13]] Dons de vin à l'intention des hôpitaux et des troupes de combattants sur le front (1914-1915) ; œuvre des mutilés de la… (1914-1918)
+  - [[6H 14]] Dons divers : numéraire, vins, bicyclettes, vêtements… (1914-1915) ; dons américains en faveur des orphelins de la… (1914-1921)
+  - [[6H 15]] Tombolas, souscriptions publiques… : Journée de l'Hérault, Journée serbe, Journée de l'orphelinat des Armées, Journée… (1915-1917)
+  - [[6H 16]] Liste des militaires sétois blessés à l'ennemi, militaires blessés évacués dans les hôpitaux (1915-1919), citation à… (1915-1919)
+  - [[6H 17-25]] Réfugiés, rapatriés. (1914-1921)
+  - [[6H 17]] Renseignements sur les réfugiés, logement, allocation… (1914-1915)
+  - [[6H 18]] Etats faisant connaître la résidence actuelle des personnes évacuées des départements des Vosges, de la Haute Marne, de… (1914-1918)
+  - [[6H 19]] Etat des personnes désirant recevoir des militaires légèrement blessés, des réfugiés ou évacués belges ou français…… (1914-1919)
+  - [[6H 20]] Convois, fourniture des chaussures et vêtements, logement, liste des personnes désirant recevoir des réfugiés français,… (1914-1918)
+  - [[6H 21]] Visite de Mr Vandervelde, ministre d'Etat belge et de Mr (1915-1920)
+  - [[6H 22]] Allocation, liste des réfugiés entrés et sortis de l'hôpital, renseignements divers… (1916) ; réclamations de colis et… (1916-1917)
+  - [[6H 23]] Logement, service des écoles… (1916-1917) ; projet de création d'un hôpital de vieillards réfugiés (1918) ;… (1916-1921)
+  - [[6H 24]] Décomptes des allocations et secours de foyer dus aux réfugiés ou rapatriés sans ressources, évacués de certaines… (1918-1919)
+  - [[6H 25]] Décomptes des allocations et secours de foyer dus aux réfugiés ou rapatriés sans ressources, évacués de certaines… (1919-1921)
+- [[6H 26-73]] Deuxième Guerre mondiale, 1939-1945. (1938-1958)
+  - [[6H 26]] Attribution d'une solde journalière aux fonctionnaires mobilisés : agents de police, appariteurs, gardes-champêtres…… (1939-1944)
+  - [[6H 27]] Colis pour les prisonniers, collecte de vêtements chauds… (1939-1942) ; recensement des prisonniers de guerre et des… (1939-1947)
+  - [[6H 28]] Affaires courantes (1 registre) (1939-1942) ; explosion de la carrière du Ramassis, dépôts de munitions, opérations de… (1939-1958)
+  - [[6H 29]] Dépôt d'explosifs, circulation des véhicules automobiles et divers… (1940-1943) ; chantiers de la jeunesse : liste des… (1940-1943)
+  - [[6H 30]] Recensement et instructions concernant les Israëlites : liste des Israëlites conduits au camp d'Agde… (1940-1941) ;… (1940-1943)
+  - [[6H 31]] Occupation allemande : demandes d'attribution de laissez-passer (1942-1944) ; avis, interdictions et divers…… (1942-1944)
+  - [[6H 32]] Exonération des sommes dues pour la consommation d'eau aux concessionnaires sinistrés ou victimes de l'occupation… (1942-1946)
+  - [[6H 33]] Prisonniers de guerre, réquisition, recensement des Israélites domiciliés à Sète, service des étrangers : contrôles des… (1943-1948)
+  - [[6H 34-42]] Défense passive. (1938-1950)
+  - [[6H 34]] Consignes générales et instructions, plans de la ville, personnel et matériel… (1938-1944, 1947, 1949-1950). (1938-1950)
+  - [[6H 35]] Personnel et matériel… (1938-1939, 1941-1944, 1950) ; mesures d'évacuation de la ville en cas d'action de combat, plan… (1938-1950)
+  - [[6H 36]] Décrets et instructions générales, établissements désignés… (1939-1941, 1944-1945). (1939-1945)
+  - [[6H 37]] Divers états nominatifs du personnel : requis civils, engagés volontaires, Légionnaires et Amis de la Légion…,… (1940-1945)
+  - [[6H 38]] Service Z, recensement des réserves d'eau, abris, carburant, bons monnaie-matière… (1940-1945)
+  - [[6H 39]] Etats du personnel : employés municipaux… ; évacuation : pêcheurs, liste des personnes évacuées… (1941-1944) ; équipes… (1941-1944)
+  - [[6H 40]] Matériel : masques à gaz, réquisition de véhicules… ; alertes, établissement d'une liaison Sète-Mèze. (1942-1944)
+  - [[6H 41]] Ordres de réquisition à l'encontre de commerces sétois, réserves urbaines et départementales, locaux… (1942-1944) ;… (1942-1944)
+  - [[6H 42]] Exercices d'alertes, vacations du personnel, éclairage… (1943-1944)
+  - [[6H 43-49]] Réquisitions. (1939-1955)
+  - [[6H 43]] Réquisition des chantiers généraux par l'artillerie de la 16ème région de Montpellier (1939-1941), réquisitions… (1939-1948)
+  - [[6H 44]] Réquisitions allemandes et italiennes : affaire Marius Destand (1940, 1945-1946) ; raffineries du Midi, raffineries de… (1940-1946)
+  - [[6H 45]] Garde-voies : rémunération du personnel temporaire et permanent, listes des requis au service, exemptions… (1943-1945)
+  - [[6H 46]] Réquisitions de logements par noms de rues et noms des bénéficiaires (3 cahiers), appartements réquisitionnés au profit… (1945-1950)
+  - [[6H 47-49]] Dossiers de réquisition de logements (1945-1955)
+  - [[6H 47]] Lettre C.
+  - [[6H 48]] Lettre G.
+  - [[6H 49]] Lettres J, K, L.
+  - [[6H 50-70]] Evacuation de la population, réfugiés, sinistrés. (1939-1948)
+  - [[6H 50]] Répertoire des réfugiés (1), liste des réfugiés hébergés à l'hospice Saint (1939-1948)
+  - [[6H 51]] Evacuation de la population et plan d'hébergement : répartition des réfugiés de Sète dans les centres d'accueil… (1943-1944)
+  - [[6H 52]] Evacuation de la population (1944)
+  - [[6H 53]] Ordres individuels d'évacuation par les autorités allemandes… (1944) ; états nominatifs des "indispensables" après… (1944)
+  - [[6H 54]] Liste des "indispensables" après évacuation de la ville, autorisés à rester : tailleurs, négociants en vin, pâtissiers… (1944)
+  - [[6H 55-67]] Fiches d'évacuation obligatoire. (1944)
+  - [[6H 55]] A.
+  - [[6H 56]] Ba-Be.
+  - [[6H 57]] Bi-Bu.
+  - [[6H 58]] Ca.
+  - [[6H 59]] Ce-Cu.
+  - [[6H 60]] D.
+  - [[6H 61]] E-F.
+  - [[6H 62]] G.
+  - [[6H 63]] L.
+  - [[6H 64]] M.
+  - [[6H 65]] N-O-Pa-Py.
+  - [[6H 66]] Pl-Py-Q.
+  - [[6H 67]] R.
+  - [[6H 68]] Inventaires des biens mobiliers dressés par huissier à la demande de particuliers en vue de l'évacuation de la ville… (1944-1945)
+  - [[6H 69]] Bombardement du 25 juin 1944 : liste des tués et blessés (1944)…, souscription en faveur des sinistrés du bombardement… (1944-1945)
+  - [[6H 70]] Sinistrés des 25 juin et 13 août 1944 : secours, obsèques, chauffage… (1944-1946) ; état des priorités (1944-1948)
+  - [[6H 71-73]] Comité local de libération nationale. (1944-1945)
+  - [[6H 71]] Parc auto : essence, travail journalier, état nominatif du personnel… (1944-1945)
+  - [[6H 72]] Parc auto : litiges, main d'œuvre et marchandises livrées… (1944-1945)
+  - [[6H 73]] Délibérations du comité ; compte rendus des séances du Comité… (1944-1945)
+- [[6H 74]] Guerre d'Indochine, 1946-1954 (1952-1953)
+- [[6H 75]] Guerre d'Algérie, 1954-1962 (1962-1972)

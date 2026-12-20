@@ -1,0 +1,81 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 1H - Correspondance générale (1790-1844)
+
+> [[Série H - Affaires militaires]]
+
+- [[1H 1-16]] Correspondance générale, lettres, arrêtés, registres et pièces diverses relatives aux affaires militaires (1790-1844)
+  - [[1H 1]] Troupes en garnison, volontaires, chevaux et voitures… (1790-1792)
+  - [[1H 2]] Troubles à Frontignan, gendarmerie, armement des forts de Cette, création d'un tribunal de paix… (1790-1794)
+  - [[1H 3]] Bataillon de l'Hérault, réquisitions et levées pour l'armée des Pyrénées-Orientales, fournitures et habillement… (1791-1793)
+  - [[1H 4]] Bataillon pour l'armée des Pyrénées-Orientales, subsistances… 1793-An III
+  - [[1H 5]] Subsistances, souliers pour l'armée, ravitaillement des troupes… (Vendémiaire-Frimaire An III) An III
+  - [[1H 6]] Réquisition des jeunes gens, étapes, déserteurs… (Nivôse-Fructidor An III) An III
+  - [[1H 7]] Déserteurs, fourrages, étapes… An IV
+  - [[1H 8]] Etapes, colonne mobile, lits et effets militaires, inventaires de magasins… An IV-An V
+  - [[1H 9]] Solde aux militaires retirés, subsistances aux militaires détenus… An V-An VII
+  - [[1H 10]] Militaires estropiés, état des jeunes gens de Sette réquisitionnaires et déserteurs… An VI
+  - [[1H 11]] Fournitures des troupes, liste des conscrits et réquisitionnaires du canton de Sette, vétérans nationaux… An VIII
+  - [[1H 12]] Fournitures, déserteurs, volontaires… An VIII-An X
+  - [[1H 13]] Prisonniers de guerre anglais, levées des conscrits, canonniers gardes-côtes, siège de la commune de Sette… An X-An XI
+  - [[1H 14]] Convois militaires, conscrits, approvisionnement du siège de la ville de Cette… An XII-1825
+  - [[1H 15]] Artillerie, corps de garde, logement… (1807-1827)
+  - [[1H 16]] Logement des troupes en garnison… (1828-1844)
+- [[1H 17-31]] Recrutement (1790-1844)
+  - [[1H 17]] Déserteurs, dénonciations, arrestations… (1790-1843)
+  - [[1H 18]] Etats des officiers non actifs ou étrangers, sous-officiers et soldats, marins, canonniers, employés du génie,… (1791-1830)
+  - [[1H 19]] Piquiers, bataillon soldé pour l'armée des Pyrénées-Orientales, cavalerie, invalides, vélites… (1792-1815)
+  - [[1H 20]] Conscrits réfractaires, levées… (1792-1819)
+  - [[1H 21]] Conscrits déserteurs, amnistie, liste des conscrits déserteurs ou fuyards de la commune de Cette… (1793-1815)
+  - [[1H 22]] Etats des conscrits et réquisitionnaires de la commune de Cette, recrutement des troupes de ligne, invalides…
+  - [[1H 23]] Ecole révolutionnaire de navigation et de canonnage à Cette
+  - [[1H 24]] Conscrits, congés absolus… An VII-An VIII
+  - [[1H 25]] Instructions du ministre de la Guerre… An VII-An XIII
+  - [[1H 26]] Tirage au sort, conseil de révision, recrutement… An VII-1839
+  - [[1H 27]] Tableaux des conscrits par classe de la commune de Cette… An VII-1839
+  - [[1H 28]] Listes des conscrits et réfractaires de la commune de Cette… An IX-An XI
+  - [[1H 29]] Levée des classes, formation des tableaux… (1822-1827)
+  - [[1H 30]] Recrutement, levée des classes… (1828-1832)
+  - [[1H 31]] Recensement des classes, levée des classes… (1833-1842)
+- [[1H 32-40]] Correspondance générale, arrêtés, ordonnances royales et pièces diverses relatives à la Garde nationale et aux corps… (1790-1840)
+  - [[1H 32]] Canton de Cette : élections des officiers et bas (1790-1791)
+  - [[1H 33]] Canton de Cette : armes et munitions, composition des compagnies des sections Nord et Sud… (1790-1792)
+  - [[1H 34]] Canton de Cette : levée de bataillons… 1791-An VII
+  - [[1H 35]] Canton de Cette : élections des officiers et sous-officiers, souscriptions au secours des volontaires, pétitions,… (1792)
+  - [[1H 36]] Canton de Cette : états des citoyens constituant les compagnies, réquisitions des gardes nationaux, rapports… 1793-An IV
+  - [[1H 37]] Colonne d'élite, garde nationale sédentaire, prix de la journée de travail… An V-An XIII
+  - [[1H 38]] Taxe de remplacement au service, organisation de l'armée du Midi sous l'autorité du duc d'Angoulême… (1807-1834)
+  - [[1H 39]] Désertion, armement, équipement militaire… (1807-1840)
+  - [[1H 40]] Organisation de Légion départementale, état des militaires de la commune de Sette exemptés pour cause d'infirmité… (1815-1816)
+- [[1H 41-58]] Correspondance générale, états, arrêtés, décrets impériaux et pièces diverses relatives aux bâtiments militaires,… (1790-1844)
+  - [[1H 41]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte (1790-1815)
+  - [[1H 42]] Chauffage, éclairage, état des fournitures des bois et chandelles pour les corps de garde de la ville de Cette… (1790-1820)
+  - [[1H 43]] Fusils, pistolets, états des réparations aux pièces des armes, instructions sur la fabrication du salpêtre militaire… (1790-1825)
+  - [[1H 44]] Fourniture de la viande de boucherie à l'état-major de la place de Cette… 1791-An V
+  - [[1H 45]] Soldes aux militaires, secours aux familles… (1791-1818)
+  - [[1H 46]] Lits et ustensiles, casernement des troupes et gendarmeries à Cette, fournitures… (1791-1825)
+  - [[1H 47]] Place de Cette : casernes, tableaux des établissements militaires, état des journées d’occupation des bâtiments… (1791-1828)
+  - [[1H 48]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte (1791-1830)
+  - [[1H 49]] Etapes, convois, fournitures… (1791-1841)
+  - [[1H 50]] Fourrages… (1791-1844)
+  - [[1H 51]] Brigade de Cette : logement de gendarmerie, estimation des ouvrages à l’égorgeoir, projet de logement à côté de la… (1792-1836)
+  - [[1H 52]] Batellerie (1793)
+  - [[1H 53]] Voitures, transports, chevaux… An II-1810
+  - [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
+  - [[1H 55]] Galeux, états des militaires décédés à l'hospice civil de Cette… An IV-1815
+  - [[1H 56]] Place de Cette : adjudications des travaux militaires, devis, compte général pour les ouvrages aux casernes,… (1808-1819)
+  - [[1H 57]] Place de Cette : remise des casernes et autres bâtiments militaires à la ville, état des locaux, caserne impériale… (1808-1837)
+  - [[1H 58]] Place de Cette : adjudications et ventes des effets provenant de l'artillerie, voitures envoyées aux armées de… (1810-1828)
+- [[1H 59-68]] Marine (1790-1842)
+  - [[1H 59]] Concours, liste des capitaines du quartier de Cette reçu au long cours, embargos sur les bâtiments armés, certificats…
+  - [[1H 60]] Canonniers gardes-côtes : signaux, effets au poste d'observation de Saint (1790-1838)
+  - [[1H 61]] Déserteurs, bâtiments naufragés, levée des marins, approvisionnement des navires… 1792-An VII
+  - [[1H 62]] Quartier de Cette : divers états concernant les déserteurs, les marins, inscription maritime, liste des navigateurs… (1792-1835)
+  - [[1H 63]] Carnet de gratification et état des marins (1793)
+  - [[1H 64]] Déserteurs, liste des marins déserteurs settois, inscription maritime, vivres et fournitures, corsaires… An II-An VII
+  - [[1H 65]] Quarantaine au port de Cette, inscription maritime, liste des marins et ouvriers de Sette pour la Marine, prisonniers…
+  - [[1H 66]] Place de Cette
+  - [[1H 67]] Inscription maritime, levée de marins, déserteurs, logement gendarmerie de marine… An IX-1842
+  - [[1H 68]] Chantier pour la construction des navires de l'état au port de Sette, projet d'établissement d'un phare sur le mont… (1806-1830)

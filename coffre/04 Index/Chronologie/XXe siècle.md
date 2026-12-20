@@ -1,0 +1,2273 @@
+---
+tags:
+  - archives/chronologie
+---
+# XXe siècle
+
+> [[Index chronologique]]
+
+## 1900
+
+- 1900 : [[1D 170]] Janvier à août 1900.
+- 1900 : [[1D 171]] Septembre à décembre 1900.
+- 1900 : [[1Fi 559]] L'ancien Bassin, Bateau Ecole, Môle
+- 1900 : [[1Fi 585]] 15-CETTE-Quartier des Pêcheurs et leurs Bateaux
+- 1900 : [[1K 329]] Renouvellement intégral du Conseil municipal du 6 mai 1900 : tableau rectificatif des électeurs de la commune, feuilles…
+- 1900 : [[2E 167]] 1900.
+- 1900 : [[2E 362]] 1900.
+- 1900 : [[2E 560]] 1900.
+- 1900-1901 : [[1D 55]] 13 juillet 1900-25 octobre 1901.
+- 1900-1905 : [[3K 10]] Belles actions, récompenses honorifiques.
+- 1900-1905 : [[7F 31]] 1900-1905.
+- 1900-1908 : [[2K 19]] Demandes d'emploi : cantonniers, gardes-champêtres, gardes de la Halle, police, bureaux de la mairie, fontainier,…
+- 1900-1908 : [[7F 1]] Fermeture des magasins le dimanche (1900) ; conditions de travail des ouvriers du port (1908).
+- 1900-1912 : [[2H 17]] 1900-1912.
+- 1900-1936 : [[2K 182]] Feuilles signalétiques et états de service des employés communaux : gardiens de la paix et divers…
+- 1900-1938 : [[1K 13-47]] Liste générale des électeurs
+- 1900-1962 : [[1K 388]] Elections municipales, législatives, cantonales, au Conseil d’arrondissement, au Conseil général, Sécurité sociale et…
+- 1900-1973 : [[7F 1-7]] Législation et réglementation du travail.
+- 1900-1986 : [[32J 1]] A LA UNE « les grands évènements du 20ème siècle (revues de presses) 10 volumes1900-1986
+- 1900-1986 : [[32J 32]] Histoire de l’hôpital de Sète par A
+- 1901 : [[1D 172]] Janvier à septembre 1901.
+- 1901 : [[1D 173]] Octobre à décembre 1901.
+- 1901 : [[1F 51]] 1901.
+- 1901 : [[1Fi 442]] Bassin de la Gare
+- 1901 : [[1Fi 459]] La Société Nautique
+- 1901 : [[1Fi 48]] La Société Nautique
+- 1901 : [[1Fi 543]] Le Chenal
+- 1901 : [[1Fi 569]] Rampe de la Bourse
+- 1901 : [[1Fi 795]] 9-Quai de Bosc
+- 1901 : [[2E 168]] 1901.
+- 1901 : [[2E 363]] 1901.
+- 1901 : [[2E 561]] 1901.
+- 1901-1902 : [[1D 56]] 25 octobre 1901-14 octobre 1902.
+- 1901-1907 : [[1K 291]] Election d'un conseiller d'arrondissement les 21 et 28 juillet 1901 : correspondance et matériel électoral,…
+- 1901-1907 : [[2D 22]] 28 mai 1901-1er octobre 1907.
+- 1901-1908 : [[2D 194]] 1er août 1901-9 avril 1908.
+- 1901-1915 : [[1D 297]] 1901-1915.
+- 1901-1919 : [[7F 41]] Bourse du travail : dossiers annuels (1901-1910) ; règlements (1902) ; paiement des subventions (1909-1911) ;…
+- 1901-1933 : [[1G 250]] Contributions directes : divers : réduction du contingent mobilier de la ville (1901) ; taxe des étrangers : extrait…
+- 1902 : [[1Fi 115]] La Gare et L'Etang de Thau-17
+- 1902 : [[1Fi 181]] CETTE-Les Torpilleurs
+- 1902 : [[1Fi 364]] 4-Vue panoramique du Mont-St-Clair
+- 1902 : [[1Fi 446]] 12-La Plage
+- 1902 : [[1Fi 479]] 4-Soir d'Eté
+- 1902 : [[1Fi 512]] 24-Vue panoramique
+- 1902 : [[1Fi 513]] Vue générale
+- 1902 : [[1Fi 515]] A vol d'oiseau
+- 1902 : [[1Fi 551]] 3-Le Port : Soleil couchant
+- 1902 : [[1Fi 679]] 17-Avenue Victor Hugo
+- 1902 : [[1Fi 687]] 17-Avenue Victor Hugo
+- 1902 : [[1Fi 701]] Rampe de la Bourse
+- 1902 : [[1Fi 735]] 10-Vue générale des Quais
+- 1902 : [[1Fi 806]] En voulez-vous des tonneaux..
+- 1902 : [[1Fi 880]] 12-La Plage
+- 1902 : [[1K 330]] Elections du Conseil municipal des 26 janvier et 2 février 1902 : registre des électeurs admis à voter sans carte,…
+- 1902 : [[2E 169]] 1902.
+- 1902 : [[2E 364]] 1902.
+- 1902 : [[2E 562]] 1902.
+- 1902 : [[3F 11]] Registre de culture.
+- 1902-1903 : [[1D 57]] 14 octobre 1902-6 novembre 1903.
+- 1902-1904 : [[2F 16]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1902-1904).
+- 1902-1906 : [[10Fi 1]] 1 Cahier de 69 dessins d'observation de biologie de Bernard COLLIN -
+- 1902-1908 : [[2K 20]] Demandes d'emploi : jardinier, cantonnier, professeur de gymnastique, police, entrepôt des douanes, poids et mesures,…
+- 1902-1914 : [[1K 445]] Listes des électeurs du Tribunal de Commerce de Cette.
+- 1903 : [[1Fi 102]] 27-Mairie et rue Hôtel de Ville
+- 1903 : [[1Fi 258]] 1-Plage de la Corniche et le Lazaret
+- 1903 : [[1Fi 271]] Cette-22-Plage du Diable et échouage d'un Bateau de Plaisance
+- 1903 : [[1Fi 380]] 14-Yssanka
+- 1903 : [[1Fi 429]] 17-CETTE-L'Esplanade et le Kiosque Franck
+- 1903 : [[1Fi 474]] 5-Les Joutes Cettoises ; en Garde
+- 1903 : [[1Fi 529]] 23-Le Port
+- 1903 : [[1Fi 53]] 55-CETTE-Le « Gabès »- Nouvelle Ecole des Mousses
+- 1903 : [[1Fi 536]] Vue générale, prise du Sémaphore
+- 1903 : [[1Fi 54]] 11-Ecole Navale-Exercice des Voiles
+- 1903 : [[1Fi 574]] Vue du Bassin n° 3
+- 1903 : [[1Fi 649]] 17-Mairie et Rue Hôtel de Ville
+- 1903 : [[1Fi 652]] 1-CETTE-La Mairie
+- 1903 : [[1Fi 669]] CETTE-Le Pont de Pierre
+- 1903 : [[1Fi 674]] 62-Théâtre Municipal
+- 1903 : [[1Fi 686]] 29-CETTE-Les Ecoles
+- 1903 : [[1Fi 688]] 29-CETTE-Les Ecoles
+- 1903 : [[1Fi 722]] 19-Quai de Bosc et Quai de la Bordigue
+- 1903 : [[1Fi 773]] 6-Vue Panoramique de la Bordigue
+- 1903 : [[1Fi 777]] CETTE
+- 1903 : [[1Fi 800]] 21-Gare Maritime et Quai Vauban
+- 1903 : [[1Fi 824]] CETTE-Château d'Eau-Le Chalet
+- 1903 : [[1Fi 849]] 84-Joutes-En garde
+- 1903 : [[1Fi 879]] 19-La Corniche
+- 1903 : [[1Fi 9]] Vue du Bassin n° ?
+- 1903 : [[2E 170]] 1903.
+- 1903 : [[2E 365]] 1903.
+- 1903 : [[2E 563]] 1903.
+- 1903-1904 : [[12Fi 1]] 1 Cahier de 42 dessins d'observation de biologie de Bernard COLLIN -
+- 1903-1904 : [[1D 58]] 6 novembre 1903-12 décembre 1904.
+- 1903-1909 : [[2F 22]] Usine du Creusot.
+- 1903-1910 : [[2H 8]] 1903-1910.
+- 1904 : [[1Fi 162]] 18-Intérieur des Docks
+- 1904 : [[1Fi 260]] 15-Plage de la Corniche
+- 1904 : [[1Fi 356]] 68-Port Laneau
+- 1904 : [[1Fi 362]] Quai de Bosc jusqu'au Pont National
+- 1904 : [[1Fi 409]] 51-CETTE-Château d'Eau
+- 1904 : [[1Fi 445]] 23-Entrée du Port et les Docks
+- 1904 : [[1Fi 504]] 9-Plan de la Ville
+- 1904 : [[1Fi 524]] 15-CETTE-Le Port
+- 1904 : [[1Fi 594]] 4-Soir d'Eté
+- 1904 : [[1Fi 606]] CETTE-Les Forges de Cette
+- 1904 : [[1Fi 624]] 17-CETTE-L'Esplanade et le Kiosque Franck
+- 1904 : [[1Fi 648]] CETTE-Place de l'Hôtel de Ville-La Fontaine
+- 1904 : [[1Fi 650]] 8-CETTE-L'Eglise Saint Joseph et le Collège
+- 1904 : [[1Fi 656]] CETTE-Pêcheur dans la Mâture
+- 1904 : [[1Fi 697]] 1-Plage de la Corniche et le Lazaret
+- 1904 : [[1Fi 797]] 3 Vapeur Algérien et Quai d'Alger
+- 1904 : [[1Fi 819]] CETTE-Société Nautique
+- 1904 : [[1Fi 859]] CETTE-Caserne Vauban
+- 1904 : [[1K 331]] Elections municipales du 1 mai 1904 : correspondance administrative, matériel électoral, opérations électorales,…
+- 1904 : [[2E 171]] 1904
+- 1904 : [[2E 366]] 1904.
+- 1904 : [[2E 564]] 1904.
+- 1904 : [[2K 183]] Fiches de présence (mai
+- 1904-1905 : [[7F 77]] Grèves et conflits : grève générale, fédération nationale du tonneau, charbonniers, Compagnie Fraissinet, tramways…
+- 1904-1906 : [[1D 59]] 12 décembre 1904-31 juillet 1906.
+- 1904-1906 : [[7F 32]] 1904-1906.
+- 1904-1908 : [[13Fi 1]] 1 Cahier de 25 dessins d'observation de biologie de Magali COUSINIER-COLLIN -
+- 1904-1912 : [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair
+- 1904-1912 : [[2F 14]] 1904-1912 dont liste des commerçants sétois
+- 1904-1913 : [[1K 450]] Elections au Tribunal de Commerce.
+- 1905 : [[1Fi 117]] Hérault-69-CETTE, la Gare
+- 1905 : [[1Fi 127]] 447-CETTE-Le Quai de Bosc et Rampe de la Bourse
+- 1905 : [[1Fi 14]] 25-CETTE-Vue générale du Port
+- 1905 : [[1Fi 167]] CETTE-Gare Maritime
+- 1905 : [[1Fi 194]] CETTE-Pont National
+- 1905 : [[1Fi 217]] 16-La Plage
+- 1905 : [[1Fi 219]] 471-CETTE-La Plage
+- 1905 : [[1Fi 350]] Hérault-181-CETTE-Le Collège
+- 1905 : [[1Fi 368]] 469-CETTE-Le Fort Richelieu
+- 1905 : [[1Fi 383]] CETTE-La Fontaine d'Issanka
+- 1905 : [[1Fi 424]] 473-CETTE-Chapelle Saint-Clair
+- 1905 : [[1Fi 542]] CETTE-Société Nautique et Ecole des Mousses
+- 1905 : [[1Fi 545]] 1-La Pêche au Port
+- 1905 : [[1Fi 557]] Hérault-63-CETTE, Quartier du Môle
+- 1905 : [[1Fi 565]] 23-Torpilleurs amarrés au Quai Commandant Samary
+- 1905 : [[1Fi 634]] Hôtel de Ville
+- 1905 : [[1Fi 637]] CETTE-Place de la Mairie
+- 1905 : [[1Fi 643]] CETTE-Place et Hôtel de Ville
+- 1905 : [[1Fi 655]] Hérault-196-CETTE, Pêcheurs cettois
+- 1905 : [[1Fi 659]] 8-CETTE-Barque de Pêche
+- 1905 : [[1Fi 68]] Avenue Victor-Hugo
+- 1905 : [[1Fi 698]] 468-Cette-Le Quai du Sud
+- 1905 : [[1Fi 769]] 500-Cette-Groupe de Bateaux Bœufs
+- 1905 : [[1Fi 807]] 460 Cette-Le Quai Vauban
+- 1905 : [[1Fi 865]] 471 CETTE-La Plage
+- 1905 : [[1Fi 906]] Hérault-204-CETTE, Promenade en canot, Quai de la Ville
+- 1905 : [[1Fi 91]] CETTE-Rue de l'Esplanade
+- 1905 : [[1Fi 923]] Hérault-204-CETTE, Promenade en canot, Quai de la Ville
+- 1905 : [[2E 172]] 1905.
+- 1905 : [[2E 367]] 1905.
+- 1905 : [[2E 565]] 1905.
+- 1905 : [[3Fi 28]] 1 cliché stéréoscopique positif sur plaque de verre représentant Montpellier (dimension 4,3 X 10,7 cm) don de Mme…
+- 1905-1915 : [[2F 17]] Commerce et industrie : statistiques (1905) ; statistiques commerciales et maritimes (1912-1915).
+- 1905-1928 : [[2H 1]] Recrutement, congés, ordres de route, sursis et divers… (1905, 1907, 1909, 1911-1913, 1926, 1928) ; demandes de congé à…
+- 1906 : [[19Fi 3]] Grand Cinématographe Cettois
+- 1906 : [[1F 52]] 1906 (Tomes 1 et 2).
+- 1906 : [[1Fi 134]] 459-CETTE-Vue Générale du Mont St-Clair et le Quai de Bosc
+- 1906 : [[1Fi 210]] Hérault-96-CETTE, le Kursaal
+- 1906 : [[1Fi 339]] Hérault-182-CETTE-Cathédrale St Louis
+- 1906 : [[1Fi 365]] CETTE-Place Delille
+- 1906 : [[1Fi 427]] 441-CETTE-Vue Générale
+- 1906 : [[1Fi 430]] 25-CETTE-Quai de la Ville et Vapeur débarquant
+- 1906 : [[1Fi 503]] SALUT de CETTE
+- 1906 : [[1Fi 568]] Rentrée du « Medjerda »
+- 1906 : [[1Fi 601]] 464-CETTE-Le Phare Saint Louis Bateaux de Pêche
+- 1906 : [[1Fi 627]] CETTE-Esplanade et Kiosque
+- 1906 : [[1Fi 713]] Pont National, Quai de Bosc
+- 1906 : [[1Fi 715]] Canal et Quai de Bosc
+- 1906 : [[1Fi 908]] Hérault-150
+- 1906 : [[2E 173]] 1906.
+- 1906 : [[2E 368]] 1906.
+- 1906 : [[2E 566]] 1906.
+- 1906-1907 : [[3E 4]] 1906-1907.
+- 1906-1908 : [[1D 60]] 31 juillet 1906-30 octobre 1908.
+- 1906-1911 : [[3K 11]] Belles actions, récompenses honorifiques.
+- 1906-1919 : [[7F 78]] Grèves et conflits : matelot de l'art traînant, ouvriers de l'ameublement du Bois du Nord et sapins, des Bois merrains…
+- 1906-1922 : [[2D 119]] 1906-1922.
+- 1906-1960 : [[1E 8]] Correspondance : décès, registres d'état civil… (1906-1925) ; Instruction générale relative à l'état civil -Journal…
+- 1906-1965 : [[3E 4-6]] Publications de mariages à l'extérieur.
+- 1907 : [[1Fi 140]] 24-CETTE-Quai de la République et Pont Régis
+- 1907 : [[1Fi 143]] 3000 STATION BALNÉAIRE-CETTE-Quai d'Alger
+- 1907 : [[1Fi 35]] 5-CETTE-La Consigne-Le Fort Richelieu-Flotille de pêche
+- 1907 : [[1Fi 406]] Chapelle Saint-Clair
+- 1907 : [[1Fi 473]] 163-CETTE-Canal de Cette au Rhône
+- 1907 : [[1Fi 489]] 1787-Souvenir de CETTE
+- 1907 : [[1Fi 495]] Un Bonjour de CETTE-Entrée du Port-Le Môle
+- 1907 : [[1Fi 521]] 115-CETTE-La Jetée
+- 1907 : [[1Fi 530]] CETTE-Jetée
+- 1907 : [[1Fi 613]] 59-CETTE-Le Clergé aux Funérailles des Victimes du « Iéna »
+- 1907 : [[1Fi 672]] 62-Théâtre Municipal
+- 1907 : [[1Fi 705]] CETTE-Quai de Bosc
+- 1907 : [[1Fi 749]] 2166-Cette-La Passerelle & Le Creusot
+- 1907 : [[1Fi 776]] Pointe Courte, Entrée de l'Etang de Thau
+- 1907 : [[1Fi 847]] Défilé des Jouteurs
+- 1907 : [[1Fi 864]] 471
+- 1907 : [[2E 174]] 1907.
+- 1907 : [[2E 369]] 1907.
+- 1907 : [[2E 567]] 1907.
+- 1907-1910 : [[1Fi 404]] 2172-CETTE-Chapelle Mont St Clair
+- 1907-1910 : [[7F 33]] 1907-1910.
+- 1907-1915 : [[2D 23]] 1er octobre 1907-18 mai 1915.
+- 1907-1920 : [[3F 4]] 1907-1920.
+- 1907-1929 : [[2K 101]] Personnel de l’octroi : révocation des préposés B***** et L******* (1907) ; personnel de l’abattoir (1921, 1929) ;…
+- 1907-1949 : [[3F 4-10]] Déclarations de récoltes.
+- 1908 : [[1Fi 13]] 115-CETTE-Station Balnéaire-La Jetée
+- 1908 : [[1Fi 242]] CETTE-La Corniche
+- 1908 : [[1Fi 249]] CETTE-La Corniche
+- 1908 : [[1Fi 264]] 6-CETTE-Station Balnéaire, Corniche, un Coin de Plage
+- 1908 : [[1Fi 286]] De CETTE je vous envoie un Baiser
+- 1908 : [[1Fi 340]] 17-CETTE L'Eglise Saint-Louis
+- 1908 : [[1Fi 360]] Hérault-73.CETTE, Plage de la Corniche
+- 1908 : [[1Fi 41]] CETTE-Vue prise du Phare St-Louis
+- 1908 : [[1Fi 498]] 2658-Souvenir de CETTE
+- 1908 : [[1Fi 596]] CETTE, la nuit, Le Vieux Port
+- 1908 : [[1Fi 610]] CETTE-Défilé des Jouteurs
+- 1908 : [[1Fi 690]] CETTE-Vue Panoramique du Mont Saint-Clair
+- 1908 : [[1Fi 694]] 8-CETTE-Vue générale de la Montagne et Quai de Bosc
+- 1908 : [[1Fi 724]] 3987-Cette-Le Nouveau Pont
+- 1908 : [[1Fi 738]] 24-CETTE-Quai de la République et Pont Régy
+- 1908 : [[1Fi 752]] 2164-Cette-Vue Panoramique de la Corniche
+- 1908 : [[1Fi 756]] 2183-Cette-Le Phare St-Louis
+- 1908 : [[1Fi 760]] 2183-Cette-Le Phare St-Louis
+- 1908 : [[1Fi 763]] 2162-Cette-Tranchée du Fort St Pierre
+- 1908 : [[1Fi 765]] 5-CETTE-Un coin du port
+- 1908 : [[1Fi 77]] CETTE-Place Victor-Hugo, Ecole de Commerce et Musée
+- 1908 : [[1Fi 794]] CETTE-Déchargement d'un Vapeur
+- 1908 : [[1Fi 812]] 70 CETTE-Pêcheurs Cettois et entrée du Port
+- 1908 : [[1Fi 830]] CETTE-Chapelle Saint-Clair
+- 1908 : [[1Fi 835]] 23 Grosse Mer et coup de Tempête
+- 1908 : [[1Fi 850]] I-CETTE-Station Balnéaire-Les Joutes Cettoises de la Saint Louis (En garde)
+- 1908 : [[1Fi 884]] Plage de la Corniche
+- 1908 : [[1Fi 900]] 115-CETTE-Station Balnéaire-La Jetée
+- 1908 : [[1Fi 914]] 1787-Souvenir de CETTE
+- 1908 : [[1Fi 94]] 16-CETTE-Quai Inférieur de l'Esplanade
+- 1908 : [[1K 332]] Elections municipales des 3 mai et 14 juin 1908 : correspondance administrative, nomination du Conseil municipal, 8…
+- 1908 : [[2E 175]] 1908.
+- 1908 : [[2E 370]] 1908.
+- 1908 : [[2E 568]] 1908.
+- 1908-1910 : [[1D 61]] 30 octobre 1908-17 juin 1910.
+- 1908-1914 : [[2K 102]] Mouvement du personnel (1908-1913) ; nomination de Monsieur C
+- 1908-1915 : [[2D 195]] 21 avril 1908-9 mars 1915.
+- 1908-1940 : [[1D 517]] Conseil municipal : affaires sans suite.
+- 1908-1989 : [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et…
+- 1909 : [[1Fi 190]] Pont National, Quai de Bosc
+- 1909 : [[1Fi 223]] 4004-CETTE-La Plage(Avant le Bain)
+- 1909 : [[1Fi 23]] 116-CETTE-Station Balnéaire-Coup de mer et Tempête
+- 1909 : [[1Fi 236]] Hérault-455-CETTE-Vue générale à vol d'oiseau L'Etang de Thau
+- 1909 : [[1Fi 262]] CETTE-Vue Générale de la plage de la Corniche
+- 1909 : [[1Fi 393]] 16-CETTE-Le Phare St-Louis et la Tour d'Observation du Pilote-LL
+- 1909 : [[1Fi 403]] Hérault-198-CETTE-Intérieur de l'Eglise Saint-Joseph
+- 1909 : [[1Fi 439]] 20-CETTE-Vue Générale de la plage [Photo Rouanet, coiffeur-de la Corniche
+- 1909 : [[1Fi 49]] 113-CETTE-Station Balnéaire-Bateaux de Plaisance-Le Fort Richelieu
+- 1909 : [[1Fi 511]] Hérault-91-CETTE-Vue panoramique de l'Etang de Thau
+- 1909 : [[1Fi 522]] Hérault-92-CETTE-Vue d'ensemble-Les Jetées, la Mer
+- 1909 : [[1Fi 540]] 20-CETTE-Phare St-Louis et Vapeur des Pilotes
+- 1909 : [[1Fi 611]] Hérault-67-CETTE
+- 1909 : [[1Fi 65]] 102-CETTE-Station Balnéaire-Bateau-Pêcheur-Le Retardataire
+- 1909 : [[1Fi 683]] Hérault-184-CETTE, Avenue Victor-Hugo
+- 1909 : [[1Fi 780]] CETTE-Entrée du Port et les Docks
+- 1909 : [[1Fi 820]] 449-CETTE-Entrée du Port et de la Jetée
+- 1909 : [[1Fi 83]] Hérault-183-CETTE-Entrée des Jardins du Château d'Eau
+- 1909 : [[1Fi 867]] Cette-La Corniche-Un jour de Fête
+- 1909 : [[1Fi 87]] CETTE-Parc du Château d'Eau
+- 1909 : [[1Fi 901]] 18-CETTE-Station Balnéaire-Corniche-Un Coin de Plage
+- 1909 : [[2E 176]] 1909.
+- 1909 : [[2E 371]] 1909.
+- 1909 : [[2E 569]] 1909
+- 1909-1911 : [[1K 495]] Listes des électeurs : ouvriers et patrons.
+
+## 1910
+
+- 1910 : [[1Fi 195]] CETTE-Le Pont Neuf
+- 1910 : [[1Fi 335]] CETTE-Quai d'Orient
+- 1910 : [[1Fi 385]] Environs de CETTE-Les Salins de Villeroy-Les Montagnes de Cristaux de Sel
+- 1910 : [[1Fi 389]] CETTE-Plage du Lazaret
+- 1910 : [[1Fi 408]] 4044-CETTE-Sur la Montagne-La Chapelle St-Clair
+- 1910 : [[1Fi 417]] 17-CETTE-Station Balnéaire-Le Naufrage d'un voilier sur les rochers du Môle
+- 1910 : [[1Fi 455]] 116-CETTE-Station Balnéaire-Coup de Mer et Tempête
+- 1910 : [[1Fi 525]] 5-CETTE-Vue générale du Nord
+- 1910 : [[1Fi 534]] 39-CETTE-La Jetée
+- 1910 : [[1Fi 535]] 22-CETTE-Station Balnéaire-Sur la Montagne Ste-Clair-Vue de la Mer Méditerranée
+- 1910 : [[1Fi 550]] 38-CETTE-Bateau de pêche entrant au Port
+- 1910 : [[1Fi 587]] 503-CETTE-Vue d'Ensemble et le Fort Richelieu
+- 1910 : [[1Fi 598]] CETTE-Station Balnéaire-La Mer Méditerranée-Le Môle-Le Bassin
+- 1910 : [[1Fi 618]] 2175-CETTE-Rue de l'Esplanade
+- 1910 : [[1Fi 657]] 2172-CETTE-Chapelle Mont St Clair
+- 1910 : [[1Fi 66]] Hérault-70-CETTE, Avenue Victor-Hugo
+- 1910 : [[1Fi 725]] 27-CETTE-La Darse de la Peyrade-LL
+- 1910 : [[1Fi 747]] 2178-Cette-Le Port & la Ville
+- 1910 : [[1Fi 759]] 2179-Cette-Société Nautique & le Gabès
+- 1910 : [[1Fi 764]] 2170-Cette-Quai de Bosc & Pont National
+- 1910 : [[1Fi 810]] 37
+- 1910 : [[1Fi 858]] 49
+- 1910 : [[1Fi 910]] MARSEILLAN-Quai Sud-Ouest
+- 1910 : [[1Fi 912]] Marseillan Place de la République et avenue de la Gare
+- 1910 : [[2E 177]] 1910.
+- 1910 : [[2E 372]] 1910.
+- 1910 : [[2E 570]] 1910.
+- 1910 : [[3Fi 19]] 1 cliché stéréoscopique positif sur plaque de verre représentant Lecture à l'ombre du 29 mai 1910 (dimension 4,3 X 10,7…
+- 1910 : [[7J 1]] Journal de Cette Janvier à Juin 1910 - Rédaction et Administration : 5 quai de Bosc, Cette
+- 1910-1911 : [[1D 62]] 17 juin 1910-22 juin 1911.
+- 1910-1912 : [[1Fi 843]] CETTE-Effet de vague au Fort Saint-Pierre
+- 1910-1918 : [[3H 15]] Registres de recensement des voitures susceptibles d'être requises, listes de recensement des chevaux, juments, mules…
+- 1910-1922 : [[1K 245]] Elections au Conseil général des 24 et 31 juillet 1910 : tableau rectificatif des électeurs du canton, feuilles de…
+- 1910-1925 : [[1K 292]] Elections au Conseil d'arrondissement des 18 et 25 septembre 1910 : correspondance administrative, matériel électoral,…
+- 1910-1931 : [[7F 44]] Bureau de placement : projets, règlement (1910-1919) ; dossiers divers (1926-1927, 1931).
+- 1911 : [[1F 53]] 1911 (Tomes 1 et 2).
+- 1911 : [[1Fi 157]] CETTE-Les Quais de Bosc et de la Bordigue
+- 1911 : [[1Fi 234]] 33.Cette-Station Climatique et Balnéaire-La Caserne Militaire prise le 14 Juillet
+- 1911 : [[1Fi 645]] 3987-CETTE-Le Nouveau Pont
+- 1911 : [[1Fi 671]] 1-CETTE-Station Balnéaire-Le Nouveau Pont de la Gare
+- 1911 : [[1Fi 739]] 462-CETTE-Le Quai de la Ville
+- 1911 : [[1Fi 743]] CETTE-Le Quai de la République
+- 1911 : [[1Fi 761]] 2161-Cette-La Corniche-Port de Laneau
+- 1911 : [[1Fi 768]] 5-CETTE-Un coin du port
+- 1911 : [[1Fi 779]] 11-Quai du Sud et Quai de la Ville
+- 1911 : [[1Fi 804]] 11
+- 1911 : [[1Fi 891]] CETTE-Plage de la Corniche
+- 1911 : [[2E 178]] 1911.
+- 1911 : [[2E 373]] 1911.
+- 1911 : [[2E 571]] 1911.
+- 1911-1912 : [[1D 63]] 22 juin 1911-28 mai 1912.
+- 1911-1915 : [[2H 9]] 1911-1915, départ du bataillon du 24ème régiment colonial (1912).
+- 1911-1919 : [[7F 34]] 1911-1919.
+- 1911-1924 : [[3H 16]] Recensement des voitures automobiles, autos, camions, motocyclettes (1911-1921), registres uniques des chevaux,…
+- 1911-1924 : [[8E 2]] 1911-1924.
+- 1911-1930 : [[8E 7]] 1911-1930.
+- 1911-1936 : [[1F 58]] Recensements de la population : correspondance, instructions, dépenses, divers…
+- 1911-1949 : [[1K 496]] Elections au Conseil des Prud’hommes : procès-verbaux des opérations électorales, feuilles de dépouillement,…
+- 1911-1970 : [[1G 19-22]] 1G 19* Références n°°1 à 882
+- 1911-1970 : [[1G 23-31]] Matrice cadastrale des propriétés bâties : registres.
+- 1912 : [[1Fi 163]] 48-CETTE-Canal Maritime et Bateaux de Commerce
+- 1912 : [[1Fi 261]] 28-Cette-Station Balnéaire-Les Lazarets Catholique et Protestant-Plage de la Corniche.
+- 1912 : [[1Fi 359]] 69.CETTE-Curieux rochers aux environs de la Corniche
+- 1912 : [[1Fi 377]] CETTE-La Plage du Kursaal en hiver
+- 1912 : [[1Fi 379]] CETTE-Entrée du Jardin du Château d'Eau
+- 1912 : [[1Fi 390]] 16-CETTE-Le Phare St-Louis et la Tour d'Observation du Pilote-LL
+- 1912 : [[1Fi 399]] 4-CETTE-Station Balnéaire-Le Nouveau Phare
+- 1912 : [[1Fi 443]] 36-CETTE-Vue Générale
+- 1912 : [[1Fi 491]] Une Pensée de CETTE
+- 1912 : [[1Fi 539]] 4037-CETTE-Panorama du Port
+- 1912 : [[1Fi 567]] CETTE-L'Entrée du Port
+- 1912 : [[1Fi 573]] CETTE-Phare St-Louis-Bassins au Pétrole-Entrée du Port
+- 1912 : [[1Fi 584]] CETTE-Le Bassin Retour de Pêche
+- 1912 : [[1Fi 635]] 37-CETTE-Place de la Mairie
+- 1912 : [[1Fi 64]] 42-CETTE-Arrivée de la Pêche
+- 1912 : [[1Fi 751]] 2158-Cette-Caserne Vauban
+- 1912 : [[1Fi 770]] Hérault-204-CETTE-Promenade en Canot, Quai de la Ville
+- 1912 : [[1Fi 79]] CETTE-Musée, Ecole de Commerce
+- 1912 : [[1Fi 837]] CETTE-Coup de mer au Fort Saint-Pierre
+- 1912 : [[1K 333]] Elections municipales des 5 et 12 mai 1912 : procès-verbaux et feuilles de dépouillement pour les 6 sections,…
+- 1912 : [[2E 179]] 1912.
+- 1912 : [[2E 374]] 1912.
+- 1912 : [[2E 572]] 1912.
+- 1912-1913 : [[1D 64]] 28 mai 1912-28 mai 1913.
+- 1912-1921 : [[3K 12]] Belles actions, récompenses honorifiques.
+- 1912-1922 : [[8E 10]] Dossiers de naturalisations.
+- 1912-1927 : [[2K 143]] Abattoir : augmentation des traitements (1927) ; commission de réglementation ; projet de réglementation en faveur des…
+- 1912-1953 : [[1K 467]] Elections à la Chambre de Commerce de Sète : procès-verbaux des opérations électorales, listes des candidats, affiches…
+- 1913 : [[1Fi 121]] CETTE-Station Balnéaire-Station Zoologique
+- 1913 : [[1Fi 384]] CETTE-Station Balnéaire-La Plage, l'Arrivée des Canotiers, la Mer Méditerranée
+- 1913 : [[1Fi 401]] 50-CETTE-La Consigne-LL
+- 1913 : [[1Fi 527]] 67-CETTE-Vue générale du Port et le Môle Saint-Louis
+- 1913 : [[1Fi 56]] 6ter-CETTE- »Le Gabès », bateau-mousse
+- 1913 : [[1Fi 579]] 14-CETTE-Débarquement du Poisson
+- 1913 : [[1Fi 58]] Hérault-64-CETTE, Le Pavillon Sanitaire
+- 1913 : [[1Fi 586]] 21-CETTE-Mont St-Clair-Quartier des Pêcheurs de la Mer-A gauche : Poste des Pilotes-Station Climatique et Balnéaire
+- 1913 : [[1Fi 62]] CETTE-Station Balnéaire-Dans le Port
+- 1913 : [[1Fi 706]] CETTE-Station Balnéaire-La Montagne, le Quai de Bosc
+- 1913 : [[1Fi 712]] 5-Cette-Vue générale du Mont St Clair-Grand Hôtel-Rue des Postes et Quai de Bosc-Station Climatique et Balnéaire
+- 1913 : [[1Fi 81]] 42-CETTE-Le Château d'Eau
+- 1913 : [[1Fi 838]] 9
+- 1913 : [[1Fi 874]] 14
+- 1913 : [[1Fi 876]] 19-CETTE-Station Balnéaire-La plage à la Corniche
+- 1913 : [[2E 180]] 1913.
+- 1913 : [[2E 375]] 1913.
+- 1913 : [[2E 573]] 1913.
+- 1913 : [[3Fi 23]] 1 cliché stéréoscopique positif sur plaque de verre représentant le Théodore Monte du 17 avril 1913 (dimension 4,3 X…
+- 1913 : [[3Fi 3]] 1 cliché stéréoscopique positif sur plaque de verre représentant Retour de pêche au Cul de Bœuf du 7 avril 1913…
+- 1913-1915 : [[1D 65]] 28 mai 1913-10 février 1915.
+- 1913-1922 : [[2H 18]] 1913-1922.
+- 1913-1969 : [[2K 2]] Statut du personnel communal de la Ville de Sète (1931) ; statut des sapeurs-pompiers communaux (1969) ; Règlement des…
+- 1914 : [[1Fi 120]] 13-CETTE-La Station Zoologique
+- 1914 : [[1Fi 132]] 6-CETTE-Station Balnéaire-La Montagne Saint-Clair
+- 1914 : [[1Fi 136]] 57-CETTE-Le Quai de Bosc
+- 1914 : [[1Fi 174]] 69-CETTE-Le Passage du Pont par un Bateau à Vapeur
+- 1914 : [[1Fi 466]] CETTE-Station Balnéaire-Vue Panoramique-La Mer et l'Etang
+- 1914 : [[1Fi 499]] CETTE-Vue générale prise de la Mer
+- 1914 : [[1Fi 523]] 65-Panorama de CETTE
+- 1914 : [[1Fi 547]] CETTE-Station Balnéaire-Le Port et la Jetée
+- 1914 : [[1Fi 560]] Station Balnéaire-CETTE-Départ pour la Pêche
+- 1914 : [[1Fi 605]] 28-CETTE-Le Fort Richelieu
+- 1914 : [[1Fi 609]] 2166-CETTE-La Passerelle & le Creusot
+- 1914 : [[1Fi 631]] 2175-CETTE-Rue de l'Esplanade
+- 1914 : [[1Fi 665]] 38-CETTE-La Gare-LL
+- 1914 : [[1Fi 748]] 2165-Cette-Entrée du Fort Richelieu
+- 1914 : [[1Fi 791]] CETTE-Perspective du Quai Vauban
+- 1914 : [[1Fi 857]] CETTE-Caserne des Coloniaux
+- 1914 : [[1Fi 895]] 62
+- 1914 : [[28Fi 5]] 4 reproductions de photographies noir et blanc d'ouvriers de tonnellerie
+- 1914 : [[2E 181]] 1914.
+- 1914 : [[2E 376]] 1914.
+- 1914 : [[2E 574]] 1914.
+- 1914 : [[3Fi 1]] 1 cliché stéréoscopique positif sur plaque de verre représentant le Chargement d'un bateau (dimension 4,3 X 10,7 cm)…
+- 1914 : [[3Fi 21]] 1 cliché stéréoscopique positif sur plaque de verre représentant Le Théâtre de la Mer en 1914 (dimension 4,3 X 10,7 cm)…
+- 1914 : [[3Fi 5]] 1 cliché stéréoscopique positif sur plaque de verre représentant Coucher de soleil sur le Môle 1914 (dimension 4,3 X…
+- 1914 : [[3Fi 6]] 1 cliché stéréoscopique positif sur plaque de verre représentant Coucher de soleil 1914 (dimension 4,3 X 10,7 cm) don…
+- 1914 : [[3Fi 7]] 1 cliché stéréoscopique positif sur plaque de verre représentant Coucher de soleil avec le Mont Saint Clair en fond…
+- 1914 : [[8J 1]] 1 volume de journaux de guerre reliés L'Illustration du 1er août 1914 au 26 décembre 1914
+- 1914-1915 : [[6H 1]] Bulletin des communes
+- 1914-1915 : [[6H 17]] Renseignements sur les réfugiés, logement, allocation…
+- 1914-1916 : [[6H 12]] Comité local de l'œuvre des vêtements de laine pour les soldats aux armées : liste des personnes nécessiteuses désirant…
+- 1914-1918 : [[2J 1]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros)
+- 1914-1918 : [[2J 2]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros)
+- 1914-1918 : [[4F 69]] Ravitaillement de la population : pain, mobilisation générale de l'agriculture, de l'alimentation, sucre, farines,…
+- 1914-1918 : [[6H 13]] Dons de vin à l'intention des hôpitaux et des troupes de combattants sur le front (1914-1915) ; œuvre des mutilés de la…
+- 1914-1918 : [[6H 18]] Etats faisant connaître la résidence actuelle des personnes évacuées des départements des Vosges, de la Haute Marne, de…
+- 1914-1918 : [[6H 2]] Croix Rouge et hôpitaux temporaires : arrivée de trains sanitaires, réquisition de bâtiments de l'école Victor Hugo……
+- 1914-1918 : [[6H 20]] Convois, fourniture des chaussures et vêtements, logement, liste des personnes désirant recevoir des réfugiés français,…
+- 1914-1918 : [[6H 3]] Engagements volontaires, économie de charbon, transports commerciaux et de voyageurs, réquisitions…
+- 1914-1919 : [[1K 163]] Elections législatives des 26 avril et 10 mai 1914 : correspondance électorale et matériel électoral, tableau…
+- 1914-1919 : [[6H 19]] Etat des personnes désirant recevoir des militaires légèrement blessés, des réfugiés ou évacués belges ou français……
+- 1914-1920 : [[6H 5]] Recrutement, sursis agricoles, service de police
+- 1914-1920 : [[6H 8]] Cantonnement des troupes de passage venues d'Algérie et du Maroc : état des hommes de troupe cantonnés dans la commune,…
+- 1914-1920 : [[6H 9]] Logements, automobiles, vins, wagons-réservoirs, futailles, denrées alimentaires… (1914-1916, 1918-1920).
+- 1914-1921 : [[2K 21]] Demandes d'emploi : octroi, garde à l’Esplanade centrale, musée, divers…
+- 1914-1921 : [[6H 10]] Etats nominatifs (modèle A et A bis) des habitants de la commune ayant droit au payement par suite de réquisitions…
+- 1914-1921 : [[6H 12-16]] Œuvres de guerre, dons, nouvelles des militaires.
+- 1914-1921 : [[6H 14]] Dons divers : numéraire, vins, bicyclettes, vêtements… (1914-1915) ; dons américains en faveur des orphelins de la…
+- 1914-1921 : [[6H 17-25]] Réfugiés, rapatriés.
+- 1914-1923 : [[6H 8-11]] Réquisitions
+- 1914-1926 : [[7H 11]] Répertoires des militaires habitants de Cette décédés pendant la 1 Guerre mondiale (2) (sans date) ; répertoire des…
+- 1914-1929 : [[6H 1-25]] Première Guerre mondiale, 1914-1918.
+- 1914-1937 : [[7H 4]] Allocations aux familles des militaires sous les drapeaux (1917-1918) ; dossier veuve Gaches : demande d'attribution…
+- 1914-1950 : [[4F 69-89]] Ravitaillement civil
+- 1914-1956 : [[2K 219]] Bulletins des employés malades (1914-1925) ; dossier D
+- 1914-1980 : [[2K 219-224]] Bulletins des employés malades, congés, congés maladies (1914-1980).
+- 1915 : [[1Fi 104]] 32-CETTE-La rue d'Alsace-Lorraine
+- 1915 : [[1Fi 124]] 45-CETTE-Bassin du Port-Vieux
+- 1915 : [[1Fi 188]] 55-CETTE-Station Balnéaire-Pêche à la Dorade
+- 1915 : [[1Fi 221]] 35-CETTE-Station Balnéaire-La Plage, l'Arrivée des Canotiers-La Méditerranée
+- 1915 : [[1Fi 233]] CETTE-Caserne des Coloniaux
+- 1915 : [[1Fi 257]] 21-CETTE-Station Climatique et Balnéaire-Les Rochers du Lazaret-Etablissements des Protestants à gauche, à droite les…
+- 1915 : [[1Fi 334]] 24-CETTE-Le Sémaphore, vue sur la Baie
+- 1915 : [[1Fi 434]] CETTE-Station Balnéaire-Le Phare St-Louis
+- 1915 : [[1Fi 447]] CETTE-Vue générale
+- 1915 : [[1Fi 508]] CETTE-Vue générale
+- 1915 : [[1Fi 528]] CETTE-Station Balnéaire-Le Port et la Jetée-La Méditerranée
+- 1915 : [[1Fi 577]] CETTE-Ecole des Mousses- « Le Gabès »
+- 1915 : [[1Fi 633]] CETTE-La Mairie
+- 1915 : [[1Fi 728]] 27-CETTE-La Darse de la Peyrade-LL
+- 1915 : [[1Fi 78]] 29-CETTE-Place Victor-Hugo-Le Musée et les Ecoles
+- 1915 : [[1Fi 792]] 15
+- 1915 : [[1Fi 813]] 15 CETTE-Le Môle Saint-Louis et le Fort Saint-Pierre-LL
+- 1915 : [[1Fi 840]] Société S.A.G
+- 1915 : [[1Fi 866]] 13
+- 1915 : [[1Fi 877]] 14-CETTE-La Plage de la Corniche et au Lazaret Catholique
+- 1915 : [[1Fi 883]] 8-CETTE, Station Climatique et Balnéaire-Vue générale de la Plage de la Corniche-Villa « Caramba », Baraquettes et…
+- 1915 : [[1Fi 896]] STATION BALNÉAIRE-CETTE Retour de la Pêche
+- 1915 : [[1Fi 921]] Société S.A.G
+- 1915 : [[2E 182]] 1915.
+- 1915 : [[2E 377]] 1915.
+- 1915 : [[2E 575]] 1915.
+- 1915 : [[4J 1]] 3 lettres de l'épouse du grand-père du donateur Pierre François PLANCHON et 2 enveloppes
+- 1915 : [[8J 2]] 1 volume de journaux de guerre reliés L'Illustration du 2 janvier 1915 au 26 juin 1915
+- 1915 : [[8J 3]] 1 volume de journaux de guerre reliés L'Illustration du 3 juillet 1915 au 25 décembre 1915
+- 1915-1916 : [[4F 72]] Ravitaillement de la population : viande, réglementation des prix (1915) ; restriction de la consommation de gaz (1916).
+- 1915-1916 : [[6H 4]] Permissions agricoles.
+- 1915-1917 : [[1D 66]] 10 février 1915-24 août 1917.
+- 1915-1917 : [[6H 15]] Tombolas, souscriptions publiques… : Journée de l'Hérault, Journée serbe, Journée de l'orphelinat des Armées, Journée…
+- 1915-1918 : [[4F 71]] Ravitaillement de la population : commission spéciale des denrées (1915) ; commission municipale d'alimentation (1917)…
+- 1915-1919 : [[6H 16]] Liste des militaires sétois blessés à l'ennemi, militaires blessés évacués dans les hôpitaux (1915-1919), citation à…
+- 1915-1920 : [[6H 21]] Visite de Mr Vandervelde, ministre d'Etat belge et de Mr
+- 1915-1922 : [[2D 196]] 3 mars 1915-17 février 1922.
+- 1915-1922 : [[2D 24]] 23 mai 1915-27 août 1922.
+- 1915-1970 : [[1G 43-56]] 1915-1970 (14 registres)
+- 1916 : [[1Fi 108]] 39-CETTE-Le Lycée
+- 1916 : [[1Fi 122]] 13-CETTE-Station Balnéaire-La Station Zoologique
+- 1916 : [[1Fi 265]] 14-CETTE-La Plage de la Corniche et du Lazaret Catholique
+- 1916 : [[1Fi 269]] 25-CETTE-Le rocher du Diable
+- 1916 : [[1Fi 337]] 35 CETTE-L'Arsenal-LL
+- 1916 : [[1Fi 38]] 58-CETTE-Station Balnéaire-Vue d'ensemble-Le Fort Richelieu et Quartier des Pêcheurs
+- 1916 : [[1Fi 483]] Hérault-379-AGDE-Le Grau-Le Château-Vert
+- 1916 : [[1Fi 544]] CETTE-Station Balnéaire-Dans le Port
+- 1916 : [[1Fi 562]] 22-CETTE-Station Balnéaire-Le Quai de la République
+- 1916 : [[1Fi 564]] 38-CETTE-Station Balnéaire-Passage d'un Pont-Le Quai de l'Avenir
+- 1916 : [[1Fi 581]] 46-CETTE-Station Balnéaire-Le Retour de la Pêche
+- 1916 : [[1Fi 614]] 23-CETTE-Les Halles
+- 1916 : [[1Fi 815]] 18
+- 1916 : [[1Fi 887]] Cette-Fort de la Butte Ronde et Mont St-Clair
+- 1916 : [[1Fi 911]] LA FERTÉ-MILON (Aisne)-Statue de Racine, par David d'Angers offerte par Louis XVIII-Inaugurée le 29 Septembre 1833
+- 1916 : [[1Fi 93]] 2175-CETTE-Rue de l'Esplanade
+- 1916 : [[2E 183]] 1916.
+- 1916 : [[2E 378]] 1916.
+- 1916 : [[2E 576]] 1916.
+- 1916 : [[8J 4]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1916 au 30 juin 1916
+- 1916 : [[8J 5]] 1 volume de journaux de guerre reliés L'Illustration du 1er juillet 1916 au 30 décembre 1916
+- 1916-1917 : [[6H 22]] Allocation, liste des réfugiés entrés et sortis de l'hôpital, renseignements divers… (1916) ; réclamations de colis et…
+- 1916-1920 : [[2H 10]] 1916-1920.
+- 1916-1921 : [[6H 23]] Logement, service des écoles… (1916-1917) ; projet de création d'un hôpital de vieillards réfugiés (1918) ;…
+- 1916-1923 : [[6H 11]] Vins : état des propriétaires, instructions générales, Compagnie des Salins du Midi : domaine du Castellas et château…
+- 1917 : [[1Fi 139]] 47-CETTE-Le Quai de la République
+- 1917 : [[1Fi 17]] 27-CETTE-Station Balnéaire-Le Môle
+- 1917 : [[1Fi 259]] CETTE-Les Falaises, Route de la Corniche
+- 1917 : [[1Fi 382]] 65-CETTE-Le Jardin du Château d'Eau
+- 1917 : [[1Fi 392]] CETTE-Le Nouveau Phare
+- 1917 : [[1Fi 432]] 12-CETTE-Le Pont Tournant du Chemin de Fer-LL
+- 1917 : [[1Fi 60]] 59-CETTE-Le Marché aux Poissons
+- 1917 : [[1Fi 719]] 70-CETTE-Le Quai de Bosc et le Chantier
+- 1917 : [[1Fi 734]] [Photo du Grand Mercure, 10 rue Alsace-Lorraine, Cette]
+- 1917 : [[1Fi 881]] 15-Cette-Vue Générale de la Reine des Plages
+- 1917 : [[2E 184]] 1917.
+- 1917 : [[2E 379]] 1917.
+- 1917 : [[2E 577]] 1917.
+- 1917 : [[3Fi 2]] 1 cliché stéréoscopique positif sur plaque de verre représentant Une femme sur le Saint Clair ? du 3 mai 1917…
+- 1917 : [[8J 6]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1917 au 30 juin 1917
+- 1917 : [[8J 7]] 1 volume de journaux de guerre reliés L'Illustration du 1er juillet 1917 au 29 décembre 1917
+- 1917-1919 : [[1D 67]] 24 août 1917-23 septembre 1919.
+- 1917-1919 : [[4F 75]] Ravitaillement de la population : farines, essence autos, divers moteurs, soufres, sulfates.
+- 1917-1921 : [[4F 70]] Ravitaillement de la population : circulaires préfectorales (1918-1920) ; correspondance (1917-1921) ; litiges…
+- 1917-1921 : [[4F 73]] Ravitaillement de la population : charbons.
+- 1917-1940 : [[7E 1]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1917-1940 : [[7E 1-7]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1918 : [[1Fi 19]] 21-CETTE-Le Stand inondé par un coup de mer
+- 1918 : [[1Fi 405]] Hérault-182-CETTE-Cathédrale St-Louis
+- 1918 : [[1Fi 435]] 10-CETTE-Station Balnéaire-Le Départ pour la Pêche
+- 1918 : [[1Fi 708]] 4-CETTE-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce et…
+- 1918 : [[1Fi 721]] 18-Cette-Nouveau Pont de la Gare des Voyageurs-Entrée de l'Avenue Victor-Hugo-Station Climatique et Balnéaire
+- 1918 : [[1Fi 731]] 4 ter-CETTE-Le Pont de la Gare, entrée de la Ville
+- 1918 : [[1Fi 814]] CETTE-Mole-Pêcheurs faisant sécher leurs filets
+- 1918 : [[2E 185]] 1918.
+- 1918 : [[2E 380]] 1918.
+- 1918 : [[2E 578]] 1918.
+- 1918 : [[3J 1]] Une carte aquarellée : Abri sur le Chemin des Dames
+- 1918 : [[4F 83]] Ravitaillement de la population : état du personnel (1918) ; comptabilité (1918).
+- 1918 : [[8J 8]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1918 au 30 juin 1918
+- 1918 : [[8J 9]] 1 volume de journaux de guerre reliés L'Illustration du 6 juillet 1918 au 28 décembre 1918
+- 1918-1919 : [[2J 3]] Revue "Pays de France" n°205 à 224 (du 19/09/1918 au 30/01/1919)
+- 1918-1919 : [[4F 79]] Ravitaillement de la population : denrées diverses.
+- 1918-1919 : [[6H 24]] Décomptes des allocations et secours de foyer dus aux réfugiés ou rapatriés sans ressources, évacués de certaines…
+- 1918-1920 : [[4F 74]] Ravitaillement de la population : farines, sucre, viandes congelées, boucherie municipale.
+- 1918-1920 : [[4F 77]] Ravitaillement de la population : charbons.
+- 1918-1921 : [[4F 76]] Ravitaillement de la population : pommes de terre (1918) ; sucre (1918-1920) ; boucherie municipale (1918-1920) ; tabac…
+- 1918-1921 : [[4F 78]] Ravitaillement de la population : farines.
+- 1918-1939 : [[2K 103]] Personnel de l’octroi (1918-1919, 1930-1939).
+- 1918-1985 : [[32J 10]] Les Halles : coupures de presse, notes
+- 1918-2010 : [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau
+- 1919 : [[1Fi 107]] 2173-CETTE-Collège Communal
+- 1919 : [[1Fi 138]] 47-CETTE-Quai de la République
+- 1919 : [[1Fi 256]] 14-CETTE-Hôpital 14 à la Corniche
+- 1919 : [[1Fi 27]] Société S.A.G
+- 1919 : [[1Fi 566]] CETTE-Bateau de Plaisance au Passage du Pont National
+- 1919 : [[1Fi 593]] Bateaux de pêche
+- 1919 : [[1Fi 623]] 19-CETTE-L'Esplanade Promenade-Kiosque Franck
+- 1919 : [[1Fi 771]] CETTE-La Pointe Courte
+- 1919 : [[1Fi 892]] CETTE-Plage de la Corniche
+- 1919 : [[1K 334]] Elections municipales du 30 novembre 1919 : tableau rectificatif des électeurs de la commune, recueil des actes…
+- 1919 : [[2E 186]] 1919.
+- 1919 : [[2E 381]] 1919.
+- 1919 : [[2E 579]] 1919.
+- 1919 : [[3D 105]] Conférence sur Cette port Suisse.
+- 1919 : [[8J 10]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1919 au 28 juin 1919
+- 1919 : [[8J 11]] 1 volume de journaux de guerre reliés L'Illustration du 5 juillet 1919 au 27 décembre 1919
+- 1919-1920 : [[1D 68]] 24 septembre 1919-9 novembre 1920.
+- 1919-1920 : [[6H 6]] Fiches de renseignements pour obtenir une exonération des loyers non payés pendant la période de guerre pour cause de…
+- 1919-1921 : [[6H 25]] Décomptes des allocations et secours de foyer dus aux réfugiés ou rapatriés sans ressources, évacués de certaines…
+- 1919-1925 : [[8E 11]] N°1 à 50
+- 1919-1926 : [[4F 80]] Ravitaillement de la population : tickets (1919-1926) ; nomination d'un régisseur (1919-1926) ; registre de receveur…
+- 1919-1926 : [[4F 81]] Ravitaillement de la population : commission municipale de contrôle (1919-1926)
+- 1919-1929 : [[1K 451]] Elections au Tribunal de Commerce.
+- 1919-1929 : [[2K 104]] Personnel de l’octroi.
+- 1919-1929 : [[6H 7]] Adoption de la commune de Longuyon (Meurthe-et-Moselle), cité détruite au cours de la guerre : cartes postales de la…
+- 1919-1936 : [[4F 82]] Ravitaillement de la population : divers (1919-1921) ; prix de la viande (1927-1936).
+- 1919-1944 : [[8E 11-28]] Dossiers de naturalisations (dont dossiers en instance)
+- 1919-1960 : [[1K 408]] Nominations, démissions, dissolutions, procès-verbaux, matériel électoral, listes d’émargement, tableaux des…
+
+## 1920
+
+- 1920 : [[18Fi 135]] Plan Cinéma Comedia à Cette – Première galerie vue du dessous
+- 1920 : [[1Fi 103]] CETTE-La Mairie
+- 1920 : [[1Fi 57]] 12-CETTE-Station Balnéaire-Le Gabès, Navire école
+- 1920 : [[1K 509]] Elections à la Chambre d'agriculture de l'Hérault.
+- 1920 : [[2E 187]] 1920.
+- 1920 : [[2E 382]] 1920.
+- 1920 : [[2E 580]] 1920.
+- 1920 : [[4F 84]] 1920.
+- 1920-1921 : [[4F 84-85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement.
+- 1920-1922 : [[1D 69]] 9 novembre 1920-2 juin 1922.
+- 1920-1923 : [[3K 13]] Belles actions, récompenses honorifiques ; récompense honorifique pour le brigadier Pouchet tué dans l'exercice de ses…
+- 1920-1923 : [[5H 3]] Election des représentants du Conseil Supérieur, habillement, achat d'une motopompe…
+- 1920-1926 : [[4F 45]] 1920-1926.
+- 1920-1927 : [[33J 24]] Tournois de joutes saisons 1920-1927 : retranscriptions articles de presse et documentations .
+- 1920-1928 : [[2K 54]] Concours pour le recrutement de trois conducteurs-mécaniciens, vétérinaire municipal, quatre rédacteurs…
+- 1920-1929 : [[3G 7]] Entrepôt réel des Douanes : correspondance et affaires diverses : demandes d'exonération, modifications aux règlements…
+- 1920-1929 : [[7F 35]] 1920-1929.
+- 1920-1933 : [[4F 45-46]] Mercuriales de la ville de Cette.
+- 1920-1934 : [[1K 446]] Listes des électeurs du Tribunal de Commerce de Cette.
+- 1920-1934 : [[28Fi 41]] Photocopie photographie noir et blanc collée sur carton
+- 1920-1934 : [[7F 79]] Grèves et conflits : diverses affiches (1920-1930), documents sur les grèves (1920-1934), mouvement gréviste de Mai…
+- 1920-1941 : [[3D 66]] Plan d'aménagement et d'extension des villes (loi du 14 mars 1919) (1926-1928) ; aménagement et extension des villes,…
+- 1920-1942 : [[1B 15]] Circulaires préfectorales de quinzaine.
+- 1920-1949 : [[7H 12]] Cérémonie commémorative au cimetière Le Py (1914-1922) ; célébration de la fête de l'Armistice du 11 novembre 1918
+- 1920-1958 : [[2K 200]] Ordres et notes de service (1920-1958) ; voirie communale : correspondance service, rapports, états… (1938-1941).
+- 1920-1959 : [[6F 7]] Taxes diverses (1920-1951) ; surtaxe sur les sels (1947-1949) ; taxe sur les apéritifs (1950-1952) ; augmentation du…
+- 1921 : [[18Fi 218]] Projet de façade pour la Banque nationale de crédit
+- 1921 : [[1F 54]] 1921.
+- 1921 : [[1F 59]] Recensement de la population : correspondance…
+- 1921 : [[1Fi 10]] 37-CETTE-Station Balnéaire-Entrée du Port-Vue d'ensemble
+- 1921 : [[1Fi 164]] CETTE (Hérault)-Pont et Sortie de la Gare
+- 1921 : [[21Fi 50]] Fête Nationale du 14 Juillet
+- 1921 : [[2E 188]] 1921.
+- 1921 : [[2E 383]] 1921.
+- 1921 : [[2E 581]] 1921.
+- 1921 : [[4F 85]] 1921.
+- 1921-1924 : [[2K 105]] Police, conseil de discipline : affaire Figuière, agent (1923).
+- 1921-1924 : [[2K 22]] Demandes d'emploi : police municipale, octroi, divers…
+- 1921-1926 : [[3F 5]] 1921-1926.
+- 1921-1926 : [[8E 12]] N°51 à 100
+- 1921-1927 : [[2H 19]] 1921-1927
+- 1921-1928 : [[3K 14]] Diplômes aux Morts de la Grande Guerre 1914-1918 (1921-1928).
+- 1921-1929 : [[2D 197]] 31 octobre 1921-6 juin 1929.
+- 1921-1932 : [[8E 29]] N°1 à 600
+- 1921-1934 : [[7H 5]] Demandes de prêts d'honneur, de prêts professionnels, pensions… (1921, 1924-1929) ; allocations militaires : demandes…
+- 1921-1945 : [[8E 29-31]] Dossiers de naturalisations : ajournements
+- 1921-1950 : [[2K 184]] Carrière : dossier C
+- 1921-2000 : [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de…
+- 1922 : [[1Fi 333]] 2174-CETTE-Vue Panoramique-Coté Nord
+- 1922 : [[1Fi 349]] 39-CETTE-Le Lycée-LL
+- 1922 : [[1Fi 50]] 135-CETTE-Station Balnéaire et Climatique-Intérieur du Port-
+- 1922 : [[1Fi 647]] 53-CETTE-La Consigne et le Quai de la Consigne
+- 1922 : [[2E 189]] 1922.
+- 1922 : [[2E 384]] 1922.
+- 1922 : [[2E 582]] 1922.
+- 1922-1923 : [[1D 70]] 2 juin 1922-30 novembre 1923.
+- 1922-1926 : [[2D 25]] 1 septembre 1922-26 juillet 1926.
+- 1922-1928 : [[2H 11]] 1922-1928
+- 1922-1930 : [[5H 4]] Fanfare, élection des représentants du Conseil Supérieur, habillement…
+- 1922-1940 : [[3H 17]] Recensement des chevaux, juments, mulets, (1925-1938-1940), recensement des voitures automobiles (1922-1926).
+- 1922-1940 : [[5H 5]] Réorganisation de la subdivision, commission spéciale, médaille… (1922-1928, 1931-1940)
+- 1922-1960 : [[7F 42]] Bourse du travail : correspondance diverse (1922-1951) ; règlement (vers 1960)
+- 1923 : [[17Fi 77]] Plan Salins, Vignes et Bord de Mer
+- 1923 : [[17Fi 78]] Plan Salins, Vignes et Bord de Mer
+- 1923 : [[17Fi 79]] Plan Salins, Vignes et Bord de Mer
+- 1923 : [[1Fi 146]] CETTE-Place Delille et Quai de la République
+- 1923 : [[1Fi 207]] 55 CETTE, Station Balnéaire et Climatique-Le Nouveau Kursaal
+- 1923 : [[1Fi 272]] 70-CETTE-Les Joutes-Après le coup de Lance-La Chute-LL
+- 1923 : [[1Fi 507]] 32-CETTE-Entrée du Port-La Ville est située au pied du Mont Saint-Clair sur l'étroite langue de terre qui s'avance…
+- 1923 : [[1K 73]] Listes d'émargement, Conseil d'arrondissement…
+- 1923 : [[2E 190]] 1923.
+- 1923 : [[2E 385]] 1923.
+- 1923 : [[2E 583]] 1923.
+- 1923-1925 : [[1D 71]] 30 novembre 1923-2 avril 1925.
+- 1923-1930 : [[6F 3]] Taxe sur le pain.
+- 1924 : [[1Fi 215]] CETTE-Kursaal
+- 1924 : [[1Fi 243]] 33-CETTE-Station Balnéaire-Le Sémaphore
+- 1924 : [[1K 164]] Elections législatives du 11 mai 1924 : tableau rectificatif de la liste des électeurs de la commune, feuilles de…
+- 1924 : [[2E 191]] 1924.
+- 1924 : [[2E 386]] 1924
+- 1924 : [[2E 584]] 1924.
+- 1924-1928 : [[1K 246]] Elections cantonales des 10 et 17 février 1924 : correspondance électorale, instructions, circulaires, matériel…
+- 1924-1928 : [[3K 15]] Belles actions, récompenses honorifiques.
+- 1924-1934 : [[2K 106]] Personnel communal : affectés spéciaux (1924-1930) ; Ecole nationale de musique : nominations (1925-1926, 1929-1934) ;…
+- 1924-1934 : [[8E 3]] 1924-1934.
+- 1924-1938 : [[7F 80]] Grèves et conflits : ouvriers dockers (1924), ouvriers soutireurs, foudriers, pêcheurs (1925), boulangers, conflit…
+- 1924-1944 : [[1D 398]] 1924-1944.
+- 1924-1982 : [[1D 398-403]] Répertoires des affaires soumises au Conseil municipal.
+- 1925 : [[1Fi 187]] 30-CETTE-Le Pont National et la Ville
+- 1925 : [[1Fi 198]] 19-CETTE-Le Pont de la Gare
+- 1925 : [[1Fi 520]] 455-CETTE-Vue générale
+- 1925 : [[1Fi 602]] CETTE-Station Balnéaire-L'Escadre (Le Gaulois, Le St Louis , Le Charlemagne)
+- 1925 : [[1Fi 626]] 186-CETTE-La Promenade, le Kiosque Franke
+- 1925 : [[1Fi 808]] 809
+- 1925 : [[1Fi 902]] CETTE-Cathédrale St-Louis
+- 1925 : [[1K 335]] Elections municipales des 3 et 10 mai 1925 : tableau rectificatif des électeurs de la commune, recueil des actes…
+- 1925 : [[1K 336]] Elections municipales des 3 et 10 mai 1925 : tableau rectificatif des électeurs de la commune, recueil des actes…
+- 1925 : [[1K 337]] Elections municipales des 3 et 10 mai 1925 : tracts, dossiers de presse ("le Languedoc Socialiste", "le Petit…
+- 1925 : [[2E 192]] 1925.
+- 1925 : [[2E 387]] 1925.
+- 1925 : [[2E 585]] 1925.
+- 1925 : [[5J 8]] Tirages de 5 photographies de 8.5 x 31 cm à partir de plaques de verre du 01 aout 1925, représentant le petit…
+- 1925-1926 : [[1D 72]] 2 avril 1925-7 juillet 1926.
+- 1925-1927 : [[8E 13]] N°101 à 150
+- 1925-1928 : [[2K 23]] Demandes d'emploi : bureaux de la mairie, appariteurs, cantonniers, service des eaux, police…
+- 1925-1928 : [[8E 14]] N°151 à 200
+- 1925-1949 : [[1Fi 172]] 6-CETTE-Station Balnéaire-Vue de Bateaux dans le Port 739-SÈTE (Hérault) Quai de la Marine
+- 1926 : [[1F 55]] 1926.
+- 1926 : [[1Fi 97]] CETTE(Hérault) L'Hôtel de Ville
+- 1926 : [[2E 193]] 1926.
+- 1926 : [[2E 388]] 1926.
+- 1926 : [[2E 586]] 1926.
+- 1926-1928 : [[1D 73]] 7 juillet 1926-19 janvier 1928.
+- 1926-1930 : [[2D 26]] 6 août 1926-5 août 1930.
+- 1926-1940 : [[6F 5]] Mesures contre la vie chère (1926) ; indice du coût de la vie : prix des denrées (1933-1940).
+- 1926-1946 : [[6E 5]] 1926-1935, 1939-1946.
+- 1926-1975 : [[6E 5-7]] Transcriptions de décès.
+- 1927 : [[1Fi 580]] 59-CETTE-Vue sur le Port-LL
+- 1927 : [[1Fi 90]] CETTE (Hérault) L'Esplanade
+- 1927 : [[2E 194]] 1927.
+- 1927 : [[2E 389]] 1927.
+- 1927 : [[2E 587]] 1927.
+- 1927 : [[3D 68]] Changement de l'orthographe du nom de la ville de Cette (Sète).
+- 1927 : [[5E 32]] 1927.
+- 1927 : [[8E 15]] N°201 à 250
+- 1927-1928 : [[8E 16]] N°251 à 300
+- 1927-1929 : [[2K 201]] Police municipale : nominations, demandes de congés, suspensions, élévations de classe, augmentations des traitements,…
+- 1927-1932 : [[3F 6]] 1927-1932.
+- 1927-1940 : [[5H 6]] Matériel incendie, effets d'habillement et divers…
+- 1927-1942 : [[7F 45]] Bureau de placement : caisse de chômage…
+- 1927-1945 : [[8E 33]] Dossiers de naturalisations : rejets et demandes sans suite (N°1 à 1128).
+- 1927-1949 : [[1D 644]] 1927-1949.
+- 1927-1975 : [[5E 32-88]] Bulletins de constatations de décès
+- 1928 : [[18Fi 126]] Plan Etablissement Héliomarin de Sète – Un pavillon au Lazaret
+- 1928 : [[1Fi 100]] 66-CETTE-Rue de l'Hôtel de Ville-Le Collège
+- 1928 : [[1Fi 101]] 53-CETTE-Rue Alsace Lorraine
+- 1928 : [[1Fi 105]] 23-CETTE-Les Halles
+- 1928 : [[1Fi 106]] 43-CETTE-Rue de l'Esplanade
+- 1928 : [[1Fi 109]] 61-CETTE-La Gare des Voyageurs
+- 1928 : [[1Fi 110]] 150-CETTE-La Gare
+- 1928 : [[1Fi 111]] Ste 14-CETTE-La Gare
+- 1928 : [[1Fi 114]] 17-CETTE-Gare des Voyageurs-Au fond : Les Usines de Balaruc-les-Bains
+- 1928 : [[1Fi 118]] 45-Ostréiculture Cettoise
+- 1928 : [[1Fi 119]] 2166-CETTE-La Passerelle & Le Creusot
+- 1928 : [[1Fi 123]] 34-CETTE-Station Balnéaire-Le Bassin du Quai du Goulet
+- 1928 : [[1Fi 125]] CETTE-Quais de la Ville
+- 1928 : [[1Fi 126]] Hérault-204-CETTE, Promenade en Canot, Quai de la Ville
+- 1928 : [[1Fi 128]] 9 ter-CETTE-Quai de Bosc
+- 1928 : [[1Fi 130]] CETTE-Vue Générale du Mont St Clair-Grand Hôtel-Rue des Postes et Quai de Bosc
+- 1928 : [[1Fi 131]] 36-CETTE-Quai de Bosc
+- 1928 : [[1Fi 133]] 32-CETTE (Hérault)-Quai de Bosc-Voiliers
+- 1928 : [[1Fi 137]] 47-CETTE-Quai de la République et Quai du Pont-Neuf Station Climatique et Balnéaire
+- 1928 : [[1Fi 142]] 23-CETTE-Le Quai de la République et Canal Maritime
+- 1928 : [[1Fi 145]] CETTE-Place Delille
+- 1928 : [[1Fi 148]] 100-CETTE-Quai Général Durand et les Courriers
+- 1928 : [[1Fi 149]] 1-CETTE-Station Balnéaire-Le passage d'un pont-Le Quai de l'Avenir
+- 1928 : [[1Fi 15]] 822-CETTE-Station Balnéaire et Climatique-Le Fort St-Pierre inondé par les coups de mer
+- 1928 : [[1Fi 151]] CETTE-Station Balnéaire-Passage d'un pont-Le Quai de l'Avenir
+- 1928 : [[1Fi 152]] 48-CETTE-Le Quai Louis Pasteur
+- 1928 : [[1Fi 153]] 43-Quai de la Bordigue
+- 1928 : [[1Fi 154]] 3-CETTE-Quai Aspirant Herber-En voulez-vous des tonneaux Station Climatique et Balnéaire
+- 1928 : [[1Fi 158]] Hérault-77-CETTE, Quai de la Bordigue
+- 1928 : [[1Fi 16]] 7-CETTE-Le Môle-Avenue de la Corniche
+- 1928 : [[1Fi 160]] 14-CETTE-La Pointe Courte (Entrée de l'Etang de Thau)
+- 1928 : [[1Fi 165]] La Pêche à la Dorade
+- 1928 : [[1Fi 166]] 37-CETTE-Nouveau Bassin P.L.M
+- 1928 : [[1Fi 170]] CETTE-Débarquement d'un voilier
+- 1928 : [[1Fi 171]] 29-CETTE, Station Balnéaire Les Quais-Déchargement d'un Bateau
+- 1928 : [[1Fi 175]] 54-CETTE-Station Balnéaire-Le Remorquage d'un Vapeur
+- 1928 : [[1Fi 176]] 9-CETTE-Départ du Courrier Gouverneur Général Lépine
+- 1928 : [[1Fi 18]] 34-CETTE-Vue générale du Port, le Stand et le Tennis-Station Climatique et Balnéaire
+- 1928 : [[1Fi 182]] CETTE-Barque de Canal
+- 1928 : [[1Fi 183]] 19-CETTE Vapeur « Medjerda » Cie Touache Courrier Postal d'Oran muni de la Télégraphie sans fil
+- 1928 : [[1Fi 184]] 23-CETTE-Un Contre-Torpilleur
+- 1928 : [[1Fi 185]] STATION BALNÉAIRE-CETTE-Torpilleurs
+- 1928 : [[1Fi 186]] 3987-CETTE-Le Nouveau Pont
+- 1928 : [[1Fi 191]] CETTE-Pont National
+- 1928 : [[1Fi 192]] La Pêche à la dorade
+- 1928 : [[1Fi 193]] CETTE (Hérault)-Le Quai de Bosc
+- 1928 : [[1Fi 197]] 13-CETTE, Station Balnéaire-Le Pont Tournant et la Gare des Voyageurs
+- 1928 : [[1Fi 199]] Hérault-97-CETTE, Pont tournant du Chemin de Fer
+- 1928 : [[1Fi 20]] 4-CETTE-Le Fort Saint-Pierre
+- 1928 : [[1Fi 201]] 2160-CETTE
+- 1928 : [[1Fi 203]] 7-CETTE : Le Pont Neuf (ancien pont de pierres)
+- 1928 : [[1Fi 204]] 43-CETTE-Nouveau Pont de l'avenue de la Gare
+- 1928 : [[1Fi 21]] CETTE-La route de la Corniche et le Fort Saint-Pierre
+- 1928 : [[1Fi 212]] CETTE-LE KURSAAL N°388
+- 1928 : [[1Fi 213]] CETTE (Hérault)-Le Kursaal et la Plage
+- 1928 : [[1Fi 216]] [Incendie du Kursaal]
+- 1928 : [[1Fi 22]] 43-CETTE-Coup de tempête-Mer démontée-Le Môle Saint-Louis-Station Climatique et Balnéaire
+- 1928 : [[1Fi 222]] 15-CETTE-Vue Générale de la Reine des Plages
+- 1928 : [[1Fi 225]] Carmel de Cette-Christ du Préau
+- 1928 : [[1Fi 226]] Carmel de Cette-Le Chœur
+- 1928 : [[1Fi 227]] Carmel de Cette-Le Réfectoire
+- 1928 : [[1Fi 228]] Carmel de Cette-Le Préau
+- 1928 : [[1Fi 229]] Carmel de Cette-Le Cloître
+- 1928 : [[1Fi 230]] Carmel de Cette-Le Dortoir
+- 1928 : [[1Fi 231]] Carmel de Cette-Le Réfectoire
+- 1928 : [[1Fi 232]] 2158-Cette
+- 1928 : [[1Fi 239]] 2172
+- 1928 : [[1Fi 24]] Société S.A.G
+- 1928 : [[1Fi 240]] Chapelle Saint-Clair
+- 1928 : [[1Fi 241]] CETTE-Corniche- »Villa Blanche »
+- 1928 : [[1Fi 244]] 2168-CETTE-Le Sémaphore
+- 1928 : [[1Fi 245]] 1858 CETTE-La Corniche
+- 1928 : [[1Fi 246]] 19-La Corniche
+- 1928 : [[1Fi 25]] CETTE-Les vagues derrière le Stand
+- 1928 : [[1Fi 251]] 69-Cette-Corniche : la Chapelle du Lazaret
+- 1928 : [[1Fi 252]] 64-Cette-Corniche : Le Lazaret Protestant
+- 1928 : [[1Fi 254]] CETTE-Plage de la Corniche
+- 1928 : [[1Fi 255]] Etablissements du Lazaret
+- 1928 : [[1Fi 266]] CETTE (Hérault)-La Plage de la Corniche
+- 1928 : [[1Fi 268]] Hérault-73-CETTE
+- 1928 : [[1Fi 274]] 2
+- 1928 : [[1Fi 277]] 4-CETTE-Joutes du Pavois d'Or (Pendant)
+- 1928 : [[1Fi 279]] 72-CETTE-Les Joutes-Le Défilé des Jouteurs-LL
+- 1928 : [[1Fi 295]] Souvenir de CETTE
+- 1928 : [[1Fi 30]] 567-CETTE-Station Balnéaire-Sur le Môle-Fillets au Séchoir-Phare St-Louis et Observatoire
+- 1928 : [[1Fi 31]] 21-CETTE-Phare St-Louis
+- 1928 : [[1Fi 32]] 25-CETTE-Hérault-Le Phare et Tour du Pilote
+- 1928 : [[1Fi 322]] CETTE-Ecole Lakanal-Lavabos et casiers-vestiaires
+- 1928 : [[1Fi 323]] CETTE-Ecole Lakanal-Salle des Douches
+- 1928 : [[1Fi 330]] 8-Les Régates de l'Etang de Thau-Défilé des Concurrents
+- 1928 : [[1Fi 332]] 2-CETTE-Au premier plan, le Marché aux Poissons-A l'arrière plan, le Quai de la Marine
+- 1928 : [[1Fi 336]] 38 CETTE-La Gare-LL
+- 1928 : [[1Fi 338]] 54-CETTE-Le Môle
+- 1928 : [[1Fi 341]] Eglise St-Pierre à CETTE
+- 1928 : [[1Fi 347]] 54-CETTE-Un Coup de Mer
+- 1928 : [[1Fi 348]] 39-CETTE (Station Balnéaire)-Coup de Mer vers la Jetée
+- 1928 : [[1Fi 352]] CETTE-Le Collège
+- 1928 : [[1Fi 354]] 7-CETTE-Le Service de la Santé et le Port-LL
+- 1928 : [[1Fi 355]] Hérault-73-CETTE-Plage de La Corniche
+- 1928 : [[1Fi 357]] 5.CETTE-La Corniche
+- 1928 : [[1Fi 358]] 11.CETTE-La Corniche et le Rocher du Diable
+- 1928 : [[1Fi 36]] 503-CETTE-Vue d'ensemble et le Fort Richelieu
+- 1928 : [[1Fi 366]] 25-CETTE-Station Balnéaire-Le Rocher du Diable
+- 1928 : [[1Fi 367]] 70-CETTE-Les Joutes-Après le coup de lance-La Chute-LL
+- 1928 : [[1Fi 369]] 474-CETTE-Le Sémaphore
+- 1928 : [[1Fi 372]] 8-CETTE-La Corniche
+- 1928 : [[1Fi 375]] 38 CETTE, Station Climatique et Balnéaire-Kursaal-Cettois-L'entrée principale sur la Plage-Les Allées des Acacias
+- 1928 : [[1Fi 378]] 36-CETTE-"Neptune" et Entrée principale du Château d'Eau
+- 1928 : [[1Fi 39]] 7-CETTE-La Consigne
+- 1928 : [[1Fi 396]] CETTE-Station Balnéaire-Le Phare St-Louis
+- 1928 : [[1Fi 397]] 19-CETTE-Le Nouveau Phare-LL
+- 1928 : [[1Fi 398]] 4026-CETTE-Le Nouveau Phare
+- 1928 : [[1Fi 4]] CETTE-Plan de la Ville
+- 1928 : [[1Fi 400]] 19-CETTE-Le Nouveau Phare-LL
+- 1928 : [[1Fi 407]] 33-CETTE-Station Balnéaire-Le Sémaphore
+- 1928 : [[1Fi 410]] CETTE-Bassin du Dock
+- 1928 : [[1Fi 413]] 15-CETTE-Le Môle Saint-Louis et le Fort Saint-Pierre-LL
+- 1928 : [[1Fi 415]] 2-CETTE-Barques de pêche
+- 1928 : [[1Fi 416]] 60-CETTE-Route de la Corniche-La Tranchée et Fort Saint-Pierre
+- 1928 : [[1Fi 418]] 15-CETTE-Quartiers des Pêcheurs et leurs Bateaux
+- 1928 : [[1Fi 42]] 44-CETTE-Poste des Pilotes et Mont St-Clair
+- 1928 : [[1Fi 423]] 70-CETTE-Les Joutes-Après le coup de lance, la chute-LL
+- 1928 : [[1Fi 43]] CETTE-Quai de la Consigne
+- 1928 : [[1Fi 431]] 4-CETTE-Le Port et la Ville-LL
+- 1928 : [[1Fi 433]] CETTE-Le Théâtre
+- 1928 : [[1Fi 438]] CETTE-Station Balnéaire-Le Quartier Haut-La Consigne-Le Gabès
+- 1928 : [[1Fi 44]] CETTE-Vieux Port
+- 1928 : [[1Fi 441]] Bassin de la Gare-Etablissements Noilly-Prat
+- 1928 : [[1Fi 448]] 417-CETTE-Station Balnéaire-La Plage avant le Bain
+- 1928 : [[1Fi 456]] 35-CETTE-Kursaal Cettois et la Plage
+- 1928 : [[1Fi 488]] CETTE-ALBUM-Guide dans Cette et ses environs
+- 1928 : [[1Fi 490]] Souvenir de CETTE-La Nuit
+- 1928 : [[1Fi 492]] 34-De CETTE-Mes Vœux-Mes Pensées-Mes Amitiés
+- 1928 : [[1Fi 493]] Souvenir de CETTE
+- 1928 : [[1Fi 494]] Souvenir de CETTE
+- 1928 : [[1Fi 496]] Un Baiser de CETTE M.J 200
+- 1928 : [[1Fi 497]] Un Bon Souvenir de CETTE
+- 1928 : [[1Fi 5]] Hérault-93-CETTE--Vue à vol d'oiseau
+- 1928 : [[1Fi 500]] La France en 1830-CETTE
+- 1928 : [[1Fi 502]] 3443-De CETTE je vous adresse un gros baiser
+- 1928 : [[1Fi 505]] Cette-Vue générale de la Montagne
+- 1928 : [[1Fi 506]] 50-CETTE-Mont Saint Clair, le Garrigou
+- 1928 : [[1Fi 509]] 465-CETTE-Vue Générale et l'Etang de Thau.
+- 1928 : [[1Fi 510]] CETTE-La Rade et le Port
+- 1928 : [[1Fi 514]] Hérault-92-CETTE-L'entrée et les Bassins du Port
+- 1928 : [[1Fi 516]] Vue Générale prise du Sémaphore
+- 1928 : [[1Fi 517]] CETTE-Station Balnéaire-Vue à vol d'oiseau
+- 1928 : [[1Fi 518]] CETTE-Station Balnéaire-Vue à vol d'oiseau
+- 1928 : [[1Fi 519]] 69-CETTE-Vue vers l'Entrée du Port
+- 1928 : [[1Fi 52]] 3984-Société Nautique-Le « Gabès » (Ecole de Mousses)
+- 1928 : [[1Fi 526]] CETTE-Station Balnéaire-Panorama
+- 1928 : [[1Fi 531]] Môle Saint-Louis et la Montée des Arabes
+- 1928 : [[1Fi 532]] 67-CETTE, Station Balnéaire et Climatique-Le Port et la Rade-Vue générale
+- 1928 : [[1Fi 533]] 4-CETTE-Vue générale
+- 1928 : [[1Fi 537]] Entrée du Port
+- 1928 : [[1Fi 538]] 22-CETTE-Station Balnéaire-La Jetée et le Port
+- 1928 : [[1Fi 541]] Le Bateau des Pilotes et le Grand Phare
+- 1928 : [[1Fi 546]] CETTE-Le Vieux Port
+- 1928 : [[1Fi 548]] CETTE-Port et entrée du canal
+- 1928 : [[1Fi 549]] Le Canal du Midi
+- 1928 : [[1Fi 55]] 136-CETTE-Station Balnéaire et Climatique-Intérieur du Port-Bateau-Mousse Le Gabès
+- 1928 : [[1Fi 552]] 56-CETTE-Barque de Pêche
+- 1928 : [[1Fi 553]] La Pêche-Retardataires
+- 1928 : [[1Fi 554]] Voiliers Espagnols au quai de Bosc
+- 1928 : [[1Fi 555]] 28-CETTE-Le Quai de la Consigne
+- 1928 : [[1Fi 556]] 6-Vue générale du Môle
+- 1928 : [[1Fi 558]] 58-CETTE-Vue sur les Quais-LL
+- 1928 : [[1Fi 561]] Vue de la Ville
+- 1928 : [[1Fi 563]] Chargement d'un Vapeur
+- 1928 : [[1Fi 570]] 20-CETTE-Station Climatique et Balnéaire-Vue Générale du Fort-Le Stand et le Jeu de Tennis-Route de la Coorniche
+- 1928 : [[1Fi 571]] CETTE-Escadre-Le « Brennus »
+- 1928 : [[1Fi 572]] CETTE-Escadre-Le « Pothuau »
+- 1928 : [[1Fi 575]] 34-CETTE-Vue générale de l'Etang de Thau
+- 1928 : [[1Fi 576]] STATION BALNÉAIRE-CETTE-Vue Générale
+- 1928 : [[1Fi 578]] CETTE-La « Girelle »
+- 1928 : [[1Fi 582]] CETTE-La Santée-Groupe bateaux pêcheurs
+- 1928 : [[1Fi 583]] CETTE-Station Balnéaire-Le Port et la Jetée
+- 1928 : [[1Fi 588]] 105-CETTE-Station Balnéaire-Groupe de Bateaux à Voiles
+- 1928 : [[1Fi 589]] 162-CETTE-La Douane, Rentrée de la Pêche
+- 1928 : [[1Fi 59]] 56-CETTE-La Douane
+- 1928 : [[1Fi 591]] 2167-CETTE-Vapeur entrant dans le Port
+- 1928 : [[1Fi 592]] STATION BALNÉAIRE-CETTE-Avant Port
+- 1928 : [[1Fi 595]] STATION BALNÉAIRE-CETTE-La Pêche au Clair de Lune
+- 1928 : [[1Fi 597]] 23-CETTE-Vue d'ensemble et le Fort Richelieu
+- 1928 : [[1Fi 599]] CETTE-Station Balnéaire-La Montagne Saint-Clair
+- 1928 : [[1Fi 6]] CETTE(Hérault)-La montagne Saint-Clair
+- 1928 : [[1Fi 600]] 1866-CETTE-Vue de la Ville
+- 1928 : [[1Fi 604]] 23-CETTE-Parc d'Ostréiculture
+- 1928 : [[1Fi 607]] Hérault-180-CETTE, Quai Vauban, Parc aux Huitres
+- 1928 : [[1Fi 608]] CETTE-Le Fort Richelieu-LL
+- 1928 : [[1Fi 61]] 6-CETTE-Station Balnéaire-En pleine Mer Méditerranée
+- 1928 : [[1Fi 612]] CETTE-Les Galeries Cettoises
+- 1928 : [[1Fi 615]] Hérault-179-CETTE-Place Delille et Rue Nationale
+- 1928 : [[1Fi 616]] 21, Rue de l'Esplanade
+- 1928 : [[1Fi 617]] 32-CETTE-La Rue d'Alsace Lorraine-LL
+- 1928 : [[1Fi 619]] 2-CETTE-Marché et Rue de l'Esplanade
+- 1928 : [[1Fi 621]] 21-Rue de l'Esplanade
+- 1928 : [[1Fi 625]] 4042-CETTE-L'esplanade
+- 1928 : [[1Fi 628]] 4028-CETTE-Rue de l'Esplanade
+- 1928 : [[1Fi 629]] 509-CETTE-Rue de l'Esplanade
+- 1928 : [[1Fi 63]] 11-CETTE-Rentrée des Bateaux de Pêche
+- 1928 : [[1Fi 630]] 4013-CETTE-Quai Inférieur de l'Esplanade
+- 1928 : [[1Fi 632]] 31-CETTE-La Rue de l'Esplanade-LL
+- 1928 : [[1Fi 636]] 1-CETTE-Hôtel de Ville
+- 1928 : [[1Fi 639]] 25-CETTE, Station Balnéaire et Climatique-Hôtel de Ville
+- 1928 : [[1Fi 640]] CETTE-La Promenade-Le Kiosque Franke
+- 1928 : [[1Fi 641]] Hérault-90-CETTE, Quai Inférieur de l'Esplanade
+- 1928 : [[1Fi 642]] CETTE-Esplanade et Rue de l'Esplanade
+- 1928 : [[1Fi 644]] CETTE-La Placette, son Bassin et l'Hôtel de Ville
+- 1928 : [[1Fi 646]] 571-CETTE, Station Balnéaire-Le "Stand" inondé par un coup de mer
+- 1928 : [[1Fi 651]] 41-CETTE-Rue Gambetta
+- 1928 : [[1Fi 653]] CETTE-Eglise Saint-Louis
+- 1928 : [[1Fi 654]] Chapelle Saint-Clair
+- 1928 : [[1Fi 658]] 446-CETTE-La Mairie
+- 1928 : [[1Fi 660]] CETTE-sur-MER-Station Balnéaire-La Gare
+- 1928 : [[1Fi 661]] 150-CETTE-La Gare
+- 1928 : [[1Fi 663]] Cette-Avenue de la Gare
+- 1928 : [[1Fi 664]] 11-CETTE-La Gare
+- 1928 : [[1Fi 666]] 26-CETTE-Manoeuvre d'un Pont Tournant pour le Passage des Bâteaux-LL
+- 1928 : [[1Fi 667]] 120-L'Hérault historique-CETTE-Station Balnéaire et Climatique-Le Pont Neuf et le Mont St-Clair
+- 1928 : [[1Fi 67]] 1-CETTE-Station Balnéaire-Avenue Victor-Hugo
+- 1928 : [[1Fi 670]] 36-CETTE-Le Théâtre-LL
+- 1928 : [[1Fi 673]] 502-CETTE-Le Grand Théâtre
+- 1928 : [[1Fi 675]] 2-CETTE-Grand Théâtre, Opéra
+- 1928 : [[1Fi 677]] 58-CETTE-Station Balnéaire-Le Grand Théâtre Municipal
+- 1928 : [[1Fi 678]] 2-CETTE-Grand Théâtre Municipal Nouveau
+- 1928 : [[1Fi 680]] 1-CETTE-Station Balnéaire-Avenue Victor-Hugo
+- 1928 : [[1Fi 681]] CETTE-Avenue Victor Hugo
+- 1928 : [[1Fi 682]] 19-CETTE-Les Ecoles Victor Hugo et Musée
+- 1928 : [[1Fi 684]] Avenue de la Gare
+- 1928 : [[1Fi 685]] Hérault-66-CETTE-Le Musée et l'Ecole de Commerce
+- 1928 : [[1Fi 689]] 37-CETTE-Le Musée-LL
+- 1928 : [[1Fi 691]] 5-CETTE-Ecole Pratique
+- 1928 : [[1Fi 692]] 36-CETTE, Station Balnéaire-Phare Saint-Louis-Entrée du Port
+- 1928 : [[1Fi 693]] 40-CETTE-Station Balnéaire-Vue d'ensemble-La montagne Saint-Clair
+- 1928 : [[1Fi 695]] CETTE-Avenue Victor-Hugo
+- 1928 : [[1Fi 696]] CETTE-La Gare et le Pont Tournant
+- 1928 : [[1Fi 7]] 1-CETTE-Vue prise du Mont Saint-Clair
+- 1928 : [[1Fi 70]] 62-Théâtre Municipal
+- 1928 : [[1Fi 700]] CETTE-La Gare des Voyageurs
+- 1928 : [[1Fi 702]] 469-CETTE-Le Quai de Bosc prolongé
+- 1928 : [[1Fi 703]] 24-CETTE-Pont National-Quai du Bosc
+- 1928 : [[1Fi 704]] 22-CETTE : Le Quai de Bosc
+- 1928 : [[1Fi 707]] CETTE-Station Balnéaire-La Montagne-Le Quai de Bosc
+- 1928 : [[1Fi 709]] Quai de Bosc à la Rue des Postes et Télégraphes
+- 1928 : [[1Fi 71]] 62-Théâtre Municipal
+- 1928 : [[1Fi 711]] 30-Cette-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce…
+- 1928 : [[1Fi 714]] Pêche à la Dorade
+- 1928 : [[1Fi 716]] 5-CETTE-Les deux Quais
+- 1928 : [[1Fi 717]] 54-CETTE-Le Pont National et le Quai de Bosc
+- 1928 : [[1Fi 718]] 7-CETTE : Le Pont Neuf (ancien pont de pierres)
+- 1928 : [[1Fi 72]] 36-CETTE-Le Théâtre
+- 1928 : [[1Fi 720]] 1-CETTE-Quai de l'Avenir
+- 1928 : [[1Fi 723]] 47-CETTE-Le Quai de la République
+- 1928 : [[1Fi 726]] Réfection du Pont de la Gare-Passerelle provisoire
+- 1928 : [[1Fi 727]] La Baignade
+- 1928 : [[1Fi 729]] CETTE-Station Balnéaire-Le Nouveau Pont de la Gare
+- 1928 : [[1Fi 730]] 17-CETTE-Pont de la Méditerranée
+- 1928 : [[1Fi 732]] 30-CETTE-Le Pont sur le Canal et la Rue de l'Esplanade-LL
+- 1928 : [[1Fi 733]] CETTE-Quai de la Ville
+- 1928 : [[1Fi 736]] Hérault-204-CETTE-Promenade en canot, Quai de la Ville
+- 1928 : [[1Fi 737]] 471-CETTE-Le Canal
+- 1928 : [[1Fi 740]] 40-Cette-24e Colonial, son drapeau et quai du Nord
+- 1928 : [[1Fi 741]] 22-CETTE-Station Balnéaire-Le Quai de la République
+- 1928 : [[1Fi 742]] 456-Cette-Le Quai de Bosc
+- 1928 : [[1Fi 744]] 23-CETTE-Le Quai de la République et Canal Maritime-LL
+- 1928 : [[1Fi 745]] CETTE-Les Quais de Bosc et de la Bordigue
+- 1928 : [[1Fi 746]] CETTE-Vapeurs Français-Déchargement de la Marchandise, quai d'Alger
+- 1928 : [[1Fi 75]] CETTE-Musée, Ecole de Commerce
+- 1928 : [[1Fi 750]] 2154-Cette-Entrée du Port
+- 1928 : [[1Fi 753]] 2177-Cette-Station Zoologique-Entrée de l'Etang de Thau
+- 1928 : [[1Fi 754]] 39-CETTE-Station Balnéaire-Vue d'ensemble-La Montagne-Le Quai de Bosc-Le Chantier
+- 1928 : [[1Fi 755]] 40-CETTE-Station Balnéaire-Vue d'ensemble-La Montagne Saint-Clair
+- 1928 : [[1Fi 757]] 15-CETTE-Vue de la Ville
+- 1928 : [[1Fi 758]] 11-CETTE-Rentrée des Bateaux de Pêche-LL
+- 1928 : [[1Fi 76]] 37-CETTE-Le Musée
+- 1928 : [[1Fi 762]] 2167-Cette-Vapeur entrant dans le Port
+- 1928 : [[1Fi 766]] 116-CETTE-Station Balnéaire-Coup de mer et tempête
+- 1928 : [[1Fi 767]] 1-CETTE-Vue prise du mont Saint-Clair
+- 1928 : [[1Fi 772]] Hérault-89-CETTE, la Pointe de la Bordigue-La Station Zoologique
+- 1928 : [[1Fi 774]] CETTE-La Pointe-Entrée de l'Etang de Thau
+- 1928 : [[1Fi 775]] Quartier des Pêcheurs, les Pointes Courtes
+- 1928 : [[1Fi 778]] CETTE-Les Quais
+- 1928 : [[1Fi 790]] CETTE-Quai de la République
+- 1928 : [[1Fi 793]] 6 CETTE-Les Quais
+- 1928 : [[1Fi 796]] 4019-Cette-Le Canal du Midi
+- 1928 : [[1Fi 798]] 23
+- 1928 : [[1Fi 799]] Bassin de la Gare
+- 1928 : [[1Fi 8]] Hérault-87-CETTE-Vue panoramique
+- 1928 : [[1Fi 801]] 816-CETTE-Station Balnéaire et Climatique-Canal de Cette-Quai de Bosc
+- 1928 : [[1Fi 802]] CETTE-sur-MER-Station Balnéaire-Le Bassin du Quai du Goulet
+- 1928 : [[1Fi 803]] CETTE-Le Quai Vauban
+- 1928 : [[1Fi 805]] Le Quai de la République
+- 1928 : [[1Fi 809]] 9-CETTE-Filets séchant sur le Môle, et vue sur le Stand
+- 1928 : [[1Fi 811]] 67 CETTE-Le Môle
+- 1928 : [[1Fi 816]] 157-CETTE-Le Môle
+- 1928 : [[1Fi 817]] CETTE-La Corniche
+- 1928 : [[1Fi 818]] 29-CETTE-Plage de la Corniche
+- 1928 : [[1Fi 82]] CETTE-Dans les Jardins du Château d'Eau-Les Cygnes dans le Lac
+- 1928 : [[1Fi 821]] 80-CETTE
+- 1928 : [[1Fi 822]] Hérault-456-CETTE, dans les Jardins du Château d'Eau-Les Cygnes dans le Lac
+- 1928 : [[1Fi 823]] Hérault-97-CETTE, Pont tournant du Chemin de Fer
+- 1928 : [[1Fi 825]] 52-Pont de Pierre
+- 1928 : [[1Fi 826]] 1
+- 1928 : [[1Fi 827]] CETTE-Une Vague au moment de se briser
+- 1928 : [[1Fi 828]] 28 CETTE-Le Fort Richelieu
+- 1928 : [[1Fi 829]] Cette-Eglise Saint Pierre
+- 1928 : [[1Fi 831]] 35-CETTE-L'Arsenal-LL
+- 1928 : [[1Fi 832]] 39
+- 1928 : [[1Fi 833]] 4040-Cette-Intérieur de la Chapelle St-Clair
+- 1928 : [[1Fi 834]] 17-Cette-Véritable coup de mer et le Tennis cettois
+- 1928 : [[1Fi 836]] 30 CETTE-Station Balnéaire-Coup de Mer et Tempête
+- 1928 : [[1Fi 839]] 12-Cette-Station Balnéaire-La Méditerranée-Le Fort St-Pierre et le Stand
+- 1928 : [[1Fi 84]] 65-CETTE-Grotte et Bassin du Château d'Eau, les Cygnes
+- 1928 : [[1Fi 841]] CETTE-Stand et Fort Saint-Pierre
+- 1928 : [[1Fi 842]] CETTE (Hérault)-Le Stand
+- 1928 : [[1Fi 848]] Vue générale des Joutes
+- 1928 : [[1Fi 85]] CETTE-Château d'Eau-La Grotte
+- 1928 : [[1Fi 851]] 30-CETTE-Station Balnéaire et Climatique-Concours de Joutes Régionales-Vue d'ensemble-C.D
+- 1928 : [[1Fi 852]] CETTE-Les Joutes, avant la rencontre
+- 1928 : [[1Fi 853]] 2-Cette-Station Balnéaire-Vue d'ensemble des Joutes de la St-Louis
+- 1928 : [[1Fi 854]] 7-Cette-Vue générale des Joutes de la Saint-Louis
+- 1928 : [[1Fi 855]] 46
+- 1928 : [[1Fi 856]] 34 CETTE-La Caserne-LL
+- 1928 : [[1Fi 86]] Hérault-71-CETTE, Rocaille du Château d'Eau
+- 1928 : [[1Fi 860]] Cette-La Caserne Vauban
+- 1928 : [[1Fi 861]] 62
+- 1928 : [[1Fi 862]] 35-CETTE, Station Balnéaire et Climatique-La Plage-Les Baigneurs à la Mer-C.D.
+- 1928 : [[1Fi 863]] 8
+- 1928 : [[1Fi 870]] 72
+- 1928 : [[1Fi 873]] 3992 - Cette
+- 1928 : [[1Fi 875]] 56 CETTE La Corniche, Les Baraquettes et la Butte Ronde
+- 1928 : [[1Fi 878]] 78-CETTE-Vue générale de la Plage de la Corniche-LL
+- 1928 : [[1Fi 88]] CETTE-La Promenade de l'Esplanade
+- 1928 : [[1Fi 882]] CETTE-Plage de la Corniche
+- 1928 : [[1Fi 885]] 52
+- 1928 : [[1Fi 886]] 37
+- 1928 : [[1Fi 889]] CETTE-Falaise du Pont du Diable
+- 1928 : [[1Fi 89]] 112-CETTE-L'Esplanade et Théâtre Comédia
+- 1928 : [[1Fi 894]] 74 CETTE-Le Casino et la Plage-LL
+- 1928 : [[1Fi 899]] 38
+- 1928 : [[1Fi 903]] 95-CETTE-Le Monument aux Enfants morts pour la Patrie
+- 1928 : [[1Fi 904]] 27-Cette-Quai Aspirant Herber (En voulez-vous des Tonneaux)
+- 1928 : [[1Fi 905]] 23 CETTE-Le Quai de la République et Canal Maritime-LL
+- 1928 : [[1Fi 907]] 8
+- 1928 : [[1Fi 915]] 10
+- 1928 : [[1Fi 916]] 9-CETTE-Filets séchant sur le Môle, et vue sur le Stand
+- 1928 : [[1Fi 917]] 9
+- 1928 : [[1Fi 918]] 8-CETTE, Station Climatique et Balnéaire-Vue générale de la Plage de la Corniche-Villa « Caramba », Baraquettes et…
+- 1928 : [[1Fi 92]] Hérault-90-CETTE, Quai Inférieur de l'Esplanade
+- 1928 : [[1Fi 922]] 23 Grosse Mer et coup de Tempête
+- 1928 : [[1Fi 95]] 111-CETTE-La rue de l'Esplanade
+- 1928 : [[1Fi 96]] CETTE-L'Esplanade
+- 1928 : [[1Fi 98]] 7-Hôtel de Ville
+- 1928 : [[1Fi 99]] 3-CETTE-Station Balnéaire-Rue Gambetta
+- 1928 : [[2E 195]] 1928.
+- 1928 : [[2E 390]] 1928.
+- 1928 : [[2E 588]] 1928.
+- 1928 : [[5E 33]] 1928.
+- 1928-1929 : [[1D 74]] 19 janvier 1928-6 juin 1929.
+- 1928-1930 : [[1Fi 11]] 4007-CETTE-Entrée du Port et la Jetée
+- 1928-1930 : [[1K 165]] Elections législatives des 22 et 29 avril 1928 : dépôt légal des listes, affiches, matériel électoral, feuilles de…
+- 1928-1930 : [[8E 17]] N°301 à 350
+- 1928-1933 : [[4F 46]] 1928, 1933.
+- 1928-1940 : [[33J 25]] Tournois de joutes saisons 1928-1940 : retranscriptions articles de presse.
+- 1928-1945 : [[2K 144]] Traitements des employés municipaux, supplément familial du traitement, allocation supplémentaire pour le personnel…
+- 1928-1955 : [[1Fi 924]] 15 CETTE-Le Môle Saint-Louis et le Fort Saint-Pierre-LL 50
+- 1928-1957 : [[2H 20]] 1928-1929, 1933-1939, 1946-1947, 1949-1953, 1957
+- 1929 : [[18Fi 61]] Plan école Voltaire
+- 1929 : [[1Fi 202]] 68-51-SÈTE-Les Quais et le Canal
+- 1929 : [[1Fi 205]] 86-SÈTE (Hérault)-Station Balnéaire-Le Palais Consulaire et le Quai de la Bordigue
+- 1929 : [[1Fi 206]] Sète Palais Consulaire
+- 1929 : [[1Fi 209]] 133-SÈTE-Le Palais Consulaire
+- 1929 : [[1Fi 426]] 66-CETTE-Les Joutes-Vue d'ensemble-LL
+- 1929 : [[1Fi 676]] 4-SÈTE (Hérault)-Station Balnéaire et Climatique-Le Théâtre et Avenue Victor-Hugo
+- 1929 : [[1K 338]] Elections municipales des 5 et 12 mai 1929 : matériel électoral et correspondance, protestation contre les opérations…
+- 1929 : [[5E 34]] 1929.
+- 1929-1930 : [[1D 75]] 6 juin 1929-12 septembre 1930.
+- 1929-1930 : [[2K 24]] Demandes d'emploi : bureaux de la mairie, divers…
+- 1929-1930 : [[8E 18]] N°351 à 400
+- 1929-1930 : [[8E 19]] N°401 à 450
+- 1929-1931 : [[3K 16]] Belles actions, récompenses honorifiques.
+- 1929-1933 : [[2K 55]] Concours pour le recrutement de deux rédacteurs, deux préposés d’octroi, cinq expéditionnaires principaux…
+- 1929-1935 : [[2D 198]] 6 juin 1929-7 juin 1935.
+- 1929-1943 : [[3D 67]] Extension et embellissement de la ville : plan et correspondance (1929-1943) ; rectification des limites de la commune…
+
+## 1930
+
+- 1930 : [[1Fi 161]] 28-SÈTE (Hérault)-Station Balnéaire et Climatique-Pont National et perspective du Mont St Clair
+- 1930 : [[1Fi 263]] 88-SÈTE-Plage du Lazaret
+- 1930 : [[1Fi 361]] SÈTE (Hérault)-Station Balnéaire-Promenade de la Corniche
+- 1930 : [[1Fi 465]] SÈTE-2800-Pointe Courte
+- 1930 : [[1Fi 481]] BALARUC-LES-BAINS (Hérault)- Station Thermale-Avenue des Thermes
+- 1930 : [[1Fi 668]] 30-SÈTE-Le Pont National et la Ville-LL
+- 1930-1931 : [[2H 21]] 1930 B-1931 A
+- 1930-1931 : [[5E 35]] 1930-1931.
+- 1930-1932 : [[1D 76]] 12 septembre 1930-11 janvier 1932.
+- 1930-1938 : [[2D 27]] 6 août 1930-27 juillet 1938.
+- 1930-1946 : [[3G 8]] Entrepôt réel des Douanes : correspondance et affaires diverses : demandes d'exonération, modifications aux règlements…
+- 1930-1959 : [[1K 452]] Elections au Tribunal de Commerce (1930, 1950-1954, 1959) ; révision des listes électorales consulaires (1931-1933).
+- 1930-1962 : [[8E 8]] 1930-1962.
+- 1931 : [[1F 56]] 1931.
+- 1931 : [[1Fi 458]] 26-SÈTE (Hérault)-Station Balnéaire-Le Départ pour la Pêche au Thon
+- 1931 : [[1Fi 590]] 20-SÈTE (Hérault)-Station Balnéaire et Climatique-Le Phare St-Louis-Entrée du Port
+- 1931 : [[1Fi 888]] Lazaret Catholique de SÈTE (Hérault)-La grande Allée
+- 1931 : [[1Fi 890]] 12
+- 1931 : [[1K 339]] Elections municipales complémentaires des 15 et 22 mars 1931: matériel électoral, correspondance électorale, feuille de…
+- 1931 : [[1K 74]] Listes d'émargement, municipales complémentaires et Conseil général …
+- 1931 : [[2K 25]] Demandes d'emploi : receveur des établissements charitables, service des eaux, voirie…
+- 1931-1932 : [[2H 22]] 1931 B-1932 A
+- 1931-1932 : [[8E 20]] N°451 à 500
+- 1931-1932 : [[8E 21]] N°501 à 550
+- 1931-1934 : [[1K 247]] Elections au Conseil général du 13 décembre 1931 : correspondance électorale-circulaires, affiches, tableau…
+- 1931-1952 : [[3D 120]] Gestion de la municipalité Escarguel (1931-1935) ; municipalité Escarguel (1947-1952).
+- 1932 : [[1Fi 394]] 7-SÈTE-La Tourelle et le Môle
+- 1932 : [[1Fi 411]] 118-SÈTE-Arrivée de la Flotte de Pêche-Bateaux Bœufs-LL
+- 1932 : [[1Fi 710]] 55-SÈTE-Le Canal de Beaucaire-
+- 1932 : [[1Fi 871]] 135-SÈTE-La Grande Plage de la Corniche-LL
+- 1932 : [[2K 26]] Demandes d'emploi : travaux publics, appariteurs, fontainiers, divers…
+- 1932-1933 : [[1D 77]] 11 janvier 1932-14 décembre 1933.
+- 1932-1933 : [[2H 23]] 1932 B-1933 A
+- 1932-1933 : [[5E 36]] 1932-1933.
+- 1932-1933 : [[8E 22]] N°551 à 600
+- 1932-1933 : [[8E 23]] N°601 à 650
+- 1932-1934 : [[3K 17]] Belles actions, récompenses honorifiques.
+- 1932-1936 : [[1K 166]] Elections législatives du 1er mai 1932 : feuilles de dépouillement et procès-verbaux des opérations de vote pour les 4…
+- 1932-1945 : [[7F 75]] Caisse de chômage (1940-1941) ; chômage : correspondance et divers (1932-1945).
+- 1932-1947 : [[7H 6]] Allocations militaires
+- 1932-1950 : [[2F 23]] Semaines commerciales (1932-1934) ; commerce – industrie
+- 1932-1961 : [[1K 478]] Listes électorales des artisans-maîtres et artisans-compagnons, affiches, correspondance, révision des listes…
+- 1932-1964 : [[3G 13]] Correspondance
+- 1932-1971 : [[1K 478-480]] Elections à la Chambre de métiers de l'Hérault (1932-1971).
+- 1932-1995 : [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en…
+- 1933 : [[1D 646]] Protestation du Conseil municipal contre la rédaction du Larousse XXème siècle relative à l’activité du Port de Sète.
+- 1933 : [[1Fi 250]] Camp de Vacances des Jeunesses Laïques et Républicaines-SÈTE (Hérault) Gymnastique au Camp-Campeuses
+- 1933 : [[2K 27]] Demandes d'emploi : cantonniers, service des eaux, garage, octroi, bureaux de la mairie, police municipale…
+- 1933-1934 : [[2H 24]] 1933 B-1934 A
+- 1933-1934 : [[8E 24]] N°651 à 700
+- 1933-1935 : [[2K 202]] Police municipale : élévations de classe, titularisations, nominations…
+- 1933-1936 : [[1D 78]] 14 décembre 1933-14 février 1936.
+- 1933-1936 : [[3F 7]] 1933-1936.
+- 1933-1938 : [[7F 67]] Réunion organisée par les unitaires au sujet du chômage
+- 1933-1942 : [[2E 20]] Table de naissances.
+- 1933-1942 : [[2E 21]] Table de mariages.
+- 1933-1942 : [[2E 22]] Table de décès.
+- 1934 : [[1Fi 270]] 37-SÈTE (Hérault)-Station Balnéaire-Vue de l'Eglise St-Louis
+- 1934 : [[1Fi 374]] 131 SÈTE-Le Kursaal (Henri Castan, architecte)-LL
+- 1934 : [[1Fi 501]] Au Mole de SÈTE Une croix singulière encombrante et meurtrière, une bascule à pesage obstruent le paysage -Demandons…
+- 1934 : [[1Fi 622]] SÈTE-L'Esplanade
+- 1934 : [[1Fi 638]] 11-SÈTE-Place de l'Hôtel de Ville
+- 1934 : [[1Fi 868]] 112-SÈTE (Hérault)-Station Balnéaire-Plage de la Corniche
+- 1934 : [[1Fi 872]] 165-SÈTE-Un Coin de la Plage de la Corniche-LL
+- 1934 : [[5E 37]] 1934.
+- 1934-1935 : [[8E 25]] N°701 à 800
+- 1934-1936 : [[2H 25]] 1934 B-1935 A-B, 1936 A
+- 1934-1939 : [[7F 74]] Chômage : état de roulement des chantiers communaux (1934-1939) ; demandes d'admissions (1939).
+- 1934-1941 : [[2K 28]] Demandes d'emploi : servantes dans les écoles, octroi, cantonniers, appariteurs, service des eaux, police municipale…
+- 1934-1948 : [[8E 4]] 1934-1948.
+- 1934-1964 : [[6F 4]] Taxe sur le pain (1934-1941) ; ravitaillement en farine (1940) ; correspondance sur la vente du pain (1951-1964).
+- 1934-1965 : [[1K 479]] Listes électorales des artisans-maîtres et artisans-compagnons, cartes d’électeurs, procès-verbaux des opérations…
+- 1934-1992 : [[18J 3]] Dossier préparatoire pour brochure Les Joutes à Sète avec photographies
+- 1935 : [[1Fi 112]] 154-SÈTE-La Gare
+- 1935 : [[1K 340]] Elections municipales des 5 et 12 mai 1935 : matériel et correspondance électorale, tableau rectificatif de la liste…
+- 1935 : [[5E 38]] 1935.
+- 1935-1938 : [[3K 18]] Belles actions, récompenses honorifiques.
+- 1935-1938 : [[8E 26]] N°801 à 900
+- 1935-1939 : [[2K 126]] Commission d’avancement du personnel communal (1935) ; état des employés susceptibles d’être promus (1939) ; tableaux…
+- 1935-1942 : [[2D 199]] 25 juin 1935-28 mai 1942.
+- 1935-1944 : [[8E 30]] N°601 à 800
+- 1935-1945 : [[8E 31]] N°801 à 1128
+- 1935-1945 : [[8E 32]] Dossiers de naturalisations : renseignements (1935-1939) ; correspondance diverse (1939-1945).
+- 1935-1957 : [[3D 108]] Livre d'or de la ville de Sète.
+- 1935-1971 : [[2K 126-131]] Tableaux des effectifs, commissions d'avancement, état nominatif du personnel (1935-1971).
+- 1935-1989 : [[19J 3]] 1 photographie noir et blanc grand format du Président LARRONDE ? 1 photographie couleur grand format Football Club de…
+- 1936 : [[18Fi 144]] Notre Dame de la Salette – Plan Ensemble des terrains au Mont Saint Clair à Sète
+- 1936 : [[1F 57]] 1936.
+- 1936 : [[1F 60]] Recensement de la population : correspondance…
+- 1936 : [[2K 29]] Demandes d'emploi : cantonniers, appariteurs, gardes, bureaux de la mairie, servantes, service des eaux, garage…
+- 1936 : [[5E 39]] 1936.
+- 1936 : [[7F 71]] 1936.
+- 1936-1937 : [[1D 79]] 14 février 1936-30 décembre 1937.
+- 1936-1937 : [[2H 26]] 1936 B-1937 A
+- 1936-1939 : [[2K 56]] Concours pour le recrutement de trois commis principaux, deux rédacteurs…
+- 1936-1939 : [[7F 2]] Conventions collectives du travail : imprimés accord Matignon, correspondance, corporations (de Alimentation à…
+- 1936-1939 : [[7F 3]] Conventions collectives du travail : corporations (de Commerce de détail à Transport en commun).
+- 1936-1939 : [[7F 68]] Chômeurs, allocation : registres de contrôle des chômeurs admis au bénéfice de l'allocation de chômage.
+- 1936-1939 : [[7F 70]] Chômeurs : répertoires.
+- 1936-1939 : [[7F 71-73]] Chômeurs : feuilles d'émargements.
+- 1936-1939 : [[8E 27]] N°901 à 1000
+- 1936-1940 : [[7F 69]] Chômeurs, inscriptions : registres.
+- 1936-1946 : [[1F 61]] Recensement de la population : secteurs et districts (1936) ; dénombrement de la population en 1946 : nomination des…
+- 1936-1972 : [[3F 15]] Commission sanitaire locale agricole (1936) ; commission locale des allocations familiales agricoles (1940) ; comité…
+- 1937 : [[15J 1]] Illustrations, cartes postales : carnet "Le Languedoc, Sète" comportant 10 cartes, Les éditions d'Art Yvon
+- 1937 : [[18Fi 120]] Plan construction d'un Marché couvert place de la Poissonnerie – Elévation
+- 1937 : [[18Fi 121]] Plan construction d'un Marché couvert place de la Poissonnerie
+- 1937 : [[18Fi 122]] Plan construction d'un Marché couvert place de la Poissonnerie
+- 1937 : [[1Fi 603]] 42-SÈTE (Hérault)-Vue d'ensemble et le Fort Richelieu
+- 1937 : [[1Fi 897]] L'HERAULT ILLUSTRÉ-33-SÈTE-Déchargement des Oranges-Quais d'Orient
+- 1937 : [[1K 167]] Elections législatives partielles d'avril-mai 1937 : tableau rectificatif de la liste des électeurs de la commune,…
+- 1937 : [[5E 40]] 1937.
+- 1937 : [[7F 72]] 1937.
+- 1937-1938 : [[2K 30]] Demandes d'emploi : servantes, cantonniers, appariteurs, bureaux de la mairie, police municipale, gardes…
+- 1937-1938 : [[3F 8]] 1937-1938.
+- 1937-1939 : [[1D 80]] 30 décembre 1937-30 novembre 1939.
+- 1938 : [[1Fi 391]] 3597-SÈTE-La Tour des Pilotes et le Phare
+- 1938 : [[2H 27]] 1938
+- 1938 : [[5E 41]] 1938.
+- 1938-1939 : [[7F 73]] 1938-1939.
+- 1938-1940 : [[1G 266]] Impositions et dégrèvements en cours.
+- 1938-1941 : [[3D 2]] 1938-1941.
+- 1938-1944 : [[8E 28]] N°1001 à 1142
+- 1938-1945 : [[2D 28]] 10 août 1938-6 août 1945.
+- 1938-1950 : [[6H 34]] Consignes générales et instructions, plans de la ville, personnel et matériel… (1938-1944, 1947, 1949-1950).
+- 1938-1950 : [[6H 34-42]] Défense passive.
+- 1938-1950 : [[6H 35]] Personnel et matériel… (1938-1939, 1941-1944, 1950) ; mesures d'évacuation de la ville en cas d'action de combat, plan…
+- 1938-1954 : [[2K 107]] Police : commission de reclassement (1941-1946) ; conseil de discipline : affaire F.C******* (1938) ; réintégration de…
+- 1938-1958 : [[6H 26-73]] Deuxième Guerre mondiale, 1939-1945.
+- 1938-1978 : [[3D 2-12]] Administration : affaires diverses et correspondance municipale.
+- 1938-1979 : [[3D 79]] Associations des Maires de France : correspondance diverse (1938-1951) ; congrès National des Maires de France (1952,…
+- 1938-1979 : [[3D 80]] Associations des Maires de France.
+- 1939 : [[1Fi 699]] 31-SÈTE (Hérault)-La Corniche-Une vue d'ensemble de la Plage
+- 1939 : [[1Fi 846]] 67 SÈTE-Les Joutes-LL
+- 1939 : [[24Fi 12]] Plan Abri 1 rue de Strasbourg
+- 1939 : [[24Fi 13]] Plan Abri 2 rue de Strasbourg
+- 1939 : [[24Fi 37]] Plan Abri 24 rue Alsace Lorraine
+- 1939 : [[24Fi 42]] Plan Abri 39 rue Gambetta
+- 1939 : [[24Fi 48]] Plan tranchée abri boulevard de l'Hospice
+- 1939 : [[24Fi 56]] Plan Abri 27 rue de l'Hospice
+- 1939 : [[24Fi 60]] Défense passive
+- 1939 : [[24Fi 64]] Construction d'un abri souterrain Usine quai des Moulins
+- 1939 : [[24Fi 65]] Construction d'un abri souterrain Usine du quai des Moulins
+- 1939 : [[24Fi 66]] Plan Abri Usine Hydraulique de la Caraussane – Etayement d'une cave
+- 1939 : [[24Fi 67]] Plan Abri Usine Hydraulique de la Caraussane – Plan et Coupes
+- 1939 : [[24Fi 8]] Plan Abri 4 rue de l'Hôtel de Ville
+- 1939 : [[2H 28]] 1939
+- 1939 : [[5E 42]] 1939.
+- 1939-1940 : [[6F 6]] Surveillance des prix (1939-1940).
+- 1939-1941 : [[1D 81]] 30 novembre 1939-24 juillet 1941.
+- 1939-1941 : [[2K 185]] Police : extraits de casiers judiciaires (1940) ; dossiers de fonctionnaires de police.
+- 1939-1941 : [[3F 9]] 1939-1941.
+- 1939-1944 : [[6H 26]] Attribution d'une solde journalière aux fonctionnaires mobilisés : agents de police, appariteurs, gardes-champêtres……
+- 1939-1945 : [[6H 36]] Décrets et instructions générales, établissements désignés… (1939-1941, 1944-1945).
+- 1939-1947 : [[6H 27]] Colis pour les prisonniers, collecte de vêtements chauds… (1939-1942) ; recensement des prisonniers de guerre et des…
+- 1939-1948 : [[6H 43]] Réquisition des chantiers généraux par l'artillerie de la 16ème région de Montpellier (1939-1941), réquisitions…
+- 1939-1948 : [[6H 50]] Répertoire des réfugiés (1), liste des réfugiés hébergés à l'hospice Saint
+- 1939-1948 : [[6H 50-70]] Evacuation de la population, réfugiés, sinistrés.
+- 1939-1950 : [[3K 19]] Belles actions, récompenses honorifiques.
+- 1939-1955 : [[6H 43-49]] Réquisitions.
+- 1939-1957 : [[7H 13]] Morts pour la France 1939-1945 : états des militaires et victimes civiles, dossiers des militaires et victimes civiles…
+- 1939-1957 : [[7H 14]] Morts pour la France 1939-1945 : dossier n°100 à 122 (1939-1948, 1951-1957).
+- 1939-1958 : [[6H 28]] Affaires courantes (1 registre) (1939-1942) ; explosion de la carrière du Ramassis, dépôts de munitions, opérations de…
+- 1939-1971 : [[2K 127]] Etats du personnel communal (registres).
+
+## 1940
+
+- 1940 : [[18Fi 127]] Plan Etablissement Héliomarin de Sète
+- 1940 : [[24Fi 11]] Plan Abri 23 rue de l'Hôtel de Ville
+- 1940 : [[24Fi 14]] Plan Abri 16 Grand Rue
+- 1940 : [[24Fi 15]] Plan Abri 77 Grand Rue
+- 1940 : [[24Fi 16]] Plan Abri 88 Grand Rue
+- 1940 : [[24Fi 17]] Plan Abri 2 Grande Rue Haute
+- 1940 : [[24Fi 18]] Plan Abri rue du Musée
+- 1940 : [[24Fi 19]] Plan Abri Cité Doumet
+- 1940 : [[24Fi 20]] Plan Abri Cité Doumet
+- 1940 : [[24Fi 21]] Plan Abri 1 rue Garenne
+- 1940 : [[24Fi 22]] Plan Abri 23 rue Garenne
+- 1940 : [[24Fi 23]] Plan Abri 28 rue Garenne – M
+- 1940 : [[24Fi 24]] Plan Abri 3 rue des Trois Journées Propriétaire LOCATELLI
+- 1940 : [[24Fi 25]] Plan Abri 7 rue des Trois Journées M
+- 1940 : [[24Fi 26]] Plan Abri 1 rue Alsace Lorraine
+- 1940 : [[24Fi 27]] Plan Abri 1 rue Alsace Lorraine
+- 1940 : [[24Fi 28]] Plan Abri 3 rue Alsace Lorraine
+- 1940 : [[24Fi 29]] Plan Abri 5 rue Lorraine
+- 1940 : [[24Fi 30]] Plan Abri 7 rue Alsace Lorraine
+- 1940 : [[24Fi 31]] Plan Abri 8 rue Alsace Lorraine
+- 1940 : [[24Fi 32]] Plan Abri 9 rue Alsace Lorraine
+- 1940 : [[24Fi 33]] Plan Abri 13 rue Alsace Lorraine
+- 1940 : [[24Fi 34]] Plan Abri 15 rue Alsace Lorraine
+- 1940 : [[24Fi 35]] Plan Abri 17 rue Alsace Lorraine
+- 1940 : [[24Fi 36]] Plan Abri 19 rue Alsace Lorraine
+- 1940 : [[24Fi 38]] Plan Abri 10 rue Gambetta
+- 1940 : [[24Fi 39]] Plan Abri 12 rue Gambetta
+- 1940 : [[24Fi 4]] Plan de situation – Caves à étayer – Abri à construire
+- 1940 : [[24Fi 40]] Plan Abri 19 rue Gambetta
+- 1940 : [[24Fi 41]] Plan Abri 24 rue Gambetta
+- 1940 : [[24Fi 43]] Plan Abri 10 quai Inférieur Place Aristide Briand – CAYROL propriétaire 3ème étage
+- 1940 : [[24Fi 44]] Plan Abri 14 quai Inférieur de la Place Aristide Briand – Banque Nationale de Crédit
+- 1940 : [[24Fi 47]] Plan Abri 7 boulevard de l'Hospice Propriétaire M
+- 1940 : [[24Fi 49]] Plan Abri 10 rue des Postes Propriétaire CLAUZEL
+- 1940 : [[24Fi 5]] Plan tranchée abri Place de la Mairie
+- 1940 : [[24Fi 50]] Plan Abri 12 rue des Postes Propriétaire CHEVALLIER
+- 1940 : [[24Fi 51]] Plan Abri 14 rue des Postes J
+- 1940 : [[24Fi 52]] Plan Abri 15 rue de l'Hospice
+- 1940 : [[24Fi 53]] Plan Abri 16 rue des Postes
+- 1940 : [[24Fi 54]] Plan Abri 16 rue des Postes (plan refait)
+- 1940 : [[24Fi 55]] Plan Abri 18 rue des Postes et 1 boulevard de l'Hospice
+- 1940 : [[24Fi 57]] Plan Abri 2 rue Révolution
+- 1940 : [[24Fi 58]] Plan Abri 14 rue Révolution Propriétaire COMBE
+- 1940 : [[24Fi 59]] Plan Abri 90 rue Montmorency
+- 1940 : [[24Fi 6]] Plan Abri 2 Quai Inférieur Place de la Mairie
+- 1940 : [[24Fi 61]] Plan Abri 12 bis quai Vauban
+- 1940 : [[24Fi 63]] Plan tranchée abri place Victor Hugo
+- 1940 : [[24Fi 7]] Plan Abri 13 rue de la Placette
+- 1940 : [[24Fi 75]] Plan profil de tranchée de circonstance sur quai et Plan profil de tranchée de circonstance sur terrain ordinaire
+- 1940 : [[24Fi 9]] Plan Abri 21 rue Hôtel de Ville
+- 1940 : [[2H 29]] 1940
+- 1940 : [[2K 57]] Concours pour quelques emplois temporaires de dames auxiliaires dans les services municipaux, un emploi de…
+- 1940 : [[5E 43]] 1940.
+- 1940-1941 : [[2K 31]] Demandes d'emploi : servantes, concierges, femmes de ménage, directeurs et directrices d’école…
+- 1940-1943 : [[6H 29]] Dépôt d'explosifs, circulation des véhicules automobiles et divers… (1940-1943) ; chantiers de la jeunesse : liste des…
+- 1940-1943 : [[6H 30]] Recensement et instructions concernant les Israëlites : liste des Israëlites conduits au camp d'Agde… (1940-1941) ;…
+- 1940-1945 : [[6H 37]] Divers états nominatifs du personnel : requis civils, engagés volontaires, Légionnaires et Amis de la Légion…,…
+- 1940-1945 : [[6H 38]] Service Z, recensement des réserves d'eau, abris, carburant, bons monnaie-matière…
+- 1940-1946 : [[6H 44]] Réquisitions allemandes et italiennes : affaire Marius Destand (1940, 1945-1946) ; raffineries du Midi, raffineries de…
+- 1940-1971 : [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration
+- 1940-1971 : [[2K 162]] Fiches de notation du personnel communal : police (1940) ; divers… (1962-1966, 1970-1971).
+- 1940-1979 : [[2K 162-169]] Notation du personnel communal (1940-1979).
+- 1941 : [[1Fi 247]] SÈTE-Corniche
+- 1941 : [[1Fi 421]] 3591-SÈTE-Le Vieux Port
+- 1941 : [[2H 30]] 1941
+- 1941 : [[5E 44]] 1941.
+- 1941-1943 : [[1D 82]] 24 juillet 1941-26 mars 1943.
+- 1941-1944 : [[1D 571]] 1941-1944.
+- 1941-1944 : [[6H 39]] Etats du personnel : employés municipaux… ; évacuation : pêcheurs, liste des personnes évacuées… (1941-1944) ; équipes…
+- 1941-1945 : [[4F 87]] Ravitaillement de la population : chaussures (1941-1942) ; lait, farines, bouteilles, don croix rouge américaine,…
+- 1941-1946 : [[3D 3]] 1941-1946.
+- 1941-1947 : [[7E 2]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1941-1948 : [[19J 1]] 1 photographie noir et blanc du Football Club de Sète – 1941/1942 – Photo Sport Clément
+- 1941-1948 : [[2K 108]] Police (1942-1943) ; personnel communal : réorganisation (1941-1944) ; sapeurs-pompiers : réorganisation du corps…
+- 1941-1949 : [[27J 1]] Société Nicoulet et Compagnie Vins, relations : correspondance, cartes de visite, déclaration de dommages, projet de…
+- 1941-1949 : [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons…
+- 1941-1950 : [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux…
+- 1941-1952 : [[2K 58]] Concours police municipale, sténodactylo auxiliaire, trois emplois de commis (1941) ; un commis d’ordre, un emploi de…
+- 1941-1970 : [[1D 571-581]] Rapports des Conseils municipaux et du Maire.
+- 1942 : [[18Fi 138]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du Rez de chaussée
+- 1942 : [[18Fi 139]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du sous sol
+- 1942 : [[18Fi 140]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan de la façade principale
+- 1942 : [[18Fi 141]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du 2ème étage
+- 1942 : [[18Fi 145]] La Salette de Saint Clair à Sète – Plan de la maison des Chapelains et de l'abri des Pèlerins
+- 1942 : [[18Fi 173]] Plan local pour Pompiers au Garage Municipal
+- 1942 : [[18Fi 204]] Plan Immeuble 3 rue Neuve du Sud Rez de chaussée
+- 1942 : [[1D 454]] 1942.
+- 1942 : [[2F 24]] 1942.
+- 1942 : [[5E 45]] 1942.
+- 1942-1943 : [[3F 13]] Enquête agricole d'automne (1942) ; statistique agricole (1942) ; enquête agricole de printemps et d'automne (1943) ;…
+- 1942-1944 : [[4E 2]] 29 mai 1942-25 mai 1944.
+- 1942-1944 : [[6H 31]] Occupation allemande : demandes d'attribution de laissez-passer (1942-1944) ; avis, interdictions et divers……
+- 1942-1944 : [[6H 40]] Matériel : masques à gaz, réquisition de véhicules… ; alertes, établissement d'une liaison Sète-Mèze.
+- 1942-1944 : [[6H 41]] Ordres de réquisition à l'encontre de commerces sétois, réserves urbaines et départementales, locaux… (1942-1944) ;…
+- 1942-1946 : [[6H 32]] Exonération des sommes dues pour la consommation d'eau aux concessionnaires sinistrés ou victimes de l'occupation…
+- 1942-1948 : [[2K 203]] Correspondance diverse : demandes d’emploi, classification, tableaux d’avancement, mouvement du personnel… (1942-1945)…
+- 1942-1949 : [[2D 200]] 4 juin 1942-22 avril 1949.
+- 1942-1949 : [[2F 24-28]] Commerce et industrie : dossiers annuels.
+- 1942-1949 : [[3F 10]] 1942-1949.
+- 1942-1954 : [[3H 5]] Champ de tir de la Gardiole (1950) ; demande d'affectation de la caserne Vauban au profit du secteur public : projet…
+- 1942-1960 : [[4E 2-4]] Registres de naissances, publications de mariages, décès : liste des noms.
+- 1942-1968 : [[1D 454-484]] Exposés des affaires soumises au Conseil municipal.
+- 1943 : [[18Fi 176]] Plan salle de réunion et cuisine des Pompiers au Garage Municipal
+- 1943 : [[23Fi 21]] Plan Tableau d'Assemblage du Plan Cadastral Parcellaire de la Ville
+- 1943 : [[2F 25]] 1943.
+- 1943 : [[5E 46]] 1943.
+- 1943-1944 : [[1D 455]] 1943-1944.
+- 1943-1944 : [[6H 42]] Exercices d'alertes, vacations du personnel, éclairage…
+- 1943-1944 : [[6H 51]] Evacuation de la population et plan d'hébergement : répartition des réfugiés de Sète dans les centres d'accueil…
+- 1943-1945 : [[1D 83]] 26 mars 1943-25 juillet 1945.
+- 1943-1945 : [[6H 45]] Garde-voies : rémunération du personnel temporaire et permanent, listes des requis au service, exemptions…
+- 1943-1948 : [[2K 145]] Personnel communal : échelles des traitements et indemnités supplémentaires, relèvement des traitements…
+- 1943-1948 : [[6H 33]] Prisonniers de guerre, réquisition, recensement des Israélites domiciliés à Sète, service des étrangers : contrôles des…
+- 1943-1952 : [[2E 23]] Table de naissances.
+- 1943-1952 : [[2E 24]] Table de mariages.
+- 1943-1952 : [[2E 25]] Table de décès.
+- 1943-1961 : [[5H 7]] Service incendie : comptes rendus des interventions, reconstitution du stock essence ; relèvement des taux de vacations…
+- 1944 : [[24Fi 3]] Construction d'un abri souterrain Hôtel de Ville – Plan et coupe
+- 1944 : [[24Fi 68]] Construction d'un abri souterrain Poste des Pompiers – Plan et coupe
+- 1944 : [[2F 26]] 1944.
+- 1944 : [[5E 47]] 1944.
+- 1944 : [[6H 52]] Evacuation de la population
+- 1944 : [[6H 53]] Ordres individuels d'évacuation par les autorités allemandes… (1944) ; états nominatifs des "indispensables" après…
+- 1944 : [[6H 54]] Liste des "indispensables" après évacuation de la ville, autorisés à rester : tailleurs, négociants en vin, pâtissiers…
+- 1944 : [[6H 55-67]] Fiches d'évacuation obligatoire.
+- 1944-1945 : [[4F 89]] Ravitaillement de la population : comité de Libération National ; restaurant populaire : carnet de recettes, dépenses,…
+- 1944-1945 : [[6H 68]] Inventaires des biens mobiliers dressés par huissier à la demande de particuliers en vue de l'évacuation de la ville…
+- 1944-1945 : [[6H 69]] Bombardement du 25 juin 1944 : liste des tués et blessés (1944)…, souscription en faveur des sinistrés du bombardement…
+- 1944-1945 : [[6H 71]] Parc auto : essence, travail journalier, état nominatif du personnel…
+- 1944-1945 : [[6H 71-73]] Comité local de libération nationale.
+- 1944-1945 : [[6H 72]] Parc auto : litiges, main d'œuvre et marchandises livrées…
+- 1944-1945 : [[6H 73]] Délibérations du comité ; compte rendus des séances du Comité…
+- 1944-1945 : [[7H 7]] Allocations militaires ou délégations familiales (1944-1945).
+- 1944-1946 : [[3F 14]] Enquête agricole de printemps et d'automne (1944) ; enquête agricole de printemps et d'automne (1945) ; inscriptions…
+- 1944-1948 : [[6H 70]] Sinistrés des 25 juin et 13 août 1944 : secours, obsèques, chauffage… (1944-1946) ; état des priorités
+- 1945 : [[17Fi 16]] Plan de Sète avec annotations des destructions d'après guerre
+- 1945 : [[18Fi 166]] Plan Usine Hydraulique quai des Moulins – Salle des machines façade est
+- 1945 : [[18Fi 167]] Plan Usine Hydraulique quai des Moulins – Modification du portail d'entrée
+- 1945 : [[18Fi 169]] Plan Usine Hydraulique quai des Moulins – Chaufferie et soute à charbon
+- 1945 : [[18Fi 170]] Plan Usine Hydraulique quai des Moulins – Construction d'un immeuble à usage de bureaux et de magasin
+- 1945 : [[18Fi 171]] Plan Usine Hydraulique quai des Moulins – Habitation de M
+- 1945 : [[1D 456]] 1945.
+- 1945 : [[1K 341]] Elections municipales des 29 avril et 13 mai 1945 : recueil des actes administratifs, procès-verbal des opérations de…
+- 1945 : [[28Fi 20]] Bombardement
+- 1945 : [[2F 27]] 1945.
+- 1945 : [[2H 31]] 1945
+- 1945 : [[3D 106]] Rapports sur la situation générale de la ville.
+- 1945 : [[5E 48]] 1945.
+- 1945-1946 : [[1D 84]] 8 août 1945-18 décembre 1946.
+- 1945-1946 : [[1K 75]] Révision des listes électorales, extraits des casiers judiciaires
+- 1945-1946 : [[1K 76]] Révision des listes électorales, extraits des casiers judiciaires
+- 1945-1947 : [[1D 572]] 1945-1947.
+- 1945-1949 : [[1K 248]] Elections au Conseil général du 23 septembre 1945 : correspondance administrative, matériel électoral, tableau…
+- 1945-1949 : [[7F 39]] Syndicats : résolutions diverses (1945-1949) ; correspondance diverse (1947-1949).
+- 1945-1950 : [[6H 46]] Réquisitions de logements par noms de rues et noms des bénéficiaires (3 cahiers), appartements réquisitionnés au profit…
+- 1945-1951 : [[2D 29]] 9 août 1945-29 novembre 1951.
+- 1945-1952 : [[1D 399]] 1945-1952.
+- 1945-1953 : [[2K 128]] Commission paritaire d’avancement, tableaux d’avancement…
+- 1945-1955 : [[6H 47-49]] Dossiers de réquisition de logements
+- 1945-1960 : [[33J 13]] Saint-Louis 1945-1960 : programmes, copies de coupures de presse, journaux, retranscription d’articles de presse.
+- 1945-1975 : [[2F 29]] Chambre de Commerce : bilan des activités (1971, 1975) ; assemblée commerciale (1971) ; comité d’exploitation du port…
+- 1946 : [[17Fi 80]] Plan topographique régulier – Sète La Ville
+- 1946 : [[17Fi 81]] Plan topographique régulier – Sète Le Port
+- 1946 : [[17Fi 82]] Plan topographique régulier – Sète La Gare – Dessiné par M
+- 1946 : [[17Fi 83]] Plan topographique régulier – Sète La Peyrade
+- 1946 : [[17Fi 84]] Plan Tableau d'assemblage n° 6 Caserne Vauban – Projet de route
+- 1946 : [[17Fi 85]] Plan Tableau d'assemblage n° 6 Caserne Vauban
+- 1946 : [[17Fi 86]] Ministère de la Reconstruction et de l'Urbanisme – Plan topographique régulier – Planche n° 2 – Brise Lames
+- 1946 : [[18Fi 50]] Plan Ancien Immeuble des Dominicaines – Centre d'apprentissage de jeunes filles – Rez de chaussée
+- 1946 : [[18Fi 51]] Plan Ancien Immeuble des Dominicaines – Centre d'apprentissage de jeunes filles – Rez de chaussée
+- 1946 : [[19Fi 4]] Ville Labastide-Rouairoux
+- 1946 : [[19Fi 5]] Election Générale du 2 juin 1946 - Parti Socialiste SFIO
+- 1946 : [[1D 457]] 1946.
+- 1946 : [[1K 168]] Elections législatives des 2 juin et 10 novembre 1946 : instructions, circulaires, matériel électoral, feuilles de…
+- 1946 : [[1K 94]] Référendum du 5 mai 1946 : matériel électoral, liste des électeurs de la commune votant par correspondance, enveloppes,…
+- 1946 : [[1K 95]] Référendum du 13 octobre 1946 : procès-verbaux des opérations électorales, circulaires administratives, J.O., affiches,…
+- 1946 : [[2K 146]] Personnel communal : indemnités supplémentaires, relèvement des salaires, augmentation et pécules…
+- 1946 : [[5E 49]] 1946.
+- 1946-1947 : [[2H 32]] 1946-1947
+- 1946-1948 : [[1D 85]] 27 décembre 1946-14 mai 1948.
+- 1946-1948 : [[7H 8]] Allocations militaires.
+- 1946-1949 : [[2F 28]] 1946-1949.
+- 1947 : [[18Fi 143]] La Salette de Saint Clair – Plan réservoir de 22 m3 et toiture
+- 1947 : [[18Fi 159]] Plan Bibliothèque Municipale – Rayons en bois
+- 1947 : [[18Fi 46]] Plan Ecole Jeanne d'Arc – Reconstruction de l'escalier d'entrée
+- 1947 : [[1D 458]] 1947.
+- 1947 : [[1K 342]] Elections municipales du 19 octobre 1947 : matériel électoral et correspondance électorale, demandes d'inscriptions…
+- 1947 : [[1K 343]] Elections municipales du 19 octobre 1947 : feuilles de dépouillement du scrutin, correspondance…
+- 1947 : [[1K 520]] Elections du 24 avril 1947 : procès-verbaux des opérations électorales, correspondance, affiches…
+- 1947 : [[1K 77]] Listes d'émargement des votes de l'élection générale de 1947.
+- 1947 : [[2K 147]] Personnel communal : majoration des salaires du personnel, décrets et 1947 circulaires, attribution d’une allocation…
+- 1947 : [[5E 50]] 1947.
+- 1947-1949 : [[2K 148]] Personnel communal : traitement, rémunération, majoration…
+- 1947-1949 : [[7H 15]] Répertoire relatif au transfert dans la commune de Cette des militaires et victimes civiles de la guerre 1939-1945 (1)…
+- 1947-1953 : [[1D 573]] 1947-1953.
+- 1947-1953 : [[1D 574]] 1947-1953.
+- 1947-1956 : [[7H 16]] Corps des militaires et victimes civiles de la guerre 1939-1945 transférés à Sète
+- 1947-1962 : [[1K 520-525]] Elections à la Sécurité Sociale et à la Caisse d'allocations familiales (1947-1962).
+- 1947-1964 : [[3D 4]] 1947-1949 (Gestetmer), 1949-1964
+- 1947-1965 : [[2K 109]] Dossier G****** (1959) ; personnel communal (1947-1959) ; admissions dans les services municipaux : F
+- 1947-1968 : [[6E 6]] 1947, 1950-1968.
+- 1947-1969 : [[3G 17]] Service des instruments de mesure : vérification des poids et instruments de pesage (1961-1969) ; copie de l'arrêté…
+- 1947-1972 : [[2K 204]] Syndicat du personnel communal CGT, CGT-FO (1947-1953) ; dossier docteur André Astier, médecin de l’administration et…
+- 1948 : [[18Fi 182]] Plan Construction d'une fosse à essence au Garage Municipal
+- 1948 : [[18Fi 47]] Plan Ecole Jeanne d'Arc – Reconstruction de l'escalier d'entrée
+- 1948 : [[1D 459]] 1948.
+- 1948 : [[2H 33]] 1948
+- 1948 : [[5E 51]] 1948.
+- 1948-1950 : [[1D 86]] 22 juillet 1948-12 juin 1950.
+- 1948-1951 : [[7E 3]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1948-1952 : [[5E 1]] 1948, 1950-1952 (maternité, clinique St-Charles, clinique La Corniche).
+- 1948-1958 : [[3D 121]] Municipalité Escarguel (1953-1958) ; audiences de Monsieur le Maire (1948-1949).
+- 1948-1959 : [[1K 212]] Elections de délégués et suppléants en vue de l’élection de sénateurs membres du Conseil de la République : journal…
+- 1948-1975 : [[5E 1-17]] Bulletins de constatations de naissances COMMUNICABILITÉ RESTREINTE
+- 1949 : [[18Fi 160]] Plan stèle du tombeau de Paul Valéry
+- 1949 : [[1D 460]] 1949.
+- 1949 : [[2H 34]] 1949
+- 1949 : [[5E 52]] 1949.
+- 1949 : [[9Fi 1]] 1 photographie France, Sète, Vue sur l'Entrée du Port
+- 1949 : [[9Fi 2]] 1 photographie France, Sète, Vue générale prise de la Chapelle Notre Dame
+- 1949 : [[9Fi 3]] 1 photographie France, Sète, Vue sur la Montagne Saint-Clair
+- 1949 : [[9Fi 4]] 1 photographie France, Sète, Le Grand Phare
+- 1949 : [[9Fi 5]] 1 photographie France, Sète, La Plage
+- 1949 : [[9Fi 6]] 1 photographie France, Sète, La Corniche
+- 1949 : [[9Fi 7]] 1 photographie France, Sète, Vue intérieure de la Chapelle Notre Dame de La Salette
+- 1949-1951 : [[2K 149]] Personnel communal : majoration des traitements…
+- 1949-1952 : [[2K 150]] Personnel communal : tableaux de traitements, reclassement, indices…
+- 1949-1954 : [[2D 201]] 3 mai 1949-20 janvier 1954.
+- 1949-1955 : [[1K 249]] Elections au Conseil général des 20 et 27 mars 1949 : 4 feuilles de dépouillement, 2 procès-verbaux des opérations de…
+
+## 1950
+
+- 1950 : [[12J 8]] Manuscrit autographe de la chanson "La chasse aux papillons" (2 avril 1950) 1 page in-4°, encre noire sur papier…
+- 1950 : [[17Fi 10]] Carte IGN Agde n° 4 - Comprend Marseillan
+- 1950 : [[17Fi 87]] Extraits du Plan de la Ville Principaux Carrefours
+- 1950 : [[18Fi 175]] Plan Poste des Sapeurs Pompiers
+- 1950 : [[18Fi 58]] Plan école Paul Langevin ancienne villa Les Pyramides Rez de chaussée, 1er et 2ème étage
+- 1950 : [[18Fi 62]] Plan école Voltaire
+- 1950 : [[1D 461]] 1950.
+- 1950 : [[1G 251]] 1950, tome I.
+- 1950 : [[1G 252]] 1950, tome II.
+- 1950 : [[1K 521]] Relevés nominatifs des électeurs employeurs et salariés, circulaires, correspondance…
+- 1950 : [[1K 522]] Elections du 8 juin 1950 : procès-verbaux des opérations électorales, bureaux, relevés nominatifs des électeurs…
+- 1950 : [[2H 35]] 1950
+- 1950 : [[32J 56]] Plan de Sète 1/2000 Ponts et chaussées 1950 164 X 89
+- 1950 : [[5E 53]] 1950.
+- 1950-1951 : [[27Fi 1]] Equipe de Football FC SETE Debouts : ROUS, DELAVILLE, GORENSTEIN, TOURROU, MAMBERTA, PIRONTI, BOMPIEYRE, FOIX, MIOUBI,…
+- 1950-1952 : [[1D 87]] 12 juillet 1950-22 décembre 1952.
+- 1950-1952 : [[3D 5]] 1950-1952.
+- 1950-1953 : [[1G 251-260]] Matrice générale, perception de Sète : contribution mobilière et taxe d'habitation ; contribution des patentes ; taxe…
+- 1950-1953 : [[3K 20]] Récompenses honorifiques, belles actions : remise de récompense à 2 ouvriers au titre de la prévention contre les…
+- 1950-1955 : [[1K 453]] Révision des listes électorales consulaires (1950-1955).
+- 1950-1959 : [[2K 129]] Tableaux d’avancement.
+- 1950-1959 : [[5E 104]] 1950-1959.
+- 1950-1963 : [[2K 205]] Ordres et notes de services, correspondance diverse.
+- 1950-1963 : [[7F 40]] Syndicats : correspondance diverse.
+- 1950-1969 : [[5E 104-106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique)
+- 1950-1972 : [[3K 3]] Visite de son altesse la Bégum Aga Khan à l’occasion de la fête locale (1958) ; réception de Monsieur l’ambassadeur de…
+- 1951 : [[17Fi 88]] Carte IGN Sète n° 3
+- 1951 : [[17Fi 89]] Carte IGN Sète n° 4
+- 1951 : [[17Fi 90]] Carte IGN Sète n° 5
+- 1951 : [[17Fi 91]] Carte IGN Sète n° 6
+- 1951 : [[17Fi 92]] Carte IGN Sète n° 7
+- 1951 : [[18Fi 186]] Plan Réseau d'eau – Siphon du Canal Maritime – Pièce de raccordement côté quai François Maillol
+- 1951 : [[18Fi 187]] Plan locaux situés 9 quai Louis Pasteur appartenant à M
+- 1951 : [[18Fi 188]] Plan réservoir de chasse A1 départ sous trottoir
+- 1951 : [[18Fi 55]] Plan Ecole Condorcet, 26 rue Honoré Euzet, immeuble appartenant à M
+- 1951 : [[18Fi 59]] Plan construction annexe du préau et réfectoire école Paul Langevin
+- 1951 : [[1D 462]] 1951.
+- 1951 : [[1G 253]] 1951, tome I.
+- 1951 : [[1G 254]] 1951, tome II.
+- 1951 : [[1G 255]] 1951, tome III.
+- 1951 : [[1K 169]] Elections législatives du 17 juin 1951 : circulaires et matériel électoral, tableau rectificatif de la liste des…
+- 1951 : [[2H 36]] 1951
+- 1951 : [[5E 54]] 1951.
+- 1951-1952 : [[1K 48-1]] K48 Listes électorales
+- 1951-1956 : [[3E 5]] 1951-1956
+- 1951-1958 : [[3D 122]] Administration Escarguel : divers
+- 1951-1959 : [[2F 35]] Dossiers divers (1951-1959).
+- 1951-1960 : [[2D 30]] 3 décembre 1951-16 mars 1960.
+- 1951-1963 : [[3D 13]] Séances officieuses du Conseil municipal de 14 février 1951 au sujet du m3 de gaz (1951) ; conseil municipal :…
+- 1951-1965 : [[2F 30]] Création d'une industrie de papier "la Cellulose" (1951) ; locaux industriels
+- 1951-1974 : [[2F 34-36]] Compagnie Nationale d'Aménagement de la région du Bas-Rhône et du Languedoc.
+- 1952 : [[18Fi 154]] Plan Abattoir – Coupe transversale des cabines d'abattage
+- 1952 : [[18Fi 63]] Plan école Voltaire
+- 1952 : [[1D 463]] 1952.
+- 1952 : [[1G 256]] 1952, tome I.
+- 1952 : [[1G 257]] 1952, tome II.
+- 1952 : [[1G 258]] 1952, tome III.
+- 1952 : [[2H 37]] 1952
+- 1952 : [[5E 55]] 1952.
+- 1952-1953 : [[6H 74]] Guerre d'Indochine, 1946-1954
+- 1952-1955 : [[1D 88]] 22 décembre 1952-27 septembre 1955.
+- 1952-1955 : [[1G 234]] Contributions, débiteurs envers le Trésor : correspondance.
+- 1952-1957 : [[7E 4]] Jugements de divorces, adoptions, rectifications d'état civil…
+- 1952-1970 : [[7H 17]] Restitution des morts d'Algérie : dossiers des militaires décédés nés à Sète ou inhumés à Sète, inscription des noms…
+- 1952-1977 : [[7F 81]] Grèves : bâtiment (1952), administration (1954), problèmes du port
+- 1953 : [[17Fi 11]] Carte IGN Pézenas n° 7-8 - Comprend une partie de Marseillan
+- 1953 : [[18Fi 48]] Plan Ecole Jeanne d'Arc
+- 1953 : [[18Fi 56]] Plan Ecole Condorcet, rue Honoré Euzet, immeuble Louis Suquet
+- 1953 : [[1D 464]] 3 juillet-30 mars 1953.
+- 1953 : [[1G 259]] 1953, tome I.
+- 1953 : [[1G 260]] 1953, tome II.
+- 1953 : [[1K 344]] Elections municipales du 26 avril 1953 : demandes et bordereaux de votes par correspondance, demande d'inscription sur…
+- 1953 : [[1K 345]] Elections municipales du 26 avril 1953 : procès-verbal des opérations de l'assemblée électorale, feuilles de…
+- 1953 : [[1K 346]] Election municipale du 26 avril 1953 : procès-verbal des opérations de l'assemblée électorale, feuilles de…
+- 1953 : [[1K 347]] Elections municipales du 26 avril 1953 : procès-verbal des opérations de l'assemblée électorale, feuilles de…
+- 1953 : [[1K 348]] Elections municipales du 26 avril 1953 : procès-verbal des opérations de l'assemblée électorale, feuilles de…
+- 1953 : [[23Fi 34]] Plan Travaux d'assainissement et de voirie au quartier du Garrigou – Distribution d'eau – Plan d'ensemble
+- 1953 : [[24Fi 70]] Galeries souterraines de la Carrière du Py – Plan des abords
+- 1953 : [[2H 38]] 1953
+- 1953 : [[5E 56]] 1953.
+- 1953-1954 : [[5E 2]] 1953-1954 (maternité, clinique La Corniche, clinique Ste-Thérèse).
+- 1953-1955 : [[1K 49]] Listes électorales.
+- 1953-1956 : [[3D 6]] 1953-1956.
+- 1953-1959 : [[1D 400]] 1953-1959.
+- 1953-1959 : [[1D 575]] 1953-1959 (municipalité Escarguel).
+- 1953-1960 : [[3E 3]] Publications de mariages
+- 1953-1962 : [[2E 26]] Table de naissances.
+- 1953-1962 : [[2E 27]] Table de mariages.
+- 1953-1962 : [[2E 28]] Table de décès.
+- 1953-1997 : [[19J 4]] 14 reproductions photographies noir et blanc + articles de presse saison 1953-1954
+- 1954 : [[18Fi 163]] Plan immeuble appartenant aux héritiers Gévaudan
+- 1954 : [[1D 465]] 1954.
+- 1954 : [[23Fi 31]] Plan Terrain du Souras Haut
+- 1954 : [[2H 39]] 1954
+- 1954 : [[5E 57]] 1954.
+- 1954 : [[5F 2]] Statistiques sur le département de l'Hérault : population, ménages, logements, maisons, sondage, nomenclature des…
+- 1954 : [[5Fi 1]] Photographie noir et blanc sur papier représentant le Phare Saint Louis (1954)
+- 1954 : [[5Fi 2]] Photographie noir et blanc sur papier représentant le Môle de Sète (1954)
+- 1954 : [[5Fi 3]] Photographie noir et blanc sur papier représentant la Montée des Bédouins, Saint-Clair et le Phare Saint Louis (1954)
+- 1954 : [[5Fi 4]] Photographie noir et blanc sur papier représentant Saint-Clair, la Ville, prise de la Darse (1954)
+- 1954-1956 : [[18Fi 162]] Plan propriété M
+- 1954-1956 : [[2K 32]] Demandes d'emploi : divers.
+- 1954-1957 : [[3K 21]] Récompenses honorifiques : remise de la Croix de la Légion d’honneur à Monsieur Francis-Octave Balma par le préfet…
+- 1954-1958 : [[2D 202]] 1er février 1954-20 mai 1958.
+- 1954-1975 : [[2K 3]] Textes législatifs, extraits du Journal Officiel : classement indiciaire, avancement de grade, conseil de discipline…
+- 1954-1980 : [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980)
+- 1955 : [[18Fi 60]] Plan des lieux ancienne école Paul Langevin
+- 1955 : [[1D 466]] 28 janvier, 25 mars, 25 mai, 12 juillet, 27 septembre 1955.
+- 1955 : [[1Fi 296]] 34301
+- 1955 : [[1K 523]] Elections du 17 novembre 1955 : procès-verbaux des opérations électorales, scrutins, listes des allocataires, feuilles…
+- 1955 : [[1K 524]] Elections du 17 novembre 1955 : correspondance, scrutins…
+- 1955 : [[2H 40]] 1955
+- 1955 : [[5E 58]] 1955.
+- 1955-1958 : [[5E 3]] 1955-1958 (maternité, clinique Ste-Thérèse).
+- 1955-1968 : [[2K 110]] Personnel licencié, démissionnaire ou en maladie.
+- 1955-1974 : [[2F 34]] Bulletins d'information et revues (1955-1974).
+- 1956 : [[17Fi 2]] Mer Méditerranée – Côte de France du Cap d'Agde à Palavas abords de Sète – Etang de Thau – Carte relevée en 1895 –…
+- 1956 : [[17Fi 3]] Mer Méditerranée – Côte de France du Cap d'Agde à Palavas abords de Sète – Etang de Thau – Carte relevée en 1895 –…
+- 1956 : [[17Fi 93]] Ministère de la Reconstruction et de l'Urbanisme – Plan topographique régulier – Planche n° 5 – Sète La Gare
+- 1956 : [[17Fi 94]] Ministère de la Reconstruction et de l'Urbanisme – Plan topographique régulier – Planche n° 3 – Sète Le Port
+- 1956 : [[17Fi 95]] Ministère de la Reconstruction et de l'Urbanisme – Plan topographique régulier – Planche n° 4 – Sète La Ville
+- 1956 : [[17Fi 96]] Ville de Sète – Ministère de la Reconstruction et du Logement – Plan topographique régulier – Planche n° 6
+- 1956 : [[17Fi 97]] Ministère de la Reconstruction et du Logement – Plan topographique régulier – Planche n° 9
+- 1956 : [[1D 467]] 1956.
+- 1956 : [[1K 170]] Elections législatives du 2 janvier 1956 : formulaires de demandes et attestations de vote par correspondance ;…
+- 1956 : [[1K 171]] Elections législatives du 2 janvier 1956 : votes par correspondance, matériel électoral nécessaire à l'élection.
+- 1956 : [[24Fi 62]] Plan ancienne propriété Casimir Baby (plan de masse et coupe des abris construits par les troupes d'occupation)
+- 1956 : [[2H 41]] 1956
+- 1956 : [[5E 59]] 1956.
+- 1956-1957 : [[1K 50]] Listes électorales.
+- 1956-1958 : [[1D 89]] 23 janvier 1956-4 juillet 1958.
+- 1956-1959 : [[2K 59]] Concours pour le recrutement d’un commis (1956), trois ouvriers section maçonnerie (1958), deux rédacteurs (1959)…
+- 1956-1974 : [[2K 206]] Notes de service (1956-1974) ; conseil de discipline : affaire G
+- 1957 : [[12J 2]] Manuscrit autographe de Georges Brassens pour la chanson "Les Lilas" (antérieur à 1957)
+- 1957 : [[17Fi 17]] Plan topographique régulier – Tableau d'assemblage 1 et 2
+- 1957 : [[18Fi 10]] Plan Cimetière Marin agrandissement Cimetière C à l'ouest
+- 1957 : [[18Fi 155]] Plan Abattoir
+- 1957 : [[1D 468]] 1957.
+- 1957 : [[23Fi 32]] Plan extrait plan cadastral section B – Acquisition d'une parcelle de terrain appartenant à la Ville – impasse Caron
+- 1957 : [[23Fi 35]] Plan réseau d'eau – Installation d'une nouvelle borne fontaine – Déplacement de celle existante Pont Levis
+- 1957 : [[23Fi 42]] Plan réseau d'eau – Passage de canalisation au nouveau pont de La Peyrade coupe transversale
+- 1957 : [[28Fi 3]] 1 carte de visite Lucien GINTRAND, 10 quai de la Résistance
+- 1957 : [[5E 60]] 1957.
+- 1957-1958 : [[2H 42]] 1957-1958
+- 1957-1958 : [[2K 33]] Demandes d'emploi : divers.
+- 1957-1958 : [[4E 3]] 8 avril 1957-26 septembre 1958
+- 1957-1960 : [[3D 7]] 1957-1960.
+- 1957-1962 : [[2K 60]] Concours pour le recrutement d’un chef jardinier, un professeur de dessin-peinture, des professeurs de musique…
+- 1958 : [[1D 469]] 24 février, 17 mars, 24 avril, 04 juillet, 10 octobre, 24 octobre, 07 novembre, 07 décembre, 22 décembre 1958.
+- 1958 : [[1K 142]] Séance officielle du dimanche 7 décembre 1958 : désignation des délégués et suppléants par le Conseil municipal.
+- 1958 : [[1K 172]] Elections législatives des 23 et 30 novembre 1958 : scrutin récapitulatif général des votes, instructions, circulaires,…
+- 1958 : [[1K 173]] Elections législatives des 23 et 30 novembre 1958 : matériel électoral, procès-verbaux des résultats électoraux et…
+- 1958 : [[1K 51]] Liste électorale.
+- 1958 : [[1K 96]] Référendum du 28 septembre 1958 : votes par correspondance, référendum, bulletins officiels des maires et recueils des…
+- 1958 : [[23Fi 36]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Profil en long
+- 1958 : [[23Fi 37]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Traversée des voies ferrées
+- 1958 : [[23Fi 38]] Plan Alimentation en eau des installations situées le long du CD2 à l'est de la Pointe Courte
+- 1958 : [[23Fi 39]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte
+- 1958 : [[23Fi 40]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Profil en long
+- 1958 : [[5E 61]] 1958.
+- 1958-1959 : [[3K 22]] Récompenses honorifiques.
+- 1958-1960 : [[1D 90]] 4 juillet 1958-20 juin 1960.
+- 1958-1960 : [[2D 203]] 20 mai 1958-15 février 1960.
+- 1958-1960 : [[4E 4]] 29 septembre 1958-11 février 1960
+- 1958-1963 : [[7E 5]] COMMUNICABILITÉ RESTREINTE
+- 1958-1981 : [[1K 142-148]] Elections présidentielles
+- 1958-1986 : [[32J 12]] Élections (voir D11 1929-1949) : 1/ 1958-1985 2/ 1986
+- 1958-1993 : [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,…
+- 1959 : [[17Fi 98]] Plan d'ensemble Clos des Hespérides
+- 1959 : [[1D 470]] 1959.
+- 1959 : [[1K 349]] Elections municipales des 8 et 15 mars 1959 : correspondance, matériel électoral, déclaration de candidature, vote par…
+- 1959 : [[1K 350]] Elections municipales des 8 et 15 mars 1959 : circulaires, matériel électoral, procès-verbal des opérations de…
+- 1959 : [[1K 351]] Elections municipales des 8 et 15 mars 1959 : idem pour les bureaux de vote de 7 à 12.
+- 1959 : [[1K 352]] Elections municipales des 8 et 15 mars 1959 : idem pour les bureaux de vote de 13 à 17.
+- 1959 : [[1K 52]] Liste électorale.
+- 1959 : [[23Fi 41]] Plan Réseau d'eau – Pose de canalisations à la suite de la reconstruction du Pont de La Peyrade
+- 1959 : [[24Fi 71]] Galeries souterraines de la Carrière du Py – Plan
+- 1959 : [[3D 133]] Maire et adjoints.
+- 1959 : [[4E 5]] Registre d'enregistrement des demandes d'actes d'état civil (mars à octobre 1959)
+- 1959 : [[5E 62]] 1959.
+- 1959-1960 : [[2H 43]] 1959-1960
+- 1959-1961 : [[1K 409]] Nomination des différentes commissions municipales et extra-municipales (1959) ; séance officielle du 22 mars 1959 :…
+- 1959-1961 : [[2K 34]] Demandes d'emploi : femmes de service, sténo-dactylos, emplois de bureau…
+- 1959-1961 : [[2K 35]] Demandes d'emploi : manœuvres, ouvriers spécialisés, mécaniciens, gardes et concierges…
+- 1959-1962 : [[1D 576]] 1959-1962 (municipalité Arraut).
+- 1959-1962 : [[5E 4]] 1959-1962 (maternité, clinique Ste-Thérèse).
+- 1959-1963 : [[1D 577]] 1959-1963 (municipalité Arraut).
+- 1959-1964 : [[3D 9]] 1959-1964, minutes de correspondance
+- 1959-1968 : [[3D 133-144]] Administration Arraut : correspondance.
+- 1959-1970 : [[1G 135]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : remembrement.
+- 1959-1975 : [[2K 207]] Ordres et notes de service.
+- 1959-1980 : [[5H 8]] Défense du port contre l'incendie, parcours sportifs… (1959-1963) ; affectation de matériel : tenues de feu, véhicules…
+
+## 1960
+
+- 1960 : [[12J 1]] Manuscrit autographe de Georges Brassens pour la chanson « L’Orage » (c.1960)
+- 1960 : [[17Fi 18]] 17Fi18-1 Plan de Sète – Guide de la Ville
+- 1960 : [[17Fi 19]] Plan de la Ville de Sète – Publitran
+- 1960 : [[17Fi 20]] Plan de la Ville de Sète 49 X 65,5Papier Recto Verso – Une carte de Prisunic
+- 1960 : [[18Fi 133]] Plan Caserne Vauban
+- 1960 : [[18Fi 134]] Plan Petit Atlas des Bâtiments Militaires Caserne d'Infanterie
+- 1960 : [[18Fi 52]] Plan Immeuble des Dominicaines – Centre d'apprentissage de jeunes filles – 1er étage
+- 1960 : [[18Fi 53]] Plan Immeuble des Dominicaines – Centre d'apprentissage de jeunes filles – Rez de chaussée
+- 1960 : [[1D 274]] Mardi 23 février, vendredi 26 février, lundi 28 mars, mercredi 18 mai, lundi 20 juin, mardi 12 juillet, mardi 02 août,…
+- 1960 : [[1D 471]] 1960.
+- 1960 : [[23Fi 43]] Plan réseau d'eau – Passage de canalisation au nouveau pont de La Peyrade coupe transversale
+- 1960 : [[23Fi 44]] Plan établissement de canalisations pour alimentation d'eau – Zone Corniche et Barrou – Profil long
+- 1960 : [[23Fi 45]] Plan établissement de canalisations pour alimentation d'eau – Zone Corniche et Barrou
+- 1960 : [[23Fi 46]] Plan topographique Chemin du Phare
+- 1960 : [[25Fi 1]] 25Fi1-1 Photo aérienne Ville de Sète (manque Centre Ville et St Clair)
+- 1960 : [[26Fi 3]] Photographie Théâtre de la Mer
+- 1960 : [[27Fi 3]] Photographie Le Mariage de Figaro
+- 1960 : [[3D 134]] Maire et adjoints.
+- 1960 : [[5E 63]] 1960.
+- 1960-1962 : [[1D 91]] 20 juin 1960-22 mars 1962.
+- 1960-1962 : [[3K 23]] Récompenses honorifiques.
+- 1960-1964 : [[3D 8]] 1960-1964.
+- 1960-1965 : [[5E 105]] 1960-1965.
+- 1960-1967 : [[1D 401]] 1960-1967.
+- 1960-1967 : [[2D 31]] 16 mai 1960-5 septembre 1967.
+- 1960-1967 : [[2K 130]] Tableaux des effectifs, état nominatif, commission paritaire, avancement…
+- 1960-1971 : [[3K 5]] Jumelage Sète/West-Hartlepool : correspondance, presse… (1960-1962, 1969-1971) ; délégation West-Hartlepool pour la…
+- 1960-1972 : [[2F 36]] Dossiers divers (1960-1972).
+- 1960-1973 : [[3K 4]] Jumelage Sète/Rostov-sur-Don : correspondance, séjours, notes, divers (1960-1969) ; délégation soviétique pour la fête…
+- 1960-1982 : [[1D 274-295]] Procès-verbaux du Conseil municipal.
+- 1961 : [[18Fi 161]] Plan SARL Warnery et Cie négociant en vins 13 quai Aspirant Herber
+- 1961 : [[1D 472]] 13 février, 10 mars, 17 avril, 24 avril, 30 juin, 10 août, 25 septembre, 19 octobre, 8 novembre, 27 décembre 1961.
+- 1961 : [[1K 250]] Elections cantonales des 4 et 11 juin 1961 : circulaires, matériel électoral, volets de vote par procuration, formule…
+- 1961 : [[1K 251]] Elections cantonales des 4 et 11 juin 1961 : personnel des bureaux de vote, scrutin du 1er et 2ème tours, circulaires…
+- 1961 : [[1K 252]] Elections cantonales des 4 et 11 juin 1961 : circulaires électorales, 2 procès-verbaux des opérations de votes et 2…
+- 1961 : [[1K 97]] Référendum du 8 janvier 1961 : correspondance officielle, matériel électoral, procès-verbal des opérations de votes et…
+- 1961 : [[2H 44]] 1961
+- 1961 : [[3D 135]] Maire et adjoints.
+- 1961 : [[5E 64]] 1961.
+- 1961-1965 : [[3E 6]] 1961-1965
+- 1961-1967 : [[2K 220]] Bulletins des employés malades.
+- 1961-1968 : [[7F 6]] 1961-1968.
+- 1961-1969 : [[33J 14]] Saint-Louis 1961-1969 : programmes, copies de coupures de presse, journaux.
+- 1961-1969 : [[7E 8]] Mentions de jugements et rectifications
+- 1961-1972 : [[3K 6]] Union internationale des Villes et Pouvoirs Locaux : documentation, correspondance… ; jumelages et rencontres…
+- 1961-1973 : [[7F 6-7]] Extraits des délibérations municipales concernant l'emploi.
+- 1961-1982 : [[2K 186]] Dossiers de carrière : chauffeurs, collecteurs, fossoyeurs… (1961-1973, 1976-1982)
+- 1962 : [[17Fi 21]] Mer Méditerranée – Côte de France – Port de Sète – Service hydrographique de la Marine
+- 1962 : [[18Fi 183]] Plan projet de construction atelier et aménagement magasin pour le Service des Eaux ancien garage Janicot, impasse…
+- 1962 : [[1D 275]] Vendredi 26 janvier, mercredi 07 février, jeudi 22 mars, mercredi 09 mai, mercredi 06 juin, jeudi 05 juillet, vendredi…
+- 1962 : [[1D 473]] 1962.
+- 1962 : [[1F 62]] Recensement de la population : bordereaux de district, imprimés, agents recenseurs, plans, arrêtés, correspondance.
+- 1962 : [[1K 174]] Elections législatives des 18 et 25 novembre 1962 : feuilles de dépouillement, matériel électoral, récapitulatif…
+- 1962 : [[1K 525]] Elections du 13 décembre 1962 : procès-verbaux des opérations électorales, correspondance, instructions…
+- 1962 : [[1K 53]] Liste électorale.
+- 1962 : [[1K 98]] Référendum du 8 avril 1962 : correspondance officielle, matériel électoral ; procès-verbal des opérations de votes et…
+- 1962 : [[1K 99]] Référendums des 8 avril et 28 octobre 1962 : circulaires administratives et matériel électoral, procès-verbaux des…
+- 1962 : [[2H 45]] 1962
+- 1962 : [[3D 136]] Maire.
+- 1962 : [[3D 137]] Adjoints.
+- 1962 : [[5E 65]] 1962.
+- 1962-1963 : [[1D 92]] 22 mars 1962-16 octobre 1963.
+- 1962-1963 : [[3D 145]] Correspondance entre le Maire et le préfet (1962-1963) ; visite de M
+- 1962-1964 : [[2F 31]] Relations commerciales avec l’Algérie : correspondance, états des principales marchandises importées d’Algérie,…
+- 1962-1964 : [[2K 36]] Demandes d'emploi : agents principaux, rédacteurs, chauffeurs, agents 1962-1964 techniques…
+- 1962-1965 : [[2K 111]] Reclassement des rapatriés d’Algérie.
+- 1962-1965 : [[2K 37]] Demandes d'emploi : emplois de bureau, femmes de service école maternelle…
+- 1962-1965 : [[2K 38]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, divers…
+- 1962-1965 : [[2K 39]] Demandes d'emploi : mécaniciens, ouvriers spécialisés, manœuvres, conducteurs auto, bureaux…
+- 1962-1972 : [[6H 75]] Guerre d'Algérie, 1954-1962
+- 1962-1975 : [[2K 151]] Personnel communal : classements indiciaires, correspondance, tableaux des effectifs…
+- 1962-1975 : [[5E 107]] Statistiques diverses sur l'état civil de la ville de Sète.
+- 1962-1999 : [[6J 10]] 1 chemise : Brouillon Sète, un port non autonome, exposé fait le 16 décembre 1983 par les Professeurs M
+- 1963 : [[17Fi 103]] Plan – Eau potable – Quartier rue de la Liberté
+- 1963 : [[1D 276]] Lundi 28 janvier, mercredi 20 février, dimanche 31 mars, mercredi 10 avril, lundi 06 mai, mercredi 22 mai, mercredi 12…
+- 1963 : [[1D 474]] 1963 (1er semestre).
+- 1963 : [[1D 475]] 1963 (2ème semestre).
+- 1963 : [[2H 46]] 1963
+- 1963 : [[2K 61]] Concours pour le recrutement de professeurs de musique…
+- 1963 : [[3D 138]] Maire et adjoints.
+- 1963 : [[5E 66]] 1963.
+- 1963-1965 : [[1D 578]] 1963-5 mars 1965.
+- 1963-1965 : [[1D 93]] 16 octobre 1963-5 mars 1965.
+- 1963-1965 : [[2K 221]] Bulletins des employés malades.
+- 1963-1965 : [[3D 107]] Mémento municipal "Orgeco".
+- 1963-1965 : [[3D 139]] Maire.
+- 1963-1965 : [[3K 24]] Récompenses honorifiques et promotions (médaille d’honneur du travail).
+- 1963-1967 : [[2K 112]] Nominations et divers
+- 1963-1973 : [[32J 22]] Budget de la ville primitif 1970 et supplémentaire 1971
+- 1963-1980 : [[16J 5]] Georges Brassens, préparation de chansons : deux textes remis par Pierre Onténiente, alias Gibraltar, à André Tillieu…
+- 1963-1980 : [[1G 261]] Impôts fonciers.
+- 1963-1993 : [[33J 66]] Saint-Louis : journaux, coupures de presse et autres, 1980, 1982, 1993
+- 1963-1998 : [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995
+- 1964 : [[18Fi 118]] Plan Halles Centrales
+- 1964 : [[18Fi 185]] Plan extension d'un Réseau d'eau potable CD 2 – Zone Industrielle des Eaux Blanches
+- 1964 : [[1D 277]] Mercredi 14 février, mercredi 11 mars, mercredi 08 avril, vendredi 22 mai, vendredi 26 juin, mercredi 12 août, mercredi…
+- 1964 : [[1D 476]] 14 février, 11 mars, 08 avril, 22 mai, 26 juin 1964.
+- 1964 : [[1D 477]] 1964 (2ème semestre).
+- 1964 : [[2H 47]] 1964
+- 1964 : [[5E 5]] 1964 (clinique St-Clair, clinique Ste-Thérèse).
+- 1964 : [[5E 67]] 1964.
+- 1964-1965 : [[1K 410]] Election du maire et des adjoints, séance officielle du 21 mars 1965 : plaintes à propos de l'élection de 1965, tableau…
+- 1964-1966 : [[3D 10]] 1964-1966.
+- 1964-1966 : [[3D 140]] Maire.
+- 1964-1966 : [[3D 143]] Adjoints et conseillers municipaux délégués.
+- 1964-1966 : [[7E 6]] COMMUNICABILITÉ RESTREINTE
+- 1964-1969 : [[3D 146]] Invitations à Monsieur le Maire
+- 1964-1970 : [[1D 645]] 1964-1970.
+- 1965 : [[16J 3]] Georges Brassens, préparation du 8e album : ensemble de textes de chansons confié à André Tillieu le 7 mai 1972 (20…
+- 1965 : [[1D 278]] Mercredi 10 février, vendredi 05 mars, dimanche 21 mars, mercredi 31 mars, vendredi 23 avril, lundi 14 juin, mardi 10…
+- 1965 : [[1D 478]] 1965 (1er semestre).
+- 1965 : [[1D 479]] 1965 (2ème semestre).
+- 1965 : [[1K 143]] Elections présidentielles de 1965 : pièces administratives déposées dans les 17 bureaux de votes ; courrier…
+- 1965 : [[1K 144]] Elections présidentielles de 1965 : courrier administratif et procès-verbaux des différents bureaux de vote…
+- 1965 : [[1K 145]] Elections présidentielles de 1965 : bordereaux des bulletins de vote par correspondance pour les 17 bureaux de vote…
+- 1965 : [[1K 353]] Elections municipales des 14 et 21 février 1965 : arrêtés et circulaires, correspondance administrative, délégués des…
+- 1965 : [[1K 354]] Elections municipales des 14 et 21 mars 1965 : demandes et attestations de votes par correspondance.
+- 1965 : [[1K 54]] Liste électorale.
+- 1965 : [[23Fi 47]] Plan Réseau d'eau potable – Création d'un réseau moyen service – 1ère phase des travaux – Modifications apportées au Bd…
+- 1965 : [[23Fi 61]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P1
+- 1965 : [[23Fi 62]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Secteur mixte urbain et touristique n° PC1
+- 1965 : [[23Fi 63]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P2
+- 1965 : [[2H 48]] 1965
+- 1965 : [[2K 62]] Concours pour l'emploi de commis, d’un professeur d’art dramatique…
+- 1965 : [[5E 6]] 1965 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1965 : [[5E 68]] 1965.
+- 1965-1966 : [[1D 94]] 5 mars 1965-14 juin 1966.
+- 1965-1968 : [[1D 579]] 1965-14 février 1968.
+- 1965-1975 : [[5E 24]] Bulletins de constatations de mort-nés
+- 1965-1977 : [[1K 411]] Commission extra-municipale (1965-1969) ; élection d'un membre du Conseil municipal en remplacement d'un conseiller…
+- 1965-1978 : [[3D 12]] 1965-1969, 1971-1978.
+- 1965-1980 : [[2K 222]] Congés, commission de réforme
+- 1966 : [[12J 3]] Manuscrit autographe de Georges Brassens pour la chanson "Les Quatre bacheliers" (c.1966)
+- 1966 : [[1D 279]] Mercredi 19 janvier, jeudi 17 février, jeudi 03 mars, mercredi 23 mars, jeudi 12 mai, mardi 14 juin, mardi 21 juin,…
+- 1966 : [[1D 480]] 19 janvier, 17 février, 03 mars, 23 mars, 12 mai, 14 juin, 21 juin 1966.
+- 1966 : [[1D 481]] 17 août, 19 octobre, 7 novembre, 18 novembre 1966.
+- 1966 : [[23Fi 65]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Service Sémaphorique n° P3
+- 1966 : [[2H 49]] 1966
+- 1966 : [[5E 69]] 1966 (1er semestre).
+- 1966 : [[5E 7]] 1966 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1966 : [[5E 70]] 1966 (2ème semestre).
+- 1966-1967 : [[1D 95]] 11 juin 1966-29 novembre 1967.
+- 1966-1967 : [[2K 63]] Concours pour le recrutement de sténodactylos, d’agents de bureau, d’ouvriers spécialisés…
+- 1966-1967 : [[3D 141]] Maire.
+- 1966-1969 : [[5E 106]] 1966-1967, 1969.
+- 1966-1974 : [[7F 4]] Contrats d'apprentissage (résiliés) (1966-1969) ; contrats d’apprentissage (1967-1974).
+- 1966-1975 : [[3E 7]] Déclarations de régimes matrimoniaux
+- 1966-2000 : [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,…
+- 1967 : [[1D 280]] Vendredi 13 janvier, vendredi 14 avril, vendredi 05 mai, mercredi 21 juin, jeudi 14 septembre, vendredi 06 octobre,…
+- 1967 : [[1D 482]] 13 janvier, 14 avril, 05 mai, 21 juin, 14 septembre, 06 octobre, 20 octobre, 29 novembre 1967.
+- 1967 : [[1K 175]] Elections législatives des 5 et 12 mars 1967 : correspondance électorale, bordereaux d'envoi de procurations, pièces…
+- 1967 : [[1K 253]] Elections cantonales des 24 septembre et 1er octobre 1967 : correspondance administrative, feuilles de dépouillement et…
+- 1967 : [[1K 254]] Elections cantonales des 24 septembre et 1 octobre 1967 : pièces déposées sur le dossier des 17 bureaux de vote,…
+- 1967 : [[1K 55]] Liste électorale.
+- 1967 : [[23Fi 60]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P1
+- 1967 : [[23Fi 64]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P2
+- 1967 : [[2H 50]] 1967
+- 1967 : [[3D 142]] Député-Maire.
+- 1967 : [[5E 71]] 1967 (1er semestre).
+- 1967 : [[5E 72]] 1967 (2ème semestre).
+- 1967-1968 : [[1D 96]] 9 janvier 1967-10 décembre 1968.
+- 1967-1968 : [[27Fi 2]] Equipe de Football FC SETE
+- 1967-1969 : [[3D 11]] 1967-1969.
+- 1967-1969 : [[7E 7]] 1967-1969 (dont contentieux) COMMUNICABILITÉ RESTREINTE
+- 1967-1971 : [[3D 144]] Adjoints et conseillers municipaux délégués.
+- 1967-1971 : [[5E 8]] 1967, 1967-1971 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+- 1967-1971 : [[7E 9]] Listes au Juge d'Instance et au Procureur de la République pour reconnaissance
+- 1968 : [[18Fi 174]] Plan d'ensemble Poste de Sapeurs Pompiers rez de chaussée 3 rue de la Liberté – 28 rue Montmorency
+- 1968 : [[18Fi 179]] Plan logement du chef du Garage Municipal 28 rue Montmorency
+- 1968 : [[1D 281]] Mardi 9 janvier, mercredi 14 février, mercredi 21 février, lundi 25 mars, vendredi 03 mai, mardi 09 juillet, lundi 22…
+- 1968 : [[1D 483]] 1968.
+- 1968 : [[1F 63]] Recensement de la population : bulletins individuels, prises en charge, annulations, manuels d'instructions…
+- 1968 : [[1F 64]] Recensement de la population : correspondance, renseignements, instructions, population légale de l'Hérault, plans…
+- 1968 : [[1K 176]] Elections législatives des 23 et 30 juin 1968 : correspondance administrative, matériel électoral, professions de foi…
+- 1968 : [[23Fi 52]] Plan quartier des métairies métré pour pose de Bordure de trottoirs – Voie de 12 et 16 mètres
+- 1968 : [[2F 32]] Union des commerçants, industriels et artisans P.M.E, assemblée générale de la section P.M.E du canton de Sète…
+- 1968 : [[5E 73]] 1968 (1er semestre).
+- 1968 : [[5E 74]] 1968 (2ème semestre).
+- 1968 : [[5E 9]] 1968 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1968-1969 : [[33J 26]] Tournois de joutes saisons 1968-1969 : retranscriptions articles de presse, coupures de presse collées sur cahier n° 1
+- 1968-1971 : [[1D 580]] 1968-1971.
+- 1968-1971 : [[1D 581]] 1968-1971.
+- 1968-1971 : [[1K 480]] Listes électorales des chefs d’entreprise, radiations, correspondance…
+- 1968-1972 : [[2K 223]] Congés (1 répertoire) ; congés-maladie (1 répertoire).
+- 1968-1973 : [[7F 7]] 1968-1973 : documents complémentaires.
+- 1968-1975 : [[1D 402]] 1968-1975.
+- 1968-2000 : [[33J 10]] Programmes tournois sociétés de joutes : Jeune Lance Sétoise, 1968, 1971, 1973-1976, 1980-1986, 1987, 1989, 1992, 1995,…
+- 1969 : [[12J 4]] Manuscrit autographe de Georges Brassens pour la chanson "Jean rentre au village" (antérieur à 1969).
+- 1969 : [[12J 5]] Manuscrits autographes de Georges Brassens pour la chansons "La Religieuse", travail préparatoire (c
+- 1969 : [[16J 2]] Georges Brassens, préparation du 10e album : ensemble de textes de chansons confié à André Tillieu le 22 mai 1971 (25…
+- 1969 : [[17Fi 100]] Orthophotoplan hypsométrique type 1969 feuille 2 – Ministère de l'Equipement et du Logement
+- 1969 : [[17Fi 101]] Orthophotoplan hypsométrique type 1969 feuille 3 – Ministère de l'Equipement et du Logement
+- 1969 : [[17Fi 102]] Orthophotoplan hypsométrique type 1969 feuille 4 – Ministère de l'Equipement et du Logement
+- 1969 : [[17Fi 99]] Orthophotoplan hypsométrique type 1969 feuille 1 – Ministère de l'Equipement et du Logement
+- 1969 : [[18Fi 156]] Plan Abattoir Municipal route de Montpellier
+- 1969 : [[1D 282]] Mardi 14 janvier, vendredi 14 mars, vendredi 11 avril, lundi 21 avril, mardi 01 juillet, vendredi 19 septembre,…
+- 1969 : [[1K 100]] Référendum du 27 avril 1969 : circulaires administratives et matériel électoral, procès-verbal général et…
+- 1969 : [[1K 146]] Elections présidentielles de 1969 : circulaires et matériel électoral ; procès-verbal récapitulatif et feuilles de…
+- 1969 : [[1K 147]] Elections présidentielles de 1969 : matériel électoral, notes aux présidents des bureaux de vote pour les 17 bureaux de…
+- 1969 : [[23Fi 48]] Plan extension du Réseau d'eau potable – Quartier Haut de la Ville – Plan de détail
+- 1969 : [[2K 64]] Concours pour le recrutement d’un rédacteur, d’un professeur de piano…
+- 1969 : [[5E 10]] 1969 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1969 : [[5E 75]] 1969 (1er semestre).
+- 1969 : [[5E 76]] 1969 (2ème semestre).
+- 1969-1971 : [[2K 131]] Promotions, tableaux des effectifs…
+- 1969-1972 : [[1D 97]] 14 janvier 1969-14 décembre 1972.
+- 1969-1973 : [[7F 5]] Contrats d'apprentissage.
+- 1969-1975 : [[7E 11]] Jugements de divorces, séparations de corps, adoptions (1973-1974) ; répertoire civil : rectifications (1969-1975)
+
+## 1970
+
+- 1970 : [[1D 283]] Vendredi 16 janvier, jeudi 05 février, lundi 09 mars, lundi 20 avril, mercredi 29 avril, mardi 02 juin, vendredi 19…
+- 1970 : [[1G 57]] Cadastre rénové
+- 1970 : [[5E 11]] 1970 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1970 : [[5E 77]] 1970 (1er semestre).
+- 1970 : [[5E 78]] 1970 (2ème semestre).
+- 1970-1971 : [[2H 51]] 1970-1971
+- 1970-1972 : [[7E 10]] Jugements de divorces, séparations de corps, adoptions, rectifications d'actes
+- 1970-1973 : [[1K 56]] Listes électorales.
+- 1970-1974 : [[2F 33]] A.P.R.I.L (Association Promotion Industrielle du Languedoc-Roussillon).
+- 1970-1979 : [[33J 15]] Saint-Louis 1970-1979 : programmes, copies de coupures de presse, journaux, photos et négatifs.
+- 1970-1982 : [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au…
+- 1970-1989 : [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie)
+- 1970-1993 : [[14J 14]] Programmes et catalogues d'expositions : Programme Théâtre municipal de Sète janvier – juin 1982 Association pour un…
+- 1970-2000 : [[33J 3]] Programme de la Saint-Louis 1970-1986, 1993-2000
+- 1971 : [[1D 284]] Mercredi 13 janvier, jeudi 25 février, vendredi 02 avril, vendredi 07 mai, jeudi 17 juin, lundi 05 juillet, vendredi 06…
+- 1971 : [[1D 484]] 1971.
+- 1971 : [[1K 355]] Elections municipales de 1971 : dossier de presse.
+- 1971 : [[23Fi 24]] Plan Cadastral section AC
+- 1971 : [[23Fi 25]] Plan Cadastral section AD
+- 1971 : [[23Fi 26]] Plan Cadastral section AE
+- 1971 : [[23Fi 27]] Plan Cadastral section AI
+- 1971 : [[23Fi 28]] Plan Cadastral section AH
+- 1971 : [[33J 28]] Tournois de joutes saisons 1971 : coupures de presse collées sur cahiers n° 3 et 4.
+- 1971 : [[5E 12]] 1971 (clinique St-Clair).
+- 1971 : [[5E 13]] 1971 (clinique Ste-Thérèse, Nid St-Louis).
+- 1971 : [[5E 79]] 1971 (1er semestre).
+- 1971 : [[5E 80]] 1971 (2ème semestre).
+- 1971-1972 : [[2D 32]] 1er septembre 1971-20 décembre 1972.
+- 1971-1972 : [[2K 65]] Concours pour le recrutement de rédacteurs, de sténodactylos…
+- 1971-1972 : [[2K 66]] Concours pour le recrutement d’un bibliothécaire 2ème catégorie, d’un directeur du Conservatoire, de rédacteurs, de…
+- 1971-1973 : [[1G 136]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : rural.
+- 1971-1973 : [[1G 58-134]] Etats de sections
+- 1971-1973 : [[1K 412]] Election du maire et des adjoints : démissions, délégation aux fonctions d’officier d’Etat civil, presse,…
+- 1971-1978 : [[1G 215-216]] Registre des états de sections des propriétés non bâties.
+- 1971-1979 : [[2K 113]] Auxiliaires remerciés (1971-1973) ; titularisation du personnel stagiaire (1972-1979).
+- 1971-1981 : [[1D 515]] 1971-1981.
+- 1971-1982 : [[1D 106]] Conseil municipal : commission des finances ; commission paritaire ; du personnel communal ; des Travaux Publics ;…
+- 1971-1982 : [[1D 515-516]] Comptes rendus du bureau municipal.
+- 1971-1995 : [[32J 45]] F
+- 1972 : [[18Fi 158]] Avant Projet Plan Gare Routière – Plan de masse
+- 1972 : [[1D 285]] Vendredi 18 février, vendredi 17 mars, vendredi 05 mai, mercredi 17 mai, vendredi 09 juin, mercredi 13 septembre,…
+- 1972 : [[1Fi 297]] 34-SE-8-SÈTE(Hérault) Port de Mer et ses Plages
+- 1972 : [[26J 1]] 10 photographies aériennes en noir et blanc de l’étang de Thau et des parcs à huîtres, prises entre le 28 février et le…
+- 1972 : [[2F 37]] Comité régional d'expansion économique Languedoc-Roussillon– Cévennes (le Grand Delta) et industrialisation de la…
+- 1972 : [[2H 52]] 1972
+- 1972 : [[33J 29]] Tournois de joutes saisons 1972 : coupures de presse collées sur cahier n° 5 et 6.
+- 1972 : [[5E 14]] 1972 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1972 : [[5E 81]] 1972 (1er semestre).
+- 1972 : [[5E 82]] 1972 (2ème semestre).
+- 1972-1975 : [[3D 157]] 1972-1975.
+- 1972-1979 : [[3D 157-162]] Correspondance du Maire.
+- 1972-1982 : [[7E 14]] Reconnaissances : Juges d'Instance, reconnaissances, reconnaissances antérieures à la naissance
+- 1972-1992 : [[32J 8]] Le musée Paul Valéry, Espace Brassens: Catalogue musée municipal par la Commission fondatrice et Toussaint Roussy…
+- 1972-1995 : [[32J 11]] Archéologie et préhistoire : - La voie Domitienne : Coupures de presse (1984-1989)
+- 1973 : [[18Fi 157]] Plan aménagement de l'ancien Abattoir – Installation d'une Gare Routière – Déplacement du Marché aux Primeurs
+- 1973 : [[1D 286]] Mardi 30 janvier, mardi 13 février, vendredi 06 avril, mercredi 25 avril, vendredi 06 juillet, lundi 20 août, mardi 02…
+- 1973 : [[1Fi 294]] SÈTE (Hérault)-Vue générale-Le Quai Pasteur et le Mont St Clair-Les Joutes-La Corniche-La Plage du Lazaret
+- 1973 : [[1K 177]] Elections législatives de 1973 : dossier du secrétariat général de la mairie, revue de presse pour chacun des candidats…
+- 1973 : [[1K 255]] Elections cantonales des 23 et 30 septembre 1973 : instructions, commission de propagande, déclarations de candidature,…
+- 1973 : [[2H 53]] 1973
+- 1973 : [[2K 67]] Concours pour le recrutement d’un surveillant de travaux, d’adjoints techniques…
+- 1973 : [[2K 68]] Concours pour le recrutement d'un bibliothécaire, d’un sous-bibliothécaire.
+- 1973 : [[33J 30]] Tournois de joutes saisons 1973 : coupures de presse collées sur cahier n° 7 et 8.
+- 1973 : [[3D 96]] Décret du Ministère de l'Intérieur (n°73.722) paru au journal officiel du 23 juillet 1973, divisant Sète en deux…
+- 1973 : [[5E 15]] 1973 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1973 : [[5E 83]] 1973 (1er semestre).
+- 1973 : [[5E 84]] 1973 (2ème semestre).
+- 1973-1974 : [[2K 69]] Concours pour le recrutement de rédacteurs, de sténodactylos.
+- 1973-1977 : [[1D 98]] 30 janvier 1973-28 décembre 1977.
+- 1973-1977 : [[3D 158]] 1973-1977.
+- 1973-1997 : [[33J 70]] Programme Tricentenaire de la Ville de Sète et foire d’exposition 1973
+- 1974 : [[1D 287]] Vendredi 25 janvier, mardi 19 février, mardi 16 avril, vendredi 07 juin, lundi 16 septembre, vendredi 18 octobre, mardi…
+- 1974 : [[1K 57-59]] Listes électorales
+- 1974 : [[23Fi 53]] Plan propriété communale avant projet aménagement Centre d'Accueil quai des Moulins
+- 1974 : [[2H 54]] 1974
+- 1974 : [[2K 70]] Concours pour le recrutement de rédacteurs, de sténodactylos.
+- 1974 : [[2K 71]] Concours pour le recrutement de rédacteurs, de sténodactylos.
+- 1974 : [[32J 35]] 1/ J.-C
+- 1974 : [[33J 31]] Tournois de joutes saisons 1974 : coupures de presse collées sur cahier n° 9 et 10.
+- 1974 : [[5E 16]] 1974 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- 1974 : [[5E 85]] 1974 (1er semestre).
+- 1974 : [[5E 86]] 1974 (2ème semestre).
+- 1974-1975 : [[2K 224]] Bulletins des employés malades, accidents du travail.
+- 1974-1979 : [[2K 114]] Mouvement du personnel communal (1974-1979) ; état du personnel communal : cantines, écoles primaires et maternelles,…
+- 1974-1999 : [[32J 13]] Famille DOUMET : historique par LANNEAU, arbre généalogique, plaquette sur l’arboretum de Balaine (Doumet – Adanson…
+- 1974-2000 : [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d
+- 1975 : [[17Fi 22]] Plan de la Ville de Sète – Office du Tourisme
+- 1975 : [[1D 288]] Mardi 18 mars, mercredi 16 avril, mercredi 30 avril, mardi 27 mai, mardi 07 octobre, lundi 17 novembre, lundi 29…
+- 1975 : [[1F 65-68]] Recensement de la population.
+- 1975 : [[1F 69]] Recensement de la population : étude sur la répartition de la population de la ville de Sète, dépouillement au 1/5 (au…
+- 1975 : [[1G 137]] Propriétés bâties, début à B 679 (1975).
+- 1975 : [[1G 138]] Propriétés bâties, B 682 à L 196 (1975).
+- 1975 : [[1G 139]] Propriétés bâties, L 200 à Z 23 (1975).
+- 1975 : [[1G 140]] Propriétés non bâties, (1975).
+- 1975 : [[2H 55]] 1975
+- 1975 : [[2K 163]] Fiches de notation du personnel communal.
+- 1975 : [[33J 32]] Tournois de joutes saisons 1975 : coupures de presse collées sur cahier n° 11.
+- 1975 : [[5E 17]] 1975 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+- 1975 : [[5E 87]] 1975 (1er semestre) (et consulats).
+- 1975 : [[5E 88]] 1975 (2ème semestre) (et médaillés militaires).
+- 1975-1976 : [[2D 39]] 4 novembre 1975-1 décembre 1976.
+- 1975-1976 : [[7E 12]] Jugements de divorces, séparations de corps et de biens, légitimations, actes provisoires, adoptions, pupilles de la…
+- 1975-1979 : [[1G 137-179]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : feuillets annulés.
+- 1975-1981 : [[7E 13]] Annulations de mariages
+- 1975-1982 : [[2D 39-49]] Registres des arrêtés municipaux
+- 1976 : [[1D 289]] Vendredi 13 février, mercredi 03 mars, vendredi 26 mars, mercredi 21 avril, jeudi 01 juillet, jeudi 14 octobre,…
+- 1976 : [[1G 141]] Propriétés bâties et non bâties, + 2 à A 798 (1976).
+- 1976 : [[1G 142]] Propriétés bâties, B 5 à B 1111 (1976).
+- 1976 : [[1G 143]] Propriétés bâties, C 3 à C 1136 (1976).
+- 1976 : [[1G 144]] Propriétés bâties, D 5 à G 181 (1976).
+- 1976 : [[1G 145]] Propriétés bâties, G 183 à L 589 (1976).
+- 1976 : [[1G 146]] Propriétés bâties, M 5 à P 705 (1976).
+- 1976 : [[1G 147]] Propriétés bâties, Q 1 à Z (1976).
+- 1976 : [[1K 256]] Elections cantonales des 7 et 14 mars 1976 : procès-verbal général des votes, procès-verbal des opérations de vote et…
+- 1976 : [[2K 164]] Fiches de notation du personnel communal.
+- 1976 : [[2K 72]] Concours pour le recrutement d’un dessinateur, d’un auxiliaire de bureau…
+- 1976 : [[2K 73]] Concours pour le recrutement d’un auxiliaire de bureau, d’un ouvrier horticole, d’un mécanicien diéseliste ; stages…
+- 1976 : [[32J 30]] COLBERT Canal du Midi et Beaucaire 1789 : documents, copies
+- 1976 : [[3D 159]] 1976.
+- 1976-1978 : [[1K 60-64]] Listes générales
+- 1976-1978 : [[2D 40]] 8 décembre 1976-26 janvier 1978.
+- 1976-1979 : [[34J 4]] Albums de coupures de presse et divers : - 2 albums de coupures de presse, photos, courriers pour le livre « Paix des…
+- 1976-1982 : [[1D 403]] 1976-1982.
+- 1977 : [[17Fi 104]] Plan Camping Municipal des Quilles
+- 1977 : [[17Fi 4]] Carte Côtes de France de Sète à Marseille
+- 1977 : [[18Fi 189]] Plan de situation et plan d'ensemble du projet d'aménagement de courts de tennis au Stade Barrat
+- 1977 : [[1D 290]] Vendredi 07 janvier, jeudi 15 janvier, jeudi 20 janvier, jeudi 10 février, samedi 19 mars, jeudi 24 mars, jeudi 14…
+- 1977 : [[1G 148]] Propriétés bâties, A à B 484 (1977).
+- 1977 : [[1G 149]] Propriétés bâties, B 485 à C 299 (1977).
+- 1977 : [[1G 150]] Propriétés bâties, C 301 à C 1340 (1977).
+- 1977 : [[1G 151]] Propriétés bâties, D 1 à D 804 (1977).
+- 1977 : [[1G 152]] Propriétés bâties, E 9 à G 487 (1977).
+- 1977 : [[1G 153]] Propriétés bâties, G 500 à L 294 (1977).
+- 1977 : [[1G 154]] Propriétés bâties, L 302 à M 298 (1977).
+- 1977 : [[1G 155]] Propriétés bâties, M 300 à M 989 (1977).
+- 1977 : [[1G 156]] Propriétés bâties, N 4 à P 697 (1977).
+- 1977 : [[1G 157]] Propriétés bâties, P 703 à R 848 (1977).
+- 1977 : [[1G 158]] Propriétés bâties, S 1 à S 591 (1977).
+- 1977 : [[1G 159]] Propriétés bâties, S 607 à Z 21 (1977).
+- 1977 : [[1G 160]] Propriétés bâties, + à * (1977).
+- 1977 : [[1K 356]] Elections municipales du 13 mars 1977 : procès-verbal de recensement des votes fait au bureau centralisateur de la…
+- 1977 : [[1K 357]] Elections municipales du 13 mars 1977 : courrier, organisation des élections, commission de propagande, inscription par…
+- 1977 : [[2K 165]] Fiches de notation du personnel communal
+- 1977 : [[2K 74]] Concours pour le recrutement de deux aides ouvriers professionnels, d’un employé de bibliothèque… COMMUNICABILITÉ…
+- 1977 : [[2K 75]] Concours pour le recrutement d’un ouvrier professionnel électro-mécanicien, de quatre ouvriers professionnels…
+- 1977 : [[33J 33]] Tournois de joutes saisons 1977 : coupures de presse collées sur cahier n° 12.
+- 1977 : [[3D 160]] 1977.
+- 1977-1978 : [[3D 163]] Intervention du Maire au Conseil général
+- 1977-1981 : [[1G 235]] Réforme de la fiscalité.
+- 1977-1982 : [[1D 516]] 1977-1982.
+- 1978 : [[16J 4]] Georges Brassens, préparation de l'album Jazz : ensemble de textes pour la chanson "Elégie pour un rat de cave" remis à…
+- 1978 : [[17Fi 105]] Plan de situation Parc Zoologique au Pont Levis
+- 1978 : [[17Fi 5]] Carte Méditerranéenne Service de La Marine édition n° 3
+- 1978 : [[1D 291]] Mercredi 18 janvier, mercredi 15 février, mardi 09 mai, vendredi 19 mai, mardi 04 juillet, mercredi 02 août, mardi 12…
+- 1978 : [[1G 161]] Propriétés bâties et non bâties, A 14 à B 597 (1978).
+- 1978 : [[1G 162]] Propriétés bâties et non bâties, B 607 à C 799 (1978).
+- 1978 : [[1G 163]] Propriétés bâties et non bâties, C 802 à D (1978).
+- 1978 : [[1G 164]] Propriétés bâties et non bâties, E à G (1978).
+- 1978 : [[1G 165]] Propriétés bâties et non bâties, H à L (1978).
+- 1978 : [[1G 166]] Propriétés bâties et non bâties, M à O (1978).
+- 1978 : [[1G 167]] Propriétés bâties et non bâties, P 1 à R fin (1978).
+- 1978 : [[1G 168]] Propriétés bâties et non bâties, S 4 à fin (1978).
+- 1978 : [[1G 169]] Propriétés bâties et non bâties, * à * (1978).
+- 1978 : [[1K 178]] Elections législatives des 12 et 19 mars 1978 : correspondance administrative, ordonnance du juge, liste des…
+- 1978 : [[1K 179]] Elections législatives des 12 et 19 mars 1978 : procès-verbaux des opérations électorales pour les 17 bureaux de votes…
+- 1978 : [[2D 41]] 16 janvier 1978-1er décembre 1978.
+- 1978 : [[2K 166]] Fiches de notation du personnel communal
+- 1978 : [[2K 167]] Fiches de notation du personnel communal
+- 1978 : [[2K 76]] Concours pour le recrutement d’un ouvrier professionnel photographe offsetiste, de sténodactylos
+- 1978 : [[2K 77]] Concours pour le recrutement de six agents de bureau dactylographes, d’un ouvrier maçon… COMMUNICABILITÉ RESTREINTE
+- 1978 : [[33J 34]] Tournois de joutes saisons 1978 : coupures de presse collées sur cahier n° 13.
+- 1978 : [[3D 161]] 1978.
+- 1978-1979 : [[2D 42]] 1er décembre 1978-28 juin 1979.
+- 1978-1981 : [[2K 115]] Nominations et titularisations : service nettoiement.
+- 1978-2000 : [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois
+- 1979 : [[1D 292]] Mardi 30 janvier, jeudi 10 mai, mercredi 20 juin, mercredi 11 juillet, mardi 21 août, mardi 27 novembre, mardi 04…
+- 1979 : [[1Fi 288]] SOUVENIR de SÈTE-VUES DE SÈTE
+- 1979 : [[1G 170]] Propriétés bâties et non bâties, 1 à 841 (1979).
+- 1979 : [[1G 171]] Propriétés bâties et non bâties, 845 à B 1149 (1979).
+- 1979 : [[1G 172]] Propriétés bâties et non bâties, B 1152 à C 1550 (1979).
+- 1979 : [[1G 173]] Propriétés bâties et non bâties, D 1 à D 924 (1979).
+- 1979 : [[1G 174]] Propriétés bâties et non bâties, E à G (1979).
+- 1979 : [[1G 175]] Propriétés bâties et non bâties, H 14 à L 833 (1979).
+- 1979 : [[1G 176]] Propriétés bâties et non bâties, M 5 à M 1151 (1979).
+- 1979 : [[1G 177]] Propriétés bâties et non bâties, N 12 à R 34 (1979).
+- 1979 : [[1G 178]] Propriétés bâties et non bâties, R 35 à S 913 (1979).
+- 1979 : [[1G 179]] Propriétés bâties et non bâties, T 8 à Z 20 (1979).
+- 1979 : [[1K 131]] Elections européennes
+- 1979 : [[1K 257]] Elections cantonales du 25 mars 1979 : propagande, circulaires, affiches, procès-verbal des opérations de vote…
+- 1979 : [[1K 497]] Déclarations nominatives des employeurs et salariés
+- 1979 : [[1K 498]] Déclarations nominatives des employeurs et salariés
+- 1979 : [[1K 65-70]] Listes générales
+- 1979 : [[20Fi 1]] 20Fi1-1 Fête Locale de la Saint Louis
+- 1979 : [[21Fi 1]] L’idée fixe de Paul Valéry – Théâtre de la Mer
+- 1979 : [[2K 168]] Fiches de notation du personnel communal
+- 1979 : [[2K 169]] Fiches de notation du personnel communal
+- 1979 : [[2K 78]] Concours pour le recrutement de trois aides ouvriers professionnels-secteur voirie, de deux ouvriers professionnels…
+- 1979 : [[3D 162]] 1979.
+- 1979 : [[6J 1]] Fac similé du recueil édité le 29 juillet 1666 par Jean MARTEL - Relation du Port de Saint-Louis au Cap de Sète en…
+- 1979-1980 : [[2D 43]] 29 juin 1979-30 mai 1980.
+- 1979-1986 : [[6J 2]] Livre relié des bulletins de la CCI (Chambre de Commerce et d'Industrie) Chambre de Commerce de Sète : 1979-1982 - 26,7…
+- 1979-1991 : [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :…
+
+## 1980
+
+- 1980 : [[1D 293]] Mardi 19 février, jeudi 03 avril, mardi 10 juin, lundi 30 juin, mardi 19 août, 07 septembre, mardi 07 octobre, mardi 25…
+- 1980 : [[1G 180-212]] Matrice cadastrale des propriétés bâties et non bâties : relevé individuel de propriété.
+- 1980 : [[1G 213-214]] Matrice cadastrale des propriétés bâties et non bâties : table des numéros communaux de propriétaire.
+- 1980 : [[2D 44]] 21 mai 1980-29 décembre 1980.
+- 1980 : [[2K 40]] Demandes d'emploi : chauffeurs mécaniciens, ouvriers spécialisés, femmes de service, restaurants scolaires,…
+- 1980 : [[2K 79]] Concours pour le recrutement d’un dessinateur
+- 1980 : [[32J 18]] Répertoire A.M Sète
+- 1980-1982 : [[2K 208]] Ordres et notes de service.
+- 1980-1989 : [[33J 16]] Saint-Louis 1980-1989 : programmes, copies de coupures de presse, journaux, photos + légendes.
+- 1980-1989 : [[33J 59]] Saint-Louis Journaux et coupures de presse 1980-1989
+- 1981 : [[17Fi 23]] Plan de la Ville de Sète
+- 1981 : [[1D 294]] Mercredi 18 février, jeudi 05 mars, lundi 30 mars, vendredi 03 juillet, jeudi 17 septembre, jeudi 15 octobre, lundi 30…
+- 1981 : [[1K 148]] Elections présidentielles de 1981 : procès-verbaux des différents bureaux de vote…
+- 1981 : [[1K 180]] Elections législatives des 14 et 21 juin 1981 : procès-verbaux des opérations électorales, instructions…
+- 1981 : [[23Fi 22]] Plan Tableau d'Assemblage n° 1
+- 1981 : [[23Fi 23]] Plan Tableau d'Assemblage n° 2
+- 1981 : [[23Fi 29]] Plan Cadastral section AB
+- 1981 : [[23Fi 30]] Plan Cadastral section AO
+- 1981 : [[25J 1]] Ensemble de 13 photographies de Michel CADIOT réalisées lors du tournage du documentaire "Escale en Languedoc"…
+- 1981 : [[2D 45]] 5 janvier 1981-23 juillet 1981.
+- 1981-1982 : [[2D 46]] 27 juillet 1981-18 janvier 1982.
+- 1981-1982 : [[2K 80]] Centre de Formation des personnels communaux : états de présences, frais de déplacements cours.
+- 1981-1991 : [[14J 16]] Journaux Parti Communiste Français : - Le Travailleur en Languedoc fédération de l’Hérault 1982, 1983, 1986, 1991
+- 1982 : [[1D 295]] Mardi 30 mars, lundi 19 avril, lundi 03 mai, mercredi 12 mai, mardi 22 juin, mardi 13 juillet, jeudi 23 septembre,…
+- 1982 : [[1D 520]] Dossiers de préparation des Conseils municipaux (23 Septembre, 18 Octobre, 15 Novembre, 09 Décembre 1982)
+- 1982 : [[1G 217-224]] Taxes foncières sur les propriétés bâties et non bâties : copie de la Matrice.
+- 1982 : [[1K 258]] Elections cantonales des 14 et 21 mars 1982 : propagande, procès-verbal des opérations de vote…
+- 1982 : [[1K 78]] Rectification à la liste générale de la commune opérée du 10/01/1982 au 28/02/1982.
+- 1982 : [[25Fi 2]] 25Fi2-1 Carte IGN – 2 cartes réunies – Vue aérienne Sète
+- 1982 : [[2D 47]] 18 janvier 1982-3 mars 1982.
+- 1982 : [[2D 48]] 2 février 1982-2 juillet 1982.
+- 1982 : [[2D 49]] 13 mai 1982-29 septembre 1982.
+- 1982 : [[2K 91-115]] Mouvement du personnel : nominations, mouvements internes, révocations, conseil de discipline… (An IX-1982).
+- 1982-1983 : [[2K 41]] Candidatures pour demande d’emploi temporaire
+- 1983 : [[20Fi 2]] Fête de la Saint Louis
+- 1983 : [[21Fi 49]] Musée Paul Valéry
+- 1983-1989 : [[33J 5]] Coupures de Presse Joutes manque 1988, 1983-1989
+- 1984 : [[16Fi 1]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
+- 1984 : [[16Fi 2]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
+- 1984 : [[16Fi 3]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
+- 1984 : [[16Fi 4]] 1 Eckta couleur (6,1 x 9,4 cm) Construction du parking sous le canal à Sète.
+- 1984 : [[17Fi 24]] Plan de la Ville de Sète – Office du Tourisme
+- 1984 : [[20Fi 3]] Fête de la Saint Louis
+- 1984 : [[21Fi 2]] Journées Internationales Georges Brassens
+- 1984-1985 : [[28Fi 40]] Album de 174 photographies noir et blanc construction du parking sous le canal 1984-1985 photos CAUMET.
+- 1985 : [[18Fi 192]] Plan démolition partielle Hôpital St Charles – Rez de chaussée
+- 1985 : [[18Fi 193]] Plan démolition partielle Hôpital St Charles – façades et coupes existantes
+- 1985 : [[18Fi 194]] Plan démolition partielle Hôpital St Charles – 1er étage
+- 1985 : [[18Fi 195]] Plan démolition partielle Hôpital St Charles – 2ème étage
+- 1985 : [[20Fi 4]] Fête de la Saint Louis
+- 1985 : [[20Fi 5]] Fête de la Saint Louis
+- 1985 : [[21Fi 3]] Sète en Fête l'Année Espagnole
+- 1985-1988 : [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents
+- 1985-1999 : [[6J 8]] 1 chemise Conseil de Commerce : -Les Ports de Commerce du Languedoc Roussillon 1985-1995 – Cellule économique octobre…
+- 1986 : [[17Fi 25]] Plan de la Ville de Sète
+- 1986 : [[20Fi 6]] Lithographie
+- 1986 : [[20Fi 7]] Fête de la Saint Louis
+- 1986 : [[20Fi 8]] Fête de la Saint Louis
+- 1986 : [[32J 33]] Sète une logique de la forme par J.P
+- 1987 : [[1Fi 303]] Littoral Languedocien-34-SÈTE-La Consigne-Le Grand Canal-La Plage du Lazaret-Le Canal et la Chambre de Commerce
+- 1987 : [[1Fi 457]] CETTE-Le Marché aux Poissons-ste11
+- 1987 : [[20Fi 9]] Fête de la Saint Louis
+- 1987 : [[28Fi 10]] Festival de Jazz Château d'Eau juillet 1987 - 10 photographies couleur
+- 1987 : [[28Fi 18]] Inauguration de la place Léon Blum 1987 Fête de la Musique
+- 1987-1994 : [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre
+- 1988 : [[17Fi 26]] Plan de la Ville de Sète – Office du Tourisme
+- 1988 : [[18J 2]] Revue de presse Mario Roustan 1988 (photocopies reliées)
+- 1988 : [[20Fi 10]] Fête de la Saint Louis
+- 1988 : [[28Fi 11]] Festival de Jazz Théâtre de la Mer juillet 1988
+- 1989 : [[20Fi 11]] Lithographie Saint Louis
+- 1989 : [[21Fi 25]] 21Fi25-1 Musée Paul Valéry
+- 1989 : [[22Fi 1]] Centenaire de la naissance du Maréchal De Lattre
+- 1989 : [[28Fi 12]] Festival de Jazz Théâtre de la Mer juillet 1989 96 photographies couleur.
+- 1989 : [[28Fi 13]] Fête de l'Orchidée 1989 - 16 photographies couleur.
+- 1989 : [[28Fi 14]] Fêtes de la Saint Louis au Théâtre de la Mer août 1989 - 47 photographies couleur (dont Fanny et Marlène Jobert).
+- 1989 : [[28Fi 32]] 57 photographies noir et blanc déménagement bibliothèque
+- 1989 : [[33J 37]] Tournois de joutes saisons 1989 : programmes, coupures de presse, journaux.
+- 1989-1993 : [[14J 15]] Programmes diverses manifestations théâtrales, fêtes, concerts et expositions
+
+## 1990
+
+- 1990 : [[1Fi 291]] 24344 Littoral Languedocien 34200 Sète
+- 1990 : [[20Fi 12]] Lithographie Saint Louis
+- 1990 : [[22Fi 2]] Médiathèque Exposition philatélique à l'occasion de la sortie du timbre de Georges Brassens organisée par l'Union…
+- 1990-1994 : [[33J 17]] Saint-Louis 1990-1994 : programmes, coupures de presse, journaux, photos.
+- 1990-1994 : [[33J 60]] Saint-Louis Journaux et coupures de presse, 1990-1994
+- 1990-1999 : [[34J 1]] Ouvrages Couleurs de Sète, Jacques ROURÉ.1994
+- 1991 : [[17Fi 27]] Plan de la Ville de Sète – Office du Tourisme
+- 1991 : [[25Fi 3]] 25Fi3-1 Carte IGN – Photo aérienne n° 8 – Ville – St Clair – Route de la Corniche – Salins – Ile de Thau – Etang… côté…
+- 1991 : [[25Fi 4]] Carte IGN – Photo aérienne n° 10 – Ville – Port – 2I côté est
+- 1991 : [[28Fi 17]] Maison de retraite Les Pergolines 1991 - 8 photographies couleur
+- 1991 : [[28Fi 19]] Festival des Musiques Militaires du 18 au 20 mai 1991
+- 1991 : [[33J 38]] Tournois de joutes saisons 1991 : programmes, coupures de presse, journaux.
+- 1992 : [[21Fi 4]] Georges et Robert dans la Mauvaise Réputation
+- 1992 : [[28Fi 27]] 18 reproductions photographies noir et blanc, exposition Le Commerce au XVIIIème siècle du 3 au 28 novembre 1992.
+- 1993 : [[20Fi 13]] Fête de la Saint Louis
+- 1993 : [[20Fi 25]] Lithographie Peintre Gilles-Marie DUPUY
+- 1993 : [[28Fi 15]] Spectacles de la Saint Louis août 1993
+- 1993 : [[28Fi 16]] Fêtes de la Saint Louis 1993
+- 1994 : [[1Fi 281]] PENA DEL SOL-21, Lot
+- 1994 : [[20Fi 14]] Fête de la Saint Louis
+- 1994 : [[20Fi 15]] Fête de la Saint Louis
+- 1995 : [[20Fi 16]] Fête de la Saint Louis
+- 1995 : [[20Fi 17]] Fête de la Saint Louis
+- 1995 : [[21Fi 26]] Musée Paul Valéry
+- 1995 : [[21Fi 31]] Médiathèque
+- 1995 : [[21Fi 5]] Je suis né dans un de ces lieux où j'aurais aimé de naître (Paul Valéry)
+- 1995 : [[21Fi 6]] Feux Terrestres
+- 1995 : [[33J 18]] Saint-Louis 1995: programmes, coupures de presse, journaux, photos.
+- 1995 : [[33J 39]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux.
+- 1995 : [[33J 40]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux.
+- 1996 : [[20Fi 18]] Fête de la Saint Louis
+- 1996 : [[21Fi 7]] 21Fi7-1 Bonne Année à tous les Sétois
+- 1996 : [[33J 19]] Saint-Louis 1996 : programmes, coupures de presse, journaux, photos.
+- 1996 : [[33J 41]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux.
+- 1996 : [[33J 42]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux.
+- 1996 : [[33J 43]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux.
+- 1997 : [[18Fi 81]] Plan construction d'une Halle à Cette n° 10 – Détail de la grille des portes secondaires
+- 1997 : [[20Fi 19]] Fête de la Saint Louis
+- 1997 : [[20Fi 20]] Fête de la Saint Louis
+- 1997 : [[21Fi 32]] Médiathèque
+- 1997 : [[21Fi 8]] Musée Imaginaire de la Sardine
+- 1997 : [[33J 20]] Saint-Louis 1997: programmes, coupures de presse, journaux.
+- 1997 : [[33J 44]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux.
+- 1997 : [[33J 45]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux.
+- 1997 : [[33J 46]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux.
+- 1997 : [[33J 62]] Saint-Louis Journaux
+- 1998 : [[20Fi 21]] Fête de la Saint Louis
+- 1998 : [[20Fi 22]] Fête de la Saint Louis
+- 1998 : [[20Fi 39]] Fête de la Saint Louis
+- 1998 : [[21Fi 28]] Corso organisé par la Ville de Sète
+- 1998 : [[28Fi 33]] Pour dépliant Archives Municipales
+- 1998 : [[33J 21]] Saint-Louis 1998: programmes, coupures de presse, journaux, photos.
+- 1998 : [[33J 47]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux.
+- 1998 : [[33J 48]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux.
+- 1998 : [[33J 49]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux.
+- 1998 : [[33J 63]] Saint-Louis Journaux, 1998.
+- 1999 : [[20Fi 23]] Fête de la Saint Louis
+- 1999 : [[20Fi 24]] Fête de la Saint Louis (Affiche recto-verso avec photographies des animations et programme)
+- 1999 : [[21Fi 10]] La Victoire se refait le Pont
+- 1999 : [[21Fi 29]] Corso organisé par la Ville de Sète
+- 1999 : [[21Fi 33]] Médiathèque et Archives Municipales
+- 1999 : [[21Fi 9]] Un nouveau Pont de la Victoire à l'Entrée Est de la Ville
+- 1999 : [[33J 22]] Saint-Louis 1999: programmes, coupures de presse, journaux, photos.
+- 1999 : [[33J 50]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux.
+- 1999 : [[33J 51]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux.
+- 1999 : [[33J 52]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux.
+- 1999 : [[33J 64]] Saint-Louis Journaux, 1999.

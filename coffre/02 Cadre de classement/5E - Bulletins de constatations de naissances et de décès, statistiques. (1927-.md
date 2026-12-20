@@ -1,0 +1,90 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 5E - Bulletins de constatations de naissances et de décès, statistiques. (1927-
+
+> [[Série E - Etat Civil (1790-1982)]]
+
+- [[5E 1-17]] Bulletins de constatations de naissances COMMUNICABILITÉ RESTREINTE (1948-1975)
+  - [[5E 1]] 1948, 1950-1952 (maternité, clinique St-Charles, clinique La Corniche).
+  - [[5E 2]] 1953-1954 (maternité, clinique La Corniche, clinique Ste-Thérèse).
+  - [[5E 3]] 1955-1958 (maternité, clinique Ste-Thérèse).
+  - [[5E 4]] 1959-1962 (maternité, clinique Ste-Thérèse).
+  - [[5E 5]] 1964 (clinique St-Clair, clinique Ste-Thérèse).
+  - [[5E 6]] 1965 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 7]] 1966 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 8]] 1967, 1967-1971 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+  - [[5E 9]] 1968 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 10]] 1969 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 11]] 1970 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 12]] 1971 (clinique St-Clair).
+  - [[5E 13]] 1971 (clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 14]] 1972 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 15]] 1973 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 16]] 1974 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+  - [[5E 17]] 1975 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+- [[5E 24]] Bulletins de constatations de mort-nés
+- [[5E 32-88]] Bulletins de constatations de décès
+  - [[5E 32]] Bulletins de constatations de décès : 1927
+  - [[5E 33]] Bulletins de constatations de décès : 1928
+  - [[5E 34]] Bulletins de constatations de décès : 1929
+  - [[5E 35]] Bulletins de constatations de décès : 1930-1931
+  - [[5E 36]] Bulletins de constatations de décès : 1932-1933
+  - [[5E 37]] Bulletins de constatations de décès : 1934
+  - [[5E 38]] Bulletins de constatations de décès : 1935
+  - [[5E 39]] Bulletins de constatations de décès : 1936
+  - [[5E 40]] Bulletins de constatations de décès : 1937
+  - [[5E 41]] Bulletins de constatations de décès : 1938
+  - [[5E 42]] Bulletins de constatations de décès : 1939
+  - [[5E 43]] Bulletins de constatations de décès : 1940
+  - [[5E 44]] Bulletins de constatations de décès : 1941
+  - [[5E 45]] Bulletins de constatations de décès : 1942
+  - [[5E 46]] Bulletins de constatations de décès : 1943
+  - [[5E 47]] Bulletins de constatations de décès : 1944
+  - [[5E 48]] Bulletins de constatations de décès : 1945
+  - [[5E 49]] Bulletins de constatations de décès : 1946
+  - [[5E 50]] Bulletins de constatations de décès : 1947
+  - [[5E 51]] Bulletins de constatations de décès : 1948
+  - [[5E 52]] Bulletins de constatations de décès : 1949
+  - [[5E 53]] Bulletins de constatations de décès : 1950
+  - [[5E 54]] Bulletins de constatations de décès : 1951
+  - [[5E 55]] Bulletins de constatations de décès : 1952
+  - [[5E 56]] Bulletins de constatations de décès : 1953
+  - [[5E 57]] Bulletins de constatations de décès : 1954
+  - [[5E 58]] Bulletins de constatations de décès : 1955
+  - [[5E 59]] Bulletins de constatations de décès : 1956
+  - [[5E 60]] Bulletins de constatations de décès : 1957
+  - [[5E 61]] Bulletins de constatations de décès : 1958
+  - [[5E 62]] Bulletins de constatations de décès : 1959
+  - [[5E 63]] Bulletins de constatations de décès : 1960
+  - [[5E 64]] Bulletins de constatations de décès : 1961
+  - [[5E 65]] Bulletins de constatations de décès : 1962
+  - [[5E 66]] Bulletins de constatations de décès : 1963
+  - [[5E 67]] Bulletins de constatations de décès : 1964
+  - [[5E 68]] Bulletins de constatations de décès : 1965
+  - [[5E 69]] 1966 (1er semestre).
+  - [[5E 70]] 1966 (2ème semestre).
+  - [[5E 71]] 1967 (1er semestre).
+  - [[5E 72]] 1967 (2ème semestre).
+  - [[5E 73]] 1968 (1er semestre).
+  - [[5E 74]] 1968 (2ème semestre).
+  - [[5E 75]] 1969 (1er semestre).
+  - [[5E 76]] 1969 (2ème semestre).
+  - [[5E 77]] 1970 (1er semestre).
+  - [[5E 78]] 1970 (2ème semestre).
+  - [[5E 79]] 1971 (1er semestre).
+  - [[5E 80]] 1971 (2ème semestre).
+  - [[5E 81]] 1972 (1er semestre).
+  - [[5E 82]] 1972 (2ème semestre).
+  - [[5E 83]] 1973 (1er semestre).
+  - [[5E 84]] 1973 (2ème semestre).
+  - [[5E 85]] 1974 (1er semestre).
+  - [[5E 86]] 1974 (2ème semestre).
+  - [[5E 87]] 1975 (1er semestre) (et consulats).
+  - [[5E 88]] 1975 (2ème semestre) (et médaillés militaires).
+- [[5E 104-106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) (1950-1969)
+  - [[5E 104]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1950-1959
+  - [[5E 105]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1960-1965
+  - [[5E 106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1966-1967, 1969
+- [[5E 107]] Statistiques diverses sur l'état civil de la ville de Sète. (1962-1975)

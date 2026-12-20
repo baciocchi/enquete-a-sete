@@ -1,0 +1,78 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 3D - Administration de la commune (1790-1979)
+
+> [[Série D - Administration générale de la commune]]
+
+- [[3D 1]] Inscription des mots : Liberté-Egalité-Fraternité sur les établissements publics. (1881)
+- [[3D 2-12]] Administration : affaires diverses et correspondance municipale. (1938-1978)
+  - [[3D 2]] Administration : affaires diverses et correspondance municipale : 1938-1941
+  - [[3D 3]] Administration : affaires diverses et correspondance municipale : 1941-1946
+  - [[3D 4]] 1947-1949 (Gestetmer), 1949-1964
+  - [[3D 5]] Administration : affaires diverses et correspondance municipale : 1950-1952
+  - [[3D 6]] Administration : affaires diverses et correspondance municipale : 1953-1956
+  - [[3D 7]] Administration : affaires diverses et correspondance municipale : 1957-1960
+  - [[3D 8]] Administration : affaires diverses et correspondance municipale : 1960-1964
+  - [[3D 9]] 1959-1964, minutes de correspondance
+  - [[3D 10]] Administration : affaires diverses et correspondance municipale : 1964-1966
+  - [[3D 11]] Administration : affaires diverses et correspondance municipale : 1967-1969
+  - [[3D 12]] Administration : affaires diverses et correspondance municipale : 1965-1969, 1971-1978
+- [[3D 13]] Séances officieuses du Conseil municipal de 14 février 1951 au sujet du m3 de gaz (1951) ; conseil municipal :… (1951-1963)
+- [[3D 64-68]] Plans d'embellissement, détermination et modification du 1790-1943 territoire de la commune, changement de nom
+  - [[3D 64]] Lettres du directeur des Salins sur le projet d'annexer les Salins à la commune de Sète. (1791)
+  - [[3D 65]] Pièces relatives à l'extension du territoire de la commune (dont un plan) (1790-1806) ; demande de plan portant… (1790-1856)
+  - [[3D 66]] Plan d'aménagement et d'extension des villes (loi du 14 mars 1919) (1926-1928) ; aménagement et extension des villes,… (1920-1941)
+  - [[3D 67]] Extension et embellissement de la ville : plan et correspondance (1929-1943) ; rectification des limites de la commune… (1929-1943)
+  - [[3D 68]] Changement de l'orthographe du nom de la ville de Cette (Sète). (1927)
+- [[3D 79]] Associations des Maires de France : correspondance diverse (1938-1951) ; congrès National des Maires de France (1952,… (1938-1979)
+- [[3D 80]] Associations des Maires de France. (1938-1979)
+- [[3D 91-96]] Concession du titre de bonnes villes, d'armoiries, cachets, fixation de cantons (1814-1973)
+  - [[3D 91]] Ordonnance du Roi qui met la ville de Cette au rang de bonnes villes du royaume, lui accorde des armoiries et décore M (1816)
+  - [[3D 92]] Divers documents relatifs aux armoiries. (1814-1896)
+  - [[3D 93]] Parchemin : lettre patente de Charles X (1827)
+  - [[3D 94]] Un cachet de cire de Charles X.
+  - [[3D 95]] Papiers relatifs à l'enregistrement au bureau des titres des Armoiries de la ville de Cette accordées par ordonnance du… (1826-1827)
+  - [[3D 96]] Décret du Ministère de l'Intérieur (n°73.722) paru au journal officiel du 23 juillet 1973, divisant Sète en deux… (1973)
+- [[3D 97-108]] Mémoires sur l'histoire de la ville, livre d'or (1789-1965)
+  - [[3D 97]] Mémoire sur la municipalité de Cette (s.d.)
+  - [[3D 98]] Mémoire sur un projet de canal de jonction du Port de Cette avec celui des Deux Mers (s.d.)
+  - [[3D 99]] Rapport sur le Port de Cette (s.d.)
+  - [[3D 100]] Rapport des officiers municipaux relatif au territoire de Cette (s.d.)
+  - [[3D 101]] Pétition du Conseil général de Cette à la Convention nationale (s.d.)
+  - [[3D 102]] Tableau des citoyens qui ont géré les affaires de la commune de Sète depuis l’année 1789 jusqu’à l’An X
+  - [[3D 103]] Mémoire historique et politique sur le commerce de l'Inde par le citoyen Garonne aîné. (1802)
+  - [[3D 104]] Situation financière de la ville au 21 juillet 1892. (1892)
+  - [[3D 105]] Conférence sur Cette port Suisse. (1919)
+  - [[3D 106]] Rapports sur la situation générale de la ville. (1945)
+  - [[3D 107]] Mémento municipal "Orgeco". (1963-1965)
+  - [[3D 108]] Livre d'or de la ville de Sète. (1935-1957)
+- [[3D 119-122, 133-146]] Cabinet du Maire et adjoints 155-163 (1896-1978)
+  - [[3D 119]] Administration municipale : correspondance (1896)
+  - [[3D 120]] Gestion de la municipalité Escarguel (1931-1935) ; municipalité Escarguel (1947-1952). (1931-1952)
+  - [[3D 121]] Municipalité Escarguel (1953-1958) ; audiences de Monsieur le Maire (1948-1949). (1948-1958)
+  - [[3D 122]] Administration Escarguel : divers (1951-1958)
+- [[3D 133-144]] Administration Arraut : correspondance. (1959-1968)
+  - [[3D 133]] Maire et adjoints. (1959)
+  - [[3D 134]] Maire et adjoints. (1960)
+  - [[3D 135]] Maire et adjoints. (1961)
+  - [[3D 136]] Maire. (1962)
+  - [[3D 137]] Adjoints. (1962)
+  - [[3D 138]] Maire et adjoints. (1963)
+  - [[3D 139]] Maire. (1963-1965)
+  - [[3D 140]] Maire. (1964-1966)
+  - [[3D 141]] Maire. (1966-1967)
+  - [[3D 142]] Député-Maire. (1967)
+  - [[3D 143]] Adjoints et conseillers municipaux délégués. (1964-1966)
+  - [[3D 144]] Adjoints et conseillers municipaux délégués. (1967-1971)
+- [[3D 145]] Correspondance entre le Maire et le préfet (1962-1963) ; visite de M (1962-1963)
+- [[3D 146]] Invitations à Monsieur le Maire (1964-1969)
+- [[3D 157-162]] Correspondance du Maire. (1972-1979)
+  - [[3D 157]] Correspondance du Maire : 1972-1975
+  - [[3D 158]] Correspondance du Maire : 1973-1977
+  - [[3D 159]] Correspondance du Maire : 1976
+  - [[3D 160]] Correspondance du Maire : 1977
+  - [[3D 161]] Correspondance du Maire : 1978
+  - [[3D 162]] Correspondance du Maire : 1979
+- [[3D 163]] Intervention du Maire au Conseil général (1977-1978)

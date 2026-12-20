@@ -1,0 +1,150 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 2D - Actes de l’administration municipale (1791-1982)
+
+> [[Série D - Administration générale de la commune]]
+
+- [[2D 1-32, 39-49, 51]] Actes et arrêtés du Maire 1801-1982
+- [[2D 1-32]] Registres des actes ou arrêtés municipaux. (1801-1972)
+  - [[2D 1]] Registres des actes ou arrêtés municipaux : 20 février 1801-4 mai 1805
+  - [[2D 2]] Registres des actes ou arrêtés municipaux : 14 mai 1805-16 décembre 1811
+  - [[2D 3]] Registres des actes ou arrêtés municipaux : 13 janvier 1812-24 juin 1818
+  - [[2D 4]] Registres des actes ou arrêtés municipaux : 11 juin 1818-13 novembre 1830
+  - [[2D 5]] Registres des actes ou arrêtés municipaux : 15 novembre 1830-15 juillet 1835
+  - [[2D 6]] Registres des actes ou arrêtés municipaux : 19 juillet 1835-8 août 1839
+  - [[2D 7]] Registres des actes ou arrêtés municipaux : 12 août 1839-21 septembre 1843
+  - [[2D 8]] Registres des actes ou arrêtés municipaux : 7 octobre 1843-22 octobre 1847
+  - [[2D 9]] Registres des actes ou arrêtés municipaux : 29 octobre 1847-28 janvier 1851
+  - [[2D 10]] Registres des actes ou arrêtés municipaux : 28 janvier 1851-17 avril 1854
+  - [[2D 11]] Registres des actes ou arrêtés municipaux : 16 avril 1854-24 juin 1858
+  - [[2D 12]] Registres des actes ou arrêtés municipaux : 23 juin 1858-25 août 1860
+  - [[2D 13]] Registres des actes ou arrêtés municipaux : 22 août 1860-30 décembre 1862
+  - [[2D 14]] 1er janvier 1863-7 avril 1868.
+  - [[2D 15]] 6 avril 1868-1er février 1875.
+  - [[2D 16]] Registres des actes ou arrêtés municipaux : 5 février 1875-22 décembre 1877
+  - [[2D 17]] Registres des actes ou arrêtés municipaux : 22 décembre 1877-14 octobre 1880
+  - [[2D 18]] Registres des actes ou arrêtés municipaux : 16 août 1880-5 janvier 1885
+  - [[2D 19]] Registres des actes ou arrêtés municipaux : 5 janvier 1885-8 juin 1889
+  - [[2D 20]] Registres des actes ou arrêtés municipaux : 11 mai 1889-9 avril 1895
+  - [[2D 21]] Registres des actes ou arrêtés municipaux : 11 avril 1895-28 mai 1901
+  - [[2D 22]] 28 mai 1901-1er octobre 1907.
+  - [[2D 23]] 1er octobre 1907-18 mai 1915.
+  - [[2D 24]] Registres des actes ou arrêtés municipaux : 23 mai 1915-27 août 1922
+  - [[2D 25]] Registres des actes ou arrêtés municipaux : 1 septembre 1922-26 juillet 1926
+  - [[2D 26]] Registres des actes ou arrêtés municipaux : 6 août 1926-5 août 1930
+  - [[2D 27]] Registres des actes ou arrêtés municipaux : 6 août 1930-27 juillet 1938
+  - [[2D 28]] Registres des actes ou arrêtés municipaux : 10 août 1938-6 août 1945
+  - [[2D 29]] Registres des actes ou arrêtés municipaux : 9 août 1945-29 novembre 1951
+  - [[2D 30]] Registres des actes ou arrêtés municipaux : 3 décembre 1951-16 mars 1960
+  - [[2D 31]] Registres des actes ou arrêtés municipaux : 16 mai 1960-5 septembre 1967
+  - [[2D 32]] 1er septembre 1971-20 décembre 1972.
+- [[2D 39-49]] Registres des arrêtés municipaux (1975-1982)
+  - [[2D 39]] Registres des arrêtés municipaux : 4 novembre 1975-1 décembre 1976
+  - [[2D 40]] Registres des arrêtés municipaux : 8 décembre 1976-26 janvier 1978
+  - [[2D 41]] 16 janvier 1978-1er décembre 1978.
+  - [[2D 42]] 1er décembre 1978-28 juin 1979.
+  - [[2D 43]] Registres des arrêtés municipaux : 29 juin 1979-30 mai 1980
+  - [[2D 44]] Registres des arrêtés municipaux : 21 mai 1980-29 décembre 1980
+  - [[2D 45]] Registres des arrêtés municipaux : 5 janvier 1981-23 juillet 1981
+  - [[2D 46]] Registres des arrêtés municipaux : 27 juillet 1981-18 janvier 1982
+  - [[2D 47]] Registres des arrêtés municipaux : 18 janvier 1982-3 mars 1982
+  - [[2D 48]] Registres des arrêtés municipaux : 2 février 1982-2 juillet 1982
+  - [[2D 49]] Registres des arrêtés municipaux : 13 mai 1982-29 septembre 1982
+- [[2D 51]] Arrêtés divers (affiches) : fermeture des portes d'immeubles, interdiction de processions, échenillage, carnaval… (1881-1901)
+- [[2D 62-119]] Correspondance (1791-1922)
+  - [[2D 62]] Comité de correspondance : copie de lettres. (1791, 1794)
+  - [[2D 63-119]] Copies de lettres de la Mairie de Cette. (1797-1922)
+  - [[2D 63]] 23 germinal an V (12 avril 1797)-15 brumaire an VI (5 novembre 1797).
+  - [[2D 64]] 2 vendémiaire an X (24 septembre 1801)-5 prairial an X (25 mai 1802).
+  - [[2D 65]] 6 prairial an X (26 mai 1802)-16 floréal an XI (6 mai 1803).
+  - [[2D 66]] Copies de lettres de la Mairie de Cette : 6 mai 1803-21 mars 1807
+  - [[2D 67]] Copies de lettres de la Mairie de Cette : 23 mars 1807-18 septembre 1809
+  - [[2D 68]] Copies de lettres de la Mairie de Cette : 21 septembre 1809-20 avril 1813
+  - [[2D 69]] Copies de lettres de la Mairie de Cette : 21 avril 1813-2 septembre 1815
+  - [[2D 70]] Copies de lettres de la Mairie de Cette : 2 septembre 1815-11 août 1817
+  - [[2D 71]] Copies de lettres de la Mairie de Cette : 11 août 1817-7 mars 1821
+  - [[2D 72]] Copies de lettres de la Mairie de Cette : 7 mars 1821-8 juillet 1823
+  - [[2D 73]] Copies de lettres de la Mairie de Cette : 8 juillet 1823-21 septembre 1826
+  - [[2D 74]] Copies de lettres de la Mairie de Cette : 25 septembre 1826-14 septembre 1830
+  - [[2D 75]] Copies de lettres de la Mairie de Cette : 19 septembre 1830-31 janvier 1832
+  - [[2D 76]] Copies de lettres de la Mairie de Cette : 1 février 1832-4 octobre 1834
+  - [[2D 77]] Copies de lettres de la Mairie de Cette : 5 octobre 1834-25 juin 1836
+  - [[2D 78]] Copies de lettres de la Mairie de Cette : 25 juin 1836-31 mars 1838
+  - [[2D 79]] 1er avril 1838-11 juin 1839.
+  - [[2D 80]] Copies de lettres de la Mairie de Cette : 11 juin 1839-25 juin 1840
+  - [[2D 81]] Copies de lettres de la Mairie de Cette : 26 juin 1840-6 septembre 1841
+  - [[2D 82]] Copies de lettres de la Mairie de Cette : 6 septembre 1841-15 décembre 1842
+  - [[2D 83]] Copies de lettres de la Mairie de Cette : 16 décembre 1842-27 janvier 1844
+  - [[2D 84]] Copies de lettres de la Mairie de Cette : 27 janvier 1844-21 mars 1845
+  - [[2D 85]] Copies de lettres de la Mairie de Cette : 21 mars 1845-27 novembre 1846
+  - [[2D 86]] Copies de lettres de la Mairie de Cette : 27 novembre 1846-16 mars 1848
+  - [[2D 87]] Copies de lettres de la Mairie de Cette : 16 mars 1848-16 avril 1850
+  - [[2D 88]] Copies de lettres de la Mairie de Cette : 17 avril 1850-22 décembre 1851
+  - [[2D 89]] Copies de lettres de la Mairie de Cette : 23 décembre 1851-25 janvier 1853
+  - [[2D 90]] Copies de lettres de la Mairie de Cette : 25 janvier 1853-29 juin 1854
+  - [[2D 91]] 1er juillet 1854-20 juin 1856.
+  - [[2D 92]] Copies de lettres de la Mairie de Cette : 21 juin 1856-10 avril 1858
+  - [[2D 93]] 10 avril 1858-1er août 1860.
+  - [[2D 94]] Copies de lettres de la Mairie de Cette : 2 août 1860-20 juin 1862
+  - [[2D 95]] Copies de lettres de la Mairie de Cette : 21 juin 1862-9 mars 1864
+  - [[2D 96]] Copies de lettres de la Mairie de Cette : 9 mars 1864-25 octobre 1865
+  - [[2D 97]] Copies de lettres de la Mairie de Cette : 25 octobre 1865-9 mai 1867
+  - [[2D 98]] Copies de lettres de la Mairie de Cette : 10 mai 1867-6 janvier 1869
+  - [[2D 99]] Copies de lettres de la Mairie de Cette : 6 janvier 1869-9 décembre 1870
+  - [[2D 100]] Copies de lettres de la Mairie de Cette : 9 décembre 1870-30 décembre 1872
+  - [[2D 101]] 1er janvier 1873-6 juin 1874.
+  - [[2D 102]] Copies de lettres de la Mairie de Cette : 6 juin 1874-18 décembre 1874
+  - [[2D 103]] Copies de lettres de la Mairie de Cette : 18 décembre 1874-18 mars 1876
+  - [[2D 104]] Copies de lettres de la Mairie de Cette : 20 août 1876-28 novembre 1876
+  - [[2D 105]] Copies de lettres de la Mairie de Cette : 28 novembre 1876-21 juillet 1877
+  - [[2D 106]] Copies de lettres de la Mairie de Cette : 28 juillet 1877-18 mai 1878
+  - [[2D 107]] Copies de lettres de la Mairie de Cette : 18 mai 1878-23 février 1879
+  - [[2D 108]] 4 mars 1879-1er décembre 1879.
+  - [[2D 109]] 1er décembre 1879-19 août 1880.
+  - [[2D 110]] Copies de lettres de la Mairie de Cette : 20 août 1880-26 mai 1881
+  - [[2D 111]] Copies de lettres de la Mairie de Cette : 26 mai 1881-13 février 1882
+  - [[2D 112]] Copies de lettres de la Mairie de Cette : 14 février 1882-15 novembre 1882
+  - [[2D 113]] Copies de lettres de la Mairie de Cette : 15 novembre 1882-25 août 1883
+  - [[2D 114]] Copies de lettres de la Mairie de Cette : 25 août 1883-6 juillet 1884
+  - [[2D 115]] Copies de lettres de la Mairie de Cette : 6 juillet 1884-30 avril 1885
+  - [[2D 116]] 1er mai 1885-20 mai 1886.
+  - [[2D 117]] Copies de lettres de la Mairie de Cette : 26 mai 1886-16 juin 1887
+  - [[2D 118]] Copies de lettres de la Mairie de Cette : 1894-1906
+  - [[2D 119]] Copies de lettres de la Mairie de Cette : 1906-1922
+- [[2D 170-203]] Répertoires des Actes soumis à l'enregistrement. (1807-1960)
+  - [[2D 170]] Répertoires des Actes soumis à l'enregistrement : 17 mai 1807-7 mars 1818
+  - [[2D 171]] Répertoires des Actes soumis à l'enregistrement : 10 avril 1818-7 octobre 1835
+  - [[2D 172]] Répertoires des Actes soumis à l'enregistrement : 15 novembre 1835-31 juillet 1850
+  - [[2D 173]] Répertoires des Actes soumis à l'enregistrement : 30 novembre 1850-8 décembre 1852
+  - [[2D 174]] Répertoires des Actes soumis à l'enregistrement : 10 décembre 1852-3 janvier 1856
+  - [[2D 175]] Répertoires des Actes soumis à l'enregistrement : 18 janvier 1856-10 novembre 1858
+  - [[2D 176]] Répertoires des Actes soumis à l'enregistrement : 16 novembre 1858-26 juillet 1860
+  - [[2D 177]] Répertoires des Actes soumis à l'enregistrement : 3 août 1860-27 janvier 1862
+  - [[2D 178]] Répertoires des Actes soumis à l'enregistrement : 3 février 1862-30 septembre 1863
+  - [[2D 179]] Répertoires des Actes soumis à l'enregistrement : 11 octobre 1863-9 juin 1865
+  - [[2D 180]] Répertoires des Actes soumis à l'enregistrement : 14 juin 1865-9 novembre 1867
+  - [[2D 181]] Répertoires des Actes soumis à l'enregistrement : 13 novembre 1867-29 novembre 1869
+  - [[2D 182]] Répertoires des Actes soumis à l'enregistrement : 30 novembre 1869-28 juin 1872
+  - [[2D 183]] Répertoires des Actes soumis à l'enregistrement : 28 juin 1872-15 août 1874
+  - [[2D 184]] Répertoires des Actes soumis à l'enregistrement : 3 septembre 1874-7 juin 1876
+  - [[2D 185]] Répertoires des Actes soumis à l'enregistrement : 7 juin 1876-20 mars 1878
+  - [[2D 186]] Répertoires des Actes soumis à l'enregistrement : 20 mars 1878-17 mai 1879
+  - [[2D 187]] Répertoires des Actes soumis à l'enregistrement : 20 mai 1879-11 août 1880
+  - [[2D 188]] Répertoires des Actes soumis à l'enregistrement : 11 août 1880-18 octobre 1882
+  - [[2D 189]] Répertoires des Actes soumis à l'enregistrement : 18 octobre 1882-18 novembre 1884
+  - [[2D 190]] Répertoires des Actes soumis à l'enregistrement : 20 novembre 1884-9 décembre 1886
+  - [[2D 191]] Répertoires des Actes soumis à l'enregistrement : 14 décembre 1886-14 mai 1890
+  - [[2D 192]] 14 mai 1890-1er février 1895.
+  - [[2D 193]] 1er février 1895-1er juillet 1901.
+  - [[2D 194]] 1er août 1901-9 avril 1908.
+  - [[2D 195]] Répertoires des Actes soumis à l'enregistrement : 21 avril 1908-9 mars 1915
+  - [[2D 196]] Répertoires des Actes soumis à l'enregistrement : 3 mars 1915-17 février 1922
+  - [[2D 197]] Répertoires des Actes soumis à l'enregistrement : 31 octobre 1921-6 juin 1929
+  - [[2D 198]] Répertoires des Actes soumis à l'enregistrement : 6 juin 1929-7 juin 1935
+  - [[2D 199]] Répertoires des Actes soumis à l'enregistrement : 25 juin 1935-28 mai 1942
+  - [[2D 200]] Répertoires des Actes soumis à l'enregistrement : 4 juin 1942-22 avril 1949
+  - [[2D 201]] Répertoires des Actes soumis à l'enregistrement : 3 mai 1949-20 janvier 1954
+  - [[2D 202]] 1er février 1954-20 mai 1958.
+  - [[2D 203]] Répertoires des Actes soumis à l'enregistrement : 20 mai 1958-15 février 1960

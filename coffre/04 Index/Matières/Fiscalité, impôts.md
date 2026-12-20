@@ -1,0 +1,418 @@
+---
+type: matière
+nb_cotes: 403
+tags:
+  - index/matière
+---
+# Fiscalité, impôts
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[AA 7]] Messages divers envoyés par la ville de Cette (1731-1789)
+- [[BB 2]] Délibérations communales (1693-1695)
+- [[BB 3]] Délibérations communales (1695-1699)
+- [[BB 4]] Délibérations communales (1699-1704)
+- [[BB 10]] Délibérations communales (1751-1755)
+- [[BB 12]] Délibérations communales (1757-1761)
+- [[BB 18]] Délibérations communales (1783-1785)
+- [[BB 21]] Délibérations communales (1788-1790)
+- [[CC 1]] Impôts divers (1682-1788)
+- [[CC 2]] Impôts divers (1713-1784)
+- [[CC 3]] Impôts divers (1676-1785)
+- [[CC 4]] Impôts divers (1740-1788)
+- [[CC 5]] Impôts divers (1736-1776)
+- [[CC 6]] Impôts divers (1769-1789)
+- [[CC 7]] Impôts divers (1689-1789)
+- [[CC 8]] Impôts divers (1703-1770)
+- [[CC 9]] Impôts divers (1771-1789)
+- [[CC 10]] Impôts divers (1740-1760)
+- [[CC 11]] Impôts divers (1761-1789)
+- [[CC 12]] Capitation, demandes en décharge et modération (1695-1758)
+- [[CC 13]] Capitation, demandes en décharge et modération (1759-1765)
+- [[CC 14]] Capitation, demandes en décharge et modération (1766-1774)
+- [[CC 15]] Capitation, demandes en décharge et modération (1775-1788)
+- [[CC 16]] Capitation, demandes en décharge et modération (1735-1765)
+- [[CC 17]] Capitation, demandes en décharge et modération (1766-1790)
+- [[CC 18]] Dixièmes, etc. (1703-1789)
+- [[CC 19-21]] Vingtièmes (1741-1788)
+- [[CC 19]] Vingtièmes : (1749-1757)
+- [[CC 20]] Vingtièmes : (1757-1788)
+- [[CC 21]] Vingtièmes : (1750-1788)
+- [[CC 22-35]] Ferme du greffe consulaire, subvention, presbytère, la sœur régente, (1707-1730)
+- [[CC 36-48]] Ferme de la subvention sur le vin, ferme des bancs de la place, deniers (1730-1750)
+- [[CC 101]] Droit d'octroi de la boucherie close de Cette (1722-1789)
+- [[CC 102-106]] Droits de subvention sur le vin et sur la viande (1706-1769)
+- [[CC 102]] Droits de subvention sur le vin et sur la viande (1706-1769)
+- [[CC 103]] Droits de subvention sur le vin et sur la viande (1770-1787)
+- [[CC 104]] Droits de subvention sur le vin et sur la viande (1788-1789)
+- [[CC 105]] Droits de subvention sur le vin et sur la viande (1729-1770)
+- [[CC 106]] Droits de subvention sur le vin et sur la viande (1771-1789)
+- [[CC 109-110]] Equivalent (1754-1779)
+- [[CC 119-121]] Levée de la capitation, nettoiement du puits commun, fusils de la (1707-1715)
+- [[CC 150-153]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie (1751-1754)
+- [[CC 180-183]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la (1785-1789)
+- [[CC 188]] Compoix de la ville et du terroir de Cette (1713)
+- [[CC 189-236]] Rôles de la capitation et de l'industrie (1705-1788)
+- [[EE 3]] Etat-major de Cette (1747-1789)
+- [[FF 6]] Procès divers (1783-1789)
+- [[FF 7]] Procès divers (1734-1755)
+- [[FF 11]] Procès divers (1782-1790)
+- [[1A 2]] 19 mai (m) (1790)
+- [[1A 4]] 25 décembre (i) (1790)
+- [[1A 5]] 31 Décembre (i) (1790)
+- [[1A 6-9 bis]] Janvier, 2, 23 février, 25, 29 mars (i) (1791)
+- [[1A 10-13]] 1, 6, 21, 28 avril (i-m.) (1791)
+- [[1A 23-27]] 12, 22, 26, 28, 29 juillet (i) (1791)
+- [[1A 33 tertio-34]] 2, 5 octobre (i) (1791)
+- [[1A 38-41]] 2, 19, 24 novembre, 6 décembre (i.-m.) (1791)
+- [[1A 42]] 6 décembre (i) (1791)
+- [[1A 45-46]] 15, 18 décembre (i) (1791)
+- [[1A 48-49]] 25, 28 décembre (i) (1791)
+- [[1A 151 bis]] 22 pluv.-14 mess (1794)
+- [[1A 180-187]] 19, 20 vendém., 11 brum., 19, 25, 27 frim., 3 niv (1795)
+- [[1A 208-210]] 3, 7, vendém., 1er brum (1798)
+- [[1A 225]] 23 déc.(a).(id) (1815)
+- [[2A 1-2]] 19 septembre, 9 novembre (i) (1790)
+- [[3A 14]] 28 therm (1794)
+- [[1B 16]] De l'intendant de la Province à la commune de Sète : lettres d'envoi des lettres-patentes du Roi. (1790)
+- [[3D 93]] Parchemin : lettre patente de Charles X (1827)
+- [[1F 31]] Dénombrement des habitants : états des citoyens jouissant de leurs biens, droits et actions, des individus à leur gage,… (1797)
+- [[1G 1-224]] Cadastre, matrice des propriétés bâties et non bâties, mutations de propriétés. (1810-1982)
+- [[1G 1]] Registre des relevés des actes de vente présentant la comparaison du revenu des propriétés. (1810-1823)
+- [[1G 2]] Procès-verbal de la commission relatif au relevé des baux à ferme des propriétés recensées. (1826)
+- [[1G 3]] Concession de terrain fait à la commune de Cette par celle de Frontignan (1823-1824)
+- [[1G 4]] Plan cadastral parcellaire de la commune de Cette (1824, 1824, 1826-1832, 1826)
+- [[1G 8]] Livre des mutations de propriétés foncières dans les communes cadastrées (1832-1841)
+- [[1G 9]] Propriétés comprises dans la 1 zone des servitudes du fort Saint-Pierre (s.d.)
+- [[1G 10-31]] Matrice cadastrale des propriétés bâties : registres. (1882-1970)
+- [[1G 10-14]] 1G 10* Références n°1 à 1320 (1882-1895)
+- [[1G 15-18]] 1G 15* Références n°1 à 1200 (1896-1911)
+- [[1G 19-22]] 1G 19* Références n°°1 à 882 (1911-1970)
+- [[1G 23-31]] Matrice cadastrale des propriétés bâties : registres (1911-1970) (1911-1970)
+- [[1G 23]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 24]] N°1 à 802.
+- [[1G 25]] N°803 à 1804.
+- [[1G 26]] N°1805 à 2806.
+- [[1G 27]] N°2807 à 3808.
+- [[1G 28]] N°3809 à 4810.
+- [[1G 29]] N°4811 à 5809.
+- [[1G 30]] N°5810 à 6305.
+- [[1G 31]] N°6306 à 7202.
+- [[1G 32-56]] Matrice cadastrale des propriétés non bâties. (1829-1970)
+- [[1G 32-42]] Matrice cadastrale des propriétés non bâties (1829-1913) (1829-1913)
+- [[1G 32]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 33]] N°1 à 366.
+- [[1G 34]] N°367 à 478.
+- [[1G 35]] N°479 à 1094.
+- [[1G 36]] N°1095 à 1468.
+- [[1G 37]] N°1469 à 2068.
+- [[1G 38]] N°2069 à 2466.
+- [[1G 39]] N°2467 à 2862.
+- [[1G 40]] N°2863 à 3262.
+- [[1G 41]] N°3263 à 3662.
+- [[1G 42]] N°3656 à 4251.
+- [[1G 43-56]] 1915-1970 (14 registres)
+- [[1G 43]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 44]] Répertoire des propriétaires (classement alphabétique, de A à R)
+- [[1G 45]] Répertoire des propriétaires (classement alphabétique, de S à Z)
+- [[1G 46]] N°1 à 596.
+- [[1G 47]] N°597 à 1190.
+- [[1G 48]] N°1191 à 1790.
+- [[1G 49]] N°1791 à 2386.
+- [[1G 50]] N°2387 à 2990.
+- [[1G 51]] N°2991 à 3596.
+- [[1G 52]] N°3597 à 4000.
+- [[1G 53]] N°4001 à 4400.
+- [[1G 54]] N°4401 à 4900.
+- [[1G 55]] N°4901 à 5100.
+- [[1G 56]] N°5101 à 5600.
+- [[1G 57]] Cadastre rénové (1970)
+- [[1G 58-134]] Etats de sections (1971-1973)
+- [[1G 58]] Section AC 1 à 231 (n°1).
+- [[1G 59]] Section AD, AE, AH, AK, AL (n°2).
+- [[1G 60]] Section AI 1 à 100 (n°3).
+- [[1G 61]] Section AI 101 à 137 (n°4).
+- [[1G 62]] Section AI 138 à 171 (n°5).
+- [[1G 63]] Section AI 172 à 225 (n°6).
+- [[1G 64]] Section AI 226 à fin (n°7).
+- [[1G 65]] Section AM 1 à 67 (n°8).
+- [[1G 66]] Section AM 68 à 131 (n°9).
+- [[1G 67]] Section AM 132 (n°10).
+- [[1G 68]] Section AM 133 à 216 (n°11).
+- [[1G 69]] Section AM 217 à 255 (n°12).
+- [[1G 70]] Section AM 256 à 309 (n°13).
+- [[1G 71]] Section AM 310 à fin (n°14).
+- [[1G 72]] Section AN 1 à 87 (n°15).
+- [[1G 73]] Section AN 88 à 203 (n°16).
+- [[1G 74]] Section AN 204 à 256 (n°17).
+- [[1G 75]] Section AN 257 à 301 (n°18).
+- [[1G 76]] Section AN 302 à 362 (n°19).
+- [[1G 77]] Section AN 364 à fin (n°20).
+- [[1G 78]] Section AO 1 à 62 (n°21).
+- [[1G 79]] Section AO 63 à 98 (n°22).
+- [[1G 80]] Section AO 99 à 193 (n°23).
+- [[1G 81]] Section AO 194 à 285 (n°24).
+- [[1G 82]] Section AO 286 à 370 (n°25).
+- [[1G 83]] Section AO 371 à 451 (n°26).
+- [[1G 84]] Section AO 452 à 521 (n°27).
+- [[1G 85]] Section AO 522 à 575 (n°28).
+- [[1G 86]] Section AO 576 à 619 (n°29).
+- [[1G 87]] Section AO 620 à 679 (n°30).
+- [[1G 88]] Section AO 680 à 726 (n°31).
+- [[1G 89]] Section AO 727 à 794 (n°32).
+- [[1G 90]] Section AO 795 à 876 (n°33).
+- [[1G 91]] Section AO 877 à 945 (n°34).
+- [[1G 92]] Section AO 946 à 978 (n°35).
+- [[1G 93]] Section AO 980 à fin (n°36).
+- [[1G 94]] Section AP 1 à 203 (n°37).
+- [[1G 95]] Section AR 1 à 187 (n°38).
+- [[1G 96]] Section AS, AT (n°39).
+- [[1G 97]] Section AV, AW 1 à 60 (n°40).
+- [[1G 98]] Section AW 61 à fin, AY 1 à 30 (n°41).
+- [[1G 99]] Section AY 31 à 54 (n°42).
+- [[1G 100]] Section AY 55 à 61 (n°43).
+- [[1G 101]] Section AY 61 à 182 (n°44).
+- [[1G 102]] Section AY 183 à 186 (n°45).
+- [[1G 103]] Section AY 187 à 188 (n°46).
+- [[1G 104]] Section AY 188 à fin (n°47.
+- [[1G 105]] Section AZ 1 à 77/85 partie (n°48).
+- [[1G 106]] Section AZ 77 partie (n°49).
+- [[1G 107]] Section AZ 77 partie (n°50).
+- [[1G 108]] Section AZ 77 partie (n°51).
+- [[1G 109]] Section AZ 77 partie (n°52).
+- [[1G 110]] Section AZ 77 partie à 120 (n°53).
+- [[1G 111]] Section BC 1 à 45 (n°54).
+- [[1G 112]] Section BC 46 à 71 (n°55).
+- [[1G 113]] Section BC 72 à 150 (n°56).
+- [[1G 114]] Section BC 151 à 305 (n°57).
+- [[1G 115]] Section BC 306 à 415 (n°58).
+- [[1G 116]] Section BC 416 à 433 (n°59).
+- [[1G 117]] Section BC 434 à 488 partie (n°60).
+- [[1G 118]] Section BC 488 à 512 (n°61).
+- [[1G 119]] Section BD 1 à 34 (n°62).
+- [[1G 120]] Section BD 34 à 129 (n°63).
+- [[1G 121]] Section BD 130 à 185 (n°64).
+- [[1G 122]] Section BE 1 à 89 (n°65).
+- [[1G 123]] Section BE 90 à 160 (n°66).
+- [[1G 124]] Section BE 160 à 180 (n°67).
+- [[1G 125]] Section BE 181 à 236 (n°68).
+- [[1G 126]] Section BH, BI (n°69).
+- [[1G 127]] Section BK 1 à 149 (n°70).
+- [[1G 128]] Section BK 150 à fin, BL, BM, BN 1 à 130 (n°71).
+- [[1G 129]] Section BN 131 à fin, BO 1 à 120 (n°72).
+- [[1G 130]] Section BO 121 à fin, BP 1 à 100 (n°73).
+- [[1G 131]] Section BP 101 à fin, BR 1 à 37 (n°74).
+- [[1G 132]] Section BR 38 (n°75).
+- [[1G 133]] Section BR 39 à 69 (n°76).
+- [[1G 134]] Section BR 70 à 79, B 51 à 75 (n°77).
+- [[1G 135]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : remembrement. (1959-1970)
+- [[1G 136]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : rural. (1971-1973)
+- [[1G 137-179]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : feuillets annulés. (1975-1979)
+- [[1G 137]] Propriétés bâties, début à B 679 (1975).
+- [[1G 138]] Propriétés bâties, B 682 à L 196 (1975).
+- [[1G 139]] Propriétés bâties, L 200 à Z 23 (1975).
+- [[1G 140]] Propriétés non bâties, (1975).
+- [[1G 141]] Propriétés bâties et non bâties, + 2 à A 798 (1976).
+- [[1G 142]] Propriétés bâties, B 5 à B 1111 (1976).
+- [[1G 143]] Propriétés bâties, C 3 à C 1136 (1976).
+- [[1G 144]] Propriétés bâties, D 5 à G 181 (1976).
+- [[1G 145]] Propriétés bâties, G 183 à L 589 (1976).
+- [[1G 146]] Propriétés bâties, M 5 à P 705 (1976).
+- [[1G 147]] Propriétés bâties, Q 1 à Z (1976).
+- [[1G 148]] Propriétés bâties, A à B 484 (1977).
+- [[1G 149]] Propriétés bâties, B 485 à C 299 (1977).
+- [[1G 150]] Propriétés bâties, C 301 à C 1340 (1977).
+- [[1G 151]] Propriétés bâties, D 1 à D 804 (1977).
+- [[1G 152]] Propriétés bâties, E 9 à G 487 (1977).
+- [[1G 153]] Propriétés bâties, G 500 à L 294 (1977).
+- [[1G 154]] Propriétés bâties, L 302 à M 298 (1977).
+- [[1G 155]] Propriétés bâties, M 300 à M 989 (1977).
+- [[1G 156]] Propriétés bâties, N 4 à P 697 (1977).
+- [[1G 157]] Propriétés bâties, P 703 à R 848 (1977).
+- [[1G 158]] Propriétés bâties, S 1 à S 591 (1977).
+- [[1G 159]] Propriétés bâties, S 607 à Z 21 (1977).
+- [[1G 160]] Propriétés bâties, + à * (1977).
+- [[1G 161]] Propriétés bâties et non bâties, A 14 à B 597 (1978).
+- [[1G 162]] Propriétés bâties et non bâties, B 607 à C 799 (1978).
+- [[1G 163]] Propriétés bâties et non bâties, C 802 à D (1978).
+- [[1G 164]] Propriétés bâties et non bâties, E à G (1978).
+- [[1G 165]] Propriétés bâties et non bâties, H à L (1978).
+- [[1G 166]] Propriétés bâties et non bâties, M à O (1978).
+- [[1G 167]] Propriétés bâties et non bâties, P 1 à R fin (1978).
+- [[1G 168]] Propriétés bâties et non bâties, S 4 à fin (1978).
+- [[1G 169]] Propriétés bâties et non bâties, * à * (1978).
+- [[1G 170]] Propriétés bâties et non bâties, 1 à 841 (1979).
+- [[1G 171]] Propriétés bâties et non bâties, 845 à B 1149 (1979).
+- [[1G 172]] Propriétés bâties et non bâties, B 1152 à C 1550 (1979).
+- [[1G 173]] Propriétés bâties et non bâties, D 1 à D 924 (1979).
+- [[1G 174]] Propriétés bâties et non bâties, E à G (1979).
+- [[1G 175]] Propriétés bâties et non bâties, H 14 à L 833 (1979).
+- [[1G 176]] Propriétés bâties et non bâties, M 5 à M 1151 (1979).
+- [[1G 177]] Propriétés bâties et non bâties, N 12 à R 34 (1979).
+- [[1G 178]] Propriétés bâties et non bâties, R 35 à S 913 (1979).
+- [[1G 179]] Propriétés bâties et non bâties, T 8 à Z 20 (1979).
+- [[1G 180-212]] Matrice cadastrale des propriétés bâties et non bâties : relevé individuel de propriété. (1980)
+- [[1G 180]] Abadie à Andujar.
+- [[1G 181]] Anelli à Azuelos.
+- [[1G 182]] Babel à Bezombes.
+- [[1G 183]] Biacave à Boubals.
+- [[1G 184]] Bouchard à Buyle.
+- [[1G 185]] Caalaux à Cizos.
+- [[1G 186]] Camelio à Castiglione.
+- [[1G 187]] Claeyes à Cuzet.
+- [[1G 188]] Dabat à Di Rocco.
+- [[1G 189]] Dirosa à Eyraud.
+- [[1G 190]] Fabre à Fuzet.
+- [[1G 191]] Gabanou à Gintrand.
+- [[1G 192]] Giolitto à Guyot.
+- [[1G 193]] Haddaci à Kulik.
+- [[1G 194]] Labadie à Lhuillier.
+- [[1G 195]] Liberti à Lyraud.
+- [[1G 196]] Mace à Martinez.
+- [[1G 197]] Martire à Mezan.
+- [[1G 198]] Mialaves à Musso.
+- [[1G 199]] Naasez à Oziol.
+- [[1G 200]] Pacchiano à Pierrandier.
+- [[1G 201]] Pierras à Pynson.
+- [[1G 202]] Quadjovie à Rizzollo.
+- [[1G 203]] Robaglia à Ryffe.
+- [[1G 204]] Saberthes à Seville.
+- [[1G 205]] Siad à Sylvestre.
+- [[1G 206]] Taboni à Tzelle.
+- [[1G 207]] Ubeda à Zozor.
+- [[1G 208]] Les Abysses à Œuvres Plein Air.
+- [[1G 209]] Théodore et Galand SARL à IMM 103 Grande Rue Haute.
+- [[1G 210]] IMM 104 Grande Rue Haute à IMM Rue de Tunis.
+- [[1G 211]] IMM Rue de Tunis à Serpolette.
+- [[1G 212]] Office Public H.L.M
+- [[1G 213-214]] Matrice cadastrale des propriétés bâties et non bâties : table des numéros communaux de propriétaire. (1980)
+- [[1G 213]] Groupe A à Z.
+- [[1G 214]] Groupe + à *.
+- [[1G 215-216]] Registre des états de sections des propriétés non bâties. (1971-1978)
+- [[1G 215]] AC à BE.
+- [[1G 216]] BH à CI.
+- [[1G 217-224]] Taxes foncières sur les propriétés bâties et non bâties : copie de la Matrice. (1982)
+- [[1G 217]] Registre 1.
+- [[1G 218]] Registre 2.
+- [[1G 219]] Registre 3.
+- [[1G 220]] Registre 4.
+- [[1G 221]] Registre 5.
+- [[1G 222]] Registre 6.
+- [[1G 223]] Registre 7.
+- [[1G 224]] Registre 8.
+- [[1G 225-235]] Fiscalité directe et indirecte (1800-1981)
+- [[1G 225]] Contributions directes : arrêtés du département. (1800-1838)
+- [[1G 226]] Contributions directes : décrets impériaux, ordonnances royales, arrêtés préfectoraux et états. (1805-1836)
+- [[1G 227-230]] Contributions directes : lettres diverses. (1800-1839)
+- [[1G 227]] Contributions directes : lettres diverses : 1800-1805
+- [[1G 228]] Contributions directes : lettres diverses : 1806-1820
+- [[1G 229]] Contributions directes : lettres diverses : 1821-1827
+- [[1G 230]] Contributions directes : lettres diverses : 1828-1839
+- [[1G 231]] Contributions indirectes : lettres diverses. (1806-1841)
+- [[1G 232]] Contributions directes : états des préposés dans les administrations et régies (1805, 1808, 1825). (1805-1825)
+- [[1G 233]] Contributions directes : envois d'avis. (1820-1837)
+- [[1G 234]] Contributions, débiteurs envers le Trésor : correspondance. (1952-1955)
+- [[1G 235]] Réforme de la fiscalité. (1977-1981)
+- [[1G 236-239]] Patentes. (1807-1872)
+- [[1G 236]] Patentes : états. (1817-1826)
+- [[1G 237]] Patentes : lettres diverses. (1808-1840)
+- [[1G 238]] Patentes : réclamations. (1807-1837)
+- [[1G 239]] Avertissement pour l'acquit de contribution personnelle mobilière et des patentes. (1872)
+- [[1G 240-261]] Matrices des contributions directes, rôles des taxes et prestation de toutes natures, états (1800-1980)
+- [[1G 240-243]] Contributions directes, états et comptes. (1800-1804)
+- [[1G 240]] Contributions directes, états et comptes : 1800
+- [[1G 241]] Contributions directes, états et comptes : 1801
+- [[1G 242]] Contributions directes, états et comptes : 1802
+- [[1G 243]] Contributions directes, états et comptes : 1803-1804
+- [[1G 244]] Registres pour les contributions foncières et mobilières. (1803-1804)
+- [[1G 245]] Contributions directes : divers états et registres. (1808-1830)
+- [[1G 246]] Etat des contributions foncières. (1812-1817)
+- [[1G 247]] Contributions directes : matrice des rôles. (1807-1820)
+- [[1G 248]] Liste des 100 plus forts contribuables de la commune et du département. (1812-1813)
+- [[1G 249]] Liste de contribuables avec leurs professions (s.d.)
+- [[1G 250]] Contributions directes : divers : réduction du contingent mobilier de la ville (1901) ; taxe des étrangers : extrait… (1901-1933)
+- [[1G 251-260]] Matrice générale, perception de Sète : contribution mobilière et taxe d'habitation ; contribution des patentes ; taxe… (1950-1953)
+- [[1G 251]] 1950, tome I.
+- [[1G 252]] 1950, tome II.
+- [[1G 253]] 1951, tome I.
+- [[1G 254]] 1951, tome II.
+- [[1G 255]] 1951, tome III.
+- [[1G 256]] 1952, tome I.
+- [[1G 257]] 1952, tome II.
+- [[1G 258]] 1952, tome III.
+- [[1G 259]] 1953, tome I.
+- [[1G 260]] 1953, tome II.
+- [[1G 261]] Impôts fonciers. (1963-1980)
+- [[1G 262-266]] Pétitions, dégrèvements (1807-1940).
+- [[1G 262]] Contributions directes : pétitions diverses. (1807-1826)
+- [[1G 263]] Contributions directes : réclamations des contribuables. (1820-1837)
+- [[1G 264]] Contributions directes : décharges. (1820-1823)
+- [[1G 265]] Demande de dégrèvement de la charge d'imposition. (1872)
+- [[1G 266]] Impositions et dégrèvements en cours. (1938-1940)
+- [[2G 1-4]] Arrêtés et correspondance. (1790-1799)
+- [[2G 1-2]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… (1791-1799)
+- [[2G 1]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… : 1791-1795
+- [[2G 2]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… : 1796-1799
+- [[2G 3-4]] Correspondance relative aux contributions. (1790-1799)
+- [[2G 3]] Correspondance relative aux contributions : 1790-1793
+- [[2G 4]] Correspondance relative aux contributions : 1794-1799
+- [[2G 5-23]] Perception des impôts dans la commune de Sète 1790-An VIII
+- [[2G 5]] Délibérations municipales : perceptions des impôts, modifications. (1791-1793)
+- [[2G 6-10]] Déclarations de propriété de biens immobiliers (maisons, cours, vacants, jardins, hermes, enclos…) dans la commune de… (1791)
+- [[2G 6]] Section 1 : "dite ancienne ou supérieure".
+- [[2G 7]] Section 2 : "centre de la ville".
+- [[2G 8]] Section 2 : "centre de la ville (suite)".
+- [[2G 9]] Section 2 : "centre de la ville (suite)".
+- [[2G 10]] Section 3 : "du levant de la ville".
+- [[2G 11]] Déclaration de la contribution patriotique. (1790)
+- [[2G 12]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution mobilière, sur… (1791)
+- [[2G 13]] Cahier de l'arpentement du territoire de Sète. (1791)
+- [[2G 14]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution patriotique, état des… (1792)
+- [[2G 15]] Etat des sommes restant à recouvrer sur la contribution patriotique, rôle de l'emprunt forcé, répertoire du rôle de…
+- [[2G 16]] Etat des charges locales, état de la contribution foncière, matrice du rôle de la contribution foncière, rôle de…
+- [[2G 17]] Minute des renseignements à l'occasion de l'emprunt forcé, état du revenu présumé de 1790 des citoyens compris sur le…
+- [[2G 18]] Récépissés et bons relatifs à l'emprunt forcé
+- [[2G 19]] Matrice du rôle de la contribution foncière
+- [[2G 20]] Bail pour la perception des contributions, matrice du rôle de la contribution personnelle, état et déclaration…
+- [[2G 21]] Etat des charges locales, des cotes personnelles et mobilières
+- [[2G 22]] Indication de la matrice du rôle de la contribution foncière, calculs de la contribution, matrice de la contribution…
+- [[2G 23]] Etat des citoyens soumis à la patente et état général de la patente, état des mutations des propriétés foncières,…
+- [[2G 24-25]] Réclamations (1791-1798)
+- [[2G 24]] Adresse de la municipalité de Sète au département au sujet des contributions. (1791)
+- [[2G 25]] Réclamations et pétitions des habitants de Sète (1792-1793, 1798). (1792-1798)
+- [[6H 9]] Logements, automobiles, vins, wagons-réservoirs, futailles, denrées alimentaires… (1914-1916, 1918-1920). (1914-1920)
+- [[6H 21]] Visite de Mr Vandervelde, ministre d'Etat belge et de Mr (1915-1920)
+- [[2K 2]] Statut du personnel communal de la Ville de Sète (1931) ; statut des sapeurs-pompiers communaux (1969) ; Règlement des… (1913-1969)
+- [[2K 14]] Demandes d'emploi : bureaux de la mairie, police, octroi... (1881-1887)
+- [[2K 15]] Demandes d'emploi : octroi, gardes, surveillants, concierges, police... (1888-1889)
+- [[2K 17]] Demandes d'emploi : concierges, octroi, police, gardes, cantonniers, travaux publics, appariteurs, eaux et citernes,… (1892-1893)
+- [[2K 21]] Demandes d'emploi : octroi, garde à l’Esplanade centrale, musée, divers… (1914-1921)
+- [[2K 22]] Demandes d'emploi : police municipale, octroi, divers… (1921-1924)
+- [[2K 27]] Demandes d'emploi : cantonniers, service des eaux, garage, octroi, bureaux de la mairie, police municipale… (1933)
+- [[2K 28]] Demandes d'emploi : servantes dans les écoles, octroi, cantonniers, appariteurs, service des eaux, police municipale… (1934-1941)
+- [[2K 55]] Concours pour le recrutement de deux rédacteurs, deux préposés d’octroi, cinq expéditionnaires principaux… (1929-1933)
+- [[2K 94]] Personnel de l’octroi. (1832-1853)
+- [[2K 95]] Personnel de l’octroi, de l’abattoir. (1836-1897)
+- [[2K 98]] Personnel de l'octroi. (1882-1898)
+- [[2K 99]] Personnel de l'octroi ; entrepôt réel des douanes : affaire Maurel Simon, comptable… (1884-1917)
+- [[2K 101]] Personnel de l’octroi : révocation des préposés B***** et L******* (1907) ; personnel de l’abattoir (1921, 1929) ;… (1907-1929)
+- [[2K 103]] Personnel de l’octroi (1918-1919, 1930-1939). (1918-1939)
+- [[2K 104]] Personnel de l’octroi. (1919-1929)
+- [[2K 142]] Etat des employés de la Mairie avec le taux de leur traitement : police, gardes, pesage, écoles, octrois… (1857) ;… (1854-1857)
+- [[2K 198]] Poids public : commission d’enquête (1896-1898) ; abattoir (1879-1881, 1889) ; correspondance diverse : octroi, poids… (1841-1928)
+- [[17Fi 15]] Plan général de la Commune de Cette pour être annexé au nouveau règlement XVIIIème pour la nouvelle délimitation du…
+- [[17Fi 69]] Plan des terrains de la Montagne porté au folio de la Commune sur la matrice cadastrale (1876)
+- [[18Fi 15]] Projet de construction de cabanes en bois pour bureaux d'Octroi (1865)
+- [[18Fi 16]] Plan construction d'un bureau d'Octroi avec logement du Receveur dans la cour des voyageurs (1888)
+- [[18Fi 111]] Plan construction d'une Halle – Loge pour bureau d'Octroi – Elévation (1889)
+- [[23Fi 31]] Plan Terrain du Souras Haut (1954)
+- [[23Fi 33]] Plan extrait matrice cadastrale sans date folio 309 (s.d.)
+- [[11J 1]] DON DE M (1805-2005)
+- [[32J 21]] Études de monsieur A
+- [[32J 52]] 11 Cartes de départements avec annotation sur la bataille de la Marne 7 sans date septembre 1914. (s.d.)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+
+## Mes annotations
+

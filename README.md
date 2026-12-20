@@ -20,5 +20,9 @@ Objectif : réunir les inventaires des Archives municipales de Sète en un seul 
 for f in *.pdf; do pdftotext -layout "$f" "txt/${f%.pdf}.txt"; done
 pdftotext -bbox-layout "Inventaire Cartes Postales.pdf" txt/cp_bbox.html
 python3 scripts/extract.py txt donnees
-python3 scripts/notes.py donnees/fiches.json coffre/Fiches
+python3 scripts/merge.py donnees/fiches.json donnees
+python3 scripts/index.py donnees/fusion.json txt donnees
+python3 scripts/build_vault.py donnees/fusion.json donnees/index.json donnees/anomalies.json coffre
 ```
+
+Le coffre Obsidian généré est dans `coffre/`. Une régénération conserve les sections « Mes annotations ».

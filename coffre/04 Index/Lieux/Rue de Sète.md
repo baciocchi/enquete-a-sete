@@ -1,0 +1,16 @@
+---
+type: lieu
+nb_cotes: 1
+tags:
+  - index/lieu
+---
+# Rue de Sète
+
+> [[Index des lieux]]
+
+## Cotes
+
+- [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980) (1954-1980)
+
+## Mes annotations
+

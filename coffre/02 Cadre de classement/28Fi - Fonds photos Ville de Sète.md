@@ -1,0 +1,52 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 28Fi - Fonds photos Ville de Sète
+
+> [[Série Fi - Documents figurés]]
+
+- [[28Fi 1]] 1 photographie noir et blanc de Gaston ESCARGUEL à son bureau du 22 décembre 1934-2003 1934
+- [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980) (1954-1980)
+- [[28Fi 3]] 1 carte de visite Lucien GINTRAND, 10 quai de la Résistance (1957)
+- [[28Fi 4]] 4 photographies noir et blanc d'une visite de locaux avec Yves Marchand. (s.d.)
+- [[28Fi 5]] 4 reproductions de photographies noir et blanc d'ouvriers de tonnellerie (1914)
+- [[28Fi 6]] 1 reproduction de photographie noir et blanc du masque mortuaire de Paul Valéry (s.d.)
+- [[28Fi 7]] Photographies extraites du Journal de Sète (s.d.)
+- [[28Fi 8]] 14 photographies couleur Joutes (2002)
+- [[28Fi 9]] 33 photographies couleur Joutes collées sur des feuilles papier A4 ou carton (2002)
+- [[28Fi 10]] Festival de Jazz Château d'Eau juillet 1987 - 10 photographies couleur (1987)
+- [[28Fi 11]] Festival de Jazz Théâtre de la Mer juillet 1988 (1988)
+- [[28Fi 12]] Festival de Jazz Théâtre de la Mer juillet 1989 96 photographies couleur. (1989)
+- [[28Fi 13]] Fête de l'Orchidée 1989 - 16 photographies couleur. (1989)
+- [[28Fi 14]] Fêtes de la Saint Louis au Théâtre de la Mer août 1989 - 47 photographies couleur (dont Fanny et Marlène Jobert). (1989)
+- [[28Fi 15]] Spectacles de la Saint Louis août 1993 (1993)
+- [[28Fi 16]] Fêtes de la Saint Louis 1993 (1993)
+- [[28Fi 17]] Maison de retraite Les Pergolines 1991 - 8 photographies couleur (1991)
+- [[28Fi 18]] Inauguration de la place Léon Blum 1987 Fête de la Musique (1987)
+- [[28Fi 19]] Festival des Musiques Militaires du 18 au 20 mai 1991 (1991)
+- [[28Fi 20]] Bombardement (1945)
+- [[28Fi 21]] Reconstruction du pont du Tivoli (s.d.)
+- [[28Fi 22]] 9 photographies noir et blanc M (s.d.)
+- [[28Fi 23]] 36 photographies couleur exposition M (s.d.)
+- [[28Fi 24]] 11 photographies couleur commerces sétois 2002 (2002)
+- [[28Fi 25]] 34 reproductions photographies couleur blasons (sans date). (s.d.)
+- [[28Fi 26]] 38 reproductions photographies noir et blanc Lettrines XVIIIème siècle. (s.d.)
+- [[28Fi 27]] 18 reproductions photographies noir et blanc, exposition Le Commerce au XVIIIème siècle du 3 au 28 novembre 1992. (1992)
+- [[28Fi 28]] 4 reproductions photographies couleur, plans de Sète. (s.d.)
+- [[28Fi 29]] Exposition Félibres ? 2002 (2002)
+- [[28Fi 30]] 32 photographies couleur travaux Archives Municipales et départ à la retraite de Josette FAURA 2004. (2004)
+- [[28Fi 31]] 1 négatif photo Médaille de la Ville (photo DELGADO) (s.d.)
+- [[28Fi 32]] 57 photographies noir et blanc déménagement bibliothèque (1989)
+- [[28Fi 33]] Pour dépliant Archives Municipales (1998)
+- [[28Fi 34]] Pour exposition (s.d.)
+- [[28Fi 35]] 34 reproductions photographies noir et blanc de cartes postales anciennes de Sète. (s.d.)
+- [[28Fi 36]] 16 photographies couleur service des Archives juillet 2005. (2005)
+- [[28Fi 37]] 27 reproductions photographies noir et blanc de cartes postales anciennes de Sète. (s.d.)
+- [[28Fi 38]] 38 diapositives d'ex-votos du Musée Agathois. (s.d.)
+- [[28Fi 39]] 1 classeur : collection de clichés sélectionnés de commerces sétois "A la Belle Epoque" Michel LHERMET - mai 2003 (2003)
+- [[28Fi 40]] Album de 174 photographies noir et blanc construction du parking sous le canal 1984-1985 photos CAUMET. (1984-1985)
+- [[28Fi 41]] Photocopie photographie noir et blanc collée sur carton (1920-1934)
+- [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre (1987-1994)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[28Fi 44]] 1 reproduction photographie noir et blanc 30 X 40,5 cm de la Station sans date Zoologique (s.d.)

@@ -1,0 +1,213 @@
+---
+type: matière
+nb_cotes: 198
+tags:
+  - index/matière
+---
+# Révolution française
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[DD 4-5]] Transcription des baux à ferme et de divers autres actes passés par
+- [[DD 5]] 1784-An II (1784-1792)
+- [[1A 1]] 6 mars (i) (1790)
+- [[1A 3]] 12 décembre (i) (1790)
+- [[1A 4]] 25 décembre (i) (1790)
+- [[1A 6-9 bis]] Janvier, 2, 23 février, 25, 29 mars (i) (1791)
+- [[1A 10-13]] 1, 6, 21, 28 avril (i-m.) (1791)
+- [[1A 14-16 bis]] 9, 11, 13, 19, 29 mai (i) (1791)
+- [[1A 23-27]] 12, 22, 26, 28, 29 juillet (i) (1791)
+- [[1A 28-28]] 1 , 6, 10 août (m-i) (1791)
+- [[1A 32-33 bis]] 23, 29 septembre (i) (1791)
+- [[1A 33 tertio-34]] 2, 5 octobre (i) (1791)
+- [[1A 36]] 22 octobre (i) (1791)
+- [[1A 37]] 25 octobre (m) (1791)
+- [[1A 42]] 6 décembre (i) (1791)
+- [[1A 44-44 bis]] 10, 11 Décembre (m-i) (1791)
+- [[1A 57-58]] 28 janvier, 1er février (i) (1792)
+- [[1A 59-62]] 3, 8, 16, 26 février (i) (1792)
+- [[1A 68-71]] 29 mars, 2, 11, 19 avril (i) (1792)
+- [[1A 72]] 22 avril (i) (1792)
+- [[1A 103-111]] 16, 17, 22, 23, 28, 30, 31 août (i-m) (1792)
+- [[1A 112-116]] 5-9 septembre (i-m) (1792)
+- [[1A 142 bis-146]] 2, 3, 9 octobre (i-m-a) (1793)
+- [[1A 147]] "18ème jour du premier mois de l'an second de la République" (i) (1793)
+- [[1A 149]] 14 frim (1793)
+- [[1A 150-151]] 4, 11 niv (1793)
+- [[1A 152-153]] 27 pluv., 11 vent (1794)
+- [[1A 153 bis]] 27 germ (1794)
+- [[1A 154 tertio-155]] 23 flor., 1er prair (1794)
+- [[1A 157]] 2 therm (1794)
+- [[1A 159]] 26 fruc (1794)
+- [[1A 160-163]] 2, 4, 21, 23 vendém (1794)
+- [[1A 169-174]] 1er, 24 pluv., 13, 19 vent., 4 flor (1795)
+- [[1A 175-179]] 19, 20 flor., 1er, 13 prair., 10 therm (1795)
+- [[1A 179]] Biens d'église vendus comme biens nationaux, département de tertio l'Hérault, en 1790, 1791, 1792 et 1793 avec les prix… (1795)
+- [[1A 187 bis]] 18 frim an V : enquête de la police générale de Montpellier sur agissements de citoyen Poujol, curé de St-Pierre et de… (1796)
+- [[1A 188-190]] 15, 18, 19 niv (1796)
+- [[1A 194-202]] 1er, 11, 21 mess., 1er, 11 therm., 1er, 11, 21 fruct., 1er jour complémentaire (i) (1796)
+- [[1A 204]] 3 niv (1797)
+- [[1A 206-207]] 17, 18 therm., 19 fruc (1798)
+- [[1A 211-215]] 28 niv., 28 germ., 27 mess., 28 therm., 12 fruc (1799)
+- [[2A 1-2]] 19 septembre, 9 novembre (i) (1790)
+- [[2A 3]] 21 juin (m) (1791)
+- [[2A 4]] 22 août (a) (1792)
+- [[2A 5-7]] 17, 23, 26 novembre (i-a) (1792)
+- [[2A 8]] 23 décembre (i) (1792)
+- [[2A 9]] 18, 22 mars (m) (1793)
+- [[2A 10-11]] 6,19, 22 mars, 6 avril (i) (1793)
+- [[2A 12-13]] 4 mai, 28 juin (i) (1793)
+- [[2A 14-15]] 6, 8 juillet (i) (1793)
+- [[2A 16-19]] 18 et 22 juillet, 11 et 12, 23, 27 août (i) (1793)
+- [[2A 20-24]] 5, 12, 13 et 20, 15 et 21, 17 septembre (m-i) (1793)
+- [[2A 25-27]] 22, 26, 30 septembre (i-a-m) (1793)
+- [[2A 28-29]] 1er, 8 octobre (i-m) (1793)
+- [[2A 30]] 19 octobre (m) (1793)
+- [[2A 31-33]] 15 brum., 7, 11 niv (1793)
+- [[2A 34-36]] 15 niv., 24 pluv (1794)
+- [[2A 37-40]] 3, 4, 17 vent (1794, 1794)
+- [[2A 41-42]] 6, 23 germ (1794)
+- [[2A 43]] 20 septembre, 19 décembre 1792, 7 et 11, 14 septembre 1973, 25ème jour du premier mois de l'an II, 8 niv., 4 et 5, 18… (1794)
+- [[2A 44]] 3 prair (1794)
+- [[2A 45]] 8 prair (1794)
+- [[2A 46]] s.d, 20 fruct (1794)
+- [[3A 1-2]] 7 février, 21 juin (a) (1793)
+- [[3A 3-4]] 3, 5 prair (1794)
+- [[3A 5-6]] 28 prair., 17 mess (1794)
+- [[3A 7]] 3 therm (1794)
+- [[3A 8-10]] 18, 21 therm (1794)
+- [[3A 11-13]] 22, 25, 26 therm (1794)
+- [[3A 14]] 28 therm (1794)
+- [[3A 15]] 3, 20 vent (1795)
+- [[3A 16]] 21 vend., 12, 13, 14, 16, 17, 18, 19, 20, 21 brum (1795)
+- [[1B 1-15]] Actes réglementaires (1790-1942)
+- [[1B 1-13]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète. (1790-1838)
+- [[1B 1]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète (1790-1791) (1790-1791)
+- [[1B 2]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète (1792-1793) (1792-1793)
+- [[1B 3]] Janvier 1793-Janvier 1794
+- [[1B 4]] Janvier-Mai 1794
+- [[1B 5]] Juin-Septembre 1794
+- [[1B 6]] Septembre-Décembre 1794
+- [[1B 7]] Décembre 1794-Septembre 1795
+- [[1B 8]] Septembre 1795-Septembre 1796
+- [[1B 9]] Octobre 1796-Septembre 1798
+- [[1B 10]] Janvier 1798-Septembre 1799 [manque le n°47].
+- [[1B 11]] Septembre 1799-Août 1801
+- [[1B 12]] Septembre 1801-Septembre 1805
+- [[1B 13]] Septembre 1805-Juillet 1838
+- [[1B 14]] Ordonnances royales et décrets impériaux expédiés par la préfecture à la commune de Sète (1806-1832)
+- [[1B 15]] Circulaires préfectorales de quinzaine. (1920-1942)
+- [[1B 16-33]] Correspondance (1790-1845)
+- [[1B 16]] De l'intendant de la Province à la commune de Sète : lettres d'envoi des lettres-patentes du Roi. (1790)
+- [[1B 17-21]] Lettres reçues par la commune de Sète dont une partie provient de l'administration du département. (1790-1793)
+- [[1B 17]] Lettres reçues par la commune de Sète dont une partie provient de l'administration du département : 1790
+- [[1B 18]] 1791 (1ersemestre).
+- [[1B 19]] 1791 (2èmesemestre).
+- [[1B 20]] Lettres reçues par la commune de Sète dont une partie provient de l'administration du département : 1792
+- [[1B 21]] Lettres reçues par la commune de Sète dont une partie provient de l'administration du département : 1793
+- [[1B 22-32]] Correspondance du département de l'Hérault et du district de Montpellier adressée à la commune de Sète. (1792-1845)
+- [[1B 22]] [manque les n°150 à 158]. (1792)
+- [[1B 23]] Janvier 1793-Septembre 1794 [manque les n°183 à 189].
+- [[1B 24]] Septembre 1794-Février 1795
+- [[1B 25]] Mars-Août 1795 [manque le n°44].
+- [[1B 26]] Septembre 1795-Septembre 1796
+- [[1B 27]] Octobre 1796-Août 1798
+- [[1B 28]] Septembre 1798-Septembre 1799
+- [[1B 29]] Septembre 1799-Décembre 1805.
+- [[1B 30]] Correspondance du département de l'Hérault et du district de Montpellier adressée à la commune de Sète : 1806-1817
+- [[1B 31]] Correspondance du département de l'Hérault et du district de Montpellier adressée à la commune de Sète : 1818-1827
+- [[1B 32]] Correspondance du département de l'Hérault et du district de Montpellier adressée à la commune de Sète : 1828-1845
+- [[1B 33]] Diverses lettres du sous-préfet de l'Hérault. (1811-1816)
+- [[1D 2]] Délibérations municipales (registre isolé) (15 juin 1790-17 avril 1791) ; procès-verbaux faits par la municipalité (en… (1790-1792)
+- [[2D 63]] 23 germinal an V (12 avril 1797)-15 brumaire an VI (5 novembre 1797).
+- [[3D 101]] Pétition du Conseil général de Cette à la Convention nationale (s.d.)
+- [[2E 102]] 1793-An V (21 septembre 1797).
+- [[2E 103]] An VI-An IX (22 septembre 1801).
+- [[2E 501]] 1793-An VIII (21 septembre 1800).
+- [[1F 1]] Etats et pièces relatives à la population de la ville : arrêtés du district, état des citoyens exerçant le négoce, état… (1794-1799)
+- [[1F 61]] Recensement de la population : secteurs et districts (1936) ; dénombrement de la population en 1946 : nomination des… (1936-1946)
+- [[1F 62]] Recensement de la population : bordereaux de district, imprimés, agents recenseurs, plans, arrêtés, correspondance. (1962)
+- [[1F 65]] Feuille de district et population de l'Hérault.
+- [[1F 66]] Imprimés, districts, instructions, divers.
+- [[6F 1]] Pièces au sujet des assignats de prise pour la manufacture de tabac. (1791)
+- [[2G 1-4]] Arrêtés et correspondance. (1790-1799)
+- [[2G 1-2]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… (1791-1799)
+- [[2G 1]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… : 1791-1795
+- [[2G 2]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de… : 1796-1799
+- [[2G 3-4]] Correspondance relative aux contributions. (1790-1799)
+- [[2G 3]] Correspondance relative aux contributions : 1790-1793
+- [[2G 4]] Correspondance relative aux contributions : 1794-1799
+- [[2G 5-23]] Perception des impôts dans la commune de Sète 1790-An VIII
+- [[2G 5]] Délibérations municipales : perceptions des impôts, modifications. (1791-1793)
+- [[2G 6-10]] Déclarations de propriété de biens immobiliers (maisons, cours, vacants, jardins, hermes, enclos…) dans la commune de… (1791)
+- [[2G 6]] Section 1 : "dite ancienne ou supérieure".
+- [[2G 7]] Section 2 : "centre de la ville".
+- [[2G 8]] Section 2 : "centre de la ville (suite)".
+- [[2G 9]] Section 2 : "centre de la ville (suite)".
+- [[2G 10]] Section 3 : "du levant de la ville".
+- [[2G 11]] Déclaration de la contribution patriotique. (1790)
+- [[2G 12]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution mobilière, sur… (1791)
+- [[2G 13]] Cahier de l'arpentement du territoire de Sète. (1791)
+- [[2G 14]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution patriotique, état des… (1792)
+- [[2G 15]] Etat des sommes restant à recouvrer sur la contribution patriotique, rôle de l'emprunt forcé, répertoire du rôle de…
+- [[2G 16]] Etat des charges locales, état de la contribution foncière, matrice du rôle de la contribution foncière, rôle de…
+- [[2G 17]] Minute des renseignements à l'occasion de l'emprunt forcé, état du revenu présumé de 1790 des citoyens compris sur le…
+- [[2G 18]] Récépissés et bons relatifs à l'emprunt forcé
+- [[2G 19]] Matrice du rôle de la contribution foncière
+- [[2G 20]] Bail pour la perception des contributions, matrice du rôle de la contribution personnelle, état et déclaration…
+- [[2G 21]] Etat des charges locales, des cotes personnelles et mobilières
+- [[2G 22]] Indication de la matrice du rôle de la contribution foncière, calculs de la contribution, matrice de la contribution…
+- [[2G 23]] Etat des citoyens soumis à la patente et état général de la patente, état des mutations des propriétés foncières,…
+- [[2G 24-25]] Réclamations (1791-1798)
+- [[2G 24]] Adresse de la municipalité de Sète au département au sujet des contributions. (1791)
+- [[2G 25]] Réclamations et pétitions des habitants de Sète (1792-1793, 1798). (1792-1798)
+- [[1H 4]] Bataillon pour l'armée des Pyrénées-Orientales, subsistances… 1793-An III
+- [[1H 5]] Subsistances, souliers pour l'armée, ravitaillement des troupes… (Vendémiaire-Frimaire An III) An III
+- [[1H 6]] Réquisition des jeunes gens, étapes, déserteurs… (Nivôse-Fructidor An III) An III
+- [[1H 7]] Déserteurs, fourrages, étapes… An IV
+- [[1H 8]] Etapes, colonne mobile, lits et effets militaires, inventaires de magasins… An IV-An V
+- [[1H 9]] Solde aux militaires retirés, subsistances aux militaires détenus… An V-An VII
+- [[1H 10]] Militaires estropiés, état des jeunes gens de Sette réquisitionnaires et déserteurs… An VI
+- [[1H 11]] Fournitures des troupes, liste des conscrits et réquisitionnaires du canton de Sette, vétérans nationaux… An VIII
+- [[1H 12]] Fournitures, déserteurs, volontaires… An VIII-An X
+- [[1H 22]] Etats des conscrits et réquisitionnaires de la commune de Cette, recrutement des troupes de ligne, invalides…
+- [[1H 23]] Ecole révolutionnaire de navigation et de canonnage à Cette
+- [[1H 24]] Conscrits, congés absolus… An VII-An VIII
+- [[1H 25]] Instructions du ministre de la Guerre… An VII-An XIII
+- [[1H 26]] Tirage au sort, conseil de révision, recrutement… An VII-1839
+- [[1H 27]] Tableaux des conscrits par classe de la commune de Cette… An VII-1839
+- [[1H 34]] Canton de Cette : levée de bataillons… 1791-An VII
+- [[1H 36]] Canton de Cette : états des citoyens constituant les compagnies, réquisitions des gardes nationaux, rapports… 1793-An IV
+- [[1H 37]] Colonne d'élite, garde nationale sédentaire, prix de la journée de travail… An V-An XIII
+- [[1H 44]] Fourniture de la viande de boucherie à l'état-major de la place de Cette… 1791-An V
+- [[1H 53]] Voitures, transports, chevaux… An II-1810
+- [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
+- [[1H 55]] Galeux, états des militaires décédés à l'hospice civil de Cette… An IV-1815
+- [[1H 59]] Concours, liste des capitaines du quartier de Cette reçu au long cours, embargos sur les bâtiments armés, certificats…
+- [[1H 61]] Déserteurs, bâtiments naufragés, levée des marins, approvisionnement des navires… 1792-An VII
+- [[1H 64]] Déserteurs, liste des marins déserteurs settois, inscription maritime, vivres et fournitures, corsaires… An II-An VII
+- [[1H 65]] Quarantaine au port de Cette, inscription maritime, liste des marins et ouvriers de Sette pour la Marine, prisonniers…
+- [[1K 324]] Elections municipales : extraits des procès-verbaux des sections, résultats des scrutins, recensements généraux des…
+- [[24Fi 57]] Plan Abri 2 rue Révolution ([1940])
+- [[24Fi 58]] Plan Abri 14 rue Révolution Propriétaire COMBE ([1940])
+- [[28Fi 15]] Spectacles de la Saint Louis août 1993 (1993)
+- [[11J 1]] DON DE M (1805-2005)
+- [[18J 1]] Ouvrages : 1895-1989 Il suffit de passer le pont – Recueil collectif de poètes sétois et du Bassin de Thau
+- [[32J 9]] La Société d’étude scientifiques de la région de Sète (devenue P5) sans date (s.d.)
+- [[32J 17]] Relation du port de Saint-Louis au cap de Sète en Languedoc et des cérémonies 1983-1998 qui y ont été faites en posant…
+- [[32J 21]] Études de monsieur A
+- [[32J 22]] Budget de la ville primitif 1970 et supplémentaire 1971 (1963-1973)
+- [[32J 24]] Annales du Centre Régional du Documentation Pédagogique de Montpellier (C.R.D (1799-1815)
+- [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents (1985-1988)
+- [[32J 27]] Sète chronologie coupures de presse et notes : des origines au début de notre sans date ère (1789)
+- [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
+- [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[32J 42]] L’Avenir MARITIME 15 janvier 1883 journaux (2) très abîmés (1883-1994)
+- [[32J 45]] F (1971-1995)
+- [[32J 50]] Autres notes de recherches : sans date (s.d.)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+
+## Mes annotations
+

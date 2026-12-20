@@ -1,0 +1,756 @@
+---
+tags:
+  - archives/chronologie
+---
+# XVIIIe siècle
+
+> [[Index chronologique]]
+
+## 1700
+
+- 1701-1720 : [[GG 5]] Actes paroissiaux, paroisse Saint-Louis : baptêmes, mariages et
+- 1701-1786 : [[EE 19]] Etape-Déserteurs
+- 1701-1787 : [[AA 11]] Correspondances de divers personnages avec la ville de Cette
+- 1701-1789 : [[EE 1]] Troupes du Roi, Milice de Cette.
+- 1701-1800 : [[FF 1]] Justice
+- 1702-1789 : [[EE 2]] Troupes du Roi, Compagnies du Guet de Cette, invalides, vétérans.
+- 1703-1770 : [[CC 8]] Impôts divers
+- 1703-1789 : [[CC 18]] Dixièmes, etc.
+- 1705 : [[CC 189]] Rôles de la capitation et de l'industrie
+- 1705-1788 : [[CC 189-236]] Rôles de la capitation et de l'industrie
+- 1705-1789 : [[GG 21]] Instruction publique
+- 1706-1712 : [[CC 120]] Levée de la capitation, nettoiement du puits commun, fusils de la
+- 1706-1769 : [[CC 102]] Droits de subvention sur le vin et sur la viande
+- 1706-1769 : [[CC 102-106]] Droits de subvention sur le vin et sur la viande
+- 1706-1782 : [[CC 241]] Emprunts de la ville
+- 1706-1789 : [[CC 241-242]] Emprunts de la ville
+- 1707-1708 : [[CC 119]] Levée de la capitation, nettoiement du puits commun, fusils de la
+- 1707-1708 : [[CC 22]] Compte des recettes et des dépenses de la communauté de Cette des
+- 1707-1715 : [[CC 119-121]] Levée de la capitation, nettoiement du puits commun, fusils de la
+- 1707-1730 : [[CC 22-35]] Ferme du greffe consulaire, subvention, presbytère, la sœur régente,
+- 1707-1750 : [[CC 22-48]] Comptabilité communale : pièces de recette et de dépense des
+- 1708-1715 : [[BB 5]] Délibérations communales
+
+## 1710
+
+- 1710-1712 : [[CC 23]] Compte des recettes et dépenses de la communauté de Cette des
+- 1710-1789 : [[22J 1]] Ensemble d'arrêts du Conseil du Roy concernant le Port le Cette.
+- 1711-1781 : [[HH 12]] Sels et salaisons
+- 1713 : [[17Fi 12]] Cap de Cette avant 1713
+- 1713 : [[CC 188]] Compoix de la ville et du terroir de Cette
+- 1713-1784 : [[CC 2]] Impôts divers
+- 1714-1715 : [[CC 121]] Levée de la capitation, nettoiement du puits commun, fusils de la
+- 1714-1715 : [[CC 24]] Compte des recettes et dépenses de la communauté de Cette des
+- 1714-1722 : [[CC 30]] Recettes et dépenses
+- 1714-1723 : [[CC 129]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1715-1716 : [[CC 122]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1715-1716 : [[CC 25]] Compte des recettes et dépenses de la communauté de Cette des
+- 1715-1720 : [[CC 122-126]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1715-1737 : [[BB 6]] Délibérations communales
+- 1715-1766 : [[DD 23]] Édifices divers
+- 1716-1717 : [[CC 123]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1716-1717 : [[CC 26]] Compte des recettes et dépenses de la communauté de Cette des
+- 1716-1789 : [[DD 17]] Maisons curiales
+- 1717 : [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- 1717-1718 : [[CC 124]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1717-1718 : [[CC 27]] Compte des recettes et dépenses de la communauté de Cette des
+- 1718-1719 : [[CC 125]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1718-1719 : [[CC 28]] Compte des recettes et dépenses de la communauté de Cette des
+- 1719-1720 : [[CC 126]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la
+- 1719-1720 : [[CC 29]] Compte des recettes et dépenses de la communauté de Cette des
+
+## 1720
+
+- 1720-1739 : [[GG 6]] Actes paroissiaux : « registre des batêmes mariages et sépulture
+- 1720-1789 : [[EE 13]] Lits militaires
+- 1721-1722 : [[CC 127]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1721-1725 : [[CC 127-131]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1721-1760 : [[CC 114]] Comptabilité : arrêts, ordonnances.
+- 1721-1789 : [[CC 114-116]] Comptabilité : arrêts, ordonnances.
+- 1722 : [[17Fi 13]] Carte Hollandaise du Port de Cette
+- 1722-1723 : [[CC 128]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1722-1723 : [[CC 31]] Recettes et dépenses
+- 1722-1724 : [[CC 130]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1722-1768 : [[DD 30]] Pavage des rues
+- 1722-1774 : [[HH 3]] Prix du pain
+- 1722-1777 : [[FF 20]] Police
+- 1722-1789 : [[CC 101]] Droit d'octroi de la boucherie close de Cette
+- 1722-1790 : [[BB 28]] Assemblées communales
+- 1722-1792 : [[GG 3]] Actes paroissiaux, paroisse Saint-Joseph
+- 1723 : [[CC 32]] Recettes et dépenses
+- 1723-1725 : [[CC 131]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de
+- 1723-1758 : [[CC 237]] Dettes de la ville
+- 1724 : [[17Fi 14]] Plan de la Ville et du Port de Cette – Situation et projet du Port
+- 1724-1725 : [[CC 33]] Recettes et dépenses
+- 1725-1779 : [[DD 1]] Acquisitions, ventes, affermes
+- 1725-1787 : [[DD 1-3]] Propriétés communales, terrains, maisons et rentes : titres et baux
+- 1726-1727 : [[CC 132]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
+- 1726-1727 : [[CC 34]] Recettes et dépenses
+- 1726-1731 : [[CC 132-134]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
+- 1726-1757 : [[FF 2]] Procès divers soutenus par la ville de Cette
+- 1729-1730 : [[CC 133]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
+- 1729-1730 : [[CC 35]] Recettes et dépenses
+- 1729-1770 : [[CC 105]] Droits de subvention sur le vin et sur la viande
+
+## 1730
+
+- 1730-1731 : [[CC 134]] Denier sur la viande de la boucherie, service funèbre pour l'évêque
+- 1730-1731 : [[CC 36]] Recettes et dépenses
+- 1730-1732 : [[CC 135]] Honoraires des consuls, honoraires du maître d'école, compte de la
+- 1730-1741 : [[CC 135-137]] Honoraires des consuls, honoraires du maître d'école, compte de la
+- 1730-1750 : [[CC 36-48]] Ferme de la subvention sur le vin, ferme des bancs de la place, deniers
+- 1731-1732 : [[CC 37]] Recettes et dépenses
+- 1731-1789 : [[AA 7]] Messages divers envoyés par la ville de Cette
+- 1733-1735 : [[CC 38]] Recettes et dépenses
+- 1733-1737 : [[CC 136]] Honoraires des consuls, honoraires du maître d'école, compte de la
+- 1733-1760 : [[HH 5]] Taxe du pain
+- 1733-1789 : [[BB 26]] Officiers municipaux
+- 1734-1755 : [[FF 7]] Procès divers
+- 1734-1775 : [[DD 12]] Hôtel de ville et autres édifices
+- 1734-1783 : [[BB 25]] Les consuls
+- 1734-1783 : [[GG 19bis]] Cérémonies
+- 1734-1786 : [[DD 18]] Prison, fontaines, puits et acheminement de l’eau
+- 1734-1787 : [[DD 9]] Ponts et chaussées
+- 1734-1788 : [[HH 19]] Commerce maritime
+- 1734-1789 : [[BB 30]] Officiers municipaux
+- 1734-1789 : [[CC 113]] Armée d'Italie, garnison, pompes donnant l'eau à la ville, poids et
+- 1735 : [[CC 190]] Rôles de la capitation et de l'industrie
+- 1735-1765 : [[CC 16]] Capitation, demandes en décharge et modération
+- 1735-1772 : [[DD 20]] Jeu de ballon
+- 1735-1780 : [[EE 4]] Gardes-côtes
+- 1735-1784 : [[DD 8]] Eaux et forêts
+- 1735-1790 : [[CC 237-239]] Dettes de la ville
+- 1736-1776 : [[CC 5]] Impôts divers
+- 1736-1784 : [[HH 13]] Manufactures
+- 1737-1740 : [[BB 7]] Délibérations communales
+- 1737-1766 : [[DD 27]] Voirie urbaine
+- 1737-1786 : [[GG 22]] Médecine Hygiène etc.
+- 1737-1789 : [[EE 12]] Casernes
+- 1738 : [[17Fi 51]] Plan du Port de Cette et partie de Ville – Sonde du mois d'octobre
+- 1738-1740 : [[CC 39]] Recettes et dépenses
+- 1738-1742 : [[CC 138]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1738-1745 : [[CC 138-142]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1738-1789 : [[AA 10]] Correspondances de divers personnages de la ville de Cette
+- 1738-1789 : [[BB 24]] Les consuls
+- 1738-1789 : [[BB 29]] Officiers municipaux
+- 1739-1769 : [[EE 9]] Casernes
+- 1739-1770 : [[DD 2]] Fermes et diverses, subvention, place publique, ancienne maison
+- 1739-1770 : [[EE 21]] Corps de garde
+- 1739-1789 : [[AA 8]] Correspondances de divers personnages avec la ville de Cette
+- 1739-1789 : [[EE 21-23]] Corps de garde
+- 1739-1789 : [[EE 23]] Corps de garde
+
+## 1740
+
+- 1740 : [[CC 191]] Rôles de la capitation et de l'industrie
+- 1740-1741 : [[CC 137]] Honoraires des consuls, honoraires du maître d'école, compte de la
+- 1740-1741 : [[CC 40]] Recettes et dépenses
+- 1740-1745 : [[BB 8]] Délibérations communales
+- 1740-1749 : [[GG 7]] Actes paroissiaux : « Registre des batêmes, mariages et sépulture de
+- 1740-1760 : [[CC 10]] Impôts divers
+- 1740-1770 : [[CC 117]] Comptabilité : correspondance, généralités.
+- 1740-1770 : [[EE 16]] Logements militaires
+- 1740-1788 : [[CC 4]] Impôts divers
+- 1740-1789 : [[FF 17]] Police
+- 1740-1790 : [[CC 117-118]] Comptabilité : correspondance, généralités.
+- 1741 : [[CC 192]] Rôles de la capitation et de l'industrie
+- 1741-1742 : [[CC 193]] Rôles de la capitation et de l'industrie
+- 1741-1742 : [[CC 41]] Recettes et dépenses
+- 1741-1783 : [[HH 11]] Eaux-de-vie, etc.
+- 1741-1788 : [[CC 19-21]] Vingtièmes
+- 1741-1789 : [[CC 240]] Dettes de la ville
+- 1741-1789 : [[EE 20]] Corps de garde
+- 1742-1743 : [[CC 139]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1742-1743 : [[CC 42]] Recettes et dépenses
+- 1742-1756 : [[GG 20bis]] Protestants
+- 1742-1784 : [[AA 4]] Cérémonies et réjouissances publiques
+- 1742-1789 : [[DD 15]] Églises
+- 1742-1789 : [[DD 19]] Casernes, corps de garde, places publiques, quais
+- 1743 : [[CC 194]] Rôles de la capitation et de l'industrie
+- 1743-1744 : [[CC 140]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1743-1744 : [[CC 43]] Recettes et dépenses
+- 1744 : [[CC 141]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1744-1745 : [[CC 44]] Recettes et dépenses
+- 1744-1766 : [[DD 6]] Maisons vendues à la ville, fermes diverses, halle, boucherie,
+- 1744-1781 : [[HH 18]] Postes et messageries
+- 1744-1788 : [[FF 14]] Police
+- 1744-1789 : [[DD 6-7]] Correspondance relative aux propriétés communales
+- 1744-1789 : [[EE 18]] Passages de troupes
+- 1744-1789 : [[HH 10]] Agriculture
+- 1744-1789 : [[HH 9]] Agriculture
+- 1745 : [[CC 142]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles,
+- 1745 : [[CC 195]] Rôles de la capitation et de l'industrie
+- 1745-1746 : [[CC 143]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1745-1751 : [[BB 9]] Délibérations communales
+- 1745-1760 : [[DD 32]] Nettoiement des rues
+- 1746 : [[CC 196]] Rôles de la capitation et de l'industrie
+- 1746-1751 : [[CC 143-149]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1746-1775 : [[FF 12]] Frais de procédures
+- 1746-1786 : [[DD 16]] Églises
+- 1746-1786 : [[EE 7]] Gardes-côtes
+- 1747 : [[CC 145]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1747 : [[CC 197]] Rôles de la capitation et de l'industrie
+- 1747-1748 : [[CC 144]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1747-1748 : [[CC 46]] Recettes et dépenses
+- 1747-1749 : [[CC 146]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1747-1750 : [[CC 45]] Recettes et dépenses
+- 1747-1751 : [[CC 50]] Recettes et dépenses
+- 1747-1771 : [[CC 153]] 1771, pour les années 1747-1754
+- 1747-1789 : [[CC 242]] Emprunts de la ville
+- 1747-1789 : [[EE 3]] Etat-major de Cette
+- 1748 : [[CC 198]] Rôles de la capitation et de l'industrie
+- 1748-1749 : [[CC 47]] Recettes et dépenses
+- 1748-1750 : [[CC 147]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1749 : [[CC 199]] Rôles de la capitation et de l'industrie
+- 1749-1750 : [[CC 200]] Rôles de la capitation et de l'industrie
+- 1749-1750 : [[CC 48]] Recettes et dépenses
+- 1749-1757 : [[CC 19]] Vingtièmes :
+
+## 1750
+
+- 1750-1751 : [[CC 149]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1750-1751 : [[CC 49]] Recettes et dépenses
+- 1750-1752 : [[CC 148]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de
+- 1750-1753 : [[CC 151]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie
+- 1750-1759 : [[GG 8]] Actes paroissiaux : Registre des mariages et baptêmes de paroisse
+- 1750-1764 : [[GG 13]] Registre des sépultures de la paroisse Saint-Louis de la ville de Cette
+- 1750-1770 : [[CC 49-73]] Comptes du trésorier
+- 1750-1788 : [[CC 107]] Constitutions de rentes consenties par la ville de Cette
+- 1750-1788 : [[CC 21]] Vingtièmes :
+- 1750-1788 : [[DD 22]] Halle couverte, cimetière
+- 1751 : [[CC 201]] Rôles de la capitation et de l'industrie
+- 1751-1752 : [[CC 51]] Recettes et dépenses
+- 1751-1753 : [[CC 150]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie
+- 1751-1754 : [[CC 150-153]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie
+- 1751-1754 : [[CC 55]] Recettes et dépenses, subventions
+- 1751-1755 : [[BB 10]] Délibérations communales
+- 1751-1781 : [[EE 8]] Artillerie
+- 1751-1789 : [[AA 9]] Correspondances de divers personnages avec la ville de Cette
+- 1751-1789 : [[CC 107-108]] Constitutions de rentes consenties par la ville de Cette
+- 1751-1789 : [[CC 108]] Constitutions de rentes consenties par la ville de Cette
+- 1751-1789 : [[DD 25]] Entretien des pompes des puits et fontaines de la ville
+- 1752 : [[CC 202]] Rôles de la capitation et de l'industrie
+- 1752-1753 : [[CC 52]] Recettes et dépenses
+- 1752-1789 : [[FF 18]] Police
+- 1753 : [[CC 203]] Rôles de la capitation et de l'industrie
+- 1753-1754 : [[CC 152]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie
+- 1753-1754 : [[CC 53]] Recettes et dépenses
+- 1754 : [[CC 204]] Rôles de la capitation et de l'industrie
+- 1754-1755 : [[CC 54]] Recettes et dépenses
+- 1754-1756 : [[CC 56]] Recettes et dépenses
+- 1754-1758 : [[CC 58]] Recettes et dépenses
+- 1754-1762 : [[CC 154-158]] Maisons louées par la ville pour le corps de garde et le débit de la
+- 1754-1771 : [[CC 158]] 1771, pour les années 1754-1762
+- 1754-1778 : [[CC 110]] Equivalent
+- 1754-1779 : [[CC 109-110]] Equivalent
+- 1754-1792 : [[GG 17]] Registre de l'église réformée de Sette, baptêmes, mariages et
+- 1755 : [[CC 205]] Rôles de la capitation et de l'industrie
+- 1755-1756 : [[BB 11]] Délibérations communales
+- 1755-1788 : [[DD 21]] Abattoir
+- 1755-1789 : [[GG 15bis]] Actes paroissiaux
+- 1756 : [[CC 206]] Rôles de la capitation et de l'industrie
+- 1756 : [[DD 4-5]] Transcription des baux à ferme et de divers autres actes passés par
+- 1756-1759 : [[FF 8]] Procès divers
+- 1756-1765 : [[CC 184]] Enregistrement des mandements délivrés par les consuls sur le
+- 1756-1771 : [[DD 4]] Bois et chandelles pour le corps de garde, boucherie close, boutiques
+- 1756-1786 : [[AA 5]] Cérémonies et réjouissances publiques
+- 1756-1788 : [[CC 184-187bis]] Enregistrement des mandements délivrés par les consuls sur le
+- 1756-1789 : [[DD 13]] Hôtel de ville et autres édifices
+- 1757 : [[CC 207]] Rôles de la capitation et de l'industrie
+- 1757-1758 : [[CC 57]] Recettes et dépenses
+- 1757-1758 : [[DD 35]] Eclairage public sinistres
+- 1757-1761 : [[BB 12]] Délibérations communales
+- 1757-1788 : [[CC 20]] Vingtièmes :
+- 1758 : [[CC 208]] Rôles de la capitation et de l'industrie
+- 1758-1759 : [[CC 154]] Maisons louées par la ville pour le corps de garde et le débit de la
+- 1758-1759 : [[CC 59]] Recettes et dépenses
+- 1758-1762 : [[CC 238]] Dettes de la ville
+- 1758-1762 : [[CC 62]] Recettes et dépenses
+- 1758-1762 : [[FF 3]] Procès divers
+- 1758-1789 : [[DD 26]] Entretien des monuments publics et embellissement de la ville
+- 1759 : [[CC 209]] Rôles de la capitation et de l'industrie
+- 1759-1760 : [[CC 155]] Maisons louées par la ville pour le corps de garde et le débit de la
+- 1759-1765 : [[CC 13]] Capitation, demandes en décharge et modération
+
+## 1760
+
+- 1760-1761 : [[CC 156]] Maisons louées par la ville pour le corps de garde et le débit de la
+- 1760-1761 : [[CC 60]] Recettes et dépenses
+- 1760-1770 : [[GG 9]] Actes paroissiaux : Paroisse Saint-Louis de Cette, baptêmes et
+- 1761 : [[CC 210]] Rôles de la capitation et de l'industrie
+- 1761-1762 : [[CC 157]] Maisons louées par la ville pour le corps de garde et le débit de la
+- 1761-1762 : [[CC 61]] Recettes et dépenses
+- 1761-1767 : [[BB 13]] Délibérations communales
+- 1761-1770 : [[HH 6]] Taxe du pain
+- 1761-1774 : [[DD 33]] Nettoiement des rues
+- 1761-1789 : [[CC 11]] Impôts divers
+- 1762 : [[CC 211]] Rôles de la capitation et de l'industrie
+- 1762-1763 : [[CC 159]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1762-1763 : [[CC 63]] Recettes et dépenses
+- 1762-1764 : [[CC 65]] Recettes et dépenses, subventions
+- 1762-1770 : [[CC 159-165]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1762-1777 : [[CC 109]] Equivalent
+- 1762-1780 : [[FF 4]] Procès divers
+- 1762-1789 : [[4H 2]] Bulletins individuels
+- 1763 : [[CC 212]] Rôles de la capitation et de l'industrie
+- 1763-1764 : [[CC 160]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1763-1764 : [[CC 64]] Recettes et dépenses
+- 1763-1777 : [[CC 115]] Comptabilité : arrêts, ordonnances.
+- 1763-1790 : [[CC 239]] Dettes de la ville
+- 1764 : [[CC 213]] Rôles de la capitation et de l'industrie
+- 1764-1766 : [[CC 67]] Recettes et dépenses
+- 1765 : [[CC 214]] Rôles de la capitation et de l'industrie
+- 1765-1766 : [[CC 161]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1765-1766 : [[CC 66]] Recettes et dépenses
+- 1765-1792 : [[GG 14]] Registre des sépultures de la paroisse Saint-Louis de la ville de Cette
+- 1766-1767 : [[CC 112]] Le chargement de farine d'un navire anglais (frété par deux
+- 1766-1767 : [[CC 162]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1766-1767 : [[CC 185]] Enregistrement des mandements délivrés par les consuls sur le
+- 1766-1767 : [[CC 215]] Rôles de la capitation et de l'industrie
+- 1766-1767 : [[CC 68]] Recettes et dépenses
+- 1766-1768 : [[CC 163]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1766-1768 : [[CC 70]] Recettes et dépenses
+- 1766-1774 : [[CC 14]] Capitation, demandes en décharge et modération
+- 1766-1790 : [[CC 17]] Capitation, demandes en décharge et modération
+- 1767 : [[CC 216]] Rôles de la capitation et de l'industrie
+- 1767-1768 : [[CC 69]] Recettes et dépenses
+- 1767-1775 : [[DD 28]] Voirie urbaine
+- 1767-1789 : [[DD 7]] Boucherie, casernes, jeu de ballon, croix de mission, ventes de
+- 1767-1790 : [[DD 24]] Edifices divers
+- 1768 : [[CC 217]] Rôles de la capitation et de l'industrie
+- 1768-1769 : [[CC 164]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1768-1769 : [[CC 71]] Recettes et dépenses
+- 1768-1770 : [[CC 73]] Recettes et dépenses
+- 1768-1773 : [[BB 14]] Délibérations communales
+- 1768-1774 : [[CC 186]] Enregistrement des mandements délivrés par les consuls sur le
+- 1768-1789 : [[HH 2]] Graines et farines
+- 1769 : [[CC 218]] Rôles de la capitation et de l'industrie
+- 1769-1770 : [[CC 165]] Lits militaires, continuation de la subvention, hôpital, local affermé
+- 1769-1770 : [[CC 72]] Recettes et dépenses
+- 1769-1782 : [[AA 2]] Privilège de haute police et droits honorifiques des consuls
+- 1769-1787 : [[DD 31]] Pavage des rues, plan de pavage, place de la Mairie
+- 1769-1789 : [[CC 6]] Impôts divers
+
+## 1770
+
+- 1770-1771 : [[CC 166]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1770-1771 : [[CC 74]] Comptes du trésorier : Recettes et dépenses
+- 1770-1771 : [[CC 75]] Comptes du trésorier : Recettes et dépenses
+- 1770-1775 : [[CC 166-170]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1770-1775 : [[FF 9]] Procès divers
+- 1770-1779 : [[EE 10]] Casernes
+- 1770-1779 : [[GG 10]] Actes paroissiaux : Paroisse Saint-Louis, baptêmes et mariages
+- 1770-1787 : [[CC 103]] Droits de subvention sur le vin et sur la viande
+- 1770-1789 : [[CC 74-99]] Comptes du trésorier
+- 1770-1789 : [[HH 8]] Viande et poisson
+- 1771 : [[CC 219]] Rôles de la capitation et de l'industrie
+- 1771-1772 : [[CC 167]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1771-1772 : [[CC 76]] Comptes du trésorier : Recettes et dépenses
+- 1771-1773 : [[CC 78]] Comptes du trésorier : Recettes et dépenses
+- 1771-1787 : [[DD 3]] Boucherie et deniers imposés sur la viande, boutique attenantes à
+- 1771-1789 : [[CC 106]] Droits de subvention sur le vin et sur la viande
+- 1771-1789 : [[CC 9]] Impôts divers
+- 1771-1789 : [[EE 22]] [En déficit]
+- 1771-1789 : [[HH 7]] Taxe du pain
+- 1771-1790 : [[CC 118]] Comptabilité : correspondance, généralités.
+- 1772 : [[CC 220]] Rôles de la capitation et de l'industrie
+- 1772-1773 : [[CC 168]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1772-1773 : [[CC 77]] Comptes du trésorier : Recettes et dépenses
+- 1773 : [[CC 221]] Rôles de la capitation et de l'industrie
+- 1773-1774 : [[CC 169]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1773-1774 : [[CC 79]] Comptes du trésorier : Recettes et dépenses
+- 1773-1775 : [[CC 81]] Comptes du trésorier : Recettes et dépenses
+- 1774 : [[CC 222]] Rôles de la capitation et de l'industrie
+- 1774-1775 : [[CC 170]] Procès de la ville de Cette contre l'évêque d'Agde, échantillonnage des
+- 1774-1775 : [[CC 80]] Comptes du trésorier : Recettes et dépenses
+- 1774-1778 : [[BB 15]] Délibérations communales
+- 1774-1781 : [[CC 187]] Enregistrement des mandements délivrés par les consuls sur le
+- 1775 : [[CC 223]] Rôles de la capitation et de l'industrie
+- 1775-1776 : [[CC 171]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1775-1776 : [[CC 82]] Comptes du trésorier : Recettes et dépenses
+- 1775-1780 : [[CC 171-175]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1775-1788 : [[CC 15]] Capitation, demandes en décharge et modération
+- 1775-1789 : [[DD 29]] Voirie urbaine
+- 1775-1789 : [[DD 34]] Nettoiement des rues
+- 1775-1789 : [[HH 4]] Prix du pain
+- 1776 : [[CC 224]] Rôles de la capitation et de l'industrie
+- 1776-1777 : [[CC 172]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1776-1777 : [[CC 83]] Comptes du trésorier : Recettes et dépenses
+- 1776-1777 : [[CC 84]] Comptes du trésorier : Recettes et dépenses
+- 1776-1781 : [[FF 10]] Procès divers
+- 1776-1789 : [[FF 13]] Frais de procédures
+- 1777 : [[18Fi 1]] Plan chute de la Rampe – Architecte B
+- 1777 : [[18Fi 2]] Plan rampe projetée – Architecte B
+- 1777 : [[18Fi 3]] Plan rampe projetée
+- 1777 : [[18Fi 4]] Plan d'une rampe projetée pour communiquer du Quartier Haut à la Marine – Architecte B
+- 1777 : [[CC 225]] Rôles de la capitation et de l'industrie
+- 1777-1778 : [[CC 173]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1777-1778 : [[CC 85]] Comptes du trésorier : Recettes et dépenses
+- 1777-1779 : [[CC 87]] Comptes du trésorier : Recettes et dépenses
+- 1778 : [[CC 226]] Rôles de la capitation et de l'industrie
+- 1778-1779 : [[CC 174]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1778-1779 : [[CC 86]] Comptes du trésorier : Recettes et dépenses
+- 1778-1780 : [[CC 175]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande
+- 1778-1789 : [[CC 116]] Comptabilité : arrêts, ordonnances.
+- 1778-1789 : [[FF 21]] Police
+- 1779 : [[CC 227]] Rôles de la capitation et de l'industrie
+- 1779-1780 : [[CC 88]] Comptes du trésorier : Recettes et dépenses
+- 1779-1781 : [[CC 89]] Comptes du trésorier : Recettes et dépenses
+- 1779-1782 : [[BB 16]] Délibérations communales
+- 1779-1787 : [[DD 11]] Édifice divers
+- 1779-1789 : [[EE 11]] Casernes
+
+## 1780
+
+- 1780 : [[CC 228]] Rôles de la capitation et de l'industrie
+- 1780-1784 : [[GG 11]] Paroisse Saint-Louis, baptêmes et mariages
+- 1781 : [[CC 229]] 27
+- 1781-1782 : [[CC 176]] Fêtes de la Saint-Jean, canonniers gardes-côtes, entretien des pompes
+- 1781-1782 : [[CC 90]] Comptes du trésorier : Recettes et dépenses
+- 1781-1782 : [[FF 5]] Procès divers
+- 1781-1783 : [[CC 92]] Comptes du trésorier : Recettes et dépenses
+- 1781-1784 : [[EE 5]] Gardes-côtes
+- 1781-1785 : [[CC 176-179]] Fêtes de la Saint-Jean, canonniers gardes-côtes, entretien des pompes
+- 1781-1788 : [[CC 187bis]] Enregistrement des mandements délivrés par les consuls sur le
+- 1781-1792 : [[GG 16]] Mortuaire de l'hôpital de Saint-Charles de la ville de Sète
+- 1782 : [[CC 230]] Rôles de la capitation et de l'industrie
+- 1782-1783 : [[BB 17]] Délibérations communales
+- 1782-1783 : [[CC 177]] Fêtes de la Saint-Jean, canonniers gardes-côtes, entretien des pompes
+- 1782-1783 : [[CC 91]] Comptes du trésorier : Recettes et dépenses
+- 1782-1790 : [[FF 11]] Procès divers
+- 1782-1792 : [[GG 15]] Registre des sépultures de la paroisse de Sette Saint-Louis
+- 1782-1849 : [[2F 5]] Cours de spiritueux ou marché aux trois-six : contient un document de 1782 : supplique des habitants de Cette aux…
+- 1783 : [[CC 231]] Rôles de la capitation et de l'industrie
+- 1783-1784 : [[CC 178]] C179 1784-1785
+- 1783-1784 : [[CC 93]] Comptes du trésorier : Recettes et dépenses
+- 1783-1785 : [[BB 18]] Délibérations communales
+- 1783-1785 : [[CC 94]] Comptes du trésorier : Recettes et dépenses
+- 1783-1789 : [[FF 6]] Procès divers
+- 1784 : [[CC 232]] Rôles de la capitation et de l'industrie
+- 1784-1792 : [[DD 5]] 1784-An II
+- 1785 : [[CC 233]] Rôles de la capitation et de l'industrie
+- 1785-1786 : [[CC 180]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la
+- 1785-1786 : [[CC 95]] Comptes du trésorier : Recettes et dépenses
+- 1785-1787 : [[BB 19]] Délibérations communales
+- 1785-1787 : [[CC 97]] Comptes du trésorier : Recettes et dépenses
+- 1785-1788 : [[EE 6]] Gardes-côtes
+- 1785-1789 : [[CC 180-183]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la
+- 1785-1789 : [[GG 12]] Paroisse Saint-Louis, baptêmes et mariages
+- 1786 : [[CC 234]] Rôles de la capitation et de l'industrie
+- 1786-1787 : [[CC 181]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la
+- 1786-1787 : [[CC 96]] Comptes du trésorier : Recettes et dépenses
+- 1786-1789 : [[CC 182]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la
+- 1786-1789 : [[CC 183]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la
+- 1787 : [[CC 235]] Rôles de la capitation et de l'industrie
+- 1787-1788 : [[BB 20]] Délibérations communales
+- 1787-1788 : [[CC 98]] Comptes du trésorier : Recettes et dépenses
+- 1788 : [[CC 236]] Rôles de la capitation et de l'industrie
+- 1788-1789 : [[AA 6]] Etats généraux
+- 1788-1789 : [[CC 104]] Droits de subvention sur le vin et sur la viande
+- 1788-1789 : [[CC 99]] Comptes du trésorier : Recettes et dépenses
+- 1788-1790 : [[BB 21]] Délibérations communales
+- 1789 : [[32J 27]] Sète chronologie coupures de presse et notes : des origines au début de notre sans date ère
+- 1789 : [[3D 102]] Tableau des citoyens qui ont géré les affaires de la commune de Sète depuis l’année 1789 jusqu’à l’An X
+- 1789-1965 : [[3D 97-108]] Mémoires sur l'histoire de la ville, livre d'or
+
+## 1790
+
+- 1790 : [[18Fi 6]] Plan de l'ancienne Caserne attenante à la Mairie – Architecte B
+- 1790 : [[18Fi 7]] Plan projeté du cimetière de Sette situé entre le Fort Saint Pierre et la vigne de M
+- 1790 : [[18Fi 8]] Plan d'un nouveau cimetière proposé pour les citoyens catholiques de la Commune de Sette
+- 1790 : [[1A 1]] 6 mars (i)
+- 1790 : [[1A 2]] 19 mai (m)
+- 1790 : [[1A 3]] 12 décembre (i)
+- 1790 : [[1A 4]] 25 décembre (i)
+- 1790 : [[1A 5]] 31 Décembre (i)
+- 1790 : [[1B 16]] De l'intendant de la Province à la commune de Sète : lettres d'envoi des lettres-patentes du Roi.
+- 1790 : [[1B 17]] 1790.
+- 1790 : [[1F 26]] Dénombrement des habitants : commissaires nommés pour faire le dénombrement, tableau des citoyens actifs, estimation…
+- 1790 : [[1G 48]] N°1191 à 1790.
+- 1790 : [[1H 59]] Concours, liste des capitaines du quartier de Cette reçu au long cours, embargos sur les bâtiments armés, certificats…
+- 1790 : [[1K 323]] Elections municipales : recensements généraux des scrutins établis par les différentes sections, extraits des…
+- 1790 : [[2A 1-2]] 19 septembre, 9 novembre (i)
+- 1790 : [[2E 101]] 1790-17921.
+- 1790 : [[2G 11]] Déclaration de la contribution patriotique.
+- 1790 : [[2G 5-23]] Perception des impôts dans la commune de Sète 1790-An VIII
+- 1790-1791 : [[1B 1]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète.
+- 1790-1791 : [[1D 1]] Délibérations municipales (13 février 1790-19 février 1791).
+- 1790-1791 : [[1H 32]] Canton de Cette : élections des officiers et bas
+- 1790-1791 : [[1K 1]] Listes électorales.
+- 1790-1792 : [[1D 2]] Délibérations municipales (registre isolé) (15 juin 1790-17 avril 1791) ; procès-verbaux faits par la municipalité (en…
+- 1790-1792 : [[1D 633]] 1790-1792.
+- 1790-1792 : [[1H 1]] Troupes en garnison, volontaires, chevaux et voitures…
+- 1790-1792 : [[1H 33]] Canton de Cette : armes et munitions, composition des compagnies des sections Nord et Sud…
+- 1790-1792 : [[2E 301]] 1790-1792
+- 1790-1793 : [[1B 17-21]] Lettres reçues par la commune de Sète dont une partie provient de l'administration du département.
+- 1790-1793 : [[2G 3]] 1790-1793.
+- 1790-1794 : [[1H 2]] Troubles à Frontignan, gendarmerie, armement des forts de Cette, création d'un tribunal de paix…
+- 1790-1795 : [[2G 17]] Minute des renseignements à l'occasion de l'emprunt forcé, état du revenu présumé de 1790 des citoyens compris sur le…
+- 1790-1796 : [[4H 3]] Bulletins individuels
+- 1790-1797 : [[2F 1]] Extraits de délibérations et autres pièces relatives au commerce : nomination des membres du Tribunal de commerce,…
+- 1790-1799 : [[1D 632]] Lettres et mémoires adressés au Conseil général de la Commune-Règlements et extraits des délibérations municipales.
+- 1790-1799 : [[1K 399]] Correspondance élections et personnel.
+- 1790-1799 : [[1K 400]] Extraits de délibérations du Conseil municipal concernant les élections.
+- 1790-1799 : [[2G 1-4]] Arrêtés et correspondance.
+- 1790-1799 : [[2G 3-4]] Correspondance relative aux contributions.
+- 1790-1799 : [[3G 1-5]] Ancienne loterie (1800-1835).
+- 1790-1799 : [[4F 6]] Extraits des délibérations municipales et autres pièces relatives aux subsistances.
+- 1790-1815 : [[1H 41]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte
+- 1790-1820 : [[1H 42]] Chauffage, éclairage, état des fournitures des bois et chandelles pour les corps de garde de la ville de Cette…
+- 1790-1825 : [[1H 43]] Fusils, pistolets, états des réparations aux pièces des armes, instructions sur la fabrication du salpêtre militaire…
+- 1790-1838 : [[1B 1-13]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète.
+- 1790-1838 : [[1H 60]] Canonniers gardes-côtes : signaux, effets au poste d'observation de Saint
+- 1790-1840 : [[1E 1-3]] Pièces et lettres diverses relatives aux actes d'état civil.
+- 1790-1840 : [[1H 32-40]] Correspondance générale, arrêtés, ordonnances royales et pièces diverses relatives à la Garde nationale et aux corps…
+- 1790-1842 : [[1H 59-68]] Marine
+- 1790-1843 : [[1H 17]] Déserteurs, dénonciations, arrestations…
+- 1790-1844 : [[1D 633-640]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal.
+- 1790-1844 : [[1H 1-16]] Correspondance générale, lettres, arrêtés, registres et pièces diverses relatives aux affaires militaires
+- 1790-1844 : [[1H 17-31]] Recrutement
+- 1790-1844 : [[1H 41-58]] Correspondance générale, états, arrêtés, décrets impériaux et pièces diverses relatives aux bâtiments militaires,…
+- 1790-1845 : [[1B 16-33]] Correspondance
+- 1790-1856 : [[3D 65]] Pièces relatives à l'extension du territoire de la commune (dont un plan) (1790-1806) ; demande de plan portant…
+- 1790-1866 : [[2E 133]] 1866
+- 1790-1928 : [[2E 101-195]] Registres des actes de naissance
+- 1790-1928 : [[2E 301-390]] Registres des actes de mariage
+- 1790-1942 : [[1B 1-15]] Actes réglementaires
+- 1790-1943 : [[3D 64-68]] Plans d'embellissement, détermination et modification du 1790-1943 territoire de la commune, changement de nom
+- 1790-1970 : [[1D 632-646]] Adresses
+- 1790-1975 : [[1F 26-69]] Dénombrements et recensements quinquennaux.
+- 1790-1977 : [[1K 323-357]] Elections municipales (1790-1977).
+- 1790-1977 : [[1K 399-412]] Formation, installation des Conseils municipaux, démissions et dissolutions… (1790-1977).
+- 1790-1982 : [[1D 1-98, 104-106]] Délibérations municipales 1790-1982
+- 1790-1982 : [[1K 1-78]] Listes et révision des listes électorales
+- 1791 : [[1A 10-13]] 1, 6, 21, 28 avril (i-m.)
+- 1791 : [[1A 14-16 bis]] 9, 11, 13, 19, 29 mai (i)
+- 1791 : [[1A 17-21]] 3, 15, 17, 23, 26, 30 juin (i)
+- 1791 : [[1A 22]] 11 juillet (m)
+- 1791 : [[1A 23-27]] 12, 22, 26, 28, 29 juillet (i)
+- 1791 : [[1A 28-28]] 1 , 6, 10 août (m-i)
+- 1791 : [[1A 29-30]] 6, 19, 27 août (i)
+- 1791 : [[1A 31]] 4 septembre (m)
+- 1791 : [[1A 32-33 bis]] 23, 29 septembre (i)
+- 1791 : [[1A 33 tertio-34]] 2, 5 octobre (i)
+- 1791 : [[1A 35]] 12 octobre (i)
+- 1791 : [[1A 36]] 22 octobre (i)
+- 1791 : [[1A 37]] 25 octobre (m)
+- 1791 : [[1A 38-41]] 2, 19, 24 novembre, 6 décembre (i.-m.)
+- 1791 : [[1A 42]] 6 décembre (i)
+- 1791 : [[1A 43]] 9 décembre (i)
+- 1791 : [[1A 44-44 bis]] 10, 11 Décembre (m-i)
+- 1791 : [[1A 45-46]] 15, 18 décembre (i)
+- 1791 : [[1A 47]] 19 décembre (m)
+- 1791 : [[1A 48-49]] 25, 28 décembre (i)
+- 1791 : [[1A 6-9 bis]] Janvier, 2, 23 février, 25, 29 mars (i)
+- 1791 : [[1B 18]] 1791 (1ersemestre).
+- 1791 : [[1B 19]] 1791 (2èmesemestre).
+- 1791 : [[1F 27]] Dénombrement des habitants : île inférieure de Bosc, habitants pouvant loger des militaires…
+- 1791 : [[1H 34]] Canton de Cette : levée de bataillons… 1791-An VII
+- 1791 : [[1H 44]] Fourniture de la viande de boucherie à l'état-major de la place de Cette… 1791-An V
+- 1791 : [[1K 324]] Elections municipales : extraits des procès-verbaux des sections, résultats des scrutins, recensements généraux des…
+- 1791 : [[2A 3]] 21 juin (m)
+- 1791 : [[2G 12]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution mobilière, sur…
+- 1791 : [[2G 13]] Cahier de l'arpentement du territoire de Sète.
+- 1791 : [[2G 24]] Adresse de la municipalité de Sète au département au sujet des contributions.
+- 1791 : [[2G 6-10]] Déclarations de propriété de biens immobiliers (maisons, cours, vacants, jardins, hermes, enclos…) dans la commune de…
+- 1791 : [[2K 197]] Réclamation des sieurs B*****, arpenteur et P*****, indicateur au sujet du retard qu’on apporte à les payer.
+- 1791 : [[2K 52]] Affiche pour le concours à la place d'un maître d'hydrographie.
+- 1791 : [[3D 64]] Lettres du directeur des Salins sur le projet d'annexer les Salins à la commune de Sète.
+- 1791 : [[6F 1]] Pièces au sujet des assignats de prise pour la manufacture de tabac.
+- 1791-1792 : [[2F 2]] Pièces relatives à la manufacture de tabac de Cette.
+- 1791-1792 : [[4F 7]] Diverses lettres et chartes parties relatives au grain.
+- 1791-1793 : [[1D 3]] 2 avril 1791-19 janvier 1793.
+- 1791-1793 : [[1H 3]] Bataillon de l'Hérault, réquisitions et levées pour l'armée des Pyrénées-Orientales, fournitures et habillement…
+- 1791-1793 : [[2G 5]] Délibérations municipales : perceptions des impôts, modifications.
+- 1791-1794 : [[2D 62]] Comité de correspondance : copie de lettres.
+- 1791-1795 : [[1D 3-6]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795).
+- 1791-1795 : [[2G 1]] 1791-1795.
+- 1791-1798 : [[2G 24-25]] Réclamations
+- 1791-1799 : [[2G 1-2]] Arrêtés du département, extrait des procès-verbaux des séances publiques de l'administration du département de…
+- 1791-1818 : [[1H 45]] Soldes aux militaires, secours aux familles…
+- 1791-1825 : [[1H 46]] Lits et ustensiles, casernement des troupes et gendarmeries à Cette, fournitures…
+- 1791-1828 : [[1H 47]] Place de Cette : casernes, tableaux des établissements militaires, état des journées d’occupation des bâtiments…
+- 1791-1830 : [[1H 18]] Etats des officiers non actifs ou étrangers, sous-officiers et soldats, marins, canonniers, employés du génie,…
+- 1791-1830 : [[1H 48]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte
+- 1791-1841 : [[1H 49]] Etapes, convois, fournitures…
+- 1791-1844 : [[1H 50]] Fourrages…
+- 1791-1922 : [[2D 62-119]] Correspondance
+- 1791-1982 : [[2K 197-208]] Correspondance, ordres et notes de service et affaires diverses (1791-1982).
+- 1791-1982 : [[2K 52-80]] Concours et Formations (1791-1982).
+- 1792 : [[1A 102]] 15 août (i)
+- 1792 : [[1A 103-111]] 16, 17, 22, 23, 28, 30, 31 août (i-m)
+- 1792 : [[1A 112-116]] 5-9 septembre (i-m)
+- 1792 : [[1A 117-121]] 13-15, 18, 19 septembre (i)
+- 1792 : [[1A 122-126]] 22, 24, 26, 29 septembre (i)
+- 1792 : [[1A 127-130]] 4, 6, 15, 17 octobre (i)
+- 1792 : [[1A 131-134]] 20, 23, 24, 27 octobre (i-m)
+- 1792 : [[1A 135-139]] 6, 9, 11, 24 novembre, 11 Décembre (i)
+- 1792 : [[1A 50-54]] 1, 8, 15, 19, 22 janvier (i)
+- 1792 : [[1A 55-56]] 23 janvier (m)
+- 1792 : [[1A 57-58]] 28 janvier, 1er février (i)
+- 1792 : [[1A 59-62]] 3, 8, 16, 26 février (i)
+- 1792 : [[1A 63-67]] 6, 15, 20, 23, 24 mars (i)
+- 1792 : [[1A 68-71]] 29 mars, 2, 11, 19 avril (i)
+- 1792 : [[1A 72]] 22 avril (i)
+- 1792 : [[1A 73-75]] 26, 27, 29 avril (i-m)
+- 1792 : [[1A 76-80]] 1er, 2, 8, 12, 29 mai (i)
+- 1792 : [[1A 81-87]] 1er, 3, 12, 15, 18, 22 juin (i)
+- 1792 : [[1A 88-96]] 6, 9, 18, 20-22, 29, 30 juillet (i)
+- 1792 : [[1A 97-101]] 1er, 7, 9, 10, 14 août (i)
+- 1792 : [[1B 20]] 1792.
+- 1792 : [[1B 22]] [manque les n°150 à 158].
+- 1792 : [[1F 28]] Dénombrement des habitants (par îles).
+- 1792 : [[1H 35]] Canton de Cette : élections des officiers et sous-officiers, souscriptions au secours des volontaires, pétitions,…
+- 1792 : [[1H 61]] Déserteurs, bâtiments naufragés, levée des marins, approvisionnement des navires… 1792-An VII
+- 1792 : [[2A 4]] 22 août (a)
+- 1792 : [[2A 5-7]] 17, 23, 26 novembre (i-a)
+- 1792 : [[2A 8]] 23 décembre (i)
+- 1792 : [[2G 14]] Matrice des rôles pour la contribution foncière, état des sommes à recouvrer sur la contribution patriotique, état des…
+- 1792 : [[4F 2]] Lettres du ministre de l'Intérieur relatives aux subsistances.
+- 1792-1793 : [[1B 2]] Arrêtés (et procès-verbaux, avis, délibérations…) de l’administration du département adressés à la municipalité de Sète.
+- 1792-1793 : [[4F 11]] Diverses pièces relatives aux grains et aux subsistances.
+- 1792-1793 : [[4F 3]] Lettres de M
+- 1792-1794 : [[3E 1]] Promesses de mariages et demandes de divorces : registre.
+- 1792-1798 : [[2G 25]] Réclamations et pétitions des habitants de Sète (1792-1793, 1798).
+- 1792-1815 : [[1H 19]] Piquiers, bataillon soldé pour l'armée des Pyrénées-Orientales, cavalerie, invalides, vélites…
+- 1792-1819 : [[1H 20]] Conscrits réfractaires, levées…
+- 1792-1832 : [[2E 7]] Table de naissances.
+- 1792-1832 : [[2E 8]] Table de mariages.
+- 1792-1832 : [[2E 9]] Table de décès.
+- 1792-1835 : [[1H 62]] Quartier de Cette : divers états concernant les déserteurs, les marins, inscription maritime, liste des navigateurs…
+- 1792-1836 : [[1H 51]] Brigade de Cette : logement de gendarmerie, estimation des ouvrages à l’égorgeoir, projet de logement à côté de la…
+- 1792-1845 : [[1B 22-32]] Correspondance du département de l'Hérault et du district de Montpellier adressée à la commune de Sète.
+- 1793 : [[1A 140-142]] 1er janvier, 4 mai (i-a)
+- 1793 : [[1A 142 bis-146]] 2, 3, 9 octobre (i-m-a)
+- 1793 : [[1A 147]] "18ème jour du premier mois de l'an second de la République" (i)
+- 1793 : [[1A 148]] 24 brum
+- 1793 : [[1A 149]] 14 frim
+- 1793 : [[1A 150-151]] 4, 11 niv
+- 1793 : [[1B 21]] 1793.
+- 1793 : [[1F 29]] Dénombrement des habitants (par maisons).
+- 1793 : [[1H 36]] Canton de Cette : états des citoyens constituant les compagnies, réquisitions des gardes nationaux, rapports… 1793-An IV
+- 1793 : [[1H 4]] Bataillon pour l'armée des Pyrénées-Orientales, subsistances… 1793-An III
+- 1793 : [[1H 52]] Batellerie
+- 1793 : [[1H 63]] Carnet de gratification et état des marins
+- 1793 : [[2A 10-11]] 6,19, 22 mars, 6 avril (i)
+- 1793 : [[2A 12-13]] 4 mai, 28 juin (i)
+- 1793 : [[2A 14-15]] 6, 8 juillet (i)
+- 1793 : [[2A 16-19]] 18 et 22 juillet, 11 et 12, 23, 27 août (i)
+- 1793 : [[2A 20-24]] 5, 12, 13 et 20, 15 et 21, 17 septembre (m-i)
+- 1793 : [[2A 25-27]] 22, 26, 30 septembre (i-a-m)
+- 1793 : [[2A 28-29]] 1er, 8 octobre (i-m)
+- 1793 : [[2A 30]] 19 octobre (m)
+- 1793 : [[2A 31-33]] 15 brum., 7, 11 niv
+- 1793 : [[2A 9]] 18, 22 mars (m)
+- 1793 : [[2G 15]] Etat des sommes restant à recouvrer sur la contribution patriotique, rôle de l'emprunt forcé, répertoire du rôle de…
+- 1793 : [[3A 1-2]] 7 février, 21 juin (a)
+- 1793 : [[4F 1]] Circulaires du ministre de l'Intérieur relatives aux subsistances.
+- 1793-1794 : [[1B 23]] Janvier 1793-Septembre 1794 [manque les n°183 à 189].
+- 1793-1794 : [[1B 3]] Janvier 1793-Janvier 1794
+- 1793-1794 : [[1D 4]] 30 janvier 1793-6 février 1794.
+- 1793-1794 : [[1D 634]] 1793-1794.
+- 1793-1794 : [[4F 14]] Etat de distribution du pain des boulangers de Sette.
+- 1793-1794 : [[4F 4]] 1793-1794.
+- 1793-1795 : [[4F 12]] Dossiers relatifs aux grains et subsistances.
+- 1793-1795 : [[4F 4-5]] Arrêtés de l'administration du département relatifs aux subsistances.
+- 1793-1795 : [[4F 8]] 1793-1795.
+- 1793-1796 : [[1D 7]] Délibérations du Bureau de Police (13 et 26 août 1793) ; délibérations municipales (du Bureau municipal ensuite appelé…
+- 1793-1797 : [[2E 102]] 1793-An V (21 septembre 1797).
+- 1793-1798 : [[3F 1]] Etats et dénombrements divers concernant l'agriculture.
+- 1793-1800 : [[2E 501]] 1793-An VIII (21 septembre 1800).
+- 1793-1801 : [[4F 8-10]] Correspondance relative aux grains et aux subsistances.
+- 1793-1802 : [[2E 302]] 1793-An X (22 septembre 1802).
+- 1793-1815 : [[1H 21]] Conscrits déserteurs, amnistie, liste des conscrits déserteurs ou fuyards de la commune de Cette…
+- 1793-1928 : [[2E 501-580]] Registres des actes de décès
+- 1794 : [[1A 151 bis]] 22 pluv.-14 mess
+- 1794 : [[1A 152-153]] 27 pluv., 11 vent
+- 1794 : [[1A 153 bis]] 27 germ
+- 1794 : [[1A 154]] 2 flor
+- 1794 : [[1A 154 bis]] 23 flor., 8 mess
+- 1794 : [[1A 154 tertio-155]] 23 flor., 1er prair
+- 1794 : [[1A 156]] 26 prair
+- 1794 : [[1A 157]] 2 therm
+- 1794 : [[1A 158]] 11 therm
+- 1794 : [[1A 159]] 26 fruc
+- 1794 : [[1A 160-163]] 2, 4, 21, 23 vendém
+- 1794 : [[1A 164-165]] 1 brum., 18 frim
+- 1794 : [[1B 4]] Janvier-Mai 1794
+- 1794 : [[1B 5]] Juin-Septembre 1794
+- 1794 : [[1B 6]] Septembre-Décembre 1794
+- 1794 : [[2A 34-36]] 15 niv., 24 pluv
+- 1794 : [[2A 37-40]] 3, 4, 17 vent
+- 1794 : [[2A 41-42]] 6, 23 germ
+- 1794 : [[2A 43]] 20 septembre, 19 décembre 1792, 7 et 11, 14 septembre 1973, 25ème jour du premier mois de l'an II, 8 niv., 4 et 5, 18…
+- 1794 : [[2A 44]] 3 prair
+- 1794 : [[2A 45]] 8 prair
+- 1794 : [[2A 46]] s.d, 20 fruct
+- 1794 : [[2G 16]] Etat des charges locales, état de la contribution foncière, matrice du rôle de la contribution foncière, rôle de…
+- 1794 : [[3A 11-13]] 22, 25, 26 therm
+- 1794 : [[3A 14]] 28 therm
+- 1794 : [[3A 3-4]] 3, 5 prair
+- 1794 : [[3A 5-6]] 28 prair., 17 mess
+- 1794 : [[3A 7]] 3 therm
+- 1794 : [[3A 8-10]] 18, 21 therm
+- 1794 : [[4F 13]] Acquits à caution pour les grains et subsistances.
+- 1794-1795 : [[1B 24]] Septembre 1794-Février 1795
+- 1794-1795 : [[1B 7]] Décembre 1794-Septembre 1795
+- 1794-1795 : [[1D 5]] 8 février 1794-10 avril 1795.
+- 1794-1795 : [[4F 5]] 1794-1795.
+- 1794-1799 : [[1D 635]] 1794-1799.
+- 1794-1799 : [[1F 1]] Etats et pièces relatives à la population de la ville : arrêtés du district, état des citoyens exerçant le négoce, état…
+- 1794-1799 : [[2G 4]] 1794-1799.
+- 1794-1799 : [[4F 9]] 1794-1799.
+- 1794-1906 : [[1F 1-5]] Etats et mouvements de la population (1794-1906)
+- 1795 : [[1A 166-167]] 28, 30 niv
+- 1795 : [[1A 168]] s.d
+- 1795 : [[1A 169-174]] 1er, 24 pluv., 13, 19 vent., 4 flor
+- 1795 : [[1A 175-179]] 19, 20 flor., 1er, 13 prair., 10 therm
+- 1795 : [[1A 179]] Biens d'église vendus comme biens nationaux, département de tertio l'Hérault, en 1790, 1791, 1792 et 1793 avec les prix…
+- 1795 : [[1A 179 bis]] 29 prair
+- 1795 : [[1A 180-187]] 19, 20 vendém., 11 brum., 19, 25, 27 frim., 3 niv
+- 1795 : [[1B 25]] Mars-Août 1795 [manque le n°44].
+- 1795 : [[1D 6]] 13 avril 1795-24 novembre 1795.
+- 1795 : [[2G 18]] Récépissés et bons relatifs à l'emprunt forcé
+- 1795 : [[2G 19]] Matrice du rôle de la contribution foncière
+- 1795 : [[3A 15]] 3, 20 vent
+- 1795 : [[3A 16]] 21 vend., 12, 13, 14, 16, 17, 18, 19, 20, 21 brum
+- 1795-1796 : [[1B 26]] Septembre 1795-Septembre 1796
+- 1795-1796 : [[1B 8]] Septembre 1795-Septembre 1796
+- 1796 : [[1A 187 bis]] 18 frim an V : enquête de la police générale de Montpellier sur agissements de citoyen Poujol, curé de St-Pierre et de…
+- 1796 : [[1A 188-190]] 15, 18, 19 niv
+- 1796 : [[1A 191-193]] 23 niv., 9 pluv., 25 vent
+- 1796 : [[1A 194-202]] 1er, 11, 21 mess., 1er, 11 therm., 1er, 11, 21 fruct., 1er jour complémentaire (i)
+- 1796 : [[1F 30]] Dénombrement des habitants (répertoire).
+- 1796 : [[2G 20]] Bail pour la perception des contributions, matrice du rôle de la contribution personnelle, état et déclaration…
+- 1796-1797 : [[1D 8]] 4 avril 1796-2 mars 1797.
+- 1796-1798 : [[1B 27]] Octobre 1796-Août 1798
+- 1796-1798 : [[1B 9]] Octobre 1796-Septembre 1798
+- 1796-1799 : [[2G 2]] 1796-1799.
+- 1796-1799 : [[4F 18]] 1796-1799.
+- 1796-1843 : [[4F 18-27]] Mercuriales du marché de Béziers.
+- 1796-1977 : [[1D 8-98]] Délibérations municipales (4 avril 1796-28 décembre 1977).
+- 1797 : [[1A 203]] 26 vent
+- 1797 : [[1A 204]] 3 niv
+- 1797 : [[1D 9]] 10 mars 1797-16 novembre 1797.
+- 1797 : [[1F 31]] Dénombrement des habitants : états des citoyens jouissant de leurs biens, droits et actions, des individus à leur gage,…
+- 1797 : [[2D 63]] 23 germinal an V (12 avril 1797)-15 brumaire an VI (5 novembre 1797).
+- 1797 : [[2G 21]] Etat des charges locales, des cotes personnelles et mobilières
+- 1797-1799 : [[1D 10]] 19 novembre 1797-17 janvier 1799.
+- 1797-1804 : [[1K 401]] Nomination des Conseils municipaux et du maire.
+- 1797-1804 : [[4H 4]] Bulletins individuels
+- 1797-1922 : [[2D 63-119]] Copies de lettres de la Mairie de Cette.
+- 1798 : [[1A 205]] Vent
+- 1798 : [[1A 206-207]] 17, 18 therm., 19 fruc
+- 1798 : [[1A 208-210]] 3, 7, vendém., 1er brum
+- 1798 : [[2G 22]] Indication de la matrice du rôle de la contribution foncière, calculs de la contribution, matrice de la contribution…
+- 1798-1799 : [[1B 10]] Janvier 1798-Septembre 1799 [manque le n°47].
+- 1798-1799 : [[1B 28]] Septembre 1798-Septembre 1799
+- 1798-1799 : [[1F 32]] Dénombrement des habitants (par section A, B, C).
+- 1799 : [[1A 211-215]] 28 niv., 28 germ., 27 mess., 28 therm., 12 fruc
+- 1799 : [[1A 216]] 4 vendém
+- 1799 : [[1A 216 bis]] 19 frim
+- 1799 : [[2G 23]] Etat des citoyens soumis à la patente et état général de la patente, état des mutations des propriétés foncières,…
+- 1799-1801 : [[1B 11]] Septembre 1799-Août 1801
+- 1799-1801 : [[1D 11]] 21 janvier 1799-11 février 1801.
+- 1799-1805 : [[1B 29]] Septembre 1799-Décembre 1805.
+- 1799-1815 : [[32J 24]] Annales du Centre Régional du Documentation Pédagogique de Montpellier (C.R.D

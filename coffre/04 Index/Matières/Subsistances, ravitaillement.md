@@ -1,0 +1,151 @@
+---
+type: matière
+nb_cotes: 136
+tags:
+  - index/matière
+---
+# Subsistances, ravitaillement
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[AA 7]] Messages divers envoyés par la ville de Cette (1731-1789)
+- [[BB 1]] Délibérations communales (1690-1693)
+- [[BB 2]] Délibérations communales (1693-1695)
+- [[BB 3]] Délibérations communales (1695-1699)
+- [[BB 4]] Délibérations communales (1699-1704)
+- [[BB 5]] Délibérations communales (1708-1715)
+- [[BB 7]] Délibérations communales (1737-1740)
+- [[BB 10]] Délibérations communales (1751-1755)
+- [[BB 14]] Délibérations communales (1768-1773)
+- [[BB 15]] Délibérations communales (1774-1778)
+- [[BB 18]] Délibérations communales (1783-1785)
+- [[BB 21]] Délibérations communales (1788-1790)
+- [[CC 8]] Impôts divers (1703-1770)
+- [[CC 22-35]] Ferme du greffe consulaire, subvention, presbytère, la sœur régente, (1707-1730)
+- [[CC 36-48]] Ferme de la subvention sur le vin, ferme des bancs de la place, deniers (1730-1750)
+- [[CC 49-73]] Comptes du trésorier (1750-1770)
+- [[CC 74-99]] Comptes du trésorier (1770-1789)
+- [[CC 100]] Deniers imposés sur la viande de boucherie vendue à Cette. (1686-1788)
+- [[CC 101]] Droit d'octroi de la boucherie close de Cette (1722-1789)
+- [[CC 102-106]] Droits de subvention sur le vin et sur la viande (1706-1769)
+- [[CC 102]] Droits de subvention sur le vin et sur la viande (1706-1769)
+- [[CC 103]] Droits de subvention sur le vin et sur la viande (1770-1787)
+- [[CC 104]] Droits de subvention sur le vin et sur la viande (1788-1789)
+- [[CC 105]] Droits de subvention sur le vin et sur la viande (1729-1770)
+- [[CC 106]] Droits de subvention sur le vin et sur la viande (1771-1789)
+- [[CC 127-131]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de (1721-1725)
+- [[CC 132-134]] Denier sur la viande de la boucherie, service funèbre pour l'évêque (1726-1731)
+- [[CC 135-137]] Honoraires des consuls, honoraires du maître d'école, compte de la (1730-1741)
+- [[CC 138-142]] Hôpital, deniers sur la viande; les Sœurs Noires régentes des écoles, (1738-1745)
+- [[CC 154-158]] Maisons louées par la ville pour le corps de garde et le débit de la (1754-1762)
+- [[CC 159-165]] Lits militaires, continuation de la subvention, hôpital, local affermé (1762-1770)
+- [[CC 171-175]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande (1775-1780)
+- [[CC 180-183]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la (1785-1789)
+- [[DD 2]] Fermes et diverses, subvention, place publique, ancienne maison (1739-1770)
+- [[DD 3]] Boucherie et deniers imposés sur la viande, boutique attenantes à (1771-1787)
+- [[DD 4]] Bois et chandelles pour le corps de garde, boucherie close, boutiques (1756-1771, 1756-1771)
+- [[DD 5]] 1784-An II (1784-1792)
+- [[DD 6]] Maisons vendues à la ville, fermes diverses, halle, boucherie, (1744-1766, 1744-1766)
+- [[DD 7]] Boucherie, casernes, jeu de ballon, croix de mission, ventes de (1767-1789, 1767-1789)
+- [[DD 23]] Édifices divers (1715-1766)
+- [[DD 24]] Edifices divers (1767-1790)
+- [[EE 3]] Etat-major de Cette (1747-1789)
+- [[EE 14]] Insignes militaires et entretien des troupes (1693-1789)
+- [[FF 4]] Procès divers (1762-1780)
+- [[FF 5]] Procès divers (1781-1782)
+- [[FF 6]] Procès divers (1783-1789)
+- [[FF 9]] Procès divers (1770-1775)
+- [[FF 10]] Procès divers (1776-1781)
+- [[FF 11]] Procès divers (1782-1790)
+- [[FF 13]] Frais de procédures (1776-1789)
+- [[FF 19]] Police (1695-1789)
+- [[GG 23]] Assistance publique (1696-1770)
+- [[HH 1]] Grains et farines (1690-1767)
+- [[HH 2]] Graines et farines (1768-1789)
+- [[HH 3]] Prix du pain (1722-1774)
+- [[HH 4]] Prix du pain (1775-1789)
+- [[HH 5]] Taxe du pain (1733-1760)
+- [[HH 6]] Taxe du pain (1761-1770)
+- [[HH 7]] Taxe du pain (1771-1789)
+- [[HH 8]] Viande et poisson (1770-1789)
+- [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- [[1A 153 bis]] 27 germ (1794)
+- [[4F 1]] Circulaires du ministre de l'Intérieur relatives aux subsistances. (1793)
+- [[4F 2]] Lettres du ministre de l'Intérieur relatives aux subsistances. (1792)
+- [[4F 3]] Lettres de M (1792-1793)
+- [[4F 4-5]] Arrêtés de l'administration du département relatifs aux subsistances. (1793-1795)
+- [[4F 4]] Arrêtés de l'administration du département relatifs aux subsistances : 1793-1794
+- [[4F 5]] Arrêtés de l'administration du département relatifs aux subsistances : 1794-1795
+- [[4F 6]] Extraits des délibérations municipales et autres pièces relatives aux subsistances. (1790-1799)
+- [[4F 7]] Diverses lettres et chartes parties relatives au grain. (1791-1792)
+- [[4F 8-10]] Correspondance relative aux grains et aux subsistances. (1793-1801)
+- [[4F 8]] Correspondance relative aux grains et aux subsistances : 1793-1795
+- [[4F 9]] Correspondance relative aux grains et aux subsistances : 1794-1799
+- [[4F 10]] Correspondance relative aux grains et aux subsistances : 1800-1801
+- [[4F 11]] Diverses pièces relatives aux grains et aux subsistances. (1792-1793)
+- [[4F 12]] Dossiers relatifs aux grains et subsistances. (1793-1795)
+- [[4F 13]] Acquits à caution pour les grains et subsistances. (1794)
+- [[4F 14]] Etat de distribution du pain des boulangers de Sette. (1793-1794)
+- [[4F 15-17]] Arrêtés du préfet concernant la permission d'expédier des grains. (1800-1824)
+- [[4F 15]] Arrêtés du préfet concernant la permission d'expédier des grains : 1800-1812
+- [[4F 16]] Arrêtés du préfet concernant la permission d'expédier des grains : 1813-1816
+- [[4F 17]] Arrêtés du préfet concernant la permission d'expédier des grains : 1817-1824
+- [[4F 18-27]] Mercuriales du marché de Béziers. (1796-1843)
+- [[4F 18]] Mercuriales du marché de Béziers : 1796-1799
+- [[4F 19]] Mercuriales du marché de Béziers : 1800-1803
+- [[4F 20]] Mercuriales du marché de Béziers : 1804-1807
+- [[4F 21]] Mercuriales du marché de Béziers : 1815-1818
+- [[4F 22]] Mercuriales du marché de Béziers : 1819-1822
+- [[4F 23]] Mercuriales du marché de Béziers : 1823-1828
+- [[4F 24]] Mercuriales du marché de Béziers : 1829-1831
+- [[4F 25]] Mercuriales du marché de Béziers : 1832-1834
+- [[4F 26]] Mercuriales du marché de Béziers : 1835-1838
+- [[4F 27]] Mercuriales du marché de Béziers : 1839-1843
+- [[4F 28]] Cours du marché de Cette. (1838-1845)
+- [[4F 29]] Lettres et arrêtés de Messieurs les Maires et préfet relatifs aux mercuriales et à la boulangerie. (1801-1832)
+- [[4F 30]] Bordereaux d'inscription hypothécaire relative aux sorties de grains. (1819)
+- [[4F 31]] Dossier relatif au blé avarié arrivé de Marseille à l'adresse de M (1828)
+- [[4F 45-46]] Mercuriales de la ville de Cette. (1920-1933)
+- [[4F 45]] Mercuriales de la ville de Cette : 1920-1926
+- [[4F 46]] Mercuriales de la ville de Cette : 1928, 1933
+- [[4F 69-89]] Ravitaillement civil (1914-1950)
+- [[4F 69]] Ravitaillement de la population : pain, mobilisation générale de l'agriculture, de l'alimentation, sucre, farines,… (1914-1918)
+- [[4F 70]] Ravitaillement de la population : circulaires préfectorales (1918-1920) ; correspondance (1917-1921) ; litiges… (1917-1921)
+- [[4F 71]] Ravitaillement de la population : commission spéciale des denrées (1915) ; commission municipale d'alimentation (1917)… (1915-1918)
+- [[4F 72]] Ravitaillement de la population : viande, réglementation des prix (1915) ; restriction de la consommation de gaz (1916). (1915-1916)
+- [[4F 73]] Ravitaillement de la population : charbons. (1917-1921)
+- [[4F 74]] Ravitaillement de la population : farines, sucre, viandes congelées, boucherie municipale. (1918-1920)
+- [[4F 75]] Ravitaillement de la population : farines, essence autos, divers moteurs, soufres, sulfates. (1917-1919)
+- [[4F 76]] Ravitaillement de la population : pommes de terre (1918) ; sucre (1918-1920) ; boucherie municipale (1918-1920) ; tabac… (1918-1921)
+- [[4F 77]] Ravitaillement de la population : charbons. (1918-1920)
+- [[4F 78]] Ravitaillement de la population : farines. (1918-1921)
+- [[4F 79]] Ravitaillement de la population : denrées diverses. (1918-1919)
+- [[4F 80]] Ravitaillement de la population : tickets (1919-1926) ; nomination d'un régisseur (1919-1926) ; registre de receveur… (1919-1926)
+- [[4F 81]] Ravitaillement de la population : commission municipale de contrôle (1919-1926) (1919-1926)
+- [[4F 82]] Ravitaillement de la population : divers (1919-1921) ; prix de la viande (1927-1936). (1919-1936)
+- [[4F 83]] Ravitaillement de la population : état du personnel (1918) ; comptabilité (1918). (1918)
+- [[4F 84-85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement. (1920-1921)
+- [[4F 84]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement : 1920
+- [[4F 85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement : 1921
+- [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons… (1941-1949)
+- [[4F 87]] Ravitaillement de la population : chaussures (1941-1942) ; lait, farines, bouteilles, don croix rouge américaine,… (1941-1945)
+- [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux… (1941-1950)
+- [[4F 89]] Ravitaillement de la population : comité de Libération National ; restaurant populaire : carnet de recettes, dépenses,… (1944-1945)
+- [[4F 90]] Boulangerie. (1853-1859)
+- [[6F 2]] Taxe sur le pain. (1855-1881)
+- [[6F 3]] Taxe sur le pain. (1923-1930)
+- [[6F 4]] Taxe sur le pain (1934-1941) ; ravitaillement en farine (1940) ; correspondance sur la vente du pain (1951-1964). (1934-1964)
+- [[7F 76]] Grèves et conflits : ouvriers menuisiers, charpentiers, boulangers (1881), ouvriers du port (1898), boulangers,… (1881-1903)
+- [[7F 80]] Grèves et conflits : ouvriers dockers (1924), ouvriers soutireurs, foudriers, pêcheurs (1925), boulangers, conflit… (1924-1938)
+- [[1H 4]] Bataillon pour l'armée des Pyrénées-Orientales, subsistances… 1793-An III
+- [[1H 5]] Subsistances, souliers pour l'armée, ravitaillement des troupes… (Vendémiaire-Frimaire An III) An III
+- [[1H 9]] Solde aux militaires retirés, subsistances aux militaires détenus… An V-An VII
+- [[1H 44]] Fourniture de la viande de boucherie à l'état-major de la place de Cette… 1791-An V
+- [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
+- [[3H 3]] Champ de tir et de manœuvres : terrain Vivarez à Frontignan (1846, 1856-1857), terrain du Lazaret (1868-1869),… (1846-1869)
+- [[1K 493]] Listes des électeurs : tonneliers en vieux, rabatteurs et soutireurs, cordonniers, bourreliers, boulangers, chapeliers,… (1890-1903)
+
+## Mes annotations
+

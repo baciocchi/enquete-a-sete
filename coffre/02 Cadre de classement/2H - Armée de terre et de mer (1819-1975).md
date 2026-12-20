@@ -1,0 +1,65 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 2H - Armée de terre et de mer (1819-1975)
+
+> [[Série H - Affaires militaires]]
+
+- [[2H 1]] Recrutement, congés, ordres de route, sursis et divers… (1905, 1907, 1909, 1911-1913, 1926, 1928) ; demandes de congé à… (1905-1928)
+- [[2H 2-11]] Engagements volontaires (1819-1928)
+  - [[2H 2]] Engagements volontaires : 1819, 1822, 1824, 1826, 1828, 1830-1833, 1835-1842, 1844-1847 (1819-1847)
+  - [[2H 3]] Engagements volontaires : 1819-1888, 1870 (1819-1888)
+  - [[2H 4]] Engagements volontaires : 1870-1879 (1870-1879)
+  - [[2H 5]] Engagements volontaires : 1880-1883, 1885-1888 (1880-1888)
+  - [[2H 6]] Engagements volontaires : 1889, 1891-1894 (1889-1894)
+  - [[2H 7]] Engagements volontaires : 1895-1902 (1895-1902)
+  - [[2H 8]] Engagements volontaires : 1903-1910 (1903-1910)
+  - [[2H 9]] 1911-1915, départ du bataillon du 24ème régiment colonial (1912). (1911-1915)
+  - [[2H 10]] Engagements volontaires : 1916-1920 (1916-1920)
+  - [[2H 11]] Engagements volontaires : 1922-1928 (1922-1928)
+- [[2H 12-58]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… (1839-1975)
+  - [[2H 12]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1839, 1861-1890 (1839-1890)
+  - [[2H 13]] Répertoires des classes 1868-1895, 1895-1911, 1906-1915. (1868-1915)
+  - [[2H 14]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1891-1909 (1891-1909)
+  - [[2H 15]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1893-1904, 1906-1907, 1909-1912, 1914, 1922-1927, 1930-1933 (1893-1933)
+  - [[2H 16]] Liste des exemptés et réformés des classes 1896-1914, ajournés des classes 1904-1912, exemptés et ajournés des classes… (1896-1939)
+  - [[2H 17]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1900-1912
+  - [[2H 18]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1913-1922
+  - [[2H 19]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1921-1927
+  - [[2H 20]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1928-1929, 1933-1939, 1946-1947, 1949-1953, 1957
+  - [[2H 21]] 1930 B-1931 A
+  - [[2H 22]] 1931 B-1932 A
+  - [[2H 23]] 1932 B-1933 A
+  - [[2H 24]] 1933 B-1934 A
+  - [[2H 25]] 1934 B-1935 A-B, 1936 A
+  - [[2H 26]] 1936 B-1937 A
+  - [[2H 27]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1938
+  - [[2H 28]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1939
+  - [[2H 29]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1940
+  - [[2H 30]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1941
+  - [[2H 31]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1945
+  - [[2H 32]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1946-1947
+  - [[2H 33]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1948
+  - [[2H 34]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1949
+  - [[2H 35]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1950
+  - [[2H 36]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1951
+  - [[2H 37]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1952
+  - [[2H 38]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1953
+  - [[2H 39]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1954
+  - [[2H 40]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1955
+  - [[2H 41]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1956
+  - [[2H 42]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1957-1958
+  - [[2H 43]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1959-1960
+  - [[2H 44]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1961
+  - [[2H 45]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1962
+  - [[2H 46]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1963
+  - [[2H 47]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1964
+  - [[2H 48]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1965
+  - [[2H 49]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1966
+  - [[2H 50]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1967
+  - [[2H 51]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1970-1971
+  - [[2H 52]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1972
+  - [[2H 53]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1973
+  - [[2H 54]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1974
+  - [[2H 55]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1975

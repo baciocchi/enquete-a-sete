@@ -1,0 +1,142 @@
+---
+type: matière
+nb_cotes: 127
+tags:
+  - index/matière
+---
+# Population, recensements
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[BB 10]] Délibérations communales (1751-1755)
+- [[CC 7]] Impôts divers (1689-1789)
+- [[DD 10]] Édifices divers (1673-1778)
+- [[GG 1]] Actes paroissiaux (1659-1676)
+- [[GG 16bis]] Population (1695-1776)
+- [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- [[2A 31-33]] 15 brum., 7, 11 niv (1793)
+- [[1F 1-5]] Etats et mouvements de la population (1794-1906)
+- [[1F 1]] Etats et pièces relatives à la population de la ville : arrêtés du district, état des citoyens exerçant le négoce, état… (1794-1799)
+- [[1F 2]] Etats et pièces relatives à la population de la ville : état des maîtres (1800-1804)
+- [[1F 3]] Lettres relatives à la population de la ville. (1806-1840)
+- [[1F 4]] Etats des sociétés maçonniques, pêcheurs, légionnaires et employés des douanes. (1808-1840)
+- [[1F 5]] Mouvement de la population. (1853-1906)
+- [[1F 26-69]] Dénombrements et recensements quinquennaux. (1790-1975)
+- [[1F 26]] Dénombrement des habitants : commissaires nommés pour faire le dénombrement, tableau des citoyens actifs, estimation… (1790)
+- [[1F 27]] Dénombrement des habitants : île inférieure de Bosc, habitants pouvant loger des militaires… (1791)
+- [[1F 28]] Dénombrement des habitants (par îles). (1792)
+- [[1F 29]] Dénombrement des habitants (par maisons). (1793)
+- [[1F 30]] Dénombrement des habitants (répertoire). (1796)
+- [[1F 31]] Dénombrement des habitants : états des citoyens jouissant de leurs biens, droits et actions, des individus à leur gage,… (1797)
+- [[1F 32]] Dénombrement des habitants (par section A, B, C). (1798-1799)
+- [[1F 33]] Dénombrement des habitants. (1804)
+- [[1F 34]] Etat de recensement général de la population. (1806)
+- [[1F 35]] Recensements de la population (avec dates présumées ou sans date entre 1810 et 1835) (1835)
+- [[1F 36]] Recensements de la population (1826-1827, 1830-1831). (1826-1831)
+- [[1F 37]] Recensement de la population (32 livrets). (1836)
+- [[1F 38-57]] Registres de recensements quinquennaux de la population. (1836-1936)
+- [[1F 38]] Registres de recensements quinquennaux de la population : 1836
+- [[1F 39]] Registres de recensements quinquennaux de la population : 1841
+- [[1F 40]] Registres de recensements quinquennaux de la population : 1846
+- [[1F 41]] 1851 (Tomes 1 et 2).
+- [[1F 42]] Registres de recensements quinquennaux de la population : 1856
+- [[1F 43]] Registres de recensements quinquennaux de la population : 1861
+- [[1F 44]] Registres de recensements quinquennaux de la population : 1866
+- [[1F 45]] Registres de recensements quinquennaux de la population : 1872
+- [[1F 46]] 1876 (Tomes 1 et 2).
+- [[1F 47]] 1881 (Tomes 1 et 2).
+- [[1F 48]] 1886 (Tomes 1 et 2).
+- [[1F 49]] Registres de recensements quinquennaux de la population : 1891
+- [[1F 50]] Registres de recensements quinquennaux de la population : 1896
+- [[1F 51]] Registres de recensements quinquennaux de la population : 1901
+- [[1F 52]] 1906 (Tomes 1 et 2).
+- [[1F 53]] 1911 (Tomes 1 et 2).
+- [[1F 54]] Registres de recensements quinquennaux de la population : 1921
+- [[1F 55]] Registres de recensements quinquennaux de la population : 1926
+- [[1F 56]] Registres de recensements quinquennaux de la population : 1931
+- [[1F 57]] Registres de recensements quinquennaux de la population : 1936
+- [[1F 58]] Recensements de la population : correspondance, instructions, dépenses, divers… (1911-1936)
+- [[1F 59]] Recensement de la population : correspondance… (1921)
+- [[1F 60]] Recensement de la population : correspondance… (1936)
+- [[1F 61]] Recensement de la population : secteurs et districts (1936) ; dénombrement de la population en 1946 : nomination des… (1936-1946)
+- [[1F 62]] Recensement de la population : bordereaux de district, imprimés, agents recenseurs, plans, arrêtés, correspondance. (1962)
+- [[1F 63]] Recensement de la population : bulletins individuels, prises en charge, annulations, manuels d'instructions… (1968)
+- [[1F 64]] Recensement de la population : correspondance, renseignements, instructions, population légale de l'Hérault, plans… (1968)
+- [[1F 65-68]] Recensement de la population. (1975)
+- [[1F 65]] Feuille de district et population de l'Hérault.
+- [[1F 66]] Imprimés, districts, instructions, divers.
+- [[1F 67]] Plans.
+- [[1F 68]] Presse, correspondance, divers.
+- [[1F 69]] Recensement de la population : étude sur la répartition de la population de la ville de Sète, dépouillement au 1/5 (au… (1975)
+- [[3F 1]] Etats et dénombrements divers concernant l'agriculture. (1793-1798)
+- [[4F 69]] Ravitaillement de la population : pain, mobilisation générale de l'agriculture, de l'alimentation, sucre, farines,… (1914-1918)
+- [[4F 70]] Ravitaillement de la population : circulaires préfectorales (1918-1920) ; correspondance (1917-1921) ; litiges… (1917-1921)
+- [[4F 71]] Ravitaillement de la population : commission spéciale des denrées (1915) ; commission municipale d'alimentation (1917)… (1915-1918)
+- [[4F 72]] Ravitaillement de la population : viande, réglementation des prix (1915) ; restriction de la consommation de gaz (1916). (1915-1916)
+- [[4F 73]] Ravitaillement de la population : charbons. (1917-1921)
+- [[4F 74]] Ravitaillement de la population : farines, sucre, viandes congelées, boucherie municipale. (1918-1920)
+- [[4F 75]] Ravitaillement de la population : farines, essence autos, divers moteurs, soufres, sulfates. (1917-1919)
+- [[4F 76]] Ravitaillement de la population : pommes de terre (1918) ; sucre (1918-1920) ; boucherie municipale (1918-1920) ; tabac… (1918-1921)
+- [[4F 77]] Ravitaillement de la population : charbons. (1918-1920)
+- [[4F 78]] Ravitaillement de la population : farines. (1918-1921)
+- [[4F 79]] Ravitaillement de la population : denrées diverses. (1918-1919)
+- [[4F 80]] Ravitaillement de la population : tickets (1919-1926) ; nomination d'un régisseur (1919-1926) ; registre de receveur… (1919-1926)
+- [[4F 81]] Ravitaillement de la population : commission municipale de contrôle (1919-1926) (1919-1926)
+- [[4F 82]] Ravitaillement de la population : divers (1919-1921) ; prix de la viande (1927-1936). (1919-1936)
+- [[4F 83]] Ravitaillement de la population : état du personnel (1918) ; comptabilité (1918). (1918)
+- [[4F 84-85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement. (1920-1921)
+- [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons… (1941-1949)
+- [[4F 87]] Ravitaillement de la population : chaussures (1941-1942) ; lait, farines, bouteilles, don croix rouge américaine,… (1941-1945)
+- [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux… (1941-1950)
+- [[4F 89]] Ravitaillement de la population : comité de Libération National ; restaurant populaire : carnet de recettes, dépenses,… (1944-1945)
+- [[5F 2]] Statistiques sur le département de l'Hérault : population, ménages, logements, maisons, sondage, nomenclature des… (1954)
+- [[1H 31]] Recensement des classes, levée des classes… (1833-1842)
+- [[1H 32]] Canton de Cette : élections des officiers et bas (1790-1791)
+- [[2H 12-58]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… (1839-1975)
+- [[3H 14]] Déclarations de chevaux, juments, mulets et mules, classement des chevaux, juments et mulets susceptibles d'être requis… (1877-1924)
+- [[3H 15]] Registres de recensement des voitures susceptibles d'être requises, listes de recensement des chevaux, juments, mules… (1910-1918)
+- [[3H 16]] Recensement des voitures automobiles, autos, camions, motocyclettes (1911-1921), registres uniques des chevaux,… (1911-1924)
+- [[3H 17]] Recensement des chevaux, juments, mulets, (1925-1938-1940), recensement des voitures automobiles (1922-1926). (1922-1940)
+- [[4H 2]] Bulletins individuels (1762-1789)
+- [[4H 3]] Bulletins individuels (1790-1796)
+- [[4H 4]] Bulletins individuels (1797-1804)
+- [[4H 5]] Bulletins individuels (1805-1810)
+- [[4H 6]] Bulletins individuels (1811-1833)
+- [[4H 7]] Etats et contrôles relatifs aux officiers et gardes nationaux, registres de comptabilité, délibérations du conseil de… (1813-1815)
+- [[4H 10]] Conseil de discipline, armement de la garde nationale, corps de musique et de sapeurs porte (1832-1841)
+- [[6H 2]] Croix Rouge et hôpitaux temporaires : arrivée de trains sanitaires, réquisition de bâtiments de l'école Victor Hugo…… (1914-1918)
+- [[6H 21]] Visite de Mr Vandervelde, ministre d'Etat belge et de Mr (1915-1920)
+- [[6H 27]] Colis pour les prisonniers, collecte de vêtements chauds… (1939-1942) ; recensement des prisonniers de guerre et des… (1939-1947)
+- [[6H 30]] Recensement et instructions concernant les Israëlites : liste des Israëlites conduits au camp d'Agde… (1940-1941) ;… (1940-1943)
+- [[6H 33]] Prisonniers de guerre, réquisition, recensement des Israélites domiciliés à Sète, service des étrangers : contrôles des… (1943-1948)
+- [[6H 38]] Service Z, recensement des réserves d'eau, abris, carburant, bons monnaie-matière… (1940-1945)
+- [[6H 50-70]] Evacuation de la population, réfugiés, sinistrés. (1939-1948)
+- [[6H 51]] Evacuation de la population et plan d'hébergement : répartition des réfugiés de Sète dans les centres d'accueil… (1943-1944)
+- [[6H 52]] Evacuation de la population (1944)
+- [[1K 162]] Elections législatives du 8 mai 1898 : affiches, correspondance et matériel électoral, procès-verbaux des opérations de… (1898-1910)
+- [[1K 243]] Elections au Conseil général du 8 octobre 1871 : un procès-verbal de recensement pour le canton de Cette et un… (1871-1897)
+- [[1K 245]] Elections au Conseil général des 24 et 31 juillet 1910 : tableau rectificatif des électeurs du canton, feuilles de… (1910-1922)
+- [[1K 246]] Elections cantonales des 10 et 17 février 1924 : correspondance électorale, instructions, circulaires, matériel… (1924-1928)
+- [[1K 247]] Elections au Conseil général du 13 décembre 1931 : correspondance électorale-circulaires, affiches, tableau… (1931-1934)
+- [[1K 248]] Elections au Conseil général du 23 septembre 1945 : correspondance administrative, matériel électoral, tableau… (1945-1949)
+- [[1K 289]] Elections au Conseil d'arrondissement du 12 juin 1870 : correspondance administrative, matériel électoral, un… (1870-1884)
+- [[1K 291]] Election d'un conseiller d'arrondissement les 21 et 28 juillet 1901 : correspondance et matériel électoral,… (1901-1907)
+- [[1K 292]] Elections au Conseil d'arrondissement des 18 et 25 septembre 1910 : correspondance administrative, matériel électoral,… (1910-1925)
+- [[1K 323]] Elections municipales : recensements généraux des scrutins établis par les différentes sections, extraits des… (1790)
+- [[1K 324]] Elections municipales : extraits des procès-verbaux des sections, résultats des scrutins, recensements généraux des…
+- [[1K 326]] Elections des conseillers municipaux le 30 juillet 1848 : 6 procès-verbaux des opérations de vote, affiches… (1848-1884)
+- [[1K 327]] Elections municipales des 6 et 13 mai 1888 : procès-verbaux des opérations électorales, une affiche de proclamation des… (1888-1892)
+- [[1K 356]] Elections municipales du 13 mars 1977 : procès-verbal de recensement des votes fait au bureau centralisateur de la… (1977)
+- [[10J 1]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 2]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 3]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 4]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 5]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
+- [[32J 19]] Languedoc Méditerranéen et Roussillon d’hier et d’aujourd’hui ouvrage publié 1920-1955 sous la direction de M
+- [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+
+## Mes annotations
+

@@ -1,0 +1,233 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 1D - Conseil municipal (1790-1982)
+
+> [[Série D - Administration générale de la commune]]
+
+- [[1D 1-98, 104-106]] Délibérations municipales 1790-1982
+  - [[1D 1]] Délibérations municipales (13 février 1790-19 février 1791). (1790-1791)
+  - [[1D 2]] Délibérations municipales (registre isolé) (15 juin 1790-17 avril 1791) ; procès-verbaux faits par la municipalité (en… (1790-1792)
+  - [[1D 3-6]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795). (1791-1795)
+  - [[1D 3]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795) : 2 avril 1791-19 janvier 1793
+  - [[1D 4]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795) : 30 janvier 1793-6 février 1794
+  - [[1D 5]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795) : 8 février 1794-10 avril 1795
+  - [[1D 6]] Délibérations du Conseil général de la ville de Sète (2 avril 1791-24 novembre 1795) : 13 avril 1795-24 novembre 1795
+  - [[1D 7]] Délibérations du Bureau de Police (13 et 26 août 1793) ; délibérations municipales (du Bureau municipal ensuite appelé… (1793-1796)
+  - [[1D 8-98]] Délibérations municipales (4 avril 1796-28 décembre 1977). (1796-1977)
+  - [[1D 8]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 4 avril 1796-2 mars 1797
+  - [[1D 9]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 10 mars 1797-16 novembre 1797
+  - [[1D 10]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 19 novembre 1797-17 janvier 1799
+  - [[1D 11]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 21 janvier 1799-11 février 1801
+  - [[1D 12]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 10 septembre 1800-25 octobre 1802
+  - [[1D 13]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 novembre 1802-7 mars 1809
+  - [[1D 14]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 15 avril 1809-7 janvier 1815
+  - [[1D 15]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 20 février 1815-17 novembre 1817
+  - [[1D 16]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 12 janvier 1818-22 novembre 1826
+  - [[1D 17]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 6 février 1827-7 septembre 1832
+  - [[1D 18]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 13 octobre 1832-18 août 1835
+  - [[1D 19]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 29 août 1835-23 août 1837
+  - [[1D 20]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 5 septembre 1837-18 février 1841
+  - [[1D 21]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 19 février 1841-26 septembre 1843
+  - [[1D 22]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 26 septembre 1843-22 août 1845
+  - [[1D 23]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 octobre 1845-4 juin 1847
+  - [[1D 24]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 4 juin 1847-16 octobre 1849
+  - [[1D 25]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 15 octobre 1849-4 février 1853
+  - [[1D 26]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 4 février 1853-22 juillet 1856
+  - [[1D 27]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 juillet 1856-6 septembre 1859
+  - [[1D 28]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 6 septembre 1859-7 mars 1863
+  - [[1D 29]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 7 mars 1863-6 juillet 1866
+  - [[1D 30]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 6 juillet 1866-28 mars 1870
+  - [[1D 31]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 28 mars 1870-19 février 1873
+  - [[1D 32]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 13 mars 1873-9 novembre 1874
+  - [[1D 33]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 11 novembre 1874-8 novembre 1876
+  - [[1D 34]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 10 novembre 1876-12 février 1878
+  - [[1D 35]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 12 février 1878-4 février 1879
+  - [[1D 36]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 4 février 1879-11 novembre 1879
+  - [[1D 37]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 11 novembre 1879-11 février 1881
+  - [[1D 38]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 11 février 1881-28 février 1882
+  - [[1D 39]] 28 février 1882-21 Décembre 1882.
+  - [[1D 40]] 21 Décembre 1882-28 décembre 1883.
+  - [[1D 41]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 28 décembre 1883-13 février 1885
+  - [[1D 42]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 13 février 1885-13 mai 1886
+  - [[1D 43]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 13 mai 1886-10 juin 1887
+  - [[1D 44]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 16 juin 1887-26 juillet 1888
+  - [[1D 45]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 26 juillet 1888-3 septembre 1889
+  - [[1D 46]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 3 septembre 1889-5 décembre 1890
+  - [[1D 47]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 5 décembre 1890-29 décembre 1891
+  - [[1D 48]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 20 janvier 1891-24 octobre 1892
+  - [[1D 49]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 24 octobre 1892-10 novembre 1893
+  - [[1D 50]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 24 novembre 1893-8 avril 1895
+  - [[1D 51]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 21 mai 1895-8 août 1896
+  - [[1D 52]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 8 août 1896-29 septembre 1897
+  - [[1D 53]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 29 septembre 1897-3 février 1899
+  - [[1D 54]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 3 février 1899-13 juillet 1900
+  - [[1D 55]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 13 juillet 1900-25 octobre 1901
+  - [[1D 56]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 25 octobre 1901-14 octobre 1902
+  - [[1D 57]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 14 octobre 1902-6 novembre 1903
+  - [[1D 58]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 6 novembre 1903-12 décembre 1904
+  - [[1D 59]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 12 décembre 1904-31 juillet 1906
+  - [[1D 60]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 31 juillet 1906-30 octobre 1908
+  - [[1D 61]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 octobre 1908-17 juin 1910
+  - [[1D 62]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 17 juin 1910-22 juin 1911
+  - [[1D 63]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 juin 1911-28 mai 1912
+  - [[1D 64]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 28 mai 1912-28 mai 1913
+  - [[1D 65]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 28 mai 1913-10 février 1915
+  - [[1D 66]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 10 février 1915-24 août 1917
+  - [[1D 67]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 24 août 1917-23 septembre 1919
+  - [[1D 68]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 24 septembre 1919-9 novembre 1920
+  - [[1D 69]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 9 novembre 1920-2 juin 1922
+  - [[1D 70]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 2 juin 1922-30 novembre 1923
+  - [[1D 71]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 novembre 1923-2 avril 1925
+  - [[1D 72]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 2 avril 1925-7 juillet 1926
+  - [[1D 73]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 7 juillet 1926-19 janvier 1928
+  - [[1D 74]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 19 janvier 1928-6 juin 1929
+  - [[1D 75]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 6 juin 1929-12 septembre 1930
+  - [[1D 76]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 12 septembre 1930-11 janvier 1932
+  - [[1D 77]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 11 janvier 1932-14 décembre 1933
+  - [[1D 78]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 14 décembre 1933-14 février 1936
+  - [[1D 79]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 14 février 1936-30 décembre 1937
+  - [[1D 80]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 décembre 1937-30 novembre 1939
+  - [[1D 81]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 novembre 1939-24 juillet 1941
+  - [[1D 82]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 24 juillet 1941-26 mars 1943
+  - [[1D 83]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 26 mars 1943-25 juillet 1945
+  - [[1D 84]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 8 août 1945-18 décembre 1946
+  - [[1D 85]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 27 décembre 1946-14 mai 1948
+  - [[1D 86]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 juillet 1948-12 juin 1950
+  - [[1D 87]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 12 juillet 1950-22 décembre 1952
+  - [[1D 88]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 décembre 1952-27 septembre 1955
+  - [[1D 89]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 23 janvier 1956-4 juillet 1958
+  - [[1D 90]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 4 juillet 1958-20 juin 1960
+  - [[1D 91]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 20 juin 1960-22 mars 1962
+  - [[1D 92]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 22 mars 1962-16 octobre 1963
+  - [[1D 93]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 16 octobre 1963-5 mars 1965
+  - [[1D 94]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 5 mars 1965-14 juin 1966
+  - [[1D 95]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 11 juin 1966-29 novembre 1967
+  - [[1D 96]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 9 janvier 1967-10 décembre 1968
+  - [[1D 97]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 14 janvier 1969-14 décembre 1972
+  - [[1D 98]] Délibérations municipales (4 avril 1796-28 décembre 1977) : 30 janvier 1973-28 décembre 1977
+- [[1D 104]] Extraits et rubriques des délibérations municipales. (1806-1837)
+- [[1D 105]] Extraits des délibérations municipales : délibérations diverses approuvées. (1877-1911)
+- [[1D 106]] Conseil municipal : commission des finances ; commission paritaire ; du personnel communal ; des Travaux Publics ;… (1971-1982)
+- [[1D 157-173, 274-295]] Procès-verbaux 1802-1982
+  - [[1D 157]] Registre des procès-verbaux du Conseil municipal (13 octobre 1802-11 février 1819). (1802-1819)
+  - [[1D 158-173]] Procès-verbaux en minutes des affaires soumises au Conseil municipal. (1881-1901)
+  - [[1D 158]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 7 février-23 décembre 1881, 26 janvier-19 décembre 1884, 13 janvier-29 décembre 1885 (1881-1885)
+  - [[1D 159]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 1886-1890
+  - [[1D 160]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 1891
+  - [[1D 161]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 1892
+  - [[1D 162]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 1893
+  - [[1D 163]] Janvier à octobre 1895.
+  - [[1D 164]] Octobre à décembre 1895.
+  - [[1D 165]] Janvier à novembre 1896.
+  - [[1D 166]] Novembre 1896 à décembre 1897.
+  - [[1D 167]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 1898
+  - [[1D 168]] Procès-verbaux en minutes des affaires soumises au Conseil municipal : 3 février-20 juillet 1899
+  - [[1D 169]] Août à décembre 1899.
+  - [[1D 170]] Janvier à août 1900.
+  - [[1D 171]] Septembre à décembre 1900.
+  - [[1D 172]] Janvier à septembre 1901.
+  - [[1D 173]] Octobre à décembre 1901.
+- [[1D 274-295]] Procès-verbaux du Conseil municipal. (1960-1982)
+  - [[1D 274]] Mardi 23 février, vendredi 26 février, lundi 28 mars, mercredi 18 mai, lundi 20 juin, mardi 12 juillet, mardi 02 août,… (1960)
+  - [[1D 275]] Vendredi 26 janvier, mercredi 07 février, jeudi 22 mars, mercredi 09 mai, mercredi 06 juin, jeudi 05 juillet, vendredi… (1962)
+  - [[1D 276]] Lundi 28 janvier, mercredi 20 février, dimanche 31 mars, mercredi 10 avril, lundi 06 mai, mercredi 22 mai, mercredi 12… (1963)
+  - [[1D 277]] Mercredi 14 février, mercredi 11 mars, mercredi 08 avril, vendredi 22 mai, vendredi 26 juin, mercredi 12 août, mercredi… (1964)
+  - [[1D 278]] Mercredi 10 février, vendredi 05 mars, dimanche 21 mars, mercredi 31 mars, vendredi 23 avril, lundi 14 juin, mardi 10… (1965)
+  - [[1D 279]] Mercredi 19 janvier, jeudi 17 février, jeudi 03 mars, mercredi 23 mars, jeudi 12 mai, mardi 14 juin, mardi 21 juin,… (1966)
+  - [[1D 280]] Vendredi 13 janvier, vendredi 14 avril, vendredi 05 mai, mercredi 21 juin, jeudi 14 septembre, vendredi 06 octobre,… (1967)
+  - [[1D 281]] Mardi 9 janvier, mercredi 14 février, mercredi 21 février, lundi 25 mars, vendredi 03 mai, mardi 09 juillet, lundi 22… (1968)
+  - [[1D 282]] Mardi 14 janvier, vendredi 14 mars, vendredi 11 avril, lundi 21 avril, mardi 01 juillet, vendredi 19 septembre,… (1969)
+  - [[1D 283]] Vendredi 16 janvier, jeudi 05 février, lundi 09 mars, lundi 20 avril, mercredi 29 avril, mardi 02 juin, vendredi 19… (1970)
+  - [[1D 284]] Mercredi 13 janvier, jeudi 25 février, vendredi 02 avril, vendredi 07 mai, jeudi 17 juin, lundi 05 juillet, vendredi 06… (1971)
+  - [[1D 285]] Vendredi 18 février, vendredi 17 mars, vendredi 05 mai, mercredi 17 mai, vendredi 09 juin, mercredi 13 septembre,… (1972)
+  - [[1D 286]] Mardi 30 janvier, mardi 13 février, vendredi 06 avril, mercredi 25 avril, vendredi 06 juillet, lundi 20 août, mardi 02… (1973)
+  - [[1D 287]] Vendredi 25 janvier, mardi 19 février, mardi 16 avril, vendredi 07 juin, lundi 16 septembre, vendredi 18 octobre, mardi… (1974)
+  - [[1D 288]] Mardi 18 mars, mercredi 16 avril, mercredi 30 avril, mardi 27 mai, mardi 07 octobre, lundi 17 novembre, lundi 29… (1975)
+  - [[1D 289]] Vendredi 13 février, mercredi 03 mars, vendredi 26 mars, mercredi 21 avril, jeudi 01 juillet, jeudi 14 octobre,… (1976)
+  - [[1D 290]] Vendredi 07 janvier, jeudi 15 janvier, jeudi 20 janvier, jeudi 10 février, samedi 19 mars, jeudi 24 mars, jeudi 14… (1977)
+  - [[1D 291]] Mercredi 18 janvier, mercredi 15 février, mardi 09 mai, vendredi 19 mai, mardi 04 juillet, mercredi 02 août, mardi 12… (1978)
+  - [[1D 292]] Mardi 30 janvier, jeudi 10 mai, mercredi 20 juin, mercredi 11 juillet, mardi 21 août, mardi 27 novembre, mardi 04… (1979)
+  - [[1D 293]] Mardi 19 février, jeudi 03 avril, mardi 10 juin, lundi 30 juin, mardi 19 août, 07 septembre, mardi 07 octobre, mardi 25… (1980)
+  - [[1D 294]] Mercredi 18 février, jeudi 05 mars, lundi 30 mars, vendredi 03 juillet, jeudi 17 septembre, jeudi 15 octobre, lundi 30… (1981)
+  - [[1D 295]] Mardi 30 mars, lundi 19 avril, lundi 03 mai, mercredi 12 mai, mardi 22 juin, mardi 13 juillet, jeudi 23 septembre,… (1982)
+- [[1D 296-297]] Cahiers des séances du Conseil municipal. (1887-1915)
+  - [[1D 296]] Cahiers des séances du Conseil municipal : 1887-1900
+  - [[1D 297]] Cahiers des séances du Conseil municipal : 1901-1915
+- [[1D 398-403]] Répertoires des affaires soumises au Conseil municipal. (1924-1982)
+  - [[1D 398]] Répertoires des affaires soumises au Conseil municipal : 1924-1944
+  - [[1D 399]] Répertoires des affaires soumises au Conseil municipal : 1945-1952
+  - [[1D 400]] Répertoires des affaires soumises au Conseil municipal : 1953-1959
+  - [[1D 401]] Répertoires des affaires soumises au Conseil municipal : 1960-1967
+  - [[1D 402]] Répertoires des affaires soumises au Conseil municipal : 1968-1975
+  - [[1D 403]] Répertoires des affaires soumises au Conseil municipal : 1976-1982
+- [[1D 454-484]] Exposés des affaires soumises au Conseil municipal. (1942-1968)
+  - [[1D 454]] Exposés des affaires soumises au Conseil municipal : 1942
+  - [[1D 455]] Exposés des affaires soumises au Conseil municipal : 1943-1944
+  - [[1D 456]] Exposés des affaires soumises au Conseil municipal : 1945
+  - [[1D 457]] Exposés des affaires soumises au Conseil municipal : 1946
+  - [[1D 458]] Exposés des affaires soumises au Conseil municipal : 1947
+  - [[1D 459]] Exposés des affaires soumises au Conseil municipal : 1948
+  - [[1D 460]] Exposés des affaires soumises au Conseil municipal : 1949
+  - [[1D 461]] Exposés des affaires soumises au Conseil municipal : 1950
+  - [[1D 462]] Exposés des affaires soumises au Conseil municipal : 1951
+  - [[1D 463]] Exposés des affaires soumises au Conseil municipal : 1952
+  - [[1D 464]] Exposés des affaires soumises au Conseil municipal : 3 juillet-30 mars 1953
+  - [[1D 465]] Exposés des affaires soumises au Conseil municipal : 1954
+  - [[1D 466]] Exposés des affaires soumises au Conseil municipal : 28 janvier, 25 mars, 25 mai, 12 juillet, 27 septembre 1955
+  - [[1D 467]] Exposés des affaires soumises au Conseil municipal : 1956
+  - [[1D 468]] Exposés des affaires soumises au Conseil municipal : 1957
+  - [[1D 469]] Exposés des affaires soumises au Conseil municipal : 24 février, 17 mars, 24 avril, 04 juillet, 10 octobre, 24 octobre, 07 novembre, 07 décembre, 22 décembre 1958
+  - [[1D 470]] Exposés des affaires soumises au Conseil municipal : 1959
+  - [[1D 471]] Exposés des affaires soumises au Conseil municipal : 1960
+  - [[1D 472]] Exposés des affaires soumises au Conseil municipal : 13 février, 10 mars, 17 avril, 24 avril, 30 juin, 10 août, 25 septembre, 19 octobre, 8 novembre, 27 décembre 1961
+  - [[1D 473]] Exposés des affaires soumises au Conseil municipal : 1962
+  - [[1D 474]] 1963 (1er semestre).
+  - [[1D 475]] 1963 (2ème semestre).
+  - [[1D 476]] Exposés des affaires soumises au Conseil municipal : 14 février, 11 mars, 08 avril, 22 mai, 26 juin 1964
+  - [[1D 477]] 1964 (2ème semestre).
+  - [[1D 478]] 1965 (1er semestre).
+  - [[1D 479]] 1965 (2ème semestre).
+  - [[1D 480]] Exposés des affaires soumises au Conseil municipal : 19 janvier, 17 février, 03 mars, 23 mars, 12 mai, 14 juin, 21 juin 1966
+  - [[1D 481]] Exposés des affaires soumises au Conseil municipal : 17 août, 19 octobre, 7 novembre, 18 novembre 1966
+  - [[1D 482]] Exposés des affaires soumises au Conseil municipal : 13 janvier, 14 avril, 05 mai, 21 juin, 14 septembre, 06 octobre, 20 octobre, 29 novembre 1967
+  - [[1D 483]] Exposés des affaires soumises au Conseil municipal : 1968
+  - [[1D 484]] Exposés des affaires soumises au Conseil municipal : 1971
+- [[1D 515-516]] Comptes rendus du bureau municipal. (1971-1982)
+  - [[1D 515]] Comptes rendus du bureau municipal : 1971-1981
+  - [[1D 516]] Comptes rendus du bureau municipal : 1977-1982
+- [[1D 517]] Conseil municipal : affaires sans suite. (1908-1940)
+- [[1D 518]] Propositions à communiquer au Conseil municipal. (1839)
+- [[1D 519]] Rapport de la commission nommée pour faire le relevé des délibérations du Conseil qui n’ont pas été mises en exécution. (1873)
+- [[1D 520]] Dossiers de préparation des Conseils municipaux (23 Septembre, 18 Octobre, 15 Novembre, 09 Décembre 1982) (1982)
+- [[1D 571-581]] Rapports des Conseils municipaux et du Maire. (1941-1970)
+  - [[1D 571]] Rapports des Conseils municipaux et du Maire : 1941-1944
+  - [[1D 572]] Rapports des Conseils municipaux et du Maire : 1945-1947
+  - [[1D 573]] Rapports des Conseils municipaux et du Maire : 1947-1953
+  - [[1D 574]] Rapports des Conseils municipaux et du Maire : 1947-1953
+  - [[1D 575]] 1953-1959 (municipalité Escarguel).
+  - [[1D 576]] 1959-1962 (municipalité Arraut).
+  - [[1D 577]] 1959-1963 (municipalité Arraut).
+  - [[1D 578]] Rapports des Conseils municipaux et du Maire : 1963-5 mars 1965
+  - [[1D 579]] Rapports des Conseils municipaux et du Maire : 1965-14 février 1968
+  - [[1D 580]] Rapports des Conseils municipaux et du Maire : 1968-1971
+  - [[1D 581]] Rapports des Conseils municipaux et du Maire : 1968-1971
+- [[1D 632-646]] Adresses (1790-1970)
+  - [[1D 632]] Lettres et mémoires adressés au Conseil général de la Commune-Règlements et extraits des délibérations municipales. (1790-1799)
+  - [[1D 633-640]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal. (1790-1844)
+  - [[1D 633]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1790-1792
+  - [[1D 634]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1793-1794
+  - [[1D 635]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1794-1799
+  - [[1D 636]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1800-1809
+  - [[1D 637]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1811-1819
+  - [[1D 638]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1820-1827
+  - [[1D 639]] Lettres portant diverses pétitions, adresses et demandes au Conseil municipal : 1828-1834
+  - [[1D 640]] 1835-1844 et sans date. (s.d.)
+  - [[1D 641]] Adresses du Conseil municipal aux rois, renseignements politiques. (1814-1856)
+  - [[1D 642-645]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal. (1875-1970)
+  - [[1D 642]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal : 1875-1896
+  - [[1D 643]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal : 1897-1925
+  - [[1D 644]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal : 1927-1949
+  - [[1D 645]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal : 1964-1970
+  - [[1D 646]] Protestation du Conseil municipal contre la rédaction du Larousse XXème siècle relative à l’activité du Port de Sète. (1933)

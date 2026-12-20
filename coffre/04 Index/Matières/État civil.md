@@ -1,0 +1,466 @@
+---
+type: matière
+nb_cotes: 451
+tags:
+  - index/matière
+---
+# État civil
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[CC 1]] Impôts divers (1682-1788)
+- [[GG 1]] Actes paroissiaux (1659-1676)
+- [[GG 2]] Actes paroissiaux, paroisse Saint-Joseph (1677-1721)
+- [[GG 3]] Actes paroissiaux, paroisse Saint-Joseph (1722-1792)
+- [[GG 4]] Actes paroissiaux, paroisse Saint-Louis (1684-1700)
+- [[GG 5]] Actes paroissiaux, paroisse Saint-Louis : baptêmes, mariages et (1701-1720)
+- [[GG 6]] Actes paroissiaux : « registre des batêmes mariages et sépulture (1720-1739)
+- [[GG 7]] Actes paroissiaux : « Registre des batêmes, mariages et sépulture de (1740-1749)
+- [[GG 8]] Actes paroissiaux : Registre des mariages et baptêmes de paroisse (1750-1759)
+- [[GG 9]] Actes paroissiaux : Paroisse Saint-Louis de Cette, baptêmes et (1760-1770)
+- [[GG 10]] Actes paroissiaux : Paroisse Saint-Louis, baptêmes et mariages (1770-1779)
+- [[GG 11]] Paroisse Saint-Louis, baptêmes et mariages (1780-1784)
+- [[GG 12]] Paroisse Saint-Louis, baptêmes et mariages (1785-1789)
+- [[GG 13]] Registre des sépultures de la paroisse Saint-Louis de la ville de Cette (1750-1764)
+- [[GG 14]] Registre des sépultures de la paroisse Saint-Louis de la ville de Cette (1765-1792)
+- [[GG 15]] Registre des sépultures de la paroisse de Sette Saint-Louis (1782-1792)
+- [[GG 15bis]] Actes paroissiaux (1755-1789)
+- [[GG 17]] Registre de l'église réformée de Sette, baptêmes, mariages et (1754-1792)
+- [[GG 18]] Actes paroissiaux et états civil, rubrique baptêmes et naissances (1684-1819)
+- [[GG 19]] Actes paroissiaux et état civil, Rubrique des mariages (1684-1849)
+- [[GG 19bis]] Cérémonies (1734-1783)
+- [[GG 20]] Actes paroissiaux et état-civil, rubrique des sépultures et décès (1684-1849)
+- [[GG 20bis]] Protestants (1742-1756)
+- [[1A 102]] 15 août (i) (1792)
+- [[1A 112-116]] 5-9 septembre (i-m) (1792)
+- [[2A 16-19]] 18 et 22 juillet, 11 et 12, 23, 27 août (i) (1793)
+- [[2A 43]] 20 septembre, 19 décembre 1792, 7 et 11, 14 septembre 1973, 25ème jour du premier mois de l'an II, 8 niv., 4 et 5, 18… (1794)
+- [[1E 4]] Lettres relatives aux actes de naissances. (1811-1841)
+- [[1E 5]] Lettres relatives aux actes de mariages. (1815-1841)
+- [[1E 6]] Lettres relatives aux actes de décès. (1806-1845)
+- [[1E 8]] Correspondance : décès, registres d'état civil… (1906-1925) ; Instruction générale relative à l'état civil -Journal… (1906-1960)
+- [[2E 1]] Table de naissances. (1684-1819)
+- [[2E 2]] Table de naissances. (1820-1850)
+- [[2E 3]] Table de naissances. (1851-1890)
+- [[2E 4]] Table de mariages. (1684-1850)
+- [[2E 5]] Table de décès. (1684-1850)
+- [[2E 6]] Table de décès. (1851-1890)
+- [[2E 7]] Table de naissances. (1792-1832)
+- [[2E 8]] Table de mariages. (1792-1832)
+- [[2E 9]] Table de décès. (1792-1832)
+- [[2E 10]] Table de naissances. (1833-1852)
+- [[2E 11]] Table de mariages. (1833-1852)
+- [[2E 12]] Table de décès. (1833-1852)
+- [[2E 13]] Table de naissances, mariages et décès. (1853-1862)
+- [[2E 14]] Table de naissances. (1863-1872)
+- [[2E 15]] Table de mariages. (1863-1872)
+- [[2E 16]] Table de décès. (1863-1872)
+- [[2E 17]] Table de naissances, mariages et décès. (1873-1882)
+- [[2E 18]] Table de naissances, mariages et décès. (1883-1892)
+- [[2E 19]] Table de naissances, mariages et décès. (1893-1902)
+- [[2E 20]] Table de naissances. (1933-1942)
+- [[2E 21]] Table de mariages. (1933-1942)
+- [[2E 22]] Table de décès. (1933-1942)
+- [[2E 23]] Table de naissances. (1943-1952)
+- [[2E 24]] Table de mariages. (1943-1952)
+- [[2E 25]] Table de décès. (1943-1952)
+- [[2E 26]] Table de naissances. (1953-1962)
+- [[2E 27]] Table de mariages. (1953-1962)
+- [[2E 28]] Table de décès. (1953-1962)
+- [[2E 101-195]] Registres des actes de naissance (1790-1928)
+- [[2E 101]] Registres des actes de naissance : 1790-17921
+- [[2E 102]] 1793-An V (21 septembre 1797).
+- [[2E 103]] An VI-An IX (22 septembre 1801).
+- [[2E 104]] An X-An XIII (21 septembre 1805).
+- [[2E 105]] An XIV-1809.
+- [[2E 106]] Registres des actes de naissance : 1810-1813
+- [[2E 107]] Registres des actes de naissance : 1814-1816
+- [[2E 108]] Registres des actes de naissance : 1817-1820
+- [[2E 109]] Registres des actes de naissance : 1821-1824
+- [[2E 110]] Registres des actes de naissance : 1825-1829
+- [[2E 111]] Registres des actes de naissance : 1830-1833
+- [[2E 112]] Registres des actes de naissance : 1834-1836
+- [[2E 113]] Registres des actes de naissance : 1837-1839
+- [[2E 114]] Registres des actes de naissance : 1840-1841
+- [[2E 115]] Registres des actes de naissance : 1842-1844
+- [[2E 116]] Registres des actes de naissance : 1845-1846
+- [[2E 117]] Registres des actes de naissance : 1847-1848
+- [[2E 118]] Registres des actes de naissance : 1849
+- [[2E 119]] Registres des actes de naissance : 1850
+- [[2E 120]] Registres des actes de naissance : 1851
+- [[2E 121]] Registres des actes de naissance : 1852-1853
+- [[2E 122]] Registres des actes de naissance : 1854-1855
+- [[2E 123]] Registres des actes de naissance : 1856
+- [[2E 124]] Registres des actes de naissance : 1857
+- [[2E 125]] Registres des actes de naissance : 1858
+- [[2E 126]] Registres des actes de naissance : 1859
+- [[2E 127]] Registres des actes de naissance : 1860
+- [[2E 128]] Registres des actes de naissance : 1861
+- [[2E 129]] Registres des actes de naissance : 1862
+- [[2E 130]] Registres des actes de naissance : 1863
+- [[2E 131]] Registres des actes de naissance : 1864
+- [[2E 132]] Registres des actes de naissance : 1865
+- [[2E 133]] Registres des actes de naissance : 1866
+- [[2E 134]] Registres des actes de naissance : 1867
+- [[2E 135]] Registres des actes de naissance : 1868
+- [[2E 136]] Registres des actes de naissance : 1869
+- [[2E 137]] Registres des actes de naissance : 1870
+- [[2E 138]] Registres des actes de naissance : 1871
+- [[2E 139]] Registres des actes de naissance : 1872
+- [[2E 140]] Registres des actes de naissance : 1873
+- [[2E 141]] Registres des actes de naissance : 1874
+- [[2E 142]] Registres des actes de naissance : 1875
+- [[2E 143]] Registres des actes de naissance : 1876
+- [[2E 144]] Registres des actes de naissance : 1877
+- [[2E 145]] Registres des actes de naissance : 1878
+- [[2E 146]] Registres des actes de naissance : 1879
+- [[2E 147]] Registres des actes de naissance : 1880
+- [[2E 148]] Registres des actes de naissance : 1881
+- [[2E 149]] Registres des actes de naissance : 1882
+- [[2E 150]] Registres des actes de naissance : 1883
+- [[2E 151]] Registres des actes de naissance : 1884
+- [[2E 152]] Registres des actes de naissance : 1885
+- [[2E 153]] Registres des actes de naissance : 1886
+- [[2E 154]] Registres des actes de naissance : 1887
+- [[2E 155]] Registres des actes de naissance : 1888
+- [[2E 156]] Registres des actes de naissance : 1889
+- [[2E 157]] Registres des actes de naissance : 1890
+- [[2E 158]] Registres des actes de naissance : 1891
+- [[2E 159]] Registres des actes de naissance : 1892
+- [[2E 160]] Registres des actes de naissance : 1893
+- [[2E 161]] Registres des actes de naissance : 1894
+- [[2E 162]] Registres des actes de naissance : 1895
+- [[2E 163]] Registres des actes de naissance : 1896
+- [[2E 164]] Registres des actes de naissance : 1897
+- [[2E 165]] Registres des actes de naissance : 1898
+- [[2E 166]] Registres des actes de naissance : 1899
+- [[2E 167]] Registres des actes de naissance : 1900
+- [[2E 168]] Registres des actes de naissance : 1901
+- [[2E 169]] Registres des actes de naissance : 1902
+- [[2E 170]] Registres des actes de naissance : 1903
+- [[2E 171]] Registres des actes de naissance : 1904
+- [[2E 172]] Registres des actes de naissance : 1905
+- [[2E 173]] Registres des actes de naissance : 1906
+- [[2E 174]] Registres des actes de naissance : 1907
+- [[2E 175]] Registres des actes de naissance : 1908
+- [[2E 176]] Registres des actes de naissance : 1909
+- [[2E 177]] Registres des actes de naissance : 1910
+- [[2E 178]] Registres des actes de naissance : 1911
+- [[2E 179]] Registres des actes de naissance : 1912
+- [[2E 180]] Registres des actes de naissance : 1913
+- [[2E 181]] Registres des actes de naissance : 1914
+- [[2E 182]] Registres des actes de naissance : 1915
+- [[2E 183]] Registres des actes de naissance : 1916
+- [[2E 184]] Registres des actes de naissance : 1917
+- [[2E 185]] Registres des actes de naissance : 1918
+- [[2E 186]] Registres des actes de naissance : 1919
+- [[2E 187]] Registres des actes de naissance : 1920
+- [[2E 188]] Registres des actes de naissance : 1921
+- [[2E 189]] Registres des actes de naissance : 1922
+- [[2E 190]] Registres des actes de naissance : 1923
+- [[2E 191]] Registres des actes de naissance : 1924
+- [[2E 192]] Registres des actes de naissance : 1925
+- [[2E 193]] Registres des actes de naissance : 1926
+- [[2E 194]] Registres des actes de naissance : 1927
+- [[2E 195]] Registres des actes de naissance : 1928
+- [[2E 301-390]] Registres des actes de mariage (1790-1928)
+- [[2E 301]] Registres des actes de mariage : 1790-1792
+- [[2E 302]] 1793-An X (22 septembre 1802).
+- [[2E 303]] An XI-1806.
+- [[2E 304]] Registres des actes de mariage : 1807-1811
+- [[2E 305]] Registres des actes de mariage : 1812-1816
+- [[2E 306]] Registres des actes de mariage : 1817-1820
+- [[2E 307]] Registres des actes de mariage : 1821-1824
+- [[2E 308]] Registres des actes de mariage : 1825-1829
+- [[2E 309]] Registres des actes de mariage : 1830-1833
+- [[2E 310]] Registres des actes de mariage : 1834-1836
+- [[2E 311]] Registres des actes de mariage : 1837-1839
+- [[2E 312]] Registres des actes de mariage : 1840-1841
+- [[2E 313]] Registres des actes de mariage : 1842-1844
+- [[2E 314]] Registres des actes de mariage : 1845-1846
+- [[2E 315]] Registres des actes de mariage : 1847-1848
+- [[2E 316]] Registres des actes de mariage : 1849-1850
+- [[2E 317]] Registres des actes de mariage : 1851-1852
+- [[2E 318]] Registres des actes de mariage : 1853-1854
+- [[2E 319]] Registres des actes de mariage : 1855-1856
+- [[2E 320]] Registres des actes de mariage : 1857-1858
+- [[2E 321]] Registres des actes de mariage : 1859
+- [[2E 322]] Registres des actes de mariage : 1860
+- [[2E 323]] Registres des actes de mariage : 1861
+- [[2E 324]] Registres des actes de mariage : 1862
+- [[2E 325]] Registres des actes de mariage : 1863
+- [[2E 326]] Registres des actes de mariage : 1864
+- [[2E 327]] Registres des actes de mariage : 1865
+- [[2E 328]] Registres des actes de mariage : 1866
+- [[2E 329]] Registres des actes de mariage : 1867
+- [[2E 330]] Registres des actes de mariage : 1868
+- [[2E 331]] Registres des actes de mariage : 1869
+- [[2E 332]] Registres des actes de mariage : 1870
+- [[2E 333]] Registres des actes de mariage : 1871
+- [[2E 334]] Registres des actes de mariage : 1872
+- [[2E 335]] Registres des actes de mariage : 1873
+- [[2E 336]] Registres des actes de mariage : 1874
+- [[2E 337]] Registres des actes de mariage : 1875
+- [[2E 338]] Registres des actes de mariage : 1876
+- [[2E 339]] Registres des actes de mariage : 1877
+- [[2E 340]] Registres des actes de mariage : 1878
+- [[2E 341]] Registres des actes de mariage : 1879
+- [[2E 342]] Registres des actes de mariage : 1880
+- [[2E 343]] Registres des actes de mariage : 1881
+- [[2E 344]] Registres des actes de mariage : 1882
+- [[2E 345]] Registres des actes de mariage : 1883
+- [[2E 346]] Registres des actes de mariage : 1884
+- [[2E 347]] Registres des actes de mariage : 1885
+- [[2E 348]] Registres des actes de mariage : 1886
+- [[2E 349]] Registres des actes de mariage : 1887
+- [[2E 350]] Registres des actes de mariage : 1888
+- [[2E 351]] Registres des actes de mariage : 1889
+- [[2E 352]] Registres des actes de mariage : 1890
+- [[2E 353]] Registres des actes de mariage : 1891
+- [[2E 354]] Registres des actes de mariage : 1892
+- [[2E 355]] Registres des actes de mariage : 1893
+- [[2E 356]] Registres des actes de mariage : 1894
+- [[2E 357]] Registres des actes de mariage : 1895
+- [[2E 358]] Registres des actes de mariage : 1896
+- [[2E 359]] Registres des actes de mariage : 1897
+- [[2E 360]] Registres des actes de mariage : 1898
+- [[2E 361]] Registres des actes de mariage : 1899
+- [[2E 362]] Registres des actes de mariage : 1900
+- [[2E 363]] Registres des actes de mariage : 1901
+- [[2E 364]] Registres des actes de mariage : 1902
+- [[2E 365]] Registres des actes de mariage : 1903
+- [[2E 366]] Registres des actes de mariage : 1904
+- [[2E 367]] Registres des actes de mariage : 1905
+- [[2E 368]] Registres des actes de mariage : 1906
+- [[2E 369]] Registres des actes de mariage : 1907
+- [[2E 370]] Registres des actes de mariage : 1908
+- [[2E 371]] Registres des actes de mariage : 1909
+- [[2E 372]] Registres des actes de mariage : 1910
+- [[2E 373]] Registres des actes de mariage : 1911
+- [[2E 374]] Registres des actes de mariage : 1912
+- [[2E 375]] Registres des actes de mariage : 1913
+- [[2E 376]] Registres des actes de mariage : 1914
+- [[2E 377]] Registres des actes de mariage : 1915
+- [[2E 378]] Registres des actes de mariage : 1916
+- [[2E 379]] Registres des actes de mariage : 1917
+- [[2E 380]] Registres des actes de mariage : 1918
+- [[2E 381]] Registres des actes de mariage : 1919
+- [[2E 382]] Registres des actes de mariage : 1920
+- [[2E 383]] Registres des actes de mariage : 1921
+- [[2E 384]] Registres des actes de mariage : 1922
+- [[2E 385]] Registres des actes de mariage : 1923
+- [[2E 386]] Registres des actes de mariage : 1924
+- [[2E 387]] Registres des actes de mariage : 1925
+- [[2E 388]] Registres des actes de mariage : 1926
+- [[2E 389]] Registres des actes de mariage : 1927
+- [[2E 390]] Registres des actes de mariage : 1928
+- [[2E 501-580]] Registres des actes de décès (1793-1928)
+- [[2E 501]] 1793-An VIII (21 septembre 1800).
+- [[2E 502]] An IX-1806.
+- [[2E 503]] Registres des actes de décès : 1807-1811
+- [[2E 504]] Registres des actes de décès : 1812-1816
+- [[2E 505]] Registres des actes de décès : 1817-1820
+- [[2E 506]] Registres des actes de décès : 1821-1824
+- [[2E 507]] Registres des actes de décès : 1825-1829
+- [[2E 508]] Registres des actes de décès : 1830-1833
+- [[2E 509]] Registres des actes de décès : 1834-1837
+- [[2E 510]] Registres des actes de décès : 1838-1840
+- [[2E 511]] Registres des actes de décès : 1841-1843
+- [[2E 512]] Registres des actes de décès : 1844-1845
+- [[2E 513]] Registres des actes de décès : 1846-1847
+- [[2E 514]] Registres des actes de décès : 1848-1849
+- [[2E 515]] Registres des actes de décès : 1850-1851
+- [[2E 516]] Registres des actes de décès : 1852-1853
+- [[2E 517]] Registres des actes de décès : 1854-1855
+- [[2E 518]] Registres des actes de décès : 1856-1857
+- [[2E 519]] Registres des actes de décès : 1858-1859
+- [[2E 520]] Registres des actes de décès : 1860
+- [[2E 521]] Registres des actes de décès : 1861
+- [[2E 522]] Registres des actes de décès : 1862
+- [[2E 523]] Registres des actes de décès : 1863
+- [[2E 524]] Registres des actes de décès : 1864
+- [[2E 525]] Registres des actes de décès : 1865
+- [[2E 526]] Registres des actes de décès : 1866
+- [[2E 527]] Registres des actes de décès : 1867
+- [[2E 528]] Registres des actes de décès : 1868
+- [[2E 529]] Registres des actes de décès : 1869
+- [[2E 530]] Registres des actes de décès : 1870
+- [[2E 531]] Registres des actes de décès : 1871
+- [[2E 532]] Registres des actes de décès : 1872
+- [[2E 533]] Registres des actes de décès : 1873
+- [[2E 534]] Registres des actes de décès : 1874
+- [[2E 535]] Registres des actes de décès : 1875
+- [[2E 536]] Registres des actes de décès : 1876
+- [[2E 537]] Registres des actes de décès (1877) (1877)
+- [[2E 538]] Registres des actes de décès : 1878
+- [[2E 539]] Registres des actes de décès : 1879
+- [[2E 540]] Registres des actes de décès : 1880
+- [[2E 541]] Registres des actes de décès : 1881
+- [[2E 542]] Registres des actes de décès : 1882
+- [[2E 543]] Registres des actes de décès : 1883
+- [[2E 544]] Registres des actes de décès : 1884
+- [[2E 545]] Registres des actes de décès : 1885
+- [[2E 546]] Registres des actes de décès : 1886
+- [[2E 547]] Registres des actes de décès : 1887
+- [[2E 548]] Registres des actes de décès : 1888
+- [[2E 549]] Registres des actes de décès : 1889
+- [[2E 550]] Registres des actes de décès : 1890
+- [[2E 551]] Registres des actes de décès : 1891
+- [[2E 552]] Registres des actes de décès : 1892
+- [[2E 553]] Registres des actes de décès : 1893
+- [[2E 554]] Registres des actes de décès : 1894
+- [[2E 555]] Registres des actes de décès : 1895
+- [[2E 556]] Registres des actes de décès : 1896
+- [[2E 557]] Registres des actes de décès : 1897
+- [[2E 558]] Registres des actes de décès : 1898
+- [[2E 559]] Registres des actes de décès : 1899
+- [[2E 560]] Registres des actes de décès : 1900
+- [[2E 561]] Registres des actes de décès : 1901
+- [[2E 562]] Registres des actes de décès : 1902
+- [[2E 563]] Registres des actes de décès : 1903
+- [[2E 564]] Registres des actes de décès : 1904
+- [[2E 565]] Registres des actes de décès : 1905
+- [[2E 566]] Registres des actes de décès : 1906
+- [[2E 567]] Registres des actes de décès : 1907
+- [[2E 568]] Registres des actes de décès : 1908
+- [[2E 569]] Registres des actes de décès : 1909
+- [[2E 570]] Registres des actes de décès : 1910
+- [[2E 571]] Registres des actes de décès : 1911
+- [[2E 572]] Registres des actes de décès : 1912
+- [[2E 573]] Registres des actes de décès : 1913
+- [[2E 574]] Registres des actes de décès : 1914
+- [[2E 575]] Registres des actes de décès : 1915
+- [[2E 576]] Registres des actes de décès : 1916
+- [[2E 577]] Registres des actes de décès : 1917
+- [[2E 578]] Registres des actes de décès : 1918
+- [[2E 579]] Registres des actes de décès : 1919
+- [[2E 580]] Registres des actes de décès : 1920
+- [[2E 581]] 1921.
+- [[2E 582]] 1922.
+- [[2E 583]] 1923.
+- [[2E 584]] 1924.
+- [[2E 585]] 1925.
+- [[2E 586]] 1926.
+- [[2E 587]] 1927.
+- [[2E 588]] 1928.
+- [[3E 1]] Promesses de mariages et demandes de divorces : registre. (1792-1794)
+- [[3E 2]] Extraits des registres de publications de mariages. (1838-1840)
+- [[3E 3]] Publications de mariages (1953-1960)
+- [[3E 4-6]] Publications de mariages à l'extérieur. (1906-1965)
+- [[3E 4]] Publications de mariages à l'extérieur : 1906-1907
+- [[3E 5]] Publications de mariages à l'extérieur : 1951-1956
+- [[3E 6]] Publications de mariages à l'extérieur : 1961-1965
+- [[3E 7]] Déclarations de régimes matrimoniaux (1966-1975)
+- [[4E 2-4]] Registres de naissances, publications de mariages, décès : liste des noms. (1942-1960)
+- [[5E 1-17]] Bulletins de constatations de naissances COMMUNICABILITÉ RESTREINTE (1948-1975)
+- [[5E 1]] 1948, 1950-1952 (maternité, clinique St-Charles, clinique La Corniche).
+- [[5E 2]] 1953-1954 (maternité, clinique La Corniche, clinique Ste-Thérèse).
+- [[5E 3]] 1955-1958 (maternité, clinique Ste-Thérèse).
+- [[5E 4]] 1959-1962 (maternité, clinique Ste-Thérèse).
+- [[5E 5]] 1964 (clinique St-Clair, clinique Ste-Thérèse).
+- [[5E 6]] 1965 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 7]] 1966 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 8]] 1967, 1967-1971 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+- [[5E 9]] 1968 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 10]] 1969 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 11]] 1970 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 12]] 1971 (clinique St-Clair).
+- [[5E 13]] 1971 (clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 14]] 1972 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 15]] 1973 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 16]] 1974 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis).
+- [[5E 17]] 1975 (clinique St-Clair, clinique Ste-Thérèse, Nid St-Louis, naissances extérieures).
+- [[5E 24]] Bulletins de constatations de mort-nés
+- [[5E 32-88]] Bulletins de constatations de décès
+- [[5E 32]] Bulletins de constatations de décès : 1927
+- [[5E 33]] Bulletins de constatations de décès : 1928
+- [[5E 34]] Bulletins de constatations de décès : 1929
+- [[5E 35]] Bulletins de constatations de décès : 1930-1931
+- [[5E 36]] Bulletins de constatations de décès : 1932-1933
+- [[5E 37]] Bulletins de constatations de décès : 1934
+- [[5E 38]] Bulletins de constatations de décès : 1935
+- [[5E 39]] Bulletins de constatations de décès : 1936
+- [[5E 40]] Bulletins de constatations de décès : 1937
+- [[5E 41]] Bulletins de constatations de décès : 1938
+- [[5E 42]] Bulletins de constatations de décès : 1939
+- [[5E 43]] Bulletins de constatations de décès : 1940
+- [[5E 44]] Bulletins de constatations de décès : 1941
+- [[5E 45]] Bulletins de constatations de décès : 1942
+- [[5E 46]] Bulletins de constatations de décès : 1943
+- [[5E 47]] Bulletins de constatations de décès : 1944
+- [[5E 48]] Bulletins de constatations de décès : 1945
+- [[5E 49]] Bulletins de constatations de décès : 1946
+- [[5E 50]] Bulletins de constatations de décès : 1947
+- [[5E 51]] Bulletins de constatations de décès : 1948
+- [[5E 52]] Bulletins de constatations de décès : 1949
+- [[5E 53]] Bulletins de constatations de décès : 1950
+- [[5E 54]] Bulletins de constatations de décès : 1951
+- [[5E 55]] Bulletins de constatations de décès : 1952
+- [[5E 56]] Bulletins de constatations de décès : 1953
+- [[5E 57]] Bulletins de constatations de décès : 1954
+- [[5E 58]] Bulletins de constatations de décès : 1955
+- [[5E 59]] Bulletins de constatations de décès : 1956
+- [[5E 60]] Bulletins de constatations de décès : 1957
+- [[5E 61]] Bulletins de constatations de décès : 1958
+- [[5E 62]] Bulletins de constatations de décès : 1959
+- [[5E 63]] Bulletins de constatations de décès : 1960
+- [[5E 64]] Bulletins de constatations de décès : 1961
+- [[5E 65]] Bulletins de constatations de décès : 1962
+- [[5E 66]] Bulletins de constatations de décès : 1963
+- [[5E 67]] Bulletins de constatations de décès : 1964
+- [[5E 68]] Bulletins de constatations de décès : 1965
+- [[5E 69]] 1966 (1er semestre).
+- [[5E 70]] 1966 (2ème semestre).
+- [[5E 71]] 1967 (1er semestre).
+- [[5E 72]] 1967 (2ème semestre).
+- [[5E 73]] 1968 (1er semestre).
+- [[5E 74]] 1968 (2ème semestre).
+- [[5E 75]] 1969 (1er semestre).
+- [[5E 76]] 1969 (2ème semestre).
+- [[5E 77]] 1970 (1er semestre).
+- [[5E 78]] 1970 (2ème semestre).
+- [[5E 79]] 1971 (1er semestre).
+- [[5E 80]] 1971 (2ème semestre).
+- [[5E 81]] 1972 (1er semestre).
+- [[5E 82]] 1972 (2ème semestre).
+- [[5E 83]] 1973 (1er semestre).
+- [[5E 84]] 1973 (2ème semestre).
+- [[5E 85]] 1974 (1er semestre).
+- [[5E 86]] 1974 (2ème semestre).
+- [[5E 87]] 1975 (1er semestre) (et consulats).
+- [[5E 88]] 1975 (2ème semestre) (et médaillés militaires).
+- [[5E 104-106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) (1950-1969)
+- [[5E 104]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1950-1959
+- [[5E 105]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1960-1965
+- [[5E 106]] Avis de décès de personnes nées à Sète et mortes hors de Sète (Institut National de la Statistique) : 1966-1967, 1969
+- [[5E 107]] Statistiques diverses sur l'état civil de la ville de Sète. (1962-1975)
+- [[6E 1]] Extraits des registres relatifs aux actes de naissances. (1800-1835)
+- [[6E 2]] Extraits des registres des actes de naissances pour les mariages. (1801)
+- [[6E 3]] Extraits des registres relatifs aux actes de mariages (1812-1815, 1840). (1812-1840)
+- [[6E 4]] Extraits des registres relatifs aux actes de décès. (1806-1840)
+- [[6E 5-7]] Transcriptions de décès. (1926-1975)
+- [[7E 9]] Listes au Juge d'Instance et au Procureur de la République pour reconnaissance (1967-1971)
+- [[7E 13]] Annulations de mariages (1975-1981)
+- [[7E 14]] Reconnaissances : Juges d'Instance, reconnaissances, reconnaissances antérieures à la naissance (1972-1982)
+- [[6H 27]] Colis pour les prisonniers, collecte de vêtements chauds… (1939-1942) ; recensement des prisonniers de guerre et des… (1939-1947)
+- [[1K 412]] Election du maire et des adjoints : démissions, délégation aux fonctions d’officier d’Etat civil, presse,… (1971-1973)
+- [[22Fi 1]] Centenaire de la naissance du Maréchal De Lattre (1989)
+- [[22Fi 7]] Exposition Salle des Pèlerins (s.d.)
+- [[27Fi 3]] Photographie Le Mariage de Figaro (1960)
+- [[28Fi 1]] 1 photographie noir et blanc de Gaston ESCARGUEL à son bureau du 22 décembre 1934-2003 1934
+- [[10J 1]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 2]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 3]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 4]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[10J 5]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète) (1864-1946)
+- [[11J 1]] DON DE M (1805-2005)
+- [[30J 1]] Partitions musicales manuscrites 1881, 1895, s.d 1881-1926 - Partitions musicales non manuscrites 1888, 1901, 1911,… (s.d)
+- [[32J 7]] Les archives : coupures de presse, notes, relevé registre CG naissances, sans date mariages et décès 1629-1792 (s.d.)
+- [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents (1985-1988)
+- [[32J 49]] Registres des actes GRANGENT, RATYÉ et ARTAUD (1780-1815) copies (s.d.)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+
+## Mes annotations
+

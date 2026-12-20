@@ -1,0 +1,70 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 4F - Subsistances (1790-1967)
+
+> [[Série F - Population, Economie sociale, Statistique (1790-1977)]]
+
+- [[4F 1]] Circulaires du ministre de l'Intérieur relatives aux subsistances. (1793)
+- [[4F 2]] Lettres du ministre de l'Intérieur relatives aux subsistances. (1792)
+- [[4F 3]] Lettres de M (1792-1793)
+- [[4F 4-5]] Arrêtés de l'administration du département relatifs aux subsistances. (1793-1795)
+  - [[4F 4]] Arrêtés de l'administration du département relatifs aux subsistances : 1793-1794
+  - [[4F 5]] Arrêtés de l'administration du département relatifs aux subsistances : 1794-1795
+- [[4F 6]] Extraits des délibérations municipales et autres pièces relatives aux subsistances. (1790-1799)
+- [[4F 7]] Diverses lettres et chartes parties relatives au grain. (1791-1792)
+- [[4F 8-10]] Correspondance relative aux grains et aux subsistances. (1793-1801)
+  - [[4F 8]] Correspondance relative aux grains et aux subsistances : 1793-1795
+  - [[4F 9]] Correspondance relative aux grains et aux subsistances : 1794-1799
+  - [[4F 10]] Correspondance relative aux grains et aux subsistances : 1800-1801
+- [[4F 11]] Diverses pièces relatives aux grains et aux subsistances. (1792-1793)
+- [[4F 12]] Dossiers relatifs aux grains et subsistances. (1793-1795)
+- [[4F 13]] Acquits à caution pour les grains et subsistances. (1794)
+- [[4F 14]] Etat de distribution du pain des boulangers de Sette. (1793-1794)
+- [[4F 15-17]] Arrêtés du préfet concernant la permission d'expédier des grains. (1800-1824)
+  - [[4F 15]] Arrêtés du préfet concernant la permission d'expédier des grains : 1800-1812
+  - [[4F 16]] Arrêtés du préfet concernant la permission d'expédier des grains : 1813-1816
+  - [[4F 17]] Arrêtés du préfet concernant la permission d'expédier des grains : 1817-1824
+- [[4F 18-27]] Mercuriales du marché de Béziers. (1796-1843)
+  - [[4F 18]] Mercuriales du marché de Béziers : 1796-1799
+  - [[4F 19]] Mercuriales du marché de Béziers : 1800-1803
+  - [[4F 20]] Mercuriales du marché de Béziers : 1804-1807
+  - [[4F 21]] Mercuriales du marché de Béziers : 1815-1818
+  - [[4F 22]] Mercuriales du marché de Béziers : 1819-1822
+  - [[4F 23]] Mercuriales du marché de Béziers : 1823-1828
+  - [[4F 24]] Mercuriales du marché de Béziers : 1829-1831
+  - [[4F 25]] Mercuriales du marché de Béziers : 1832-1834
+  - [[4F 26]] Mercuriales du marché de Béziers : 1835-1838
+  - [[4F 27]] Mercuriales du marché de Béziers : 1839-1843
+- [[4F 28]] Cours du marché de Cette. (1838-1845)
+- [[4F 29]] Lettres et arrêtés de Messieurs les Maires et préfet relatifs aux mercuriales et à la boulangerie. (1801-1832)
+- [[4F 30]] Bordereaux d'inscription hypothécaire relative aux sorties de grains. (1819)
+- [[4F 31]] Dossier relatif au blé avarié arrivé de Marseille à l'adresse de M (1828)
+- [[4F 45-46]] Mercuriales de la ville de Cette. (1920-1933)
+  - [[4F 45]] Mercuriales de la ville de Cette : 1920-1926
+  - [[4F 46]] Mercuriales de la ville de Cette : 1928, 1933
+- [[4F 69-89]] Ravitaillement civil (1914-1950)
+  - [[4F 69]] Ravitaillement de la population : pain, mobilisation générale de l'agriculture, de l'alimentation, sucre, farines,… (1914-1918)
+  - [[4F 70]] Ravitaillement de la population : circulaires préfectorales (1918-1920) ; correspondance (1917-1921) ; litiges… (1917-1921)
+  - [[4F 71]] Ravitaillement de la population : commission spéciale des denrées (1915) ; commission municipale d'alimentation (1917)… (1915-1918)
+  - [[4F 72]] Ravitaillement de la population : viande, réglementation des prix (1915) ; restriction de la consommation de gaz (1916). (1915-1916)
+  - [[4F 73]] Ravitaillement de la population : charbons. (1917-1921)
+  - [[4F 74]] Ravitaillement de la population : farines, sucre, viandes congelées, boucherie municipale. (1918-1920)
+  - [[4F 75]] Ravitaillement de la population : farines, essence autos, divers moteurs, soufres, sulfates. (1917-1919)
+  - [[4F 76]] Ravitaillement de la population : pommes de terre (1918) ; sucre (1918-1920) ; boucherie municipale (1918-1920) ; tabac… (1918-1921)
+  - [[4F 77]] Ravitaillement de la population : charbons. (1918-1920)
+  - [[4F 78]] Ravitaillement de la population : farines. (1918-1921)
+  - [[4F 79]] Ravitaillement de la population : denrées diverses. (1918-1919)
+  - [[4F 80]] Ravitaillement de la population : tickets (1919-1926) ; nomination d'un régisseur (1919-1926) ; registre de receveur… (1919-1926)
+  - [[4F 81]] Ravitaillement de la population : commission municipale de contrôle (1919-1926) (1919-1926)
+  - [[4F 82]] Ravitaillement de la population : divers (1919-1921) ; prix de la viande (1927-1936). (1919-1936)
+  - [[4F 83]] Ravitaillement de la population : état du personnel (1918) ; comptabilité (1918). (1918)
+  - [[4F 84-85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement. (1920-1921)
+  - [[4F 84]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement : 1920
+  - [[4F 85]] Ravitaillement de la population : versements à la recette municipale, mandats de paiement : 1921
+  - [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons… (1941-1949)
+  - [[4F 87]] Ravitaillement de la population : chaussures (1941-1942) ; lait, farines, bouteilles, don croix rouge américaine,… (1941-1945)
+  - [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux… (1941-1950)
+  - [[4F 89]] Ravitaillement de la population : comité de Libération National ; restaurant populaire : carnet de recettes, dépenses,… (1944-1945)
+- [[4F 90]] Boulangerie. (1853-1859)

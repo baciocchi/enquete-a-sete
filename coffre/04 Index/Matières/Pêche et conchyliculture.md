@@ -1,0 +1,124 @@
+---
+type: matière
+nb_cotes: 109
+tags:
+  - index/matière
+---
+# Pêche et conchyliculture
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[BB 6]] Délibérations communales (1715-1737)
+- [[CC 1]] Impôts divers (1682-1788)
+- [[CC 15]] Capitation, demandes en décharge et modération (1775-1788)
+- [[EE 24]] Marine (1694-1793)
+- [[FF 14]] Police (1744-1788)
+- [[FF 19]] Police (1695-1789)
+- [[GG 17bis]] Culte – Clergé (1658-1781)
+- [[HH 8]] Viande et poisson (1770-1789)
+- [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- [[1A 22]] 11 juillet (m) (1791)
+- [[1A 59-62]] 3, 8, 16, 26 février (i) (1792)
+- [[2A 3]] 21 juin (m) (1791)
+- [[1F 4]] Etats des sociétés maçonniques, pêcheurs, légionnaires et employés des douanes. (1808-1840)
+- [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons… (1941-1949)
+- [[7F 46]] Election au Conseil Supérieur du Travail (1899 -1909)
+- [[7F 78]] Grèves et conflits : matelot de l'art traînant, ouvriers de l'ameublement du Bois du Nord et sapins, des Bois merrains… (1906-1919)
+- [[7F 80]] Grèves et conflits : ouvriers dockers (1924), ouvriers soutireurs, foudriers, pêcheurs (1925), boulangers, conflit… (1924-1938)
+- [[6H 39]] Etats du personnel : employés municipaux… ; évacuation : pêcheurs, liste des personnes évacuées… (1941-1944) ; équipes… (1941-1944)
+- [[6H 52]] Evacuation de la population (1944)
+- [[1K 411]] Commission extra-municipale (1965-1969) ; élection d'un membre du Conseil municipal en remplacement d'un conseiller… (1965-1977)
+- [[1Fi 35]] 5-CETTE-La Consigne-Le Fort Richelieu-Flotille de pêche ([1907])
+- [[1Fi 38]] 58-CETTE-Station Balnéaire-Vue d'ensemble-Le Fort Richelieu et Quartier des Pêcheurs ([1916])
+- [[1Fi 47]] 120-SÈTE-Un coin du Port, Bateaux de Pêche
+- [[1Fi 60]] 59-CETTE-Le Marché aux Poissons ([1917])
+- [[1Fi 63]] 11-CETTE-Rentrée des Bateaux de Pêche ([avant 1928])
+- [[1Fi 64]] 42-CETTE-Arrivée de la Pêche ([1912])
+- [[1Fi 65]] 102-CETTE-Station Balnéaire-Bateau-Pêcheur-Le Retardataire ([Colorisée 1909])
+- [[1Fi 165]] La Pêche à la Dorade ([avant 1928])
+- [[1Fi 188]] 55-CETTE-Station Balnéaire-Pêche à la Dorade ([1915])
+- [[1Fi 192]] La Pêche à la dorade ([avant 1928])
+- [[1Fi 280]] Premier port de pêche de Méditerranée SÈTE (Hérault) Le Canal de Sète et les Quais ([Couleur-Editions CAP-THEOJAC])
+- [[1Fi 285]] Catalane, bateau traditionnel de pêche "Patrimoine, Culture et Navigation" ([VOILE LATINE DE SÈTE Association du Bassin de Thau Couleur])
+- [[1Fi 292]] 15754-SÈTE (Hérault) Les Joutes-Nettoyage de filets au retour de la pêche-Le Canal et ses bateaux-Vue générale du Mont… ([Couleur])
+- [[1Fi 304]] 15.630 SÈTE (Hérault) 34200 La Jetée et son port de plaisance-Le Canal-Filets de pêcheurs-Le Mont Saint-Clair-Le Canal ([Couleur])
+- [[1Fi 332]] 2-CETTE-Au premier plan, le Marché aux Poissons-A l'arrière plan, le Quai de la Marine ([avant 1928])
+- [[1Fi 371]] A la moule, à la moule, c'est 2 sous les moules ([Réédition])
+- [[1Fi 411]] 118-SÈTE-Arrivée de la Flotte de Pêche-Bateaux Bœufs-LL ([1932])
+- [[1Fi 414]] SÈTE (Hérault)-Retour de pêche ([Colorisée])
+- [[1Fi 415]] 2-CETTE-Barques de pêche ([Colorisée-avant 1928])
+- [[1Fi 418]] 15-CETTE-Quartiers des Pêcheurs et leurs Bateaux ([avant 1928])
+- [[1Fi 435]] 10-CETTE-Station Balnéaire-Le Départ pour la Pêche ([1918])
+- [[1Fi 440]] CETTE-Le Marché aux Poissons ([Réédition])
+- [[1Fi 457]] CETTE-Le Marché aux Poissons-ste11 ([Réédition-1987])
+- [[1Fi 458]] 26-SÈTE (Hérault)-Station Balnéaire-Le Départ pour la Pêche au Thon ([1931])
+- [[1Fi 460]] 68-21-SÈTE-Pêcheurs ravaudant leurs filets
+- [[1Fi 464]] 68-22-SÈTE-Pêcheurs ravaudant leurs filets
+- [[1Fi 545]] 1-La Pêche au Port ([1905])
+- [[1Fi 550]] 38-CETTE-Bateau de pêche entrant au Port ([Edition Spéciale des Magasins Modernes-1910])
+- [[1Fi 552]] 56-CETTE-Barque de Pêche ([avant 1928])
+- [[1Fi 553]] La Pêche-Retardataires ([avant 1928])
+- [[1Fi 560]] Station Balnéaire-CETTE-Départ pour la Pêche ([1914])
+- [[1Fi 579]] 14-CETTE-Débarquement du Poisson ([Edition Spéciale Paris-Cette-Colorisée-1913])
+- [[1Fi 581]] 46-CETTE-Station Balnéaire-Le Retour de la Pêche ([1916])
+- [[1Fi 582]] CETTE-La Santée-Groupe bateaux pêcheurs ([avant 1928])
+- [[1Fi 584]] CETTE-Le Bassin Retour de Pêche ([1912])
+- [[1Fi 585]] 15-CETTE-Quartier des Pêcheurs et leurs Bateaux ([1900])
+- [[1Fi 586]] 21-CETTE-Mont St-Clair-Quartier des Pêcheurs de la Mer-A gauche : Poste des Pilotes-Station Climatique et Balnéaire ([1913])
+- [[1Fi 589]] 162-CETTE-La Douane, Rentrée de la Pêche ([avant 1928])
+- [[1Fi 593]] Bateaux de pêche ([1919])
+- [[1Fi 595]] STATION BALNÉAIRE-CETTE-La Pêche au Clair de Lune ([avant 1928])
+- [[1Fi 601]] 464-CETTE-Le Phare Saint Louis Bateaux de Pêche ([1906])
+- [[1Fi 655]] Hérault-196-CETTE, Pêcheurs cettois ([1905])
+- [[1Fi 656]] CETTE-Pêcheur dans la Mâture ([1904])
+- [[1Fi 659]] 8-CETTE-Barque de Pêche ([1905])
+- [[1Fi 714]] Pêche à la Dorade ([avant 1928])
+- [[1Fi 758]] 11-CETTE-Rentrée des Bateaux de Pêche-LL ([Colorisée-avant 1928])
+- [[1Fi 775]] Quartier des Pêcheurs, les Pointes Courtes ([avant 1928])
+- [[1Fi 812]] 70 CETTE-Pêcheurs Cettois et entrée du Port ([Edit. Photo. Rouanet-1908])
+- [[1Fi 814]] CETTE-Mole-Pêcheurs faisant sécher leurs filets ([1918])
+- [[1Fi 896]] STATION BALNÉAIRE-CETTE Retour de la Pêche ([1915])
+- [[1Fi 913]] 47-PALAVAS-LES-FLOTS-Retour de la Pêche, vue prise de la Jetée
+- [[3Fi 3]] 1 cliché stéréoscopique positif sur plaque de verre représentant Retour de pêche au Cul de Bœuf du 7 avril 1913… (1913)
+- [[3Fi 4]] 1 cliché stéréoscopique positif sur plaque de verre représentant Pêche à la ligne sur le Quai Commandant Samary… (s.d.)
+- [[4Fi 6]] 1 photographie sur plaque de verre représentant des filets de pêche sur le Môle Saint Louis 4,4 X 5,9 cm (acquisition à… (s.d.)
+- [[4Fi 11]] 1 photographie sur plaque de verre représentant Des filets de pêche sur le Môle Saint Louis 4,4 X 5,9 cm (acquisition à… (s.d.)
+- [[8Fi 6]] 1 Photographie France, Camp de pêcheurs entre Sète et Béziers (s.d.)
+- [[14Fi 26]] Cliché négatif sur plaque de verre représentant des pêcheurs sur barques sur le canal 5,9 X 4,4 cm (s.d.)
+- [[14Fi 109]] Cliché négatif sur plaque de verre représentant des pêcheurs sur barque dans le canal 12 X 9 cm (s.d.)
+- [[18Fi 120]] Plan construction d'un Marché couvert place de la Poissonnerie – Elévation (1937)
+- [[18Fi 121]] Plan construction d'un Marché couvert place de la Poissonnerie (1937)
+- [[18Fi 122]] Plan construction d'un Marché couvert place de la Poissonnerie (1937)
+- [[18Fi 123]] Plan démolition de l'ancien Marché au Poisson quai Général Durand – Plan de sans date situation (s.d.)
+- [[18Fi 124]] Plan démolition de l'ancien Marché au Poisson quai Général Durand – Plan sans date d'ensemble (s.d.)
+- [[18Fi 125]] Plan démolition de l'ancien Marché au Poisson quai Général Durand – Plan sans date d'élévation (s.d.)
+- [[23Fi 58]] Plan de corps de rue quai Général Durand et Maximin Licciardi jusqu'à la criée (concessions de pêche) (2003)
+- [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980) (1954-1980)
+- [[28Fi 5]] 4 reproductions de photographies noir et blanc d'ouvriers de tonnellerie (1914)
+- [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre (1987-1994)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[28Fi 44]] 1 reproduction photographie noir et blanc 30 X 40,5 cm de la Station sans date Zoologique (s.d.)
+- [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau (1918-2010)
+- [[6J 7]] Conseil Portuaire du 11 décembre 1991 : Concession d'Outillage Public pour le 1988-1999 Commerce
+- [[6J 8]] 1 chemise Conseil de Commerce : -Les Ports de Commerce du Languedoc Roussillon 1985-1995 – Cellule économique octobre… (1985-1999)
+- [[6J 9]] 1 chemise : Chambre de Commerce – Elections CCI – 1962 – Règlement intérieur 1962-1998 1962, 1969 (s.d.)
+- [[6J 10]] 1 chemise : Brouillon Sète, un port non autonome, exposé fait le 16 décembre 1983 par les Professeurs M (1962-1999)
+- [[14J 6]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Vie…
+- [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au… (1970-1982)
+- [[18J 1]] Ouvrages : 1895-1989 Il suffit de passer le pont – Recueil collectif de poètes sétois et du Bassin de Thau
+- [[26J 1]] 10 photographies aériennes en noir et blanc de l’étang de Thau et des parcs à huîtres, prises entre le 28 février et le… (1972)
+- [[26J 2]] 4 photographies en noir et blanc de baraques de pêcheurs/conchyliculteurs (s.d.) (s.d.)
+- [[26J 3]] 3 photographies en couleur de l’étang de Thau avec les parcs à huîtres (septembre 1979)
+- [[32J 2]] Quelques faits de l’histoire se Sète : éphéméride BESSIERE fiches (1586-1895) 1905-1981 - Sète chronologies : coupures…
+- [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :… (1979-1991)
+- [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[33J 1]] Programmes sociétés de joutes : 1974-2000 Amicale des Pêcheurs Sète Môle Grand Pardon de Saint – Pierre 1974-1975,…
+- [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,… (1966-2000)
+- [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,… (1958-1993)
+- [[34J 9]] 2 cassettes vidéo VHS « Vilar », s.d (s.d.)
+
+## Mes annotations
+

@@ -1,0 +1,61 @@
+---
+tags:
+  - archives/sous-serie
+---
+# 1F - Population (1790-1975)
+
+> [[Série F - Population, Economie sociale, Statistique (1790-1977)]]
+
+- [[1F 1-5]] Etats et mouvements de la population (1794-1906)
+  - [[1F 1]] Etats et pièces relatives à la population de la ville : arrêtés du district, état des citoyens exerçant le négoce, état… (1794-1799)
+  - [[1F 2]] Etats et pièces relatives à la population de la ville : état des maîtres (1800-1804)
+  - [[1F 3]] Lettres relatives à la population de la ville. (1806-1840)
+  - [[1F 4]] Etats des sociétés maçonniques, pêcheurs, légionnaires et employés des douanes. (1808-1840)
+  - [[1F 5]] Mouvement de la population. (1853-1906)
+- [[1F 26-69]] Dénombrements et recensements quinquennaux. (1790-1975)
+  - [[1F 26]] Dénombrement des habitants : commissaires nommés pour faire le dénombrement, tableau des citoyens actifs, estimation… (1790)
+  - [[1F 27]] Dénombrement des habitants : île inférieure de Bosc, habitants pouvant loger des militaires… (1791)
+  - [[1F 28]] Dénombrement des habitants (par îles). (1792)
+  - [[1F 29]] Dénombrement des habitants (par maisons). (1793)
+  - [[1F 30]] Dénombrement des habitants (répertoire). (1796)
+  - [[1F 31]] Dénombrement des habitants : états des citoyens jouissant de leurs biens, droits et actions, des individus à leur gage,… (1797)
+  - [[1F 32]] Dénombrement des habitants (par section A, B, C). (1798-1799)
+  - [[1F 33]] Dénombrement des habitants. (1804)
+  - [[1F 34]] Etat de recensement général de la population. (1806)
+  - [[1F 35]] Recensements de la population (avec dates présumées ou sans date entre 1810 et 1835) (1835)
+  - [[1F 36]] Recensements de la population (1826-1827, 1830-1831). (1826-1831)
+  - [[1F 37]] Recensement de la population (32 livrets). (1836)
+  - [[1F 38-57]] Registres de recensements quinquennaux de la population. (1836-1936)
+  - [[1F 38]] Registres de recensements quinquennaux de la population : 1836
+  - [[1F 39]] Registres de recensements quinquennaux de la population : 1841
+  - [[1F 40]] Registres de recensements quinquennaux de la population : 1846
+  - [[1F 41]] 1851 (Tomes 1 et 2).
+  - [[1F 42]] Registres de recensements quinquennaux de la population : 1856
+  - [[1F 43]] Registres de recensements quinquennaux de la population : 1861
+  - [[1F 44]] Registres de recensements quinquennaux de la population : 1866
+  - [[1F 45]] Registres de recensements quinquennaux de la population : 1872
+  - [[1F 46]] 1876 (Tomes 1 et 2).
+  - [[1F 47]] 1881 (Tomes 1 et 2).
+  - [[1F 48]] 1886 (Tomes 1 et 2).
+  - [[1F 49]] Registres de recensements quinquennaux de la population : 1891
+  - [[1F 50]] Registres de recensements quinquennaux de la population : 1896
+  - [[1F 51]] Registres de recensements quinquennaux de la population : 1901
+  - [[1F 52]] 1906 (Tomes 1 et 2).
+  - [[1F 53]] 1911 (Tomes 1 et 2).
+  - [[1F 54]] Registres de recensements quinquennaux de la population : 1921
+  - [[1F 55]] Registres de recensements quinquennaux de la population : 1926
+  - [[1F 56]] Registres de recensements quinquennaux de la population : 1931
+  - [[1F 57]] Registres de recensements quinquennaux de la population : 1936
+  - [[1F 58]] Recensements de la population : correspondance, instructions, dépenses, divers… (1911-1936)
+  - [[1F 59]] Recensement de la population : correspondance… (1921)
+  - [[1F 60]] Recensement de la population : correspondance… (1936)
+  - [[1F 61]] Recensement de la population : secteurs et districts (1936) ; dénombrement de la population en 1946 : nomination des… (1936-1946)
+  - [[1F 62]] Recensement de la population : bordereaux de district, imprimés, agents recenseurs, plans, arrêtés, correspondance. (1962)
+  - [[1F 63]] Recensement de la population : bulletins individuels, prises en charge, annulations, manuels d'instructions… (1968)
+  - [[1F 64]] Recensement de la population : correspondance, renseignements, instructions, population légale de l'Hérault, plans… (1968)
+  - [[1F 65-68]] Recensement de la population. (1975)
+  - [[1F 65]] Feuille de district et population de l'Hérault.
+  - [[1F 66]] Imprimés, districts, instructions, divers.
+  - [[1F 67]] Plans.
+  - [[1F 68]] Presse, correspondance, divers.
+  - [[1F 69]] Recensement de la population : étude sur la répartition de la population de la ville de Sète, dépouillement au 1/5 (au… (1975)

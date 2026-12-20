@@ -1,0 +1,340 @@
+---
+type: matière
+nb_cotes: 325
+tags:
+  - index/matière
+---
+# Affaires militaires
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[AA 5]] Cérémonies et réjouissances publiques (1756-1786)
+- [[BB 1]] Délibérations communales (1690-1693)
+- [[BB 8]] Délibérations communales (1740-1745)
+- [[BB 11]] Délibérations communales (1755-1756)
+- [[BB 12]] Délibérations communales (1757-1761)
+- [[BB 16]] Délibérations communales (1779-1782)
+- [[BB 17]] Délibérations communales (1782-1783)
+- [[BB 20]] Délibérations communales (1787-1788)
+- [[CC 11]] Impôts divers (1761-1789)
+- [[CC 22-35]] Ferme du greffe consulaire, subvention, presbytère, la sœur régente, (1707-1730)
+- [[CC 36-48]] Ferme de la subvention sur le vin, ferme des bancs de la place, deniers (1730-1750)
+- [[CC 49-73]] Comptes du trésorier (1750-1770)
+- [[CC 111]] Chevaux, mulets et charrettes pour les convois de l'armée d'Italie, (1698-1789)
+- [[CC 113]] Armée d'Italie, garnison, pompes donnant l'eau à la ville, poids et (1734-1789)
+- [[CC 119-121]] Levée de la capitation, nettoiement du puits commun, fusils de la (1707-1715)
+- [[CC 122-126]] Troupes du fort, mobilier de l'église paroissiale, maison curiale, la (1715-1720)
+- [[CC 127-131]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de (1721-1725)
+- [[CC 143-149]] Le lieutenant du Roi, corps de garde de la place, gages du sonneur de (1746-1751)
+- [[CC 150-153]] Trois esclaves corsaires prisonniers à Cette ; la halle neuve, feu de joie (1751-1754)
+- [[CC 159-165]] Lits militaires, continuation de la subvention, hôpital, local affermé (1762-1770)
+- [[CC 176-179]] Fêtes de la Saint-Jean, canonniers gardes-côtes, entretien des pompes (1781-1785)
+- [[CC 180-183]] Deniers sur la viande de boucherie, presbytère, arbres plantés sur la (1785-1789)
+- [[CC 241-242]] Emprunts de la ville (1706-1789)
+- [[DD 2]] Fermes et diverses, subvention, place publique, ancienne maison (1739-1770)
+- [[DD 4]] Bois et chandelles pour le corps de garde, boucherie close, boutiques (1756-1771, 1756-1771)
+- [[DD 5]] 1784-An II (1784-1792)
+- [[DD 6]] Maisons vendues à la ville, fermes diverses, halle, boucherie, (1744-1766, 1744-1766)
+- [[DD 7]] Boucherie, casernes, jeu de ballon, croix de mission, ventes de (1767-1789, 1767-1789)
+- [[DD 12]] Hôtel de ville et autres édifices (1734-1775)
+- [[DD 13]] Hôtel de ville et autres édifices (1756-1789)
+- [[DD 19]] Casernes, corps de garde, places publiques, quais (1742-1789)
+- [[DD 23]] Édifices divers (1715-1766)
+- [[DD 24]] Edifices divers (1767-1790)
+- [[EE 1]] Troupes du Roi, Milice de Cette. (1701-1789)
+- [[EE 2]] Troupes du Roi, Compagnies du Guet de Cette, invalides, vétérans. (1702-1789)
+- [[EE 4]] Gardes-côtes (1735-1780)
+- [[EE 5]] Gardes-côtes (1781-1784)
+- [[EE 6]] Gardes-côtes (1785-1788)
+- [[EE 7]] Gardes-côtes (1746-1786)
+- [[EE 9]] Casernes (1739-1769)
+- [[EE 10]] Casernes (1770-1779)
+- [[EE 11]] Casernes (1779-1789)
+- [[EE 12]] Casernes (1737-1789)
+- [[EE 13]] Lits militaires (1720-1789)
+- [[EE 14]] Insignes militaires et entretien des troupes (1693-1789)
+- [[EE 15]] Logements militaires (1686-1787)
+- [[EE 16]] Logements militaires (1740-1770)
+- [[EE 17]] Passages de troupes (1689-1781)
+- [[EE 18]] Passages de troupes (1744-1789)
+- [[EE 19]] Etape-Déserteurs (1701-1786)
+- [[EE 25]] Marine (1690-1790)
+- [[FF 5]] Procès divers (1781-1782)
+- [[GG 19bis]] Cérémonies (1734-1783)
+- [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- [[1A 6-9 bis]] Janvier, 2, 23 février, 25, 29 mars (i) (1791)
+- [[1A 55-56]] 23 janvier (m) (1792)
+- [[1A 59-62]] 3, 8, 16, 26 février (i) (1792)
+- [[1A 73-75]] 26, 27, 29 avril (i-m) (1792)
+- [[1A 81-87]] 1er, 3, 12, 15, 18, 22 juin (i) (1792)
+- [[1A 97-101]] 1er, 7, 9, 10, 14 août (i) (1792)
+- [[1A 103-111]] 16, 17, 22, 23, 28, 30, 31 août (i-m) (1792)
+- [[1A 117-121]] 13-15, 18, 19 septembre (i) (1792)
+- [[1A 140-142]] 1er janvier, 4 mai (i-a) (1793)
+- [[1A 142 bis-146]] 2, 3, 9 octobre (i-m-a) (1793)
+- [[1A 147]] "18ème jour du premier mois de l'an second de la République" (i) (1793)
+- [[1A 150-151]] 4, 11 niv (1793)
+- [[1A 153 bis]] 27 germ (1794)
+- [[1A 154]] 2 flor (1794)
+- [[1A 154 tertio-155]] 23 flor., 1er prair (1794)
+- [[1A 157]] 2 therm (1794)
+- [[1A 168]] s.d (1795)
+- [[1A 169-174]] 1er, 24 pluv., 13, 19 vent., 4 flor (1795)
+- [[1A 175-179]] 19, 20 flor., 1er, 13 prair., 10 therm (1795)
+- [[1A 205]] Vent (1798)
+- [[1A 206-207]] 17, 18 therm., 19 fruc (1798)
+- [[1A 211-215]] 28 niv., 28 germ., 27 mess., 28 therm., 12 fruc (1799)
+- [[1A 216]] 4 vendém (1799)
+- [[2A 4]] 22 août (a) (1792)
+- [[2A 5-7]] 17, 23, 26 novembre (i-a) (1792)
+- [[2A 12-13]] 4 mai, 28 juin (i) (1793)
+- [[2A 14-15]] 6, 8 juillet (i) (1793)
+- [[2A 25-27]] 22, 26, 30 septembre (i-a-m) (1793)
+- [[2A 37-40]] 3, 4, 17 vent (1794, 1794)
+- [[2A 43]] 20 septembre, 19 décembre 1792, 7 et 11, 14 septembre 1973, 25ème jour du premier mois de l'an II, 8 niv., 4 et 5, 18… (1794)
+- [[3A 1-2]] 7 février, 21 juin (a) (1793)
+- [[3A 8-10]] 18, 21 therm (1794)
+- [[3A 11-13]] 22, 25, 26 therm (1794)
+- [[5E 88]] 1975 (2ème semestre) (et médaillés militaires).
+- [[1F 27]] Dénombrement des habitants : île inférieure de Bosc, habitants pouvant loger des militaires… (1791)
+- [[4F 88]] Restriction de la consommation de gaz et d'électricité (1941-1944) ; fourniture d'eau par camions-citernes aux… (1941-1950)
+- [[3G 13]] Correspondance
+- [[1H 1-16]] Correspondance générale, lettres, arrêtés, registres et pièces diverses relatives aux affaires militaires (1790-1844)
+- [[1H 1]] Troupes en garnison, volontaires, chevaux et voitures… (1790-1792)
+- [[1H 3]] Bataillon de l'Hérault, réquisitions et levées pour l'armée des Pyrénées-Orientales, fournitures et habillement… (1791-1793)
+- [[1H 4]] Bataillon pour l'armée des Pyrénées-Orientales, subsistances… 1793-An III
+- [[1H 5]] Subsistances, souliers pour l'armée, ravitaillement des troupes… (Vendémiaire-Frimaire An III) An III
+- [[1H 8]] Etapes, colonne mobile, lits et effets militaires, inventaires de magasins… An IV-An V
+- [[1H 9]] Solde aux militaires retirés, subsistances aux militaires détenus… An V-An VII
+- [[1H 10]] Militaires estropiés, état des jeunes gens de Sette réquisitionnaires et déserteurs… An VI
+- [[1H 11]] Fournitures des troupes, liste des conscrits et réquisitionnaires du canton de Sette, vétérans nationaux… An VIII
+- [[1H 13]] Prisonniers de guerre anglais, levées des conscrits, canonniers gardes-côtes, siège de la commune de Sette… An X-An XI
+- [[1H 14]] Convois militaires, conscrits, approvisionnement du siège de la ville de Cette… An XII-1825
+- [[1H 16]] Logement des troupes en garnison… (1828-1844)
+- [[1H 17-31]] Recrutement (1790-1844)
+- [[1H 18]] Etats des officiers non actifs ou étrangers, sous-officiers et soldats, marins, canonniers, employés du génie,… (1791-1830)
+- [[1H 19]] Piquiers, bataillon soldé pour l'armée des Pyrénées-Orientales, cavalerie, invalides, vélites… (1792-1815)
+- [[1H 22]] Etats des conscrits et réquisitionnaires de la commune de Cette, recrutement des troupes de ligne, invalides…
+- [[1H 26]] Tirage au sort, conseil de révision, recrutement… An VII-1839
+- [[1H 29]] Levée des classes, formation des tableaux… (1822-1827)
+- [[1H 30]] Recrutement, levée des classes… (1828-1832)
+- [[1H 31]] Recensement des classes, levée des classes… (1833-1842)
+- [[1H 34]] Canton de Cette : levée de bataillons… 1791-An VII
+- [[1H 38]] Taxe de remplacement au service, organisation de l'armée du Midi sous l'autorité du duc d'Angoulême… (1807-1834)
+- [[1H 39]] Désertion, armement, équipement militaire… (1807-1840)
+- [[1H 40]] Organisation de Légion départementale, état des militaires de la commune de Sette exemptés pour cause d'infirmité… (1815-1816)
+- [[1H 41-58]] Correspondance générale, états, arrêtés, décrets impériaux et pièces diverses relatives aux bâtiments militaires,… (1790-1844)
+- [[1H 43]] Fusils, pistolets, états des réparations aux pièces des armes, instructions sur la fabrication du salpêtre militaire… (1790-1825)
+- [[1H 45]] Soldes aux militaires, secours aux familles… (1791-1818)
+- [[1H 46]] Lits et ustensiles, casernement des troupes et gendarmeries à Cette, fournitures… (1791-1825)
+- [[1H 47]] Place de Cette : casernes, tableaux des établissements militaires, état des journées d’occupation des bâtiments… (1791-1828)
+- [[1H 48]] Forts Saint-Pierre, Saint-Louis, Richelieu, Butte (1791-1830)
+- [[1H 51]] Brigade de Cette : logement de gendarmerie, estimation des ouvrages à l’égorgeoir, projet de logement à côté de la… (1792-1836)
+- [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
+- [[1H 55]] Galeux, états des militaires décédés à l'hospice civil de Cette… An IV-1815
+- [[1H 56]] Place de Cette : adjudications des travaux militaires, devis, compte général pour les ouvrages aux casernes,… (1808-1819)
+- [[1H 57]] Place de Cette : remise des casernes et autres bâtiments militaires à la ville, état des locaux, caserne impériale… (1808-1837)
+- [[1H 58]] Place de Cette : adjudications et ventes des effets provenant de l'artillerie, voitures envoyées aux armées de… (1810-1828)
+- [[1H 60]] Canonniers gardes-côtes : signaux, effets au poste d'observation de Saint (1790-1838)
+- [[1H 66]] Place de Cette
+- [[2H 1]] Recrutement, congés, ordres de route, sursis et divers… (1905, 1907, 1909, 1911-1913, 1926, 1928) ; demandes de congé à… (1905-1928)
+- [[2H 2-11]] Engagements volontaires (1819-1928)
+- [[2H 2]] Engagements volontaires : 1819, 1822, 1824, 1826, 1828, 1830-1833, 1835-1842, 1844-1847 (1819-1847)
+- [[2H 3]] Engagements volontaires : 1819-1888, 1870 (1819-1888)
+- [[2H 4]] Engagements volontaires : 1870-1879 (1870-1879)
+- [[2H 5]] Engagements volontaires : 1880-1883, 1885-1888 (1880-1888)
+- [[2H 6]] Engagements volontaires : 1889, 1891-1894 (1889-1894)
+- [[2H 7]] Engagements volontaires : 1895-1902 (1895-1902)
+- [[2H 8]] Engagements volontaires : 1903-1910 (1903-1910)
+- [[2H 9]] 1911-1915, départ du bataillon du 24ème régiment colonial (1912). (1911-1915)
+- [[2H 10]] Engagements volontaires : 1916-1920 (1916-1920)
+- [[2H 11]] Engagements volontaires : 1922-1928 (1922-1928)
+- [[2H 12-58]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… (1839-1975)
+- [[2H 12]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1839, 1861-1890 (1839-1890)
+- [[2H 13]] Répertoires des classes 1868-1895, 1895-1911, 1906-1915. (1868-1915)
+- [[2H 14]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1891-1909 (1891-1909)
+- [[2H 15]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1893-1904, 1906-1907, 1909-1912, 1914, 1922-1927, 1930-1933 (1893-1933)
+- [[2H 16]] Liste des exemptés et réformés des classes 1896-1914, ajournés des classes 1904-1912, exemptés et ajournés des classes… (1896-1939)
+- [[2H 17]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1900-1912
+- [[2H 18]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1913-1922
+- [[2H 19]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1921-1927
+- [[2H 20]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1928-1929, 1933-1939, 1946-1947, 1949-1953, 1957
+- [[2H 21]] 1930 B-1931 A
+- [[2H 22]] 1931 B-1932 A
+- [[2H 23]] 1932 B-1933 A
+- [[2H 24]] 1933 B-1934 A
+- [[2H 25]] 1934 B-1935 A-B, 1936 A
+- [[2H 26]] 1936 B-1937 A
+- [[2H 27]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1938
+- [[2H 28]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1939
+- [[2H 29]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1940
+- [[2H 30]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1941
+- [[2H 31]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1945
+- [[2H 32]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1946-1947
+- [[2H 33]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1948
+- [[2H 34]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1949
+- [[2H 35]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1950
+- [[2H 36]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1951
+- [[2H 37]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1952
+- [[2H 38]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1953
+- [[2H 39]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1954
+- [[2H 40]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1955
+- [[2H 41]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1956
+- [[2H 42]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1957-1958
+- [[2H 43]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1959-1960
+- [[2H 44]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1961
+- [[2H 45]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1962
+- [[2H 46]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1963
+- [[2H 47]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1964
+- [[2H 48]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1965
+- [[2H 49]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1966
+- [[2H 50]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1967
+- [[2H 51]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1970-1971
+- [[2H 52]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1972
+- [[2H 53]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1973
+- [[2H 54]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1974
+- [[2H 55]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à… : 1975
+- [[3H 1-5]] Génie, bâtiments et terrains militaires, champ de tir et de manœuvres, troupes en garnison, aviation. (1827-1954)
+- [[3H 1]] Génie : adjudications par affermage et par expertise de terrains et bâtiments militaires : fort Saint-Louis, magasins…… (1827-1869)
+- [[3H 2]] Génie : procès-verbaux d'adjudications des travaux militaires à exécuter par le service du génie dans la place de Cette… (1828-1920)
+- [[3H 3]] Champ de tir et de manœuvres : terrain Vivarez à Frontignan (1846, 1856-1857), terrain du Lazaret (1868-1869),… (1846-1869)
+- [[3H 4]] Logement militaire chez l'habitant (1886-1888) ; casernement des troupes coloniales : bataillon de zouaves (1895-1896,… (1886-1951)
+- [[3H 5]] Champ de tir de la Gardiole (1950) ; demande d'affectation de la caserne Vauban au profit du secteur public : projet… (1942-1954)
+- [[3H 6-13]] Construction de la caserne et de ses dépendances (1870-1899)
+- [[3H 6]] Plans, convention arrêtée entre le département de la Guerre et la ville de Cette, rapport de l'architecte L (1870-1887)
+- [[3H 7]] Plans, ameublement, expropriations : dossiers Altazin, veuve Arnal, Courtois-Dussol-Chavasse et consorts, veuve… (1870-1889)
+- [[3H 8]] Pièces de l'enquête pour l'extension du casernement, plans, projet de construction (1877-1899)
+- [[3H 9]] Champ de tir et de manœuvres : champ de manœuvres des Métairies (1878, 1888-1890), expropriations : dossiers Basty,… (1878-1890)
+- [[3H 10]] Pavillon du génie : avant-métré et devis estimatif, plans, adjudication, prix et sous-détail, acquisitions d'un terrain… (1879-1884)
+- [[3H 11]] Arsenal d'artillerie : adjudication des travaux, achèvement des travaux : 1er lot : menuiserie, 5ème lot : serrurerie,… (1879-1887)
+- [[3H 12]] Bâtiment des lits militaires : plans, avant-métré et détail estimatif, convention entre la Ville et la Guerre,… (1880-1887)
+- [[3H 13]] Comptes détaillés approuvés par le Conseil municipal relatifs à la caserne, à l'arsenal d'artillerie, au pavillon du… (1883)
+- [[3H 14-17]] Transports militaires et communication (1877-1940)
+- [[3H 14]] Déclarations de chevaux, juments, mulets et mules, classement des chevaux, juments et mulets susceptibles d'être requis… (1877-1924)
+- [[3H 15]] Registres de recensement des voitures susceptibles d'être requises, listes de recensement des chevaux, juments, mules… (1910-1918)
+- [[3H 16]] Recensement des voitures automobiles, autos, camions, motocyclettes (1911-1921), registres uniques des chevaux,… (1911-1924)
+- [[3H 17]] Recensement des chevaux, juments, mulets, (1925-1938-1940), recensement des voitures automobiles (1922-1926). (1922-1940)
+- [[4H 8]] Registres de contrôles nominatifs des officiers, sous-officiers et soldats composant les six compagnies de gardes… (1815)
+- [[6H 1]] Bulletin des communes (1914-1915)
+- [[6H 2]] Croix Rouge et hôpitaux temporaires : arrivée de trains sanitaires, réquisition de bâtiments de l'école Victor Hugo…… (1914-1918)
+- [[6H 5]] Recrutement, sursis agricoles, service de police (1914-1920)
+- [[6H 8]] Cantonnement des troupes de passage venues d'Algérie et du Maroc : état des hommes de troupe cantonnés dans la commune,… (1914-1920)
+- [[6H 10]] Etats nominatifs (modèle A et A bis) des habitants de la commune ayant droit au payement par suite de réquisitions… (1914-1921)
+- [[6H 12-16]] Œuvres de guerre, dons, nouvelles des militaires. (1914-1921)
+- [[6H 12]] Comité local de l'œuvre des vêtements de laine pour les soldats aux armées : liste des personnes nécessiteuses désirant… (1914-1916)
+- [[6H 13]] Dons de vin à l'intention des hôpitaux et des troupes de combattants sur le front (1914-1915) ; œuvre des mutilés de la… (1914-1918)
+- [[6H 15]] Tombolas, souscriptions publiques… : Journée de l'Hérault, Journée serbe, Journée de l'orphelinat des Armées, Journée… (1915-1917)
+- [[6H 16]] Liste des militaires sétois blessés à l'ennemi, militaires blessés évacués dans les hôpitaux (1915-1919), citation à… (1915-1919)
+- [[6H 19]] Etat des personnes désirant recevoir des militaires légèrement blessés, des réfugiés ou évacués belges ou français…… (1914-1919)
+- [[6H 23]] Logement, service des écoles… (1916-1917) ; projet de création d'un hôpital de vieillards réfugiés (1918) ;… (1916-1921)
+- [[6H 74]] Guerre d'Indochine, 1946-1954 (1952-1953)
+- [[7H 1-8]] Assistance militaire, pensions et secours. (1830-1948)
+- [[7H 3]] Répertoire relatif au pécule attribué aux familles résidants à Cette des militaires morts au combat pendant la 1ère… (s.d.)
+- [[7H 4]] Allocations aux familles des militaires sous les drapeaux (1917-1918) ; dossier veuve Gaches : demande d'attribution… (1914-1937)
+- [[7H 5]] Demandes de prêts d'honneur, de prêts professionnels, pensions… (1921, 1924-1929) ; allocations militaires : demandes… (1921-1934)
+- [[7H 6]] Allocations militaires (1932-1947)
+- [[7H 7]] Allocations militaires ou délégations familiales (1944-1945). (1944-1945)
+- [[7H 8]] Allocations militaires. (1946-1948)
+- [[7H 9]] Attribution de la médaille de Sainte Hélène : brevets, liste des militaires décorés (1858) ; concert patriotique donné… (1858-1957)
+- [[7H 10]] Association du Groupe des combattants 1870-1871 de Cette (1896-1897) ; association Rhin et Danube (1948, 1951) ;… (1896-1963)
+- [[7H 11]] Répertoires des militaires habitants de Cette décédés pendant la 1 Guerre mondiale (2) (sans date) ; répertoire des… (1914-1926)
+- [[7H 13]] Morts pour la France 1939-1945 : états des militaires et victimes civiles, dossiers des militaires et victimes civiles… (1939-1957)
+- [[7H 15]] Répertoire relatif au transfert dans la commune de Cette des militaires et victimes civiles de la guerre 1939-1945 (1)… (1947-1949)
+- [[7H 16]] Corps des militaires et victimes civiles de la guerre 1939-1945 transférés à Sète (1947-1956)
+- [[7H 17]] Restitution des morts d'Algérie : dossiers des militaires décédés nés à Sète ou inhumés à Sète, inscription des noms… (1952-1970)
+- [[2K 1]] Textes législatifs, extraits du Journal Officiel, Recueil des Actes administratifs et plaquettes sur les conditions de… (1884-1963)
+- [[2K 53]] Concours pour le recrutement d’un jardinier (1896), d’un mesureur-jaugeur adjoint (1879), vacance à l’emploi… (1879-1896)
+- [[2K 54]] Concours pour le recrutement de trois conducteurs-mécaniciens, vétérinaire municipal, quatre rédacteurs… (1920-1928)
+- [[2K 55]] Concours pour le recrutement de deux rédacteurs, deux préposés d’octroi, cinq expéditionnaires principaux… (1929-1933)
+- [[2K 56]] Concours pour le recrutement de trois commis principaux, deux rédacteurs… (1936-1939)
+- [[2K 58]] Concours police municipale, sténodactylo auxiliaire, trois emplois de commis (1941) ; un commis d’ordre, un emploi de… (1941-1952)
+- [[2K 59]] Concours pour le recrutement d’un commis (1956), trois ouvriers section maçonnerie (1958), deux rédacteurs (1959)… (1956-1959)
+- [[2K 60]] Concours pour le recrutement d’un chef jardinier, un professeur de dessin-peinture, des professeurs de musique… (1957-1962)
+- [[2K 61]] Concours pour le recrutement de professeurs de musique… (1963)
+- [[2K 63]] Concours pour le recrutement de sténodactylos, d’agents de bureau, d’ouvriers spécialisés… (1966-1967)
+- [[2K 64]] Concours pour le recrutement d’un rédacteur, d’un professeur de piano… (1969)
+- [[2K 65]] Concours pour le recrutement de rédacteurs, de sténodactylos… (1971-1972)
+- [[2K 66]] Concours pour le recrutement d’un bibliothécaire 2ème catégorie, d’un directeur du Conservatoire, de rédacteurs, de… (1971-1972)
+- [[2K 67]] Concours pour le recrutement d’un surveillant de travaux, d’adjoints techniques… (1973)
+- [[2K 68]] Concours pour le recrutement d'un bibliothécaire, d’un sous-bibliothécaire. (1973)
+- [[2K 69]] Concours pour le recrutement de rédacteurs, de sténodactylos. (1973-1974)
+- [[2K 70]] Concours pour le recrutement de rédacteurs, de sténodactylos. (1974)
+- [[2K 71]] Concours pour le recrutement de rédacteurs, de sténodactylos. (1974)
+- [[2K 72]] Concours pour le recrutement d’un dessinateur, d’un auxiliaire de bureau… (1976)
+- [[2K 73]] Concours pour le recrutement d’un auxiliaire de bureau, d’un ouvrier horticole, d’un mécanicien diéseliste ; stages… (1976)
+- [[2K 74]] Concours pour le recrutement de deux aides ouvriers professionnels, d’un employé de bibliothèque… COMMUNICABILITÉ… (1977)
+- [[2K 75]] Concours pour le recrutement d’un ouvrier professionnel électro-mécanicien, de quatre ouvriers professionnels… (1977)
+- [[2K 76]] Concours pour le recrutement d’un ouvrier professionnel photographe offsetiste, de sténodactylos (1978)
+- [[2K 77]] Concours pour le recrutement de six agents de bureau dactylographes, d’un ouvrier maçon… COMMUNICABILITÉ RESTREINTE (1978)
+- [[2K 78]] Concours pour le recrutement de trois aides ouvriers professionnels-secteur voirie, de deux ouvriers professionnels… (1979)
+- [[2K 79]] Concours pour le recrutement d’un dessinateur (1980)
+- [[2K 181]] Feuilles signalétiques : appariteurs, état civil, personnel civil et militaire, secrétariat et finances, service des… (1884-1913)
+- [[1Fi 232]] 2158-Cette ([Colorisée avant 1928])
+- [[1Fi 233]] CETTE-Caserne des Coloniaux ([Edit. C. Bruneaux 1915])
+- [[1Fi 234]] 33.Cette-Station Climatique et Balnéaire-La Caserne Militaire prise le 14 Juillet ([1911])
+- [[1Fi 325]] Officiers du Bataillon de Cette-19 novembre 1908
+- [[1Fi 751]] 2158-Cette-Caserne Vauban ([Colorisée-1912])
+- [[1Fi 855]] 46 ([Edit Magasins Modernes Cette-avant 1928])
+- [[1Fi 856]] 34 CETTE-La Caserne-LL ([Colorisée-avant 1928])
+- [[1Fi 857]] CETTE-Caserne des Coloniaux ([Edit. C. Bruneaux-1914])
+- [[1Fi 858]] 49 ([1910])
+- [[1Fi 859]] CETTE-Caserne Vauban ([1904])
+- [[1Fi 860]] Cette-La Caserne Vauban ([avant 1928])
+- [[4Fi 3]] 1 photographie sur plaque de verre représentant Soldats algériens (Zouaves) 4, 4 X 5,9 cm (acquisition à M (s.d.)
+- [[14Fi 29]] Cliché négatif sur plaque de verre représentant un défilé militaire 6 X 4,4 cm (s.d.)
+- [[14Fi 37]] Cliché négatif sur plaque de verre représentant un bateau militaire 5,9 X 4,4 cm (s.d.)
+- [[14Fi 40]] Cliché négatif sur plaque de verre représentant des soldats sur le Mont Saint Clair 6 X 4,4 cm (s.d.)
+- [[14Fi 41]] Cliché négatif sur plaque de verre représentant des armes mises en pyramide dans la cour de la caserne avec quelques… (s.d.)
+- [[14Fi 42]] Cliché négatif sur plaque de verre représentant des soldats devant une tranchée + un soldat à l'extérieur 5,9 X 4,4 cm (s.d.)
+- [[14Fi 43]] Cliché négatif sur plaque de verre représentant des soldats sciant une grume 5,9 X 4,4 cm (s.d.)
+- [[14Fi 44]] Cliché négatif sur plaque de verre représentant un soldat assis dans une tranchée 5,9 X 4,4 cm (s.d.)
+- [[14Fi 45]] Cliché négatif sur plaque de verre représentant 2 soldats assis prenant un repas 5,9 X 4,4 cm (s.d.)
+- [[14Fi 46]] Cliché négatif sur plaque de verre représentant 1 militaire assis à coté d'un feu en lisière de forêt 5,9 X 4,4 cm (s.d.)
+- [[14Fi 47]] Cliché négatif sur plaque de verre représentant un homme debout et 3 assis en pause en lisière d'une forêt (Militaires)… (s.d.)
+- [[14Fi 48]] Cliché négatif sur plaque de verre représentant 4 militaires devant un abri avec une charrette 5,9 X 4,4 cm (s.d.)
+- [[14Fi 49]] Cliché négatif sur plaque de verre représentant des soldats devant une charrette à tonneaux 5,9 X 4,4 cm (s.d.)
+- [[14Fi 50]] Cliché négatif sur plaque de verre représentant des troupes en manœuvre 5,9 X 4,4 cm (s.d.)
+- [[14Fi 52]] Cliché négatif sur plaque de verre représentant des soldats en déplacement 5, 9 X 4,4 cm (s.d.)
+- [[14Fi 53]] Cliché négatif sur plaque de verre représentant un homme debout en 1er plan et un groupe d'hommes en arrière plan à la… (s.d.)
+- [[14Fi 55]] Cliché négatif sur plaque de verre représentant un soldat debout avec un casque (les mains dans les poches) 5,9 X 4,4 cm (s.d.)
+- [[14Fi 56]] Cliché négatif sur plaque de verre représentant un soldat debout avec un képi (les mains dans les poches) 5,9 X 4,4 cm (s.d.)
+- [[17Fi 84]] Plan Tableau d'assemblage n° 6 Caserne Vauban – Projet de route (1946)
+- [[17Fi 85]] Plan Tableau d'assemblage n° 6 Caserne Vauban (1946)
+- [[18Fi 5]] Plan du 2ème étage des anciennes Casernes – Architecte D'ASTÉ sans date (s.d.)
+- [[18Fi 6]] Plan de l'ancienne Caserne attenante à la Mairie – Architecte B (1790)
+- [[18Fi 68]] Plan projet de Halle sur l'emplacement des anciennes casernes (1883)
+- [[18Fi 69]] Plan projet de Halle sur l'emplacement des anciennes casernes (1883)
+- [[18Fi 70]] 18FI70-1 Plan projet de Halles sur l'emplacement des anciennes casernes – Elévation principale (1883)
+- [[18Fi 129]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A (1897)
+- [[18Fi 130]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A (1895)
+- [[18Fi 131]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A (1896)
+- [[18Fi 132]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A (s.d.)
+- [[18Fi 133]] Plan Caserne Vauban ([1960])
+- [[18Fi 134]] Plan Petit Atlas des Bâtiments Militaires Caserne d'Infanterie ([1960])
+- [[23Fi 47]] Plan Réseau d'eau potable – Création d'un réseau moyen service – 1ère phase des travaux – Modifications apportées au Bd… (1965)
+- [[23Fi 54]] Plan topographique Boulevard des Casernes sans date (s.d.)
+- [[24Fi 62]] Plan ancienne propriété Casimir Baby (plan de masse et coupe des abris construits par les troupes d'occupation) (1956)
+- [[28Fi 5]] 4 reproductions de photographies noir et blanc d'ouvriers de tonnellerie (1914)
+- [[28Fi 19]] Festival des Musiques Militaires du 18 au 20 mai 1991 (1991)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[4J 1]] 3 lettres de l'épouse du grand-père du donateur Pierre François PLANCHON et 2 enveloppes (1915)
+- [[6J 4]] Documents photocopiés : La presse sétoise de 1819 à 1875 par Roland ANDRÉANI 1820-1995 - 24,5 X 16 cm (s.d.)
+- [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie) (1970-1989)
+- [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration (1940-1971)
+- [[21J 1]] Album de photographies du soldat PARENT à travers la Première Guerre mondiale 1914-1919
+- [[32J 10]] Les Halles : coupures de presse, notes (1918-1985)
+- [[32J 16]] Sète sous le second empire (Jean-Louis FLURIN) : copie de mémoire de maitrise 1911-1930 contemporaine, notes
+- [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
+- [[32J 21]] Études de monsieur A
+- [[32J 36]] J
+- [[32J 38]] F (s.d.)
+- [[32J 39]] F (s.d.)
+- [[32J 44]] Plans et guides pratique de Sète office du tourisme : 1929,1960,1966, 1969, 1972-1979, 1981, 1982,1984, 1991,… (1894-1995)
+- [[32J 45]] F (1971-1995)
+- [[32J 54]] 1 plan général des lieux : projet de halles sur l’emplacement des anciennes casernes Rosiès 7 août 1883. (1883)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+
+## Mes annotations
+

@@ -1,0 +1,110 @@
+---
+type: lieu
+nb_cotes: 95
+tags:
+  - index/lieu
+---
+# Mont Saint-Clair
+
+> [[Index des lieux]]
+
+## Cotes
+
+- [[BB 12]] Délibérations communales (1757-1761)
+- [[CC 119-121]] Levée de la capitation, nettoiement du puits commun, fusils de la (1707-1715)
+- [[EE 13]] Lits militaires (1720-1789)
+- [[EE 15]] Logements militaires (1686-1787)
+- [[EE 25]] Marine (1690-1790)
+- [[GG 1]] Actes paroissiaux (1659-1676)
+- [[1H 68]] Chantier pour la construction des navires de l'état au port de Sette, projet d'établissement d'un phare sur le mont… (1806-1830)
+- [[1Fi 6]] CETTE(Hérault)-La montagne Saint-Clair ([avant 1928])
+- [[1Fi 7]] 1-CETTE-Vue prise du Mont Saint-Clair (Colorisée [avant 1928])
+- [[1Fi 42]] 44-CETTE-Poste des Pilotes et Mont St-Clair ([Colorisée-avant 1928])
+- [[1Fi 130]] CETTE-Vue Générale du Mont St Clair-Grand Hôtel-Rue des Postes et Quai de Bosc ([avant 1928])
+- [[1Fi 132]] 6-CETTE-Station Balnéaire-La Montagne Saint-Clair ([1914])
+- [[1Fi 134]] 459-CETTE-Vue Générale du Mont St-Clair et le Quai de Bosc ([1906])
+- [[1Fi 161]] 28-SÈTE (Hérault)-Station Balnéaire et Climatique-Pont National et perspective du Mont St Clair ([1930])
+- [[1Fi 237]] 1 SÈTE-Vue générale de la Ville
+- [[1Fi 239]] 2172 ([avant 1928])
+- [[1Fi 240]] Chapelle Saint-Clair ([avant 1928])
+- [[1Fi 257]] 21-CETTE-Station Climatique et Balnéaire-Les Rochers du Lazaret-Etablissements des Protestants à gauche, à droite les… ([Photo Rouanet Cette 1915])
+- [[1Fi 292]] 15754-SÈTE (Hérault) Les Joutes-Nettoyage de filets au retour de la pêche-Le Canal et ses bateaux-Vue générale du Mont… ([Couleur])
+- [[1Fi 294]] SÈTE (Hérault)-Vue générale-Le Quai Pasteur et le Mont St Clair-Les Joutes-La Corniche-La Plage du Lazaret ([Couleur 1973])
+- [[1Fi 304]] 15.630 SÈTE (Hérault) 34200 La Jetée et son port de plaisance-Le Canal-Filets de pêcheurs-Le Mont Saint-Clair-Le Canal ([Couleur])
+- [[1Fi 305]] SÈTE (34200 – Hérault)-Regard sur la ville à partir du sommet du Mont St Clair ([Couleur – Pensées de Sète])
+- [[1Fi 307]] 15809-SÈTE (Hérault)-Le Port-La jetée-les joutes-le Mont Saint-Clair-la marine-le canal-la plage et le coucher de… ([Couleur])
+- [[1Fi 317]] Le Bassin de Thau 34200 SÈTE-Point de Vue du Mont St Clair ([Couleur])
+- [[1Fi 319]] 5-SÈTE (Hérault)-Le Phare-Les Canaux-Les Quais-La Corniche-Les Plages-Le Mont St Clair ([Couleur])
+- [[1Fi 404]] 2172-CETTE-Chapelle Mont St Clair ([Colorisée 1907] [1910])
+- [[1Fi 406]] Chapelle Saint-Clair ([1907])
+- [[1Fi 424]] 473-CETTE-Chapelle Saint-Clair ([1905])
+- [[1Fi 467]] BN77-SÈTE (Hérault)-Le Canal dans le fond, le Mont St Clair
+- [[1Fi 506]] 50-CETTE-Mont Saint Clair, le Garrigou ([avant 1928])
+- [[1Fi 507]] 32-CETTE-Entrée du Port-La Ville est située au pied du Mont Saint-Clair sur l'étroite langue de terre qui s'avance… ([1923])
+- [[1Fi 586]] 21-CETTE-Mont St-Clair-Quartier des Pêcheurs de la Mer-A gauche : Poste des Pilotes-Station Climatique et Balnéaire ([1913])
+- [[1Fi 599]] CETTE-Station Balnéaire-La Montagne Saint-Clair ([avant 1928])
+- [[1Fi 654]] Chapelle Saint-Clair ([avant 1928])
+- [[1Fi 657]] 2172-CETTE-Chapelle Mont St Clair ([Colorisée-1910])
+- [[1Fi 667]] 120-L'Hérault historique-CETTE-Station Balnéaire et Climatique-Le Pont Neuf et le Mont St-Clair ([avant 1928])
+- [[1Fi 690]] CETTE-Vue Panoramique du Mont Saint-Clair ([1908])
+- [[1Fi 693]] 40-CETTE-Station Balnéaire-Vue d'ensemble-La montagne Saint-Clair ([avant 1928])
+- [[1Fi 708]] 4-CETTE-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce et… ([1918])
+- [[1Fi 711]] 30-Cette-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce… ([avant 1928])
+- [[1Fi 712]] 5-Cette-Vue générale du Mont St Clair-Grand Hôtel-Rue des Postes et Quai de Bosc-Station Climatique et Balnéaire ([1913])
+- [[1Fi 755]] 40-CETTE-Station Balnéaire-Vue d'ensemble-La Montagne Saint-Clair ([Colorisée-avant 1928])
+- [[1Fi 767]] 1-CETTE-Vue prise du mont Saint-Clair ([Colorisée-avant 1928])
+- [[1Fi 830]] CETTE-Chapelle Saint-Clair ([1908])
+- [[1Fi 887]] Cette-Fort de la Butte Ronde et Mont St-Clair ([Photo Rouanet, Coiffeur, Cette-1916])
+- [[1Fi 924]] 15 CETTE-Le Môle Saint-Louis et le Fort Saint-Pierre-LL 50 ([avant 1928] [Lyzon] [Lyzon] [Lyzon] [Lyzon] [Lyzon] [Lyzon] [Lyzon] [1955] [Editions SEPT, 2 rue Alexandre Mosso – NICE])
+- [[1Fi 933]] CETTE - Mont Saint-Clair
+- [[3Fi 2]] 1 cliché stéréoscopique positif sur plaque de verre représentant Une femme sur le Saint Clair ? du 3 mai 1917… (1917)
+- [[3Fi 7]] 1 cliché stéréoscopique positif sur plaque de verre représentant Coucher de soleil avec le Mont Saint Clair en fond… (1914)
+- [[3Fi 10]] 1 cliché stéréoscopique positif sur plaque de verre représentant un avion avec le Mont Saint Clair au fond (dimension… (s.d.)
+- [[5Fi 3]] Photographie noir et blanc sur papier représentant la Montée des Bédouins, Saint-Clair et le Phare Saint Louis (1954) (1954)
+- [[5Fi 4]] Photographie noir et blanc sur papier représentant Saint-Clair, la Ville, prise de la Darse (1954) (1954)
+- [[5Fi 7]] Photographie noir et blanc sur papier représentant la Chapelle Notre Dame de la Salette à Saint-Clair (s.d.)
+- [[9Fi 3]] 1 photographie France, Sète, Vue sur la Montagne Saint-Clair (1949)
+- [[14Fi 40]] Cliché négatif sur plaque de verre représentant des soldats sur le Mont Saint Clair 6 X 4,4 cm (s.d.)
+- [[14Fi 58]] Cliché négatif sur plaque de verre représentant une famille sur le Mont Saint Clair 5,9 X 4,4 cm (s.d.)
+- [[14Fi 68]] Cliché négatif sur plaque de verre représentant un chemin et un muret en pierre sur le Mont Saint Clair 12 X 9 cm (s.d.)
+- [[14Fi 70]] Cliché négatif sur plaque de verre représentant un point de vue du haut de Saint Clair 12 X 9 cm (s.d.)
+- [[14Fi 80]] Cliché négatif sur plaque de verre représentant une vue sur la ville du Mont Saint Clair 12 X 9 cm (s.d.)
+- [[17Fi 115]] Plan Propriété Marcenac Clos Mont Saint Clair sans date (s.d.)
+- [[17Fi 122]] Carte topographique Saint Clair – Bord de côte du Môle à la Crique de l'Anau sans date (s.d.)
+- [[18Fi 138]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du Rez de chaussée (1942)
+- [[18Fi 139]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du sous sol (1942)
+- [[18Fi 140]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan de la façade principale (1942)
+- [[18Fi 141]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des Pèlerins – Plan du 2ème étage (1942)
+- [[18Fi 142]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan du sous sol (s.d.)
+- [[18Fi 143]] La Salette de Saint Clair – Plan réservoir de 22 m3 et toiture (1947)
+- [[18Fi 144]] Notre Dame de la Salette – Plan Ensemble des terrains au Mont Saint Clair à Sète (1936)
+- [[18Fi 145]] La Salette de Saint Clair à Sète – Plan de la maison des Chapelains et de l'abri des Pèlerins (1942)
+- [[18Fi 146]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan de la façade (s.d.)
+- [[18Fi 147]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan du sous sol (s.d.)
+- [[18Fi 148]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan du Rez de… (s.d.)
+- [[18Fi 149]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Plan des 1er et 2ème… (s.d.)
+- [[18Fi 150]] La Salette de Saint Clair à Sète – La maison des Chapelains et de l'abri des sans date Pèlerins – Coupe longitudinale (s.d.)
+- [[23Fi 8]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 1ère… (1824)
+- [[23Fi 9]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 2ème… (1824)
+- [[23Fi 10]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 3ème… (1824)
+- [[23Fi 11]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 4ème… (1824)
+- [[23Fi 12]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 5ème… (1824)
+- [[23Fi 13]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 6ème… (1824)
+- [[23Fi 14]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 7ème… (1824)
+- [[28Fi 2]] 23 photographies noir et blanc façades divers quartiers de Sète (années 1980) (1954-1980)
+- [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre (1987-1994)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[5J 4]] Photographie en Noir & Blanc de 12.8 x 17.8 cm d’une maison dans la colline de Saint-Clair. (s.d.)
+- [[5J 8]] Tirages de 5 photographies de 8.5 x 31 cm à partir de plaques de verre du 01 aout 1925, représentant le petit… (1925)
+- [[5J 10]] Panneau sur châssis de bois de 200 x 54 cm antérieur à 1862 du panoramique « Vue de Saint Clair ». (s.d.)
+- [[14J 1]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Quartiers de la…
+- [[14J 14]] Programmes et catalogues d'expositions : Programme Théâtre municipal de Sète janvier – juin 1982 Association pour un… (1970-1993)
+- [[15J 1]] Illustrations, cartes postales : carnet "Le Languedoc, Sète" comportant 10 cartes, Les éditions d'Art Yvon (1937)
+- [[18J 1]] Ouvrages : 1895-1989 Il suffit de passer le pont – Recueil collectif de poètes sétois et du Bassin de Thau
+- [[32J 6]] Saint – Clair la chapelle, les baraquettes et la colline : coupures de presse, sans date notes, Plaquette Saint-Clair… (s.d.)
+- [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
+- [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :… (1979-1991)
+- [[32J 34]] Gérard TALON : 1972-1994 - Émile REYNAUD 1844-1918, (1972) copie
+
+## Mes annotations
+

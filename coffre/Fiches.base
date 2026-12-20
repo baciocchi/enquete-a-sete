@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.inFolder("03 Fiches")
+properties:
+  note.intitule:
+    displayName: Intitulé
+  note.dates:
+    displayName: Dates
+  note.sous_serie:
+    displayName: Sous-série
+  note.provenance:
+    displayName: Provenance
+views:
+  - type: table
+    name: Toutes les fiches
+    order:
+      - file.name
+      - intitule
+      - dates
+      - serie
+      - sous_serie
+      - provenance
+      - localisation
+  - type: table
+    name: Communicabilité restreinte
+    filters:
+      and:
+        - 'communicabilite_restreinte == true'
+    order:
+      - file.name
+      - intitule
+      - dates
+  - type: table
+    name: Fiches à contrôler
+    filters:
+      and:
+        - 'controle.length > 0'
+    order:
+      - file.name
+      - intitule
+      - controle

@@ -1,0 +1,200 @@
+---
+type: matière
+nb_cotes: 185
+tags:
+  - index/matière
+---
+# Presse
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[EE 4]] Gardes-côtes (1735-1780)
+- [[EE 7]] Gardes-côtes (1746-1786)
+- [[1A 208-210]] 3, 7, vendém., 1er brum (1798)
+- [[3D 96]] Décret du Ministère de l'Intérieur (n°73.722) paru au journal officiel du 23 juillet 1973, divisant Sète en deux… (1973)
+- [[1E 8]] Correspondance : décès, registres d'état civil… (1906-1925) ; Instruction générale relative à l'état civil -Journal… (1906-1960)
+- [[1F 68]] Presse, correspondance, divers.
+- [[2F 30]] Création d'une industrie de papier "la Cellulose" (1951) ; locaux industriels (1951-1965)
+- [[2F 34]] Bulletins d'information et revues (1955-1974).
+- [[4F 86]] Ravitaillement de la population : articles de presse (1941), brochure "le rationnement" (1941-1942) ; poissons… (1941-1949)
+- [[3G 17]] Service des instruments de mesure : vérification des poids et instruments de pesage (1961-1969) ; copie de l'arrêté… (1947-1969)
+- [[1K 100]] Référendum du 27 avril 1969 : circulaires administratives et matériel électoral, procès-verbal général et… (1969)
+- [[1K 175]] Elections législatives des 5 et 12 mars 1967 : correspondance électorale, bordereaux d'envoi de procurations, pièces… (1967)
+- [[1K 177]] Elections législatives de 1973 : dossier du secrétariat général de la mairie, revue de presse pour chacun des candidats… (1973)
+- [[1K 212]] Elections de délégués et suppléants en vue de l’élection de sénateurs membres du Conseil de la République : journal… (1948-1959)
+- [[1K 329]] Renouvellement intégral du Conseil municipal du 6 mai 1900 : tableau rectificatif des électeurs de la commune, feuilles… (1900)
+- [[1K 337]] Elections municipales des 3 et 10 mai 1925 : tracts, dossiers de presse ("le Languedoc Socialiste", "le Petit… (1925)
+- [[1K 344]] Elections municipales du 26 avril 1953 : demandes et bordereaux de votes par correspondance, demande d'inscription sur… (1953)
+- [[1K 355]] Elections municipales de 1971 : dossier de presse. (1971)
+- [[1K 409]] Nomination des différentes commissions municipales et extra-municipales (1959) ; séance officielle du 22 mars 1959 :… (1959-1961)
+- [[1K 412]] Election du maire et des adjoints : démissions, délégation aux fonctions d’officier d’Etat civil, presse,… (1971-1973)
+- [[2K 1]] Textes législatifs, extraits du Journal Officiel, Recueil des Actes administratifs et plaquettes sur les conditions de… (1884-1963)
+- [[2K 3]] Textes législatifs, extraits du Journal Officiel : classement indiciaire, avancement de grade, conseil de discipline… (1954-1975)
+- [[3K 5]] Jumelage Sète/West-Hartlepool : correspondance, presse… (1960-1962, 1969-1971) ; délégation West-Hartlepool pour la… (1960-1971)
+- [[28Fi 7]] Photographies extraites du Journal de Sète (s.d.)
+- [[28Fi 42]] Montage photographique couleur, collé sur un cadre cartonné : La Saint Pierre (1987-1994)
+- [[1J 1]] Revue « La Guerre documentée » N° 44 à 65 (s.d.)
+- [[1J 2]] Revue « La Guerre documentée » N° 44 à 65 (s.d.)
+- [[1J 3]] Revue « La Guerre documentée » N° 44 à 65 (s.d.)
+- [[1J 4]] Revue « La Guerre documentée » N° 44 à 65 (s.d.)
+- [[2J 1]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros) (1914-1918)
+- [[2J 2]] Journal « Pays de France de 1914 à 1918 Journal édité par le Matin (200 numéros) (1914-1918)
+- [[2J 3]] Revue "Pays de France" n°205 à 224 (du 19/09/1918 au 30/01/1919) (1918-1919)
+- [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[6J 4]] Documents photocopiés : La presse sétoise de 1819 à 1875 par Roland ANDRÉANI 1820-1995 - 24,5 X 16 cm (s.d.)
+- [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau (1918-2010)
+- [[6J 7]] Conseil Portuaire du 11 décembre 1991 : Concession d'Outillage Public pour le 1988-1999 Commerce
+- [[6J 9]] 1 chemise : Chambre de Commerce – Elections CCI – 1962 – Règlement intérieur 1962-1998 1962, 1969 (s.d.)
+- [[6J 10]] 1 chemise : Brouillon Sète, un port non autonome, exposé fait le 16 décembre 1983 par les Professeurs M (1962-1999)
+- [[7J 1]] Journal de Cette Janvier à Juin 1910 - Rédaction et Administration : 5 quai de Bosc, Cette (1910)
+- [[8J 1]] 1 volume de journaux de guerre reliés L'Illustration du 1er août 1914 au 26 décembre 1914 (1914)
+- [[8J 2]] 1 volume de journaux de guerre reliés L'Illustration du 2 janvier 1915 au 26 juin 1915 (1915)
+- [[8J 3]] 1 volume de journaux de guerre reliés L'Illustration du 3 juillet 1915 au 25 décembre 1915 (1915)
+- [[8J 4]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1916 au 30 juin 1916 (1916)
+- [[8J 5]] 1 volume de journaux de guerre reliés L'Illustration du 1er juillet 1916 au 30 décembre 1916 (1916)
+- [[8J 6]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1917 au 30 juin 1917 (1917)
+- [[8J 7]] 1 volume de journaux de guerre reliés L'Illustration du 1er juillet 1917 au 29 décembre 1917 (1917)
+- [[8J 8]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1918 au 30 juin 1918 (1918)
+- [[8J 9]] 1 volume de journaux de guerre reliés L'Illustration du 6 juillet 1918 au 28 décembre 1918 (1918)
+- [[8J 10]] 1 volume de journaux de guerre reliés L'Illustration du 1er janvier 1919 au 28 juin 1919 (1919)
+- [[8J 11]] 1 volume de journaux de guerre reliés L'Illustration du 5 juillet 1919 au 27 décembre 1919 (1919)
+- [[9J 1]] DON ASSOCIATION DES GENS DU NORD DE SETE ET DE SES ENVIRONS 1993-2016 - Procès verbaux 1993-2002 - Dossier de demande…
+- [[9J 3]] DON ASSOCIATION DES GENS DU NORD DE SETE ET DE SES ENVIRONS 1993-2016 - Factures 2006-2016 - Bulletins d'information…
+- [[11J 1]] DON DE M (1805-2005)
+- [[13J 1]] Photos noir et blanc sur l'incendie de L'OMBRINA (3) (1959) (s.d.)
+- [[14J 1]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Quartiers de la…
+- [[14J 2]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thématique…
+- [[14J 3]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thématique…
+- [[14J 4]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Musée…
+- [[14J 5]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Tempête…
+- [[14J 6]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Vie…
+- [[14J 7]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : vie…
+- [[14J 8]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : le…
+- [[14J 9]] Reportages photographiques : clichés sur papier argentique (classement thématique) Thèmes : navires, mouvements sociaux… (s.d.)
+- [[14J 10]] Reportages photographiques : clichés sur papier argentique (classement thématique) Thèmes : Réunions politiques et… (s.d.)
+- [[14J 11]] 6 agendas aide-mémoire 1988-1993
+- [[14J 12]] Plaquettes campagnes électorales : - Sète l’audacieuse (union des sétois pour la démocratie) (1970-1989)
+- [[14J 13]] Ville de Sète service de l’enseignement public : Bilan et perspectives scolaires rapport présenté par Jean Lacombe au… (1970-1982)
+- [[14J 14]] Programmes et catalogues d'expositions : Programme Théâtre municipal de Sète janvier – juin 1982 Association pour un… (1970-1993)
+- [[14J 15]] Programmes diverses manifestations théâtrales, fêtes, concerts et expositions (1989-1993)
+- [[14J 16]] Journaux Parti Communiste Français : - Le Travailleur en Languedoc fédération de l’Hérault 1982, 1983, 1986, 1991 (1981-1991)
+- [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
+- [[18J 1]] Ouvrages : 1895-1989 Il suffit de passer le pont – Recueil collectif de poètes sétois et du Bassin de Thau
+- [[18J 2]] Revue de presse Mario Roustan 1988 (photocopies reliées) (1988)
+- [[18J 3]] Dossier préparatoire pour brochure Les Joutes à Sète avec photographies (1934-1992)
+- [[19J 2]] 1 photographie noir et blanc de la Réserve du Football Club de Sète – 1910-1919, 1910-1974 1919-1920
+- [[19J 4]] 14 reproductions photographies noir et blanc + articles de presse saison 1953-1954 (1953-1997)
+- [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration (1940-1971)
+- [[30J 1]] Partitions musicales manuscrites 1881, 1895, s.d 1881-1926 - Partitions musicales non manuscrites 1888, 1901, 1911,… (s.d)
+- [[32J 1]] A LA UNE « les grands évènements du 20ème siècle (revues de presses) 10 volumes1900-1986 (1900-1986)
+- [[32J 2]] Quelques faits de l’histoire se Sète : éphéméride BESSIERE fiches (1586-1895) 1905-1981 - Sète chronologies : coupures…
+- [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
+- [[32J 4]] La Ville et le Port : coupures de presse, notes (s.d.)
+- [[32J 5]] Bateaux : coupures de presse, notes (s.d.)
+- [[32J 6]] Saint – Clair la chapelle, les baraquettes et la colline : coupures de presse, sans date notes, Plaquette Saint-Clair… (s.d.)
+- [[32J 7]] Les archives : coupures de presse, notes, relevé registre CG naissances, sans date mariages et décès 1629-1792 (s.d.)
+- [[32J 8]] Le musée Paul Valéry, Espace Brassens: Catalogue musée municipal par la Commission fondatrice et Toussaint Roussy… (1972-1992)
+- [[32J 9]] La Société d’étude scientifiques de la région de Sète (devenue P5) sans date (s.d.)
+- [[32J 10]] Les Halles : coupures de presse, notes (1918-1985)
+- [[32J 11]] Archéologie et préhistoire : - La voie Domitienne : Coupures de presse (1984-1989) (1972-1995)
+- [[32J 13]] Famille DOUMET : historique par LANNEAU, arbre généalogique, plaquette sur l’arboretum de Balaine (Doumet – Adanson… (1974-1999)
+- [[32J 15]] Pages d’histoire locale : 1926-1976 - tome 1 photocopies Journal de Cette vers 1896 page 1 à 71 et notes (1885)
+- [[32J 16]] Sète sous le second empire (Jean-Louis FLURIN) : copie de mémoire de maitrise 1911-1930 contemporaine, notes
+- [[32J 17]] Relation du port de Saint-Louis au cap de Sète en Languedoc et des cérémonies 1983-1998 qui y ont été faites en posant…
+- [[32J 19]] Languedoc Méditerranéen et Roussillon d’hier et d’aujourd’hui ouvrage publié 1920-1955 sous la direction de M
+- [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
+- [[32J 21]] Études de monsieur A
+- [[32J 22]] Budget de la ville primitif 1970 et supplémentaire 1971 (1963-1973)
+- [[32J 24]] Annales du Centre Régional du Documentation Pédagogique de Montpellier (C.R.D (1799-1815)
+- [[32J 25]] Affiches Historiques 1650-1870 - Les sceaux et études des monnaies : documents (1985-1988)
+- [[32J 27]] Sète chronologie coupures de presse et notes : des origines au début de notre sans date ère (1789)
+- [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
+- [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :… (1979-1991)
+- [[32J 32]] Histoire de l’hôpital de Sète par A (1900-1986)
+- [[32J 33]] Sète une logique de la forme par J.P (1986)
+- [[32J 34]] Gérard TALON : 1972-1994 - Émile REYNAUD 1844-1918, (1972) copie
+- [[32J 36]] J
+- [[32J 37]] F (s.d.)
+- [[32J 40]] F (1845)
+- [[32J 41]] L’information Méridionales : sans date photocopies coupures de presse et relevés d’articles 1919-1940 (s.d.)
+- [[32J 42]] L’Avenir MARITIME 15 janvier 1883 journaux (2) très abîmés (1883-1994)
+- [[32J 45]] F (1971-1995)
+- [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[32J 47]] Collection articles de presse Midi Libre de monsieur DE NITTO « C’était Cette 1994-2005 » de 156 à 307 et 308 à 527 du… (2005)
+- [[32J 48]] Archives administratives de la Société d’Étude Historique et Scientifique de sans date Sète : - Liste des membres (s.d.)
+- [[32J 49]] Registres des actes GRANGENT, RATYÉ et ARTAUD (1780-1815) copies (s.d.)
+- [[32J 50]] Autres notes de recherches : sans date (s.d.)
+- [[32J 58]] Bulletins, revues et livres : -1 Livre : Sète de 1666 à 1966 : Auteur Ville de Sète sous la direction du Professeur en… (1932-1995)
+- [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois (1978-2000)
+- [[33J 4]] Coupures de Presse Joutes 1979-1983
+- [[33J 5]] Coupures de Presse Joutes manque 1988, 1983-1989 (1983-1989)
+- [[33J 6]] Coupures de Presse Joutes 1990-1994 1990-1994
+- [[33J 7]] Coupures de Presse Joutes, 1995-1998 1995-1998
+- [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d (1974-2000)
+- [[33J 11]] Ouvrages et documents sur les joutes : 1956-1997 - Les joutes à Sète, Louis Paul Blanc Centre culturel Sétois 4… (s.d.)
+- [[33J 13]] Saint-Louis 1945-1960 : programmes, copies de coupures de presse, journaux, retranscription d’articles de presse. (1945-1960)
+- [[33J 14]] Saint-Louis 1961-1969 : programmes, copies de coupures de presse, journaux. (1961-1969)
+- [[33J 15]] Saint-Louis 1970-1979 : programmes, copies de coupures de presse, journaux, photos et négatifs. (1970-1979)
+- [[33J 16]] Saint-Louis 1980-1989 : programmes, copies de coupures de presse, journaux, photos + légendes. (1980-1989)
+- [[33J 17]] Saint-Louis 1990-1994 : programmes, coupures de presse, journaux, photos. (1990-1994)
+- [[33J 18]] Saint-Louis 1995: programmes, coupures de presse, journaux, photos. (1995)
+- [[33J 19]] Saint-Louis 1996 : programmes, coupures de presse, journaux, photos. (1996)
+- [[33J 20]] Saint-Louis 1997: programmes, coupures de presse, journaux. (1997)
+- [[33J 21]] Saint-Louis 1998: programmes, coupures de presse, journaux, photos. (1998)
+- [[33J 22]] Saint-Louis 1999: programmes, coupures de presse, journaux, photos. (1999)
+- [[33J 23]] Saint-Louis2000-2001: programmes, coupures de presse, journaux, photos. (2000-2001)
+- [[33J 24]] Tournois de joutes saisons 1920-1927 : retranscriptions articles de presse et documentations . (1920-1927)
+- [[33J 25]] Tournois de joutes saisons 1928-1940 : retranscriptions articles de presse. (1928-1940)
+- [[33J 26]] Tournois de joutes saisons 1968-1969 : retranscriptions articles de presse, coupures de presse collées sur cahier n° 1 (1968-1969)
+- [[33J 27]] Tournois de joutes saisons 1969-1970 : coupures de presse collées sur cahier n° 1969-1970 2.
+- [[33J 28]] Tournois de joutes saisons 1971 : coupures de presse collées sur cahiers n° 3 et 4. (1971)
+- [[33J 29]] Tournois de joutes saisons 1972 : coupures de presse collées sur cahier n° 5 et 6. (1972)
+- [[33J 30]] Tournois de joutes saisons 1973 : coupures de presse collées sur cahier n° 7 et 8. (1973)
+- [[33J 31]] Tournois de joutes saisons 1974 : coupures de presse collées sur cahier n° 9 et 10. (1974)
+- [[33J 32]] Tournois de joutes saisons 1975 : coupures de presse collées sur cahier n° 11. (1975)
+- [[33J 33]] Tournois de joutes saisons 1977 : coupures de presse collées sur cahier n° 12. (1977)
+- [[33J 34]] Tournois de joutes saisons 1978 : coupures de presse collées sur cahier n° 13. (1978)
+- [[33J 35]] Tournois de joutes saisons 1979 : coupures de presse collées sur cahier n° 14
+- [[33J 36]] Tournois de joutes saisons 1987-1988 : programmes, coupures de presse, journaux
+- [[33J 37]] Tournois de joutes saisons 1989 : programmes, coupures de presse, journaux. (1989)
+- [[33J 38]] Tournois de joutes saisons 1991 : programmes, coupures de presse, journaux. (1991)
+- [[33J 39]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux. (1995)
+- [[33J 40]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux. (1995)
+- [[33J 41]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 42]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 43]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 44]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 45]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 46]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 47]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 48]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 49]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 50]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 51]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 52]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 53]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 54]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 55]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 56]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 57]] Tournois de joutes saisons 2001 : programmes, coupures de presse, journaux. (2001)
+- [[33J 58]] Les joutes Languedociennes historique des vainqueurs des tournois 3 cahiers 1923-1995 avec coupures de presse et… (s.d.)
+- [[33J 59]] Saint-Louis Journaux et coupures de presse 1980-1989 (1980-1989)
+- [[33J 60]] Saint-Louis Journaux et coupures de presse, 1990-1994 (1990-1994)
+- [[33J 61]] Saint-Louis Journaux et coupures de presse, 1996
+- [[33J 62]] Saint-Louis Journaux (1997)
+- [[33J 63]] Saint-Louis Journaux, 1998. (1998)
+- [[33J 64]] Saint-Louis Journaux, 1999. (1999)
+- [[33J 65]] Saint-Louis Journaux, 2000. (2000)
+- [[33J 66]] Saint-Louis : journaux, coupures de presse et autres, 1980, 1982, 1993 (1963, 1972, 1977, 1979, 1963-1993)
+- [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995 (1963-1998)
+- [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc (1895-1993)
+- [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
+- [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
+- [[34J 3]] 4 Albums de coupure de presse sur Jacques ROURÉ, photos, copie d'un courrier 1984-2004 d'Agnès VARDA du 27/11/1956,…
+- [[34J 4]] Albums de coupures de presse et divers : - 2 albums de coupures de presse, photos, courriers pour le livre « Paix des… (1976-1979)
+- [[34J 5]] Coupures de presses, manuscrit, documents et brouillons de travail et divers : - Album de coupures de presse, magasine,… (1958-1993)
+
+## Mes annotations
+

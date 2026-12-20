@@ -1,0 +1,124 @@
+---
+type: matière
+nb_cotes: 109
+tags:
+  - index/matière
+---
+# Joutes nautiques
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[AA 5]] Cérémonies et réjouissances publiques (1756-1786)
+- [[AA 11]] Correspondances de divers personnages avec la ville de Cette (1701-1787)
+- [[BB 10]] Délibérations communales (1751-1755)
+- [[CC 127-131]] Secondaire de la paroisse Saint-Louis, corps de garde, le major de (1721-1725)
+- [[FF 20]] Police (1722-1777)
+- [[GG 17bis]] Culte – Clergé (1658-1781)
+- [[1Fi 272]] 70-CETTE-Les Joutes-Après le coup de Lance-La Chute-LL ([1923])
+- [[1Fi 273]] 80.SÈTE-Les Joutes régionales Coin de Cartairade (Quai de Bosc)
+- [[1Fi 274]] 2 ([avant 1928])
+- [[1Fi 275]] SÈTE-Les grandes Joutes de la Saint-Louis-Tombé !... ([NARBO])
+- [[1Fi 276]] 20-SÈTE-Avant les Joutes de la St-Louis ([Colorisée NARBO])
+- [[1Fi 277]] 4-CETTE-Joutes du Pavois d'Or (Pendant) ([avant 1928])
+- [[1Fi 278]] CETTE-Les Joutes Cettoises-Champions aux prises ([Réédition])
+- [[1Fi 279]] 72-CETTE-Les Joutes-Le Défilé des Jouteurs-LL ([avant 1928])
+- [[1Fi 283]] 710-SÈTE (Hérault)-Les Joutes ([As de Cœur])
+- [[1Fi 290]] SETE (Hérault)-22-Vue générale La Croisée des canaux-Le Canal-Les Joutes ([Couleur Editions « Théojac »])
+- [[1Fi 292]] 15754-SÈTE (Hérault) Les Joutes-Nettoyage de filets au retour de la pêche-Le Canal et ses bateaux-Vue générale du Mont… ([Couleur])
+- [[1Fi 294]] SÈTE (Hérault)-Vue générale-Le Quai Pasteur et le Mont St Clair-Les Joutes-La Corniche-La Plage du Lazaret ([Couleur 1973])
+- [[1Fi 307]] 15809-SÈTE (Hérault)-Le Port-La jetée-les joutes-le Mont Saint-Clair-la marine-le canal-la plage et le coucher de… ([Couleur])
+- [[1Fi 320]] 4-SÈTE (Hérault)-Les quais-Vue générale-Les joutes-La Corniche-Vue générale-Le phare ([Couleur])
+- [[1Fi 367]] 70-CETTE-Les Joutes-Après le coup de lance-La Chute-LL ([avant 1928])
+- [[1Fi 423]] 70-CETTE-Les Joutes-Après le coup de lance, la chute-LL ([avant 1928])
+- [[1Fi 426]] 66-CETTE-Les Joutes-Vue d'ensemble-LL ([Colorisée-1929])
+- [[1Fi 474]] 5-Les Joutes Cettoises ; en Garde ([Photos P.R Cette-1903])
+- [[1Fi 610]] CETTE-Défilé des Jouteurs ([1908])
+- [[1Fi 845]] Les Joûtes ([1898])
+- [[1Fi 846]] 67 SÈTE-Les Joutes-LL ([1939])
+- [[1Fi 847]] Défilé des Jouteurs ([1907])
+- [[1Fi 848]] Vue générale des Joutes ([avant 1928])
+- [[1Fi 849]] 84-Joutes-En garde ([1903])
+- [[1Fi 850]] I-CETTE-Station Balnéaire-Les Joutes Cettoises de la Saint Louis (En garde) ([1908])
+- [[1Fi 851]] 30-CETTE-Station Balnéaire et Climatique-Concours de Joutes Régionales-Vue d'ensemble-C.D ([avant 1928])
+- [[1Fi 852]] CETTE-Les Joutes, avant la rencontre ([avant 1928])
+- [[1Fi 853]] 2-Cette-Station Balnéaire-Vue d'ensemble des Joutes de la St-Louis ([avant 1928])
+- [[1Fi 854]] 7-Cette-Vue générale des Joutes de la Saint-Louis ([avant 1928])
+- [[1Fi 919]] 70 SÈTE-Les Joutes-Après le coup de lance-La Chute-LL
+- [[1Fi 920]] Les Joûtes ([1898])
+- [[14Fi 59]] Cliché négatif sur plaque de verre représentant les joutes sur le Cadre Royal 5,9 X 4,4 cm (s.d.)
+- [[20Fi 53]] Affiche exposition du 20 août au 28 septembre 2018 - 1000 Figures des joutes en Languedoc (2018)
+- [[21Fi 34]] Médiathèque (2002)
+- [[28Fi 8]] 14 photographies couleur Joutes (2002)
+- [[28Fi 9]] 33 photographies couleur Joutes collées sur des feuilles papier A4 ou carton (2002)
+- [[28Fi 43]] 56 Reproductions de cartes postales petit format : Grande Croix du Mont Saint Clair (1904-1912)
+- [[5J 6]] 5J6-1 à 5J6-4 photographies noir et blancs : SD - Photographies noir et blanc du 24 juillet 1910, incendie du Kursaal
+- [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[14J 3]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thématique…
+- [[15J 1]] Illustrations, cartes postales : carnet "Le Languedoc, Sète" comportant 10 cartes, Les éditions d'Art Yvon (1937)
+- [[18J 2]] Revue de presse Mario Roustan 1988 (photocopies reliées) (1988)
+- [[18J 3]] Dossier préparatoire pour brochure Les Joutes à Sète avec photographies (1934-1992)
+- [[32J 11]] Archéologie et préhistoire : - La voie Domitienne : Coupures de presse (1984-1989) (1972-1995)
+- [[32J 16]] Sète sous le second empire (Jean-Louis FLURIN) : copie de mémoire de maitrise 1911-1930 contemporaine, notes
+- [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
+- [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
+- [[32J 31]] Sète un Cap en Port par les élèves de l’école Paul BERT - La L.M de Sète les vrais amis fidèle (Franc Maçonnerie) :… (1979-1991)
+- [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+- [[33J 1]] Programmes sociétés de joutes : 1974-2000 Amicale des Pêcheurs Sète Môle Grand Pardon de Saint – Pierre 1974-1975,…
+- [[33J 2]] Programmes tournois Société de joutes : Société Nautique des Jouteurs Agathois (1978-2000)
+- [[33J 3]] Programme de la Saint-Louis 1970-1986, 1993-2000 (1970-2000)
+- [[33J 4]] Coupures de Presse Joutes 1979-1983
+- [[33J 5]] Coupures de Presse Joutes manque 1988, 1983-1989 (1983-1989)
+- [[33J 6]] Coupures de Presse Joutes 1990-1994 1990-1994
+- [[33J 7]] Coupures de Presse Joutes, 1995-1998 1995-1998
+- [[33J 8]] Journaux de la Ville de Sète, Magasines, plaquettes touristique : - 3 Guides pratique Ville de Sète s.d (1974-2000)
+- [[33J 9]] Programmes tournois sociétés de joutes : Amicale des Pêcheurs Sète Môle Grand Pardons de la Saint-Pierre,1972, 1973,… (1966-2000)
+- [[33J 10]] Programmes tournois sociétés de joutes : Jeune Lance Sétoise, 1968, 1971, 1973-1976, 1980-1986, 1987, 1989, 1992, 1995,… (1968-2000)
+- [[33J 11]] Ouvrages et documents sur les joutes : 1956-1997 - Les joutes à Sète, Louis Paul Blanc Centre culturel Sétois 4… (s.d.)
+- [[33J 12]] Ouvrages et documents sur les joutes : SD - Rites et rituels dans le sport, évolution et transformations dans la… (s.d.)
+- [[33J 24]] Tournois de joutes saisons 1920-1927 : retranscriptions articles de presse et documentations . (1920-1927)
+- [[33J 25]] Tournois de joutes saisons 1928-1940 : retranscriptions articles de presse. (1928-1940)
+- [[33J 26]] Tournois de joutes saisons 1968-1969 : retranscriptions articles de presse, coupures de presse collées sur cahier n° 1 (1968-1969)
+- [[33J 27]] Tournois de joutes saisons 1969-1970 : coupures de presse collées sur cahier n° 1969-1970 2.
+- [[33J 28]] Tournois de joutes saisons 1971 : coupures de presse collées sur cahiers n° 3 et 4. (1971)
+- [[33J 29]] Tournois de joutes saisons 1972 : coupures de presse collées sur cahier n° 5 et 6. (1972)
+- [[33J 30]] Tournois de joutes saisons 1973 : coupures de presse collées sur cahier n° 7 et 8. (1973)
+- [[33J 31]] Tournois de joutes saisons 1974 : coupures de presse collées sur cahier n° 9 et 10. (1974)
+- [[33J 32]] Tournois de joutes saisons 1975 : coupures de presse collées sur cahier n° 11. (1975)
+- [[33J 33]] Tournois de joutes saisons 1977 : coupures de presse collées sur cahier n° 12. (1977)
+- [[33J 34]] Tournois de joutes saisons 1978 : coupures de presse collées sur cahier n° 13. (1978)
+- [[33J 35]] Tournois de joutes saisons 1979 : coupures de presse collées sur cahier n° 14
+- [[33J 36]] Tournois de joutes saisons 1987-1988 : programmes, coupures de presse, journaux
+- [[33J 37]] Tournois de joutes saisons 1989 : programmes, coupures de presse, journaux. (1989)
+- [[33J 38]] Tournois de joutes saisons 1991 : programmes, coupures de presse, journaux. (1991)
+- [[33J 39]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux. (1995)
+- [[33J 40]] Tournois de joutes saisons 1995 : programmes, coupures de presse, journaux. (1995)
+- [[33J 41]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 42]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 43]] Tournois de joutes saisons 1996 : programmes, coupures de presse, journaux. (1996)
+- [[33J 44]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 45]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 46]] Tournois de joutes saisons 1997 : programmes, coupures de presse, journaux. (1997)
+- [[33J 47]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 48]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 49]] Tournois de joutes saisons 1998: programmes, coupures de presse, journaux. (1998)
+- [[33J 50]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 51]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 52]] Tournois de joutes saisons 1999 : programmes, coupures de presse, journaux. (1999)
+- [[33J 53]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 54]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 55]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 56]] Tournois de joutes saisons 2000: programmes, coupures de presse, journaux. (2000)
+- [[33J 57]] Tournois de joutes saisons 2001 : programmes, coupures de presse, journaux. (2001)
+- [[33J 58]] Les joutes Languedociennes historique des vainqueurs des tournois 3 cahiers 1923-1995 avec coupures de presse et… (s.d.)
+- [[33J 67]] Les grands prix de la Saint-Louis à Sète : cahier manuscrit avec copie de coupures de presse, 1969-1995 (1963-1998)
+- [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc (1895-1993)
+- [[33J 69]] Cartes postales : Agde 5, Balaruc les Bains 7, Frontignan 11, Marseillan 2, Sète 88 - Georges Brassens 2, Bassin de… (1921-2000)
+- [[33J 70]] Programme Tricentenaire de la Ville de Sète et foire d’exposition 1973 (1973-1997)
+- [[33J 71]] Affiches Saint-Louis, animations et divers : 1987-2000 - Fête de la Saint Louis 1987 - Fête de la Saint Louis 1994 -… (s.d.)
+- [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888 (1876-2002)
+- [[34J 6]] Société Nationale de Sauvetage en Mer « annal du sauvetage maritime », 1977
+
+## Mes annotations
+

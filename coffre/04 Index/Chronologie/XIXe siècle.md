@@ -1,0 +1,884 @@
+---
+tags:
+  - archives/chronologie
+---
+# XIXe siècle
+
+> [[Index chronologique]]
+
+## 1800
+
+- 1800 : [[1G 240]] 1800.
+- 1800-1801 : [[3G 1]] 1800-1801.
+- 1800-1801 : [[4F 10]] 1800-1801.
+- 1800-1802 : [[1D 12]] 10 septembre 1800-25 octobre 1802.
+- 1800-1803 : [[1K 2]] Elections communales : listes des fonctionnaires publics ayant fait parti de la liste des notabilités communales…
+- 1800-1803 : [[4F 19]] 1800-1803.
+- 1800-1804 : [[1F 2]] Etats et pièces relatives à la population de la ville : état des maîtres
+- 1800-1804 : [[1G 240-243]] Contributions directes, états et comptes.
+- 1800-1805 : [[1G 227]] 1800-1805.
+- 1800-1805 : [[3F 2]] Etats relatifs à la statistique de l'agriculture.
+- 1800-1809 : [[1D 636]] 1800-1809.
+- 1800-1812 : [[4F 15]] 1800-1812.
+- 1800-1824 : [[4F 15-17]] Arrêtés du préfet concernant la permission d'expédier des grains.
+- 1800-1835 : [[6E 1]] Extraits des registres relatifs aux actes de naissances.
+- 1800-1838 : [[1G 225]] Contributions directes : arrêtés du département.
+- 1800-1839 : [[1G 227-230]] Contributions directes : lettres diverses.
+- 1800-1980 : [[1G 240-261]] Matrices des contributions directes, rôles des taxes et prestation de toutes natures, états (1800-1980)
+- 1800-1981 : [[1G 225-235]] Fiscalité directe et indirecte
+- 1801 : [[1G 241]] 1801.
+- 1801 : [[2E 103]] An VI-An IX (22 septembre 1801).
+- 1801 : [[3G 9]] Lettre relative à l'arrivée du courrier de Paris à Cette.
+- 1801 : [[6E 2]] Extraits des registres des actes de naissances pour les mariages.
+- 1801-1802 : [[2D 64]] 2 vendémiaire an X (24 septembre 1801)-5 prairial an X (25 mai 1802).
+- 1801-1805 : [[1B 12]] Septembre 1801-Septembre 1805
+- 1801-1805 : [[2D 1]] 20 février 1801-4 mai 1805.
+- 1801-1832 : [[4F 29]] Lettres et arrêtés de Messieurs les Maires et préfet relatifs aux mercuriales et à la boulangerie.
+- 1801-1957 : [[3G 9-13]] Postes, Télégraphes, Téléphones
+- 1801-1972 : [[2D 1-32]] Registres des actes ou arrêtés municipaux.
+- 1801-1982 : [[2D 1-32, 39-49, 51]] Actes et arrêtés du Maire 1801-1982
+- 1802 : [[1A 217]] 24 flor
+- 1802 : [[1G 242]] 1802.
+- 1802 : [[3D 103]] Mémoire historique et politique sur le commerce de l'Inde par le citoyen Garonne aîné.
+- 1802-1803 : [[2D 65]] 6 prairial an X (26 mai 1802)-16 floréal an XI (6 mai 1803).
+- 1802-1809 : [[1D 13]] 30 novembre 1802-7 mars 1809.
+- 1802-1819 : [[1D 157]] Registre des procès-verbaux du Conseil municipal (13 octobre 1802-11 février 1819).
+- 1802-1832 : [[1K 402]] Décrets impériaux, ordonnances royales, tableau des candidats pour nominations et remplacements des maires et…
+- 1802-1982 : [[1D 157-173, 274-295]] Procès-verbaux 1802-1982
+- 1803 : [[18Fi 11]] Plan de la travée du pont tournant et des deux piliers du pont de Sette sur la ligne A-B - Architecte BILLOIN
+- 1803 : [[1A 218-221]] 1er, 6, 9 flor., 29 fruc
+- 1803-1804 : [[1G 243]] 1803-1804.
+- 1803-1804 : [[1G 244]] Registres pour les contributions foncières et mobilières.
+- 1803-1807 : [[2D 66]] 6 mai 1803-21 mars 1807.
+- 1804 : [[17Fi 52]] Salin de La Longue
+- 1804 : [[17Fi 53]] Salin du Verderet
+- 1804 : [[1A 222-223]] 5, 9 vent., 5 germ
+- 1804 : [[1F 33]] Dénombrement des habitants.
+- 1804 : [[1G 25]] N°803 à 1804.
+- 1804-1807 : [[4F 20]] 1804-1807.
+- 1804-1972 : [[1K 92-100]] Plébiscites et référendums.
+- 1805 : [[2E 104]] An X-An XIII (21 septembre 1805).
+- 1805-1810 : [[4H 5]] Bulletins individuels
+- 1805-1811 : [[2D 2]] 14 mai 1805-16 décembre 1811.
+- 1805-1825 : [[1G 232]] Contributions directes : états des préposés dans les administrations et régies (1805, 1808, 1825).
+- 1805-1836 : [[1G 226]] Contributions directes : décrets impériaux, ordonnances royales, arrêtés préfectoraux et états.
+- 1805-1838 : [[1B 13]] Septembre 1805-Juillet 1838
+- 1805-2005 : [[11J 1]] DON DE M
+- 1806 : [[1F 34]] Etat de recensement général de la population.
+- 1806 : [[2E 303]] An XI-1806.
+- 1806 : [[2E 502]] An IX-1806.
+- 1806-1817 : [[1B 30]] 1806-1817.
+- 1806-1820 : [[1G 228]] 1806-1820.
+- 1806-1822 : [[1K 403]] Lettres relatives aux élections communales.
+- 1806-1830 : [[1H 68]] Chantier pour la construction des navires de l'état au port de Sette, projet d'établissement d'un phare sur le mont…
+- 1806-1832 : [[1B 14]] Ordonnances royales et décrets impériaux expédiés par la préfecture à la commune de Sète
+- 1806-1837 : [[1D 104]] Extraits et rubriques des délibérations municipales.
+- 1806-1838 : [[2K 93]] Décrets impériaux, ordonnances royales, arrêtés préfectoraux et municipaux portant nomination à diverses fonctions…
+- 1806-1840 : [[1F 3]] Lettres relatives à la population de la ville.
+- 1806-1840 : [[6E 4]] Extraits des registres relatifs aux actes de décès.
+- 1806-1841 : [[1G 231]] Contributions indirectes : lettres diverses.
+- 1806-1845 : [[1E 6]] Lettres relatives aux actes de décès.
+- 1806-1872 : [[1K 404]] Nomination des maires, adjoints et conseillers municipaux.
+- 1807-1809 : [[2D 67]] 23 mars 1807-18 septembre 1809.
+- 1807-1811 : [[2E 304]] 1807-1811.
+- 1807-1811 : [[2E 503]] 1807-1811.
+- 1807-1818 : [[2D 170]] 17 mai 1807-7 mars 1818.
+- 1807-1820 : [[1G 247]] Contributions directes : matrice des rôles.
+- 1807-1826 : [[1G 262]] Contributions directes : pétitions diverses.
+- 1807-1827 : [[1E 7]] Certificats de bonnes vies et mœurs et arrêtés préfectoraux relatifs aux actes de l'état civil.
+- 1807-1827 : [[1H 15]] Artillerie, corps de garde, logement…
+- 1807-1834 : [[1H 38]] Taxe de remplacement au service, organisation de l'armée du Midi sous l'autorité du duc d'Angoulême…
+- 1807-1837 : [[1G 238]] Patentes : réclamations.
+- 1807-1840 : [[1H 39]] Désertion, armement, équipement militaire…
+- 1807-1872 : [[1G 236-239]] Patentes.
+- 1807-1940 : [[1G 262-266]] Pétitions, dégrèvements (1807-1940).
+- 1807-1960 : [[2D 170-203]] Répertoires des Actes soumis à l'enregistrement.
+- 1808 : [[1A 224]] 25 nov
+- 1808-1819 : [[1H 56]] Place de Cette : adjudications des travaux militaires, devis, compte général pour les ouvrages aux casernes,…
+- 1808-1824 : [[3G 2]] 1808-1824.
+- 1808-1830 : [[1G 245]] Contributions directes : divers états et registres.
+- 1808-1837 : [[1H 57]] Place de Cette : remise des casernes et autres bâtiments militaires à la ville, état des locaux, caserne impériale…
+- 1808-1840 : [[1F 4]] Etats des sociétés maçonniques, pêcheurs, légionnaires et employés des douanes.
+- 1808-1840 : [[1G 237]] Patentes : lettres diverses.
+- 1809 : [[1K 159]] Etat des édifices dans lesquels les assemblées des cantons du département de l’Hérault doivent se réunir.
+- 1809 : [[2E 105]] An XIV-1809.
+- 1809-1813 : [[2D 68]] 21 septembre 1809-20 avril 1813.
+- 1809-1815 : [[1D 14]] 15 avril 1809-7 janvier 1815.
+- 1809-1981 : [[1K 158-180]] Elections générales et élections législatives (1809-1981)
+
+## 1810
+
+- 1810 : [[1H 53]] Voitures, transports, chevaux… An II-1810
+- 1810 : [[23Fi 1]] Planche cadastrale Section C9 feuille 2 (Salins)
+- 1810-1813 : [[2E 106]] 1810-1813.
+- 1810-1823 : [[1G 1]] Registre des relevés des actes de vente présentant la comparaison du revenu des propriétés.
+- 1810-1828 : [[1H 58]] Place de Cette : adjudications et ventes des effets provenant de l'artillerie, voitures envoyées aux armées de…
+- 1810-1872 : [[2K 92]] Police : nominations, démissions, replacements (An IX-An XI, 1815-1872) ; Service des sergents de ville : règlement…
+- 1810-1982 : [[1G 1-224]] Cadastre, matrice des propriétés bâties et non bâties, mutations de propriétés.
+- 1811-1816 : [[1B 33]] Diverses lettres du sous-préfet de l'Hérault.
+- 1811-1819 : [[1D 637]] 1811-1819.
+- 1811-1833 : [[4H 6]] Bulletins individuels
+- 1811-1839 : [[1K 160]] Correspondance relative aux élections générales dans le département de l’Hérault (1811, 1815-1831, 1833-1839).
+- 1811-1840 : [[5F 1]] Diverses lettres relatives à la statistique.
+- 1811-1841 : [[1E 4]] Lettres relatives aux actes de naissances.
+- 1811-1857 : [[3F 3]] Lettres relatives à l'agriculture (1811-1823, 1853-1857).
+- 1812-1813 : [[1G 248]] Liste des 100 plus forts contribuables de la commune et du département.
+- 1812-1816 : [[2E 305]] 1812-1816.
+- 1812-1816 : [[2E 504]] 1812-1816.
+- 1812-1817 : [[1G 246]] Etat des contributions foncières.
+- 1812-1818 : [[2D 3]] 13 janvier 1812-24 juin 1818.
+- 1812-1840 : [[6E 3]] Extraits des registres relatifs aux actes de mariages (1812-1815, 1840).
+- 1813-1815 : [[2D 69]] 21 avril 1813-2 septembre 1815.
+- 1813-1815 : [[4H 7]] Etats et contrôles relatifs aux officiers et gardes nationaux, registres de comptabilité, délibérations du conseil de…
+- 1813-1816 : [[4F 16]] 1813-1816.
+- 1814-1816 : [[2E 107]] 1814-1816.
+- 1814-1856 : [[1D 641]] Adresses du Conseil municipal aux rois, renseignements politiques.
+- 1814-1896 : [[3D 92]] Divers documents relatifs aux armoiries.
+- 1814-1973 : [[3D 91-96]] Concession du titre de bonnes villes, d'armoiries, cachets, fixation de cantons (1814-1973)
+- 1815 : [[1A 225]] 23 déc.(a).(id)
+- 1815 : [[1H 55]] Galeux, états des militaires décédés à l'hospice civil de Cette… An IV-1815
+- 1815 : [[3K 1]] Avis de l'arrivée de S.A.R
+- 1815 : [[4H 8]] Registres de contrôles nominatifs des officiers, sous-officiers et soldats composant les six compagnies de gardes…
+- 1815-1816 : [[1H 40]] Organisation de Légion départementale, état des militaires de la commune de Sette exemptés pour cause d'infirmité…
+- 1815-1817 : [[1D 15]] 20 février 1815-17 novembre 1817.
+- 1815-1817 : [[2D 70]] 2 septembre 1815-11 août 1817.
+- 1815-1818 : [[4F 21]] 1815-1818.
+- 1815-1841 : [[1E 5]] Lettres relatives aux actes de mariages.
+- 1815-1973 : [[3K 1-6]] Réceptions officielles de souverains, de membres du gouvernement, de hautes notabilités, de préfets…, visites et…
+- 1816 : [[3D 91]] Ordonnance du Roi qui met la ville de Cette au rang de bonnes villes du royaume, lui accorde des armoiries et décore M
+- 1816-1858 : [[1K 443]] Elections au Tribunal de Commerce : listes de notables commerçants et correspondance.
+- 1816-1955 : [[1K 443-453]] Elections au Tribunal consulaire (1816-1955).
+- 1816-1979 : [[1K 443-525]] Elections socioprofessionnelles (1816-1979).
+- 1817-1820 : [[2E 108]] 1817-1820.
+- 1817-1820 : [[2E 306]] 1817-1820.
+- 1817-1820 : [[2E 505]] 1817-1820.
+- 1817-1821 : [[2D 71]] 11 août 1817-7 mars 1821.
+- 1817-1824 : [[4F 17]] 1817-1824.
+- 1817-1826 : [[1G 236]] Patentes : états.
+- 1818-1826 : [[1D 16]] 12 janvier 1818-22 novembre 1826.
+- 1818-1827 : [[1B 31]] 1818-1827.
+- 1818-1830 : [[2D 4]] 11 juin 1818-13 novembre 1830.
+- 1818-1835 : [[2D 171]] 10 avril 1818-7 octobre 1835.
+- 1819 : [[4F 30]] Bordereaux d'inscription hypothécaire relative aux sorties de grains.
+- 1819-1822 : [[4F 22]] 1819-1822.
+- 1819-1847 : [[2H 2]] 1819, 1822, 1824, 1826, 1828, 1830-1833, 1835-1842, 1844-1847.
+- 1819-1888 : [[2H 3]] 1819-1888, 1870.
+- 1819-1928 : [[2H 2-11]] Engagements volontaires
+
+## 1820
+
+- 1820 : [[17Fi 54]] Plan des Carrières que l'on propose d'agrandir ou d'ouvrir au Port de Cette
+- 1820-1823 : [[1G 264]] Contributions directes : décharges.
+- 1820-1827 : [[1D 638]] 1820-1827.
+- 1820-1837 : [[1G 233]] Contributions directes : envois d'avis.
+- 1820-1837 : [[1G 263]] Contributions directes : réclamations des contribuables.
+- 1820-1850 : [[2E 2]] Table de naissances.
+- 1821-1823 : [[2D 72]] 7 mars 1821-8 juillet 1823.
+- 1821-1824 : [[2E 109]] 1821-1824.
+- 1821-1824 : [[2E 307]] 1821-1824.
+- 1821-1824 : [[2E 506]] 1821-1824.
+- 1821-1827 : [[1G 229]] 1821-1827.
+- 1822-1827 : [[1H 29]] Levée des classes, formation des tableaux…
+- 1823 : [[22J 2]] Un verre attribué à la Duchesse d'Angoulême lors de sa visite officielle à Sète le 4 mai 1823
+- 1823-1824 : [[1G 3]] Concession de terrain fait à la commune de Cette par celle de Frontignan
+- 1823-1826 : [[2D 73]] 8 juillet 1823-21 septembre 1826.
+- 1823-1828 : [[4F 23]] 1823-1828.
+- 1823-1830 : [[1K 405]] Lettres relatives aux élections communales.
+- 1823-1834 : [[2F 3]] Commerce et industrie : pièces diverses : lettre du ministère de l'Intérieur, Bureau du commerce au préfet au sujet de…
+- 1824 : [[1K 3]] Listes relatives au renouvellement des Conseils municipaux.
+- 1824 : [[23Fi 10]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 3ème…
+- 1824 : [[23Fi 11]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 4ème…
+- 1824 : [[23Fi 12]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 5ème…
+- 1824 : [[23Fi 13]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 6ème…
+- 1824 : [[23Fi 14]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 7ème…
+- 1824 : [[23Fi 15]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 1ère feuille
+- 1824 : [[23Fi 16]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 2ème feuille
+- 1824 : [[23Fi 17]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 3ème feuille
+- 1824 : [[23Fi 18]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles
+- 1824 : [[23Fi 19]] Plan cadastral Napoléonien: Atlas de la commune de Cette : plan parcellaire Section F
+- 1824 : [[23Fi 2]] Plan cadastral Napoléonien : Atlas de la commune de Cette tableau des feuillets qui compose l’atlas et des principaux…
+- 1824 : [[23Fi 3]] Tableau d’assemblage du plan cadastral parcellaire de la commune de Cette
+- 1824 : [[23Fi 4]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 1ère feuille
+- 1824 : [[23Fi 5]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 2ème feuille
+- 1824 : [[23Fi 6]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 3ème feuille
+- 1824 : [[23Fi 7]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 4ème feuille
+- 1824 : [[23Fi 8]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 1ère…
+- 1824 : [[23Fi 9]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 2ème…
+- 1824-1832 : [[1G 4]] Plan cadastral parcellaire de la commune de Cette
+- 1824-1837 : [[1K 8]] Tableau des électeurs et circulaires préfectorales ; liste des 5 sections de la commune ; tableau de rectification "aux…
+- 1824-1840 : [[3K 7]] Correspondance relative aux gratifications et indemnités accordées aux personnes qui ont accomplies de belles actions.
+- 1824-1965 : [[3K 7-24]] Distinctions honorifiques, Légion d’honneur, médailles, décorations, récompenses, belles actions… (1824-1965).
+- 1825 : [[1H 14]] Convois militaires, conscrits, approvisionnement du siège de la ville de Cette… An XII-1825
+- 1825 : [[1H 22]] Etats des conscrits et réquisitionnaires de la commune de Cette, recrutement des troupes de ligne, invalides…
+- 1825-1828 : [[3G 3]] 1825-1828.
+- 1825-1829 : [[2E 110]] 1825-1829.
+- 1825-1829 : [[2E 308]] 1825-1829.
+- 1825-1829 : [[2E 507]] 1825-1829.
+- 1826 : [[1G 2]] Procès-verbal de la commission relatif au relevé des baux à ferme des propriétés recensées.
+- 1826-1827 : [[3D 95]] Papiers relatifs à l'enregistrement au bureau des titres des Armoiries de la ville de Cette accordées par ordonnance du…
+- 1826-1830 : [[2D 74]] 25 septembre 1826-14 septembre 1830.
+- 1826-1831 : [[1F 36]] Recensements de la population (1826-1827, 1830-1831).
+- 1827 : [[3D 93]] Parchemin : lettre patente de Charles X
+- 1827-1832 : [[1D 17]] 6 février 1827-7 septembre 1832.
+- 1827-1869 : [[3H 1]] Génie : adjudications par affermage et par expertise de terrains et bâtiments militaires : fort Saint-Louis, magasins……
+- 1827-1954 : [[3H 1-5]] Génie, bâtiments et terrains militaires, champ de tir et de manœuvres, troupes en garnison, aviation.
+- 1828 : [[1H 66]] Place de Cette
+- 1828 : [[4F 31]] Dossier relatif au blé avarié arrivé de Marseille à l'adresse de M
+- 1828-1829 : [[1K 4]] Arrêtés préfectoraux et listes générales du grand collège et du jury…
+- 1828-1832 : [[1H 30]] Recrutement, levée des classes…
+- 1828-1834 : [[1D 639]] 1828-1834.
+- 1828-1839 : [[1G 230]] 1828-1839.
+- 1828-1844 : [[1H 16]] Logement des troupes en garnison…
+- 1828-1845 : [[1B 32]] 1828-1845.
+- 1828-1920 : [[3H 2]] Génie : procès-verbaux d'adjudications des travaux militaires à exécuter par le service du génie dans la place de Cette…
+- 1829-1831 : [[1K 5]] Arrêtés préfectoraux et listes générales du grand jury…
+- 1829-1831 : [[4F 24]] 1829-1831.
+- 1829-1832 : [[3G 4]] 1829-1832.
+- 1829-1913 : [[1G 32-42]] Matrice cadastrale des propriétés non bâties.
+- 1829-1970 : [[1G 32-56]] Matrice cadastrale des propriétés non bâties.
+
+## 1830
+
+- 1830-1832 : [[2D 75]] 19 septembre 1830-31 janvier 1832.
+- 1830-1832 : [[7H 1]] Demandes de prêts d'honneurs, de prêts professionnels…
+- 1830-1833 : [[2E 111]] 1830-1833.
+- 1830-1833 : [[2E 309]] 1830-1833.
+- 1830-1833 : [[2E 508]] 1830-1833.
+- 1830-1835 : [[2D 5]] 15 novembre 1830-15 juillet 1835.
+- 1830-1844 : [[1K 406]] Lettres relatives aux élections communales.
+- 1830-1848 : [[4H 9]] Règlement pour le service de la garde nationale de Cette établi en vertu de l'article 73 de la loi du 22 mars 1831,…
+- 1830-1900 : [[32J 14]] Délibérations municipales copies, copies de lettres, copies des actes de 1830-1900.
+- 1830-1948 : [[7H 1-8]] Assistance militaire, pensions et secours.
+- 1831-1839 : [[1K 6]] Arrêtés préfectoraux et listes générales du grand jury…
+- 1832-1834 : [[2D 76]] 1 février 1832-4 octobre 1834.
+- 1832-1834 : [[4F 25]] 1832-1834.
+- 1832-1835 : [[1D 18]] 13 octobre 1832-18 août 1835.
+- 1832-1841 : [[1G 8]] Livre des mutations de propriétés foncières dans les communes cadastrées
+- 1832-1841 : [[4H 10]] Conseil de discipline, armement de la garde nationale, corps de musique et de sapeurs porte
+- 1832-1853 : [[2K 94]] Personnel de l’octroi.
+- 1833-1834 : [[4H 11]] Lettres, citations, registre de réception des pièces, jugements et significations en conseil de discipline.
+- 1833-1835 : [[3G 5]] 1833-1835.
+- 1833-1837 : [[7H 2]] Demandes de prêts d'honneur, de prêts professionnels, de restitution de carte du combattant…
+- 1833-1842 : [[1H 31]] Recensement des classes, levée des classes…
+- 1833-1852 : [[2E 10]] Table de naissances.
+- 1833-1852 : [[2E 11]] Table de mariages.
+- 1833-1852 : [[2E 12]] Table de décès.
+- 1834-1836 : [[2D 77]] 5 octobre 1834-25 juin 1836.
+- 1834-1836 : [[2E 112]] 1834-1836.
+- 1834-1836 : [[2E 310]] 1834-1836.
+- 1834-1837 : [[2E 509]] 1834-1837.
+- 1834-1843 : [[1K 325]] Listes d'émargement 1834 par section : registre des réclamations sur la confection des listes d'électeurs communaux ;…
+- 1834-1858 : [[2F 7]] Tribunal de commerce : nominations.
+- 1835 : [[1F 35]] Recensements de la population (avec dates présumées ou sans date entre 1810 et 1835)
+- 1835-1837 : [[1D 19]] 29 août 1835-23 août 1837.
+- 1835-1838 : [[4F 26]] 1835-1838.
+- 1835-1839 : [[2D 6]] 19 juillet 1835-8 août 1839.
+- 1835-1844 : [[1D 640]] 1835-1844 et sans date.
+- 1835-1850 : [[2D 172]] 15 novembre 1835-31 juillet 1850.
+- 1835-1872 : [[2F 4]] Commerce et industrie : pièces diverses : contient droits de courtage, courtiers, renouvellement de la Chambre de…
+- 1836 : [[1F 37]] Recensement de la population (32 livrets).
+- 1836 : [[1F 38]] 1836.
+- 1836-1838 : [[2D 78]] 25 juin 1836-31 mars 1838.
+- 1836-1897 : [[2K 95]] Personnel de l’octroi, de l’abattoir.
+- 1836-1936 : [[1F 38-57]] Registres de recensements quinquennaux de la population.
+- 1836-1953 : [[6F 8]] Abattoir : réglementation.
+- 1837 : [[3G 14]] Registre des assujettis au poinçonnage pour les poids et mesures.
+- 1837-1839 : [[2E 113]] 1837-1839.
+- 1837-1839 : [[2E 311]] 1837-1839.
+- 1837-1841 : [[1D 20]] 5 septembre 1837-18 février 1841.
+- 1837-1960 : [[3G 14-17]] Poids et mesures.
+- 1838 : [[1H 54]] Subsistances, lits, état des denrées pour le logement militaire de Sette, fourniture de vin pour l'armée d'Afrique,…
+- 1838-1839 : [[2D 79]] 1er avril 1838-11 juin 1839.
+- 1838-1840 : [[2E 510]] 1838-1840.
+- 1838-1840 : [[3E 2]] Extraits des registres de publications de mariages.
+- 1838-1845 : [[4F 28]] Cours du marché de Cette.
+- 1839 : [[1A 226]] 20 mars, 24 juin (m-a)
+- 1839 : [[1D 518]] Propositions à communiquer au Conseil municipal.
+- 1839 : [[1H 26]] Tirage au sort, conseil de révision, recrutement… An VII-1839
+- 1839 : [[1H 27]] Tableaux des conscrits par classe de la commune de Cette… An VII-1839
+- 1839-1840 : [[2D 80]] 11 juin 1839-25 juin 1840.
+- 1839-1841 : [[1K 7]] Arrêtés préfectoraux et listes générales du grand jury…
+- 1839-1843 : [[2D 7]] 12 août 1839-21 septembre 1843.
+- 1839-1843 : [[4F 27]] 1839-1843.
+- 1839-1869 : [[2F 6]] Lettres et papiers divers relatifs aux courtiers.
+- 1839-1890 : [[2H 12]] 1839, 1861-1890.
+- 1839-1975 : [[2H 12-58]] Classes : conseil de révision, renseignements des services de police, correspondance, inscription des jeunes gens nés à…
+
+## 1840
+
+- 1840-1841 : [[2D 81]] 26 juin 1840-6 septembre 1841.
+- 1840-1841 : [[2E 114]] 1840-1841.
+- 1840-1841 : [[2E 312]] 1840-1841.
+- 1841 : [[1F 39]] 1841.
+- 1841-1842 : [[2D 82]] 6 septembre 1841-15 décembre 1842.
+- 1841-1843 : [[1D 21]] 19 février 1841-26 septembre 1843.
+- 1841-1843 : [[1K 9]] Listes par section des électeurs censitaires de la commune et tableau de rectification.
+- 1841-1843 : [[2E 511]] 1841-1843.
+- 1841-1928 : [[2K 198]] Poids public : commission d’enquête (1896-1898) ; abattoir (1879-1881, 1889) ; correspondance diverse : octroi, poids…
+- 1842 : [[17Fi 55]] Plan du Port de Cette après l'interruption des travaux des jetées
+- 1842 : [[17Fi 56]] Plan d'une partie de la Ville de Cette, sur lequel on a indiqué la nouvelle rue qu'on propose d'ouvrir par les lettres…
+- 1842 : [[1H 67]] Inscription maritime, levée de marins, déserteurs, logement gendarmerie de marine… An IX-1842
+- 1842-1844 : [[2D 83]] 16 décembre 1842-27 janvier 1844.
+- 1842-1844 : [[2E 115]] 1842-1844.
+- 1842-1844 : [[2E 313]] 1842-1844.
+- 1843-1845 : [[1D 22]] 26 septembre 1843-22 août 1845.
+- 1843-1847 : [[2D 8]] 7 octobre 1843-22 octobre 1847.
+- 1844 : [[1H 23]] Ecole révolutionnaire de navigation et de canonnage à Cette
+- 1844-1845 : [[2D 84]] 27 janvier 1844-21 mars 1845.
+- 1844-1845 : [[2E 512]] 1844-1845.
+- 1845 : [[32J 40]] F
+- 1845-1846 : [[2D 85]] 21 mars 1845-27 novembre 1846.
+- 1845-1846 : [[2E 116]] 1845-1846.
+- 1845-1846 : [[2E 314]] 1845-1846.
+- 1845-1847 : [[1D 23]] 22 octobre 1845-4 juin 1847.
+- 1846 : [[17Fi 57]] Plan général du quartier de l'Esplanade sur lequel se trouve le Théâtre projeté
+- 1846 : [[1F 40]] 1846.
+- 1846-1847 : [[2E 513]] 1846-1847.
+- 1846-1848 : [[2D 86]] 27 novembre 1846-16 mars 1848.
+- 1846-1869 : [[3H 3]] Champ de tir et de manœuvres : terrain Vivarez à Frontignan (1846, 1856-1857), terrain du Lazaret (1868-1869),…
+- 1847 : [[17Fi 58]] Plan du projet de brassillage du Port de Cette
+- 1847-1848 : [[2E 117]] 1847-1848.
+- 1847-1848 : [[2E 315]] 1847-1848.
+- 1847-1849 : [[1D 24]] 4 juin 1847-16 octobre 1849.
+- 1847-1851 : [[2D 9]] 29 octobre 1847-28 janvier 1851.
+- 1848 : [[17Fi 59]] Plan du Port de Cette après l'interruption des travaux des jetées
+- 1848-1849 : [[2E 514]] 1848-1849.
+- 1848-1850 : [[2D 87]] 16 mars 1848-16 avril 1850.
+- 1848-1851 : [[2F 8]] Comptoir d'Escompte national.
+- 1848-1884 : [[1K 326]] Elections des conseillers municipaux le 30 juillet 1848 : 6 procès-verbaux des opérations de vote, affiches…
+- 1849 : [[2E 118]] 1849.
+- 1849-1850 : [[2E 316]] 1849-1850.
+- 1849-1853 : [[1D 25]] 15 octobre 1849-4 février 1853.
+
+## 1850
+
+- 1850 : [[2E 119]] 1850.
+- 1850-1851 : [[2D 88]] 17 avril 1850-22 décembre 1851.
+- 1850-1851 : [[2E 515]] 1850-1851.
+- 1850-1852 : [[2D 173]] 30 novembre 1850-8 décembre 1852.
+- 1851 : [[1F 41]] 1851 (Tomes 1 et 2).
+- 1851 : [[2E 120]] 1851.
+- 1851-1852 : [[2E 317]] 1851-1852.
+- 1851-1853 : [[2D 89]] 23 décembre 1851-25 janvier 1853.
+- 1851-1854 : [[2D 10]] 28 janvier 1851-17 avril 1854.
+- 1851-1890 : [[2E 3]] Table de naissances.
+- 1851-1890 : [[2E 6]] Table de décès.
+- 1852-1853 : [[2E 121]] 1852-1853.
+- 1852-1853 : [[2E 516]] 1852-1853.
+- 1852-1856 : [[2D 174]] 10 décembre 1852-3 janvier 1856.
+- 1853-1854 : [[2D 90]] 25 janvier 1853-29 juin 1854.
+- 1853-1854 : [[2E 318]] 1853-1854.
+- 1853-1856 : [[1D 26]] 4 février 1853-22 juillet 1856.
+- 1853-1859 : [[4F 90]] Boulangerie.
+- 1853-1862 : [[2E 13]] Table de naissances, mariages et décès.
+- 1853-1906 : [[1F 5]] Mouvement de la population.
+- 1854-1855 : [[2E 122]] 1854-1855.
+- 1854-1855 : [[2E 517]] 1854-1855.
+- 1854-1856 : [[2D 91]] 1er juillet 1854-20 juin 1856.
+- 1854-1857 : [[2K 142]] Etat des employés de la Mairie avec le taux de leur traitement : police, gardes, pesage, écoles, octrois… (1857) ;…
+- 1854-1858 : [[2D 11]] 16 avril 1854-24 juin 1858.
+- 1854-1975 : [[2K 142-151]] Etats des effectifs hiérarchiques et indiciaires, traitements (1854-1975).
+- 1855 : [[17Fi 60]] Plan de la Carrière du Souras
+- 1855-1856 : [[2E 319]] 1855-1856.
+- 1855-1881 : [[6F 2]] Taxe sur le pain.
+- 1855-1894 : [[1K 491]] Elections au Conseil des Prud’hommes : correspondance, affiches, procès-verbaux des opérations électorales…
+- 1855-1964 : [[6F 2-7]] Vie chère
+- 1855-1979 : [[1K 491-498]] Elections au Conseil des Prud’hommes (1855-1979).
+- 1856 : [[1F 42]] 1856.
+- 1856 : [[2E 123]] 1856.
+- 1856-1857 : [[2E 518]] 1856-1857.
+- 1856-1858 : [[2D 175]] 18 janvier 1856-10 novembre 1858.
+- 1856-1858 : [[2D 92]] 21 juin 1856-10 avril 1858.
+- 1856-1859 : [[1D 27]] 22 juillet 1856-6 septembre 1859.
+- 1856-1901 : [[31J 1]] 7 Partitions musicales diverses harmonie de Cette
+- 1857 : [[17Fi 62]] Plan des Ville et Port de Cette avec entrepôt et rue projetée
+- 1857 : [[17Fi 63]] Plan des Ville et Port de Cette
+- 1857 : [[17Fi 64]] Plan des Ville et Port de Cette
+- 1857 : [[17Fi 65]] 17FI65-1 Plan des Ville et Port de Cette (avec la Gare)
+- 1857 : [[17Fi 66]] Plan des Ville et Port de Cette – Architecte MALLIÉ de la Ville de Cette
+- 1857 : [[17Fi 67]] 17FI67-1 Plan des Ville et Port de Cette
+- 1857 : [[23Fi 20]] Plan cadastral Ville de Cette avec annotation
+- 1857 : [[2E 124]] 1857.
+- 1857-1858 : [[2E 320]] 1857-1858.
+- 1858 : [[18Fi 9]] Projet d'agrandissement du cimetière catholique de l'Hospice
+- 1858 : [[19Fi 1]] Etablissement des Bains de Mer à Cette (Tarif)
+- 1858 : [[2E 125]] 1858.
+- 1858-1859 : [[2E 519]] 1858-1859.
+- 1858-1860 : [[2D 12]] 23 juin 1858-25 août 1860.
+- 1858-1860 : [[2D 176]] 16 novembre 1858-26 juillet 1860.
+- 1858-1860 : [[2D 93]] 10 avril 1858-1er août 1860.
+- 1858-1957 : [[7H 9]] Attribution de la médaille de Sainte Hélène : brevets, liste des militaires décorés (1858) ; concert patriotique donné…
+- 1858-1970 : [[7H 9-17]] Distinctions honorifiques, associations d’anciens combattants, journées nationales de bienfaisance, hommage, cérémonies…
+- 1859 : [[2E 126]] 1859.
+- 1859 : [[2E 321]] 1859.
+- 1859-1863 : [[1D 28]] 6 septembre 1859-7 mars 1863.
+
+## 1860
+
+- 1860 : [[2E 127]] 1860.
+- 1860 : [[2E 322]] 1860.
+- 1860 : [[2E 520]] 1860.
+- 1860-1862 : [[2D 13]] 22 août 1860-30 décembre 1862.
+- 1860-1862 : [[2D 177]] 3 août 1860-27 janvier 1862.
+- 1860-1862 : [[2D 94]] 2 août 1860-20 juin 1862.
+- 1861 : [[1F 43]] 1861.
+- 1861 : [[2E 128]] 1861.
+- 1861 : [[2E 323]] 1861.
+- 1861 : [[2E 521]] 1861.
+- 1862 : [[17Fi 9]] 17FI9-1 Carte routière et vicinale du département de l'Hérault – Arrondissement de Montpellier Feuille n° 7 et n° 1 -…
+- 1862 : [[2E 129]] 1862.
+- 1862 : [[2E 324]] 1862.
+- 1862 : [[2E 522]] 1862.
+- 1862-1863 : [[2D 178]] 3 février 1862-30 septembre 1863.
+- 1862-1864 : [[2D 95]] 21 juin 1862-9 mars 1864.
+- 1862-1961 : [[5J 1]] 5J1-1 à 5J1-3 1-Une feuille dactylographiée (recto verso) de 27 x 21 cm, faisant état d’un récapitulatif de notes…
+- 1863 : [[18Fi 12]] Plan Boulevard de l'Hospice – Projet d'un quai supérieur, d'une promenade de dégagement et d'une rue au devant de…
+- 1863 : [[18Fi 13]] Plan Boulevard de l'Hospice – Elévation de la façade principale de l'Hôpital avec projet de mur de soutènement avec…
+- 1863 : [[2E 130]] 1863.
+- 1863 : [[2E 325]] 1863.
+- 1863 : [[2E 523]] 1863.
+- 1863-1865 : [[2D 179]] 11 octobre 1863-9 juin 1865.
+- 1863-1866 : [[1D 29]] 7 mars 1863-6 juillet 1866.
+- 1863-1868 : [[2D 14]] 1er janvier 1863-7 avril 1868.
+- 1863-1872 : [[2E 14]] Table de naissances.
+- 1863-1872 : [[2E 15]] Table de mariages.
+- 1863-1872 : [[2E 16]] Table de décès.
+- 1864 : [[18Fi 14]] Boulevard de l’Hospice
+- 1864 : [[19Fi 2]] Compagnie du Chemin de Fer du Midi et du Canal latéral à la Garonne
+- 1864 : [[2E 131]] 1864.
+- 1864 : [[2E 326]] 1864.
+- 1864 : [[2E 524]] 1864.
+- 1864-1865 : [[2D 96]] 9 mars 1864-25 octobre 1865.
+- 1864-1946 : [[10J 1]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
+- 1864-1946 : [[10J 2]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
+- 1864-1946 : [[10J 3]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
+- 1864-1946 : [[10J 4]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
+- 1864-1946 : [[10J 5]] 1 cahier manuscrit recensant la population de certains quartiers (29 rues de Sète)
+- 1865 : [[18Fi 15]] Projet de construction de cabanes en bois pour bureaux d'Octroi
+- 1865 : [[2E 132]] 1865.
+- 1865 : [[2E 327]] 1865.
+- 1865 : [[2E 525]] 1865.
+- 1865-1867 : [[2D 180]] 14 juin 1865-9 novembre 1867.
+- 1865-1867 : [[2D 97]] 25 octobre 1865-9 mai 1867.
+- 1865-1870 : [[4H 12]] Garde nationale mobile, mobilisée, sédentaire.
+- 1866 : [[1F 44]] 1866.
+- 1866 : [[2E 328]] 1866.
+- 1866 : [[2E 526]] 1866.
+- 1866-1870 : [[1D 30]] 6 juillet 1866-28 mars 1870.
+- 1867 : [[2E 134]] 1867.
+- 1867 : [[2E 329]] 1867.
+- 1867 : [[2E 527]] 1867.
+- 1867-1869 : [[2D 181]] 13 novembre 1867-29 novembre 1869.
+- 1867-1869 : [[2D 98]] 10 mai 1867-6 janvier 1869.
+- 1867-1888 : [[1K 492]] Listes des électeurs : ouvriers, maçons, plâtriers, menuisiers, tonneliers cercleurs, constructeurs de navires,…
+- 1868 : [[2E 135]] 1868.
+- 1868 : [[2E 330]] 1868.
+- 1868 : [[2E 528]] 1868.
+- 1868-1875 : [[2D 15]] 6 avril 1868-1er février 1875.
+- 1868-1915 : [[2H 13]] Répertoires des classes 1868-1895, 1895-1911, 1906-1915.
+- 1869 : [[2E 136]] 1869.
+- 1869 : [[2E 331]] 1869.
+- 1869 : [[2E 529]] 1869.
+- 1869-1870 : [[2D 99]] 6 janvier 1869-9 décembre 1870.
+- 1869-1872 : [[2D 182]] 30 novembre 1869-28 juin 1872.
+- 1869-1882 : [[1K 71]] Répertoire : incapacités électorales.
+- 1869-1889 : [[1K 161]] Election de 8 représentants du peuple à l'Assemblée nationale : correspondance et matériel électoral, procès-verbaux…
+
+## 1870
+
+- 1870 : [[2E 137]] 1870.
+- 1870 : [[2E 332]] 1870.
+- 1870 : [[2E 530]] 1870.
+- 1870-1871 : [[1K 10]] Listes électorales.
+- 1870-1872 : [[2D 100]] 9 décembre 1870-30 décembre 1872.
+- 1870-1873 : [[1D 31]] 28 mars 1870-19 février 1873.
+- 1870-1879 : [[2F 10]] 1870-1879.
+- 1870-1879 : [[2H 4]] 1870-1879.
+- 1870-1880 : [[17Fi 74]] Plan général du Terre plein de la Bordigue
+- 1870-1884 : [[1K 11]] Listes électorales (1870-1871) ; listes électorales pour les élections municipales (1884).
+- 1870-1884 : [[1K 289]] Elections au Conseil d'arrondissement du 12 juin 1870 : correspondance administrative, matériel électoral, un…
+- 1870-1887 : [[3H 6]] Plans, convention arrêtée entre le département de la Guerre et la ville de Cette, rapport de l'architecte L
+- 1870-1889 : [[3H 7]] Plans, ameublement, expropriations : dossiers Altazin, veuve Arnal, Courtois-Dussol-Chavasse et consorts, veuve…
+- 1870-1899 : [[3H 6-13]] Construction de la caserne et de ses dépendances
+- 1870-1911 : [[2F 10-14]] Commerce et industrie : dossiers annuels.
+- 1870-1922 : [[1K 407]] Nominations, démissions, dissolutions, procès-verbaux, matériel électoral…
+- 1870-1925 : [[1K 289-292]] Elections au Conseil d'arrondissement (1870-1925).
+- 1870-1945 : [[1K 93]] Plébiscite du 8 mai 1870 : affiches préfectorales, tableau rectificatif de la liste des électeurs de la commune et les…
+- 1870-1969 : [[1Fi 116]] Construction du Pont de la Gare de CETTE – [1908]
+- 1871 : [[2E 138]] 1871.
+- 1871 : [[2E 333]] 1871.
+- 1871 : [[2E 531]] 1871.
+- 1871-1877 : [[4E 1]] Registre de copies de lettres de l'état civil.
+- 1871-1878 : [[3G 10]] Correspondance
+- 1871-1895 : [[2K 96]] Police : nominations (1871-1873), dossier Lacroix Joseph (1892), affaire C*** L*** (1895).
+- 1871-1897 : [[1K 243]] Elections au Conseil général du 8 octobre 1871 : un procès-verbal de recensement pour le canton de Cette et un…
+- 1871-1982 : [[1K 243-258]] Elections au Conseil général (1871-1982).
+- 1872 : [[18Fi 17]] Reconstruction du Temple de l'Eglise Réformée de Cette – Coupe transversale représentant l'intérieur du Temple par…
+- 1872 : [[1F 45]] 1872.
+- 1872 : [[1G 239]] Avertissement pour l'acquit de contribution personnelle mobilière et des patentes.
+- 1872 : [[1G 265]] Demande de dégrèvement de la charge d'imposition.
+- 1872 : [[2E 139]] 1872.
+- 1872 : [[2E 334]] 1872.
+- 1872 : [[2E 532]] 1872.
+- 1872-1874 : [[2D 183]] 28 juin 1872-15 août 1874.
+- 1872-1880 : [[1K 447]] Elections au Tribunal de Commerce.
+- 1872-1901 : [[1K 444]] Listes des notables commerçants (1872-1873) et listes électorales du ressort du Tribunal consulaire de Cette (1901).
+- 1873 : [[1D 519]] Rapport de la commission nommée pour faire le relevé des délibérations du Conseil qui n’ont pas été mises en exécution.
+- 1873 : [[2E 140]] 1873.
+- 1873 : [[2E 335]] 1873.
+- 1873 : [[2E 533]] 1873.
+- 1873-1874 : [[1D 32]] 13 mars 1873-9 novembre 1874.
+- 1873-1874 : [[2D 101]] 1er janvier 1873-6 juin 1874.
+- 1873-1882 : [[2E 17]] Table de naissances, mariages et décès.
+- 1874 : [[17Fi 68]] Plan du projet d'alignement pour le terre plein de La Bordigue et 1er lotissement
+- 1874 : [[2D 102]] 6 juin 1874-18 décembre 1874.
+- 1874 : [[2E 141]] 1874.
+- 1874 : [[2E 336]] 1874.
+- 1874 : [[2E 534]] 1874.
+- 1874-1876 : [[1D 33]] 11 novembre 1874-8 novembre 1876.
+- 1874-1876 : [[2D 103]] 18 décembre 1874-18 mars 1876.
+- 1874-1876 : [[2D 184]] 3 septembre 1874-7 juin 1876.
+- 1874-1889 : [[1K 12]] Registre d’inscription sur les listes électorales (10 août 1874 - 4 février 1889).
+- 1874-1922 : [[3G 6]] Règlements de l'entrepôt réel des Douanes (1874, 1922) ; entrepôt réel des Douanes : délibérations municipales diverses…
+- 1874-1946 : [[3G 6-8]] Douanes.
+- 1875 : [[17Fi 1]] Carte Commerciale et Douanière de France 47,5 X 64,5
+- 1875 : [[2E 142]] 1875.
+- 1875 : [[2E 337]] 1875.
+- 1875 : [[2E 535]] 1875.
+- 1875-1877 : [[2D 16]] 5 février 1875-22 décembre 1877.
+- 1875-1889 : [[2K 97]] Personnel communal : nominations, révocations, mouvements administratifs…
+- 1875-1896 : [[1D 642]] 1875-1896.
+- 1875-1923 : [[1K 464]] Listes d’inscriptions et listes d’émargement des électeurs de la Chambre de Commerce.
+- 1875-1931 : [[1K 72]] Révision des listes électorales : correspondance (1875-1889) ; Révision des listes électorales, 1er tableau de…
+- 1875-1953 : [[1K 464-467]] Elections à la Chambre de Commerce (1875-1953).
+- 1875-1953 : [[1K 465]] Elections consulaires : listes d’émargement et listes des électeurs, procès-verbaux, correspondance…
+- 1875-1960 : [[3G 15]] Documents divers concernant les vérifications (avis de passage des vérificateurs, états de vérification,…
+- 1875-1970 : [[1D 642-645]] Vœux adressés par le Conseil municipal et vœux émis par le Conseil municipal.
+- 1876 : [[17Fi 69]] Plan des terrains de la Montagne porté au folio de la Commune sur la matrice cadastrale
+- 1876 : [[1F 46]] 1876 (Tomes 1 et 2).
+- 1876 : [[2D 104]] 20 août 1876-28 novembre 1876.
+- 1876 : [[2E 143]] 1876.
+- 1876 : [[2E 338]] 1876.
+- 1876 : [[2E 536]] 1876.
+- 1876 : [[2F 9]] Hauts fourneaux : projet à établir dans les Eaux Blanches (abandonné) : procès-verbal de la conférence, statuts de la…
+- 1876-1877 : [[2D 105]] 28 novembre 1876-21 juillet 1877.
+- 1876-1878 : [[1D 34]] 10 novembre 1876-12 février 1878.
+- 1876-1878 : [[2D 185]] 7 juin 1876-20 mars 1878.
+- 1876-1897 : [[5H 2]] Pompes à incendie, habillement… (1876-1888, 1894-1897).
+- 1876-1900 : [[32J 29]] Bulletins de la Société Languedocienne de Géographie contenant de longs articles sur Cette 1(888-1892)
+- 1876-1909 : [[7F 43]] Bureau de placement : dossiers divers (1876-1899, 1903-1909).
+- 1876-1963 : [[7F 28-46]] Syndicats, Bourse du travail, Bureau de placement, Prud'hommes, Conseil Supérieur du Travail, Congrès.
+- 1876-2002 : [[33J 72]] Journal les Joutes Cettoises 1888 : 1 exemplaire entier plus 1 manques 2 pages août 1888
+- 1877 : [[2E 144]] 1877.
+- 1877 : [[2E 339]] 1877.
+- 1877 : [[2E 537]] Registres des actes de décès
+- 1877-1878 : [[2D 106]] 28 juillet 1877-18 mai 1878.
+- 1877-1880 : [[2D 17]] 22 décembre 1877-14 octobre 1880.
+- 1877-1899 : [[2K 180]] Feuilles signalétiques et états de service des employés communaux : agents de police (1877-1878, 1881-1899).
+- 1877-1899 : [[3H 8]] Pièces de l'enquête pour l'extension du casernement, plans, projet de construction
+- 1877-1911 : [[1D 105]] Extraits des délibérations municipales : délibérations diverses approuvées.
+- 1877-1924 : [[3H 14]] Déclarations de chevaux, juments, mulets et mules, classement des chevaux, juments et mulets susceptibles d'être requis…
+- 1877-1939 : [[2K 199]] Personnel communal : délibérations diverses approuvées (1877-1882) ; usine quai des Moulins : affaire Blanc (1893-1899)…
+- 1877-1940 : [[3H 14-17]] Transports militaires et communication
+- 1877-1982 : [[2K 180-186]] Carrière : fiches de présence, fiches de carrière, feuilles signalétiques et états de service du personnel communal…
+- 1878 : [[2E 145]] 1878.
+- 1878 : [[2E 340]] 1878.
+- 1878 : [[2E 538]] 1878.
+- 1878 : [[2F 18]] Exposition universelle (délégation ouvrière).
+- 1878-1879 : [[1D 35]] 12 février 1878-4 février 1879.
+- 1878-1879 : [[2D 107]] 18 mai 1878-23 février 1879.
+- 1878-1879 : [[2D 186]] 20 mars 1878-17 mai 1879.
+- 1878-1890 : [[3H 9]] Champ de tir et de manœuvres : champ de manœuvres des Métairies (1878, 1888-1890), expropriations : dossiers Basty,…
+- 1879 : [[1D 36]] 4 février 1879-11 novembre 1879.
+- 1879 : [[2D 108]] 4 mars 1879-1er décembre 1879.
+- 1879 : [[2E 146]] 1879.
+- 1879 : [[2E 341]] 1879.
+- 1879 : [[2E 539]] 1879.
+- 1879-1880 : [[2D 109]] 1er décembre 1879-19 août 1880.
+- 1879-1880 : [[2D 187]] 20 mai 1879-11 août 1880.
+- 1879-1881 : [[1D 37]] 11 novembre 1879-11 février 1881.
+- 1879-1884 : [[3H 10]] Pavillon du génie : avant-métré et devis estimatif, plans, adjudication, prix et sous-détail, acquisitions d'un terrain…
+- 1879-1887 : [[3H 11]] Arsenal d'artillerie : adjudication des travaux, achèvement des travaux : 1er lot : menuiserie, 5ème lot : serrurerie,…
+- 1879-1896 : [[2K 53]] Concours pour le recrutement d’un jardinier (1896), d’un mesureur-jaugeur adjoint (1879), vacance à l’emploi…
+- 1879-1897 : [[2F 15]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1879, 1884, 1892-1897).
+- 1879-1932 : [[3G 12]] Services postaux entre la France et l'Algérie (1879) ; P.T.T
+
+## 1880
+
+- 1880 : [[17Fi 70]] Vente des terrains communaux du Terre plein de La Bordigue – 2ème lotissement
+- 1880 : [[17Fi 71]] Vente des terrains communaux du Terre plein de La Bordigue – 2ème lotissement
+- 1880 : [[17Fi 72]] 17FI72-1 Vente des terrains communaux du Terre plein de La Bordigue – 3ème lotissement
+- 1880 : [[17Fi 73]] Vente des terrains communaux du Terre plein de La Bordigue – 4ème lotissement
+- 1880 : [[17Fi 8]] Carte routière du département de l'Hérault
+- 1880 : [[18Fi 217]] Plan maison BARTISSOL
+- 1880 : [[2E 147]] 1880.
+- 1880 : [[2E 342]] 1880.
+- 1880 : [[2E 540]] 1880.
+- 1880-1881 : [[2D 110]] 20 août 1880-26 mai 1881.
+- 1880-1882 : [[2D 188]] 11 août 1880-18 octobre 1882.
+- 1880-1883 : [[2F 11]] 1880-1883.
+- 1880-1885 : [[2D 18]] 16 août 1880-5 janvier 1885.
+- 1880-1887 : [[3H 12]] Bâtiment des lits militaires : plans, avant-métré et détail estimatif, convention entre la Ville et la Guerre,…
+- 1880-1888 : [[2H 5]] 1880-1883, 1885-1888.
+- 1880-1906 : [[7F 30]] 1880-1906.
+- 1880-1929 : [[7F 30-35]] Syndicats de diverses corporations.
+- 1881 : [[1F 47]] 1881 (Tomes 1 et 2).
+- 1881 : [[2E 148]] 1881.
+- 1881 : [[2E 343]] 1881.
+- 1881 : [[2E 541]] 1881.
+- 1881 : [[3D 1]] Inscription des mots : Liberté-Egalité-Fraternité sur les établissements publics.
+- 1881-1882 : [[1D 38]] 11 février 1881-28 février 1882.
+- 1881-1882 : [[2D 111]] 26 mai 1881-13 février 1882.
+- 1881-1885 : [[1D 158]] 7 février-23 décembre 1881, 26 janvier-19 décembre 1884, 13 janvier-29 décembre 1885.
+- 1881-1887 : [[2K 14]] Demandes d'emploi : bureaux de la mairie, police, octroi...
+- 1881-1901 : [[1D 158-173]] Procès-verbaux en minutes des affaires soumises au Conseil municipal.
+- 1881-1901 : [[2D 51]] Arrêtés divers (affiches) : fermeture des portes d'immeubles, interdiction de processions, échenillage, carnaval…
+- 1881-1903 : [[7F 76]] Grèves et conflits : ouvriers menuisiers, charpentiers, boulangers (1881), ouvriers du port (1898), boulangers,…
+- 1881-1959 : [[2K 235]] Habillement des agents de la sûreté (1881) ; achat de vêtements de travail, 1881-1959 correspondance et échantillonnage…
+- 1881-1977 : [[7F 67-81]] Chômage, conflits, grèves
+- 1881-1983 : [[2K 14-41]] Demandes d'emploi (1881-1983).
+- 1882 : [[18Fi 19]] Projet de reconstruction du Collège Communal – Elévation sur la cour d'honneur et sur les préaux – Architecte ROSIÈS
+- 1882 : [[1D 39]] 28 février 1882-21 Décembre 1882.
+- 1882 : [[2D 112]] 14 février 1882-15 novembre 1882.
+- 1882 : [[2E 149]] 1882.
+- 1882 : [[2E 344]] 1882.
+- 1882 : [[2E 542]] 1882.
+- 1882-1883 : [[1D 40]] 21 Décembre 1882-28 décembre 1883.
+- 1882-1883 : [[2D 113]] 15 novembre 1882-25 août 1883.
+- 1882-1884 : [[2D 189]] 18 octobre 1882-18 novembre 1884.
+- 1882-1889 : [[8E 5]] 1882-1889.
+- 1882-1895 : [[1G 10-14]] 1G 10* Références n°1 à 1320
+- 1882-1898 : [[1K 448]] Elections au Tribunal de Commerce.
+- 1882-1898 : [[2K 98]] Personnel de l'octroi.
+- 1882-1947 : [[3K 2]] Visite à Sète de l’escadre de Réserve de la Méditerranée à l’occasion des fêtes de gymnastique (1898) ; visite de…
+- 1882-1962 : [[8E 5-8]] Registres de naturalisations.
+- 1882-1970 : [[1G 10-31]] Matrice cadastrale des propriétés bâties : registres.
+- 1883 : [[18Fi 26]] Plan Rues Auriol – Projet d'aménagement d'une esplanade – Perron d'angle – Elévation développée – Architecte Rosiès
+- 1883 : [[18Fi 27]] Plan Rues Auriol – Projet d'aménagement d'une esplanade – Perron sur la rue n° 12 – Architecte Rosiès
+- 1883 : [[18Fi 68]] Plan projet de Halle sur l'emplacement des anciennes casernes
+- 1883 : [[18Fi 69]] Plan projet de Halle sur l'emplacement des anciennes casernes
+- 1883 : [[18Fi 70]] 18FI70-1 Plan projet de Halles sur l'emplacement des anciennes casernes – Elévation principale
+- 1883 : [[2E 150]] 1883.
+- 1883 : [[2E 345]] 1883.
+- 1883 : [[2E 543]] 1883.
+- 1883 : [[32J 54]] 1 plan général des lieux : projet de halles sur l’emplacement des anciennes casernes Rosiès 7 août 1883.
+- 1883 : [[3H 13]] Comptes détaillés approuvés par le Conseil municipal relatifs à la caserne, à l'arsenal d'artillerie, au pavillon du…
+- 1883-1884 : [[2D 114]] 25 août 1883-6 juillet 1884.
+- 1883-1885 : [[1D 41]] 28 décembre 1883-13 février 1885.
+- 1883-1892 : [[2E 18]] Table de naissances, mariages et décès.
+- 1883-1903 : [[5J 7]] Plans et dessin au crayon noir de M
+- 1883-1994 : [[32J 42]] L’Avenir MARITIME 15 janvier 1883 journaux (2) très abîmés
+- 1884 : [[2E 151]] 1884.
+- 1884 : [[2E 346]] 1884.
+- 1884 : [[2E 544]] 1884.
+- 1884-1885 : [[2D 115]] 6 juillet 1884-30 avril 1885.
+- 1884-1886 : [[2D 190]] 20 novembre 1884-9 décembre 1886.
+- 1884-1913 : [[2K 181]] Feuilles signalétiques : appariteurs, état civil, personnel civil et militaire, secrétariat et finances, service des…
+- 1884-1917 : [[2K 99]] Personnel de l'octroi ; entrepôt réel des douanes : affaire Maurel Simon, comptable…
+- 1884-1963 : [[2K 1]] Textes législatifs, extraits du Journal Officiel, Recueil des Actes administratifs et plaquettes sur les conditions de…
+- 1884-1966 : [[17J 1]] Acte de vente notarié « Coulon-Guglielmi » pour la vente une pièce de terre au quartier de la Craque, le 31 mars 1884 ;…
+- 1884-1975 : [[2K 1-3]] Règlements (1884-1975).
+- 1885 : [[18Fi 71]] Plan projet de la Halle Centrale sur l'emplacement adopté par la délibération du Conseil Municipal en date du 9 avril…
+- 1885 : [[18Fi 72]] Plan projet de Halle n° 2 – Elévation principale
+- 1885 : [[18Fi 73]] Plan projet de Halle
+- 1885 : [[18Fi 74]] Plan projet de Halle
+- 1885 : [[18Fi 75]] Plan projet de Halle
+- 1885 : [[2E 152]] 1885.
+- 1885 : [[2E 347]] 1885.
+- 1885 : [[2E 545]] 1885.
+- 1885 : [[32J 15]] Pages d’histoire locale : 1926-1976 - tome 1 photocopies Journal de Cette vers 1896 page 1 à 71 et notes
+- 1885-1886 : [[1D 42]] 13 février 1885-13 mai 1886.
+- 1885-1886 : [[2D 116]] 1er mai 1885-20 mai 1886.
+- 1885-1889 : [[2D 19]] 5 janvier 1885-8 juin 1889.
+- 1885-1891 : [[2F 12]] 1885-1891.
+- 1885-1899 : [[3K 8]] Belles actions, récompenses honorifiques.
+- 1886 : [[18Fi 20]] Plan construction d'un parloir au Collège Communal
+- 1886 : [[18Fi 28]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ plan des 1ère et 2ème volées
+- 1886 : [[18Fi 29]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ élévation développée
+- 1886 : [[18Fi 30]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ plan à niveau de l'Esplanade
+- 1886 : [[1F 48]] 1886 (Tomes 1 et 2).
+- 1886 : [[2E 153]] 1886.
+- 1886 : [[2E 348]] 1886
+- 1886 : [[2E 546]] 1886.
+- 1886-1887 : [[1D 43]] 13 mai 1886-10 juin 1887.
+- 1886-1887 : [[2D 117]] 26 mai 1886-16 juin 1887.
+- 1886-1890 : [[1D 159]] 1886-1890.
+- 1886-1890 : [[2D 191]] 14 décembre 1886-14 mai 1890.
+- 1886-1910 : [[1K 466]] Renouvellement partiel de la Chambre de Commerce, procès-verbaux des opérations électorales, feuilles de dépouillement…
+- 1886-1951 : [[3H 4]] Logement militaire chez l'habitant (1886-1888) ; casernement des troupes coloniales : bataillon de zouaves (1895-1896,…
+- 1887 : [[18Fi 216]] Plan construction d'une Halle n° 1 – Croquis de la disposition des toitures pour commande des bois du plancheyage
+- 1887 : [[18Fi 76]] 18FI76-1 Plan projet de Halle
+- 1887 : [[18Fi 77]] Plan construction d'une Halle n° 1 – Boiseries principales des séparations des étaux
+- 1887 : [[18Fi 78]] Plan construction d'une Halle n° 1 – Boiseries principales des séparations des étaux
+- 1887 : [[18Fi 79]] Plan construction d'une Halle à Cette n° 9 – Détail de la grille des portiques principaux d'entrée
+- 1887 : [[18Fi 80]] Plan construction d'une Halle à Cette n° 9 – Détail de la grille des portiques principaux d'entrée
+- 1887 : [[18Fi 82]] Plan construction d'une Halle à Cette n° 10 – Détail de la grille des portes secondaires
+- 1887 : [[18Fi 83]] Plan construction d'une Halle Centrale à Cette n° 3 – Remplissage en brique pour soubassement et angles
+- 1887 : [[18Fi 84]] Plan construction d'une Halle à Cette n° 6
+- 1887 : [[18Fi 85]] Plan construction d'une Halle à Cette n° 6
+- 1887 : [[18Fi 89]] Plan construction d'une Halle à Cette n° 4
+- 1887 : [[18Fi 90]] Plan projet d'une Halle à Cette n° 4
+- 1887 : [[18Fi 91]] Plan construction d'une Halle n° 8 – Coupe transversale
+- 1887 : [[18Fi 92]] Plan construction d'une Halle n° 8 – Coupe transversale
+- 1887 : [[18Fi 93]] Plan construction d'une Halle n° 5
+- 1887 : [[18Fi 94]] Plan construction d'une Halle n° 5
+- 1887 : [[18Fi 95]] Plan construction d'une Halle n° 7 – Détail des portiques principaux d'entrée
+- 1887 : [[18Fi 96]] Plan construction d'une Halle à Cette n° 8 bis (variante)
+- 1887 : [[18Fi 97]] Plan construction d'une Halle à Cette n° 8 bis (variante)
+- 1887 : [[2E 154]] 1887.
+- 1887 : [[2E 349]] 1887.
+- 1887 : [[2E 547]] 1887.
+- 1887-1888 : [[1D 44]] 16 juin 1887-26 juillet 1888.
+- 1887-1900 : [[1D 296]] 1887-1900.
+- 1887-1915 : [[1D 296-297]] Cahiers des séances du Conseil municipal.
+- 1887-1946 : [[1K 211]] Elections sénatoriales de 1887 : nominations de délégués et suppléants, procès-verbaux de notification des…
+- 1887-1959 : [[1K 211-212]] Elections sénatoriales, élections au Conseil de la République (1887-1959).
+- 1888 : [[17Fi 75]] Expropriation PUECH et CAFFAREL – Plan général des lieux – Projet d’ouverture d’une rue à l’Esplanade
+- 1888 : [[18Fi 101]] Plan projet de construction d'un perron d'accès de la Halle à la rue du Jeu de Mail – Elévation générale
+- 1888 : [[18Fi 103]] Plan construction d'une Halle – Vue du plafond du chéneau supérieur
+- 1888 : [[18Fi 104]] Plan construction d'une Halle – Chéneau supérieur
+- 1888 : [[18Fi 105]] Plan construction d'une Halle
+- 1888 : [[18Fi 107]] Plan construction d'une Halle n° 9 – Profil du sol de la Halle et établissement des libages
+- 1888 : [[18Fi 112]] Plan construction d'une Halle – Coupe entre colonnes DE
+- 1888 : [[18Fi 16]] Plan construction d'un bureau d'Octroi avec logement du Receveur dans la cour des voyageurs
+- 1888 : [[18Fi 21]] Plan reconstruction du Collège Communal
+- 1888 : [[18Fi 31]] Plan Nouvelle Esplanade – Grand perron d'angle – Détail de la balustrade – Coupe sur CD de la vue intérieure
+- 1888 : [[18Fi 32]] Plan Nouvelle Esplanade – Grand perron d'angle – ½ élévation intérieure
+- 1888 : [[18Fi 33]] Plan Nouvelle Esplanade – Grand perron d'angle – Coupe de la balustrade des 1ère et 2ème volées
+- 1888 : [[18Fi 34]] Plan Nouvelle Esplanade – Grand perron d'angle – Plan de l'angle au dessus du palier central
+- 1888 : [[18Fi 35]] Plan Nouvelle Esplanade – Grand perron d'angle – Plan de l'angle au dessous du palier central
+- 1888 : [[18Fi 86]] Plan projet de Halle
+- 1888 : [[18Fi 87]] Plan projet de Halle
+- 1888 : [[18Fi 88]] Plan construction d'une Halle – Remplissage en briques
+- 1888 : [[18Fi 99]] Plan projet de construction d'un perron d'accès de la Halle à la rue du Jeu de Mail – Détail de Balustrade
+- 1888 : [[2E 155]] 1888.
+- 1888 : [[2E 350]] 1888.
+- 1888 : [[2E 548]] 1888.
+- 1888-1889 : [[1D 45]] 26 juillet 1888-3 septembre 1889.
+- 1888-1889 : [[2K 15]] Demandes d'emploi : octroi, gardes, surveillants, concierges, police...
+- 1888-1892 : [[1K 327]] Elections municipales des 6 et 13 mai 1888 : procès-verbaux des opérations électorales, une affiche de proclamation des…
+- 1888-1898 : [[7F 28]] Chambres syndicales.
+- 1889 : [[18Fi 100]] Plan perron d'accès aux abords de la Halle à la rue du Jeu de Mail – Base du candélabre
+- 1889 : [[18Fi 106]] Plan construction d'une Halle – Joint d'appareil du dallage en ciment
+- 1889 : [[18Fi 108]] Croquis horloge Halle de Cette
+- 1889 : [[18Fi 109]] Plan construction d'une Halle – Cabinet d'aisance – Elévation générale
+- 1889 : [[18Fi 110]] Plan construction d'une Halle – Cabinet d'aisance – Coupe sur CD
+- 1889 : [[18Fi 111]] Plan construction d'une Halle – Loge pour bureau d'Octroi – Elévation
+- 1889 : [[2E 156]] 1889.
+- 1889 : [[2E 351]] 1889.
+- 1889 : [[2E 549]] 1889.
+- 1889-1890 : [[1D 46]] 3 septembre 1889-5 décembre 1890.
+- 1889-1894 : [[2H 6]] 1889, 1891-1894.
+- 1889-1895 : [[2D 20]] 11 mai 1889-9 avril 1895.
+- 1889-1896 : [[1K 290]] Elections au Conseil d'arrondissement des 28 juillet et 4 août 1889 : correspondance électorale, procès-verbal des…
+- 1889-1900 : [[2F 19]] Expositions universelles : comité départemental, membres de la localité (1889-1900) ; exposition universelle : banquet…
+
+## 1890
+
+- 1890 : [[17Fi 76]] Plan du Port de Cette levé en 1872 avec feux indiqués
+- 1890 : [[18Fi 22]] Plan reconstruction du Collège Communal – Deuxième partie des bâtiments à construire – Plan du 1er étage
+- 1890 : [[18Fi 23]] Plan reconstruction du Collège Communal – Deuxième partie des bâtiments à construire – Plan du Rez-de-chaussée
+- 1890 : [[18Fi 24]] Plan reconstruction du Collège Communal – Deuxième partie des bâtiments à construire – Plan du Rez de chaussée
+- 1890 : [[2E 157]] 1890.
+- 1890 : [[2E 352]] 1890.
+- 1890 : [[2E 550]] 1890.
+- 1890-1891 : [[1D 47]] 5 décembre 1890-29 décembre 1891.
+- 1890-1891 : [[2K 16]] Demandes d'emploi : bureaux de la mairie, cantonniers, travaux publics, concierges, police...
+- 1890-1895 : [[2D 192]] 14 mai 1890-1er février 1895.
+- 1890-1903 : [[1K 493]] Listes des électeurs : tonneliers en vieux, rabatteurs et soutireurs, cordonniers, bourreliers, boulangers, chapeliers,…
+- 1890-1906 : [[8E 9]] Dossiers de naturalisations.
+- 1890-1909 : [[2K 100]] Personnel communal : nominations.
+- 1890-1911 : [[8E 1]] 1890-1911.
+- 1890-1911 : [[8E 6]] 1890-1911.
+- 1890-1948 : [[8E 1-4]] Répertoires de naturalisations.
+- 1891 : [[1D 160]] 1891.
+- 1891 : [[1F 49]] 1891.
+- 1891 : [[2E 158]] 1891.
+- 1891 : [[2E 353]] 1891.
+- 1891 : [[2E 551]] 1891.
+- 1891 : [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie
+- 1891-1892 : [[1D 48]] 20 janvier 1891-24 octobre 1892.
+- 1891-1909 : [[2H 14]] 1891-1909.
+- 1891-1922 : [[3G 16]] Affiches concernant les vérifications des poids et mesures.
+- 1892 : [[1D 161]] 1892.
+- 1892 : [[2E 159]] 1892.
+- 1892 : [[2E 354]] 1892.
+- 1892 : [[2E 552]] 1892.
+- 1892 : [[3D 104]] Situation financière de la ville au 21 juillet 1892.
+- 1892-1893 : [[1D 49]] 24 octobre 1892-10 novembre 1893.
+- 1892-1893 : [[2K 17]] Demandes d'emploi : concierges, octroi, police, gardes, cantonniers, travaux publics, appariteurs, eaux et citernes,…
+- 1892-1898 : [[7F 29]] Fédération des Chambres syndicales.
+- 1892-1903 : [[2F 13]] 1892-1903 dont bourse du commerce (1899)
+- 1892-1926 : [[31J 2]] 11 Partitions musicales diverses harmonie de Cette
+- 1892-1939 : [[3F 12]] Statistique agricole décennale (1892) ; crise viticole (1907) ; démission du Conseil municipal par suite de la crise…
+- 1893 : [[1D 162]] 1893.
+- 1893 : [[2E 160]] 1893.
+- 1893 : [[2E 355]] 1893.
+- 1893 : [[2E 553]] 1893.
+- 1893-1895 : [[1D 50]] 24 novembre 1893-8 avril 1895.
+- 1893-1902 : [[2E 19]] Table de naissances, mariages et décès.
+- 1893-1920 : [[3G 11]] Correspondance
+- 1893-1933 : [[2H 15]] 1893-1904, 1906-1907, 1909-1912, 1914, 1922-1927, 1930-1933.
+- 1894 : [[2E 161]] 1894.
+- 1894 : [[2E 356]] 1894.
+- 1894 : [[2E 554]] 1894.
+- 1894-1895 : [[1K 328]] Elections municipales complémentaires des 12 et 19 août 1894 : tableau rectificatif des électeurs de la commune,…
+- 1894-1906 : [[2D 118]] 1894-1906.
+- 1894-1911 : [[1K 494]] Installations des présidents et vice-présidents au Conseil des Prud’hommes, révisions des listes des électeurs,…
+- 1894-1995 : [[32J 44]] Plans et guides pratique de Sète office du tourisme : 1929,1960,1966, 1969, 1972-1979, 1981, 1982,1984, 1991,…
+- 1895 : [[18Fi 130]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
+- 1895 : [[1D 163]] Janvier à octobre 1895.
+- 1895 : [[1D 164]] Octobre à décembre 1895.
+- 1895 : [[2E 162]] 1895.
+- 1895 : [[2E 357]] 1895.
+- 1895 : [[2E 555]] 1895.
+- 1895-1896 : [[1D 51]] 21 mai 1895-8 août 1896.
+- 1895-1901 : [[2D 193]] 1er février 1895-1er juillet 1901.
+- 1895-1901 : [[2D 21]] 11 avril 1895-28 mai 1901.
+- 1895-1902 : [[2H 7]] 1895-1902.
+- 1895-1993 : [[33J 68]] Documentation de travail : - croquis, calques coupures de journaux et programmes de joutes etc
+- 1896 : [[18Fi 131]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
+- 1896 : [[1D 165]] Janvier à novembre 1896.
+- 1896 : [[1F 50]] 1896.
+- 1896 : [[2E 163]] 1896.
+- 1896 : [[2E 358]] 1896.
+- 1896 : [[2E 556]] 1896.
+- 1896 : [[3D 119]] Administration municipale : correspondance
+- 1896-1897 : [[1D 166]] Novembre 1896 à décembre 1897.
+- 1896-1897 : [[1D 52]] 8 août 1896-29 septembre 1897.
+- 1896-1901 : [[2K 18]] Demandes d'emploi : police, tramways, concierges, bureaux de la mairie, gardes, service des eaux…
+- 1896-1911 : [[1G 15-18]] 1G 15* Références n°1 à 1200
+- 1896-1939 : [[2H 16]] Liste des exemptés et réformés des classes 1896-1914, ajournés des classes 1904-1912, exemptés et ajournés des classes…
+- 1896-1958 : [[3K 9]] Médaille d’honneur communale : attributions (1921-1930) ; personnel communal : remises de la médaille d’honneur…
+- 1896-1963 : [[7H 10]] Association du Groupe des combattants 1870-1871 de Cette (1896-1897) ; association Rhin et Danube (1948, 1951) ;…
+- 1896-1978 : [[3D 119-122, 133-146]] Cabinet du Maire et adjoints 155-163
+- 1897 : [[18Fi 129]] Place de Sète – Grand Atlas des Bâtiments Militaires – Caserne A
+- 1897 : [[18Fi 36]] Ville de Cette – Projet de construction d'un théâtre – Façade principale – Architecte de la Ville GOUR
+- 1897 : [[2E 164]] 1897.
+- 1897 : [[2E 359]] 1897.
+- 1897 : [[2E 557]] 1897.
+- 1897-1899 : [[1D 53]] 29 septembre 1897-3 février 1899.
+- 1897-1925 : [[1D 643]] 1897-1925.
+- 1897-1953 : [[2F 20]] Projet d'exposition internationale industrielle et commerciale à Cette (1897) ; exposition de chrysanthèmes et fleurs…
+- 1898 : [[1D 167]] 1898.
+- 1898 : [[1Fi 845]] Les Joûtes
+- 1898 : [[1Fi 920]] Les Joûtes
+- 1898 : [[2E 165]] 1898.
+- 1898 : [[2E 360]] 1898.
+- 1898 : [[2E 558]] 1898.
+- 1898 : [[7Fi 1]] 1 tirage photographique sur papier à partie d'une photographie stéréoscopique sur plaque de verre 8,6 X 16,9 cm…
+- 1898-1905 : [[1K 244]] Elections au Conseil général du 31 juillet 1898 : tableau rectificatif de la liste des électeurs de la commune,…
+- 1898-1910 : [[1K 162]] Elections législatives du 8 mai 1898 : affiches, correspondance et matériel électoral, procès-verbaux des opérations de…
+- 1898-1924 : [[7F 38]] Syndicats dissous (1898-1924) ; conflits entre les syndicats ouvriers (1913).
+- 1899 : [[1D 168]] 3 février-20 juillet 1899.
+- 1899 : [[1D 169]] Août à décembre 1899.
+- 1899 : [[1Fi 844]] Le Fort St-Pierre
+- 1899 : [[2E 166]] 1899.
+- 1899 : [[2E 361]] 1899.
+- 1899 : [[2E 559]] 1899.
+- 1899-1900 : [[1D 54]] 3 février 1899-13 juillet 1900.
+- 1899-1903 : [[1K 449]] Elections au Tribunal de Commerce.
+- 1899-1904 : [[7F 36]] Statuts de divers syndicats.
+- 1899-1904 : [[7F 37]] Statuts de divers syndicats.
+- 1899-1909 : [[7F 46]] Election au Conseil Supérieur du Travail
+- 1899-1919 : [[2F 21]] Vins

@@ -1,0 +1,170 @@
+---
+type: matière
+nb_cotes: 155
+tags:
+  - index/matière
+---
+# Cadastre et propriété
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[BB 22]] Assemblées communales (1699-1789)
+- [[DD 1-3]] Propriétés communales, terrains, maisons et rentes : titres et baux (1725-1787)
+- [[DD 6-7]] Correspondance relative aux propriétés communales (1744-1789)
+- [[DD 27]] Voirie urbaine (1737-1766)
+- [[1A 33 tertio-34]] 2, 5 octobre (i) (1791)
+- [[1A 151 bis]] 22 pluv.-14 mess (1794)
+- [[1A 218-221]] 1er, 6, 9 flor., 29 fruc (1803)
+- [[3F 12]] Statistique agricole décennale (1892) ; crise viticole (1907) ; démission du Conseil municipal par suite de la crise… (1892-1939)
+- [[1G 1-224]] Cadastre, matrice des propriétés bâties et non bâties, mutations de propriétés. (1810-1982)
+- [[1G 1]] Registre des relevés des actes de vente présentant la comparaison du revenu des propriétés. (1810-1823)
+- [[1G 2]] Procès-verbal de la commission relatif au relevé des baux à ferme des propriétés recensées. (1826)
+- [[1G 3]] Concession de terrain fait à la commune de Cette par celle de Frontignan (1823-1824)
+- [[1G 4]] Plan cadastral parcellaire de la commune de Cette (1824, 1824, 1826-1832, 1826)
+- [[1G 8]] Livre des mutations de propriétés foncières dans les communes cadastrées (1832-1841)
+- [[1G 9]] Propriétés comprises dans la 1 zone des servitudes du fort Saint-Pierre (s.d.)
+- [[1G 10-31]] Matrice cadastrale des propriétés bâties : registres. (1882-1970)
+- [[1G 23]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 32-56]] Matrice cadastrale des propriétés non bâties. (1829-1970)
+- [[1G 32]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 43]] Répertoire des propriétaires (classement alphabétique).
+- [[1G 44]] Répertoire des propriétaires (classement alphabétique, de A à R)
+- [[1G 45]] Répertoire des propriétaires (classement alphabétique, de S à Z)
+- [[1G 57]] Cadastre rénové (1970)
+- [[1G 58-134]] Etats de sections (1971-1973)
+- [[1G 135]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : remembrement. (1959-1970)
+- [[1G 136]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : rural. (1971-1973)
+- [[1G 137-179]] Matrice cadastrale des propriétés bâties et des propriétés non bâties : feuillets annulés. (1975-1979)
+- [[1G 137]] Propriétés bâties, début à B 679 (1975).
+- [[1G 138]] Propriétés bâties, B 682 à L 196 (1975).
+- [[1G 139]] Propriétés bâties, L 200 à Z 23 (1975).
+- [[1G 140]] Propriétés non bâties, (1975).
+- [[1G 141]] Propriétés bâties et non bâties, + 2 à A 798 (1976).
+- [[1G 142]] Propriétés bâties, B 5 à B 1111 (1976).
+- [[1G 143]] Propriétés bâties, C 3 à C 1136 (1976).
+- [[1G 144]] Propriétés bâties, D 5 à G 181 (1976).
+- [[1G 145]] Propriétés bâties, G 183 à L 589 (1976).
+- [[1G 146]] Propriétés bâties, M 5 à P 705 (1976).
+- [[1G 147]] Propriétés bâties, Q 1 à Z (1976).
+- [[1G 148]] Propriétés bâties, A à B 484 (1977).
+- [[1G 149]] Propriétés bâties, B 485 à C 299 (1977).
+- [[1G 150]] Propriétés bâties, C 301 à C 1340 (1977).
+- [[1G 151]] Propriétés bâties, D 1 à D 804 (1977).
+- [[1G 152]] Propriétés bâties, E 9 à G 487 (1977).
+- [[1G 153]] Propriétés bâties, G 500 à L 294 (1977).
+- [[1G 154]] Propriétés bâties, L 302 à M 298 (1977).
+- [[1G 155]] Propriétés bâties, M 300 à M 989 (1977).
+- [[1G 156]] Propriétés bâties, N 4 à P 697 (1977).
+- [[1G 157]] Propriétés bâties, P 703 à R 848 (1977).
+- [[1G 158]] Propriétés bâties, S 1 à S 591 (1977).
+- [[1G 159]] Propriétés bâties, S 607 à Z 21 (1977).
+- [[1G 160]] Propriétés bâties, + à * (1977).
+- [[1G 161]] Propriétés bâties et non bâties, A 14 à B 597 (1978).
+- [[1G 162]] Propriétés bâties et non bâties, B 607 à C 799 (1978).
+- [[1G 163]] Propriétés bâties et non bâties, C 802 à D (1978).
+- [[1G 164]] Propriétés bâties et non bâties, E à G (1978).
+- [[1G 165]] Propriétés bâties et non bâties, H à L (1978).
+- [[1G 166]] Propriétés bâties et non bâties, M à O (1978).
+- [[1G 167]] Propriétés bâties et non bâties, P 1 à R fin (1978).
+- [[1G 168]] Propriétés bâties et non bâties, S 4 à fin (1978).
+- [[1G 169]] Propriétés bâties et non bâties, * à * (1978).
+- [[1G 170]] Propriétés bâties et non bâties, 1 à 841 (1979).
+- [[1G 171]] Propriétés bâties et non bâties, 845 à B 1149 (1979).
+- [[1G 172]] Propriétés bâties et non bâties, B 1152 à C 1550 (1979).
+- [[1G 173]] Propriétés bâties et non bâties, D 1 à D 924 (1979).
+- [[1G 174]] Propriétés bâties et non bâties, E à G (1979).
+- [[1G 175]] Propriétés bâties et non bâties, H 14 à L 833 (1979).
+- [[1G 176]] Propriétés bâties et non bâties, M 5 à M 1151 (1979).
+- [[1G 177]] Propriétés bâties et non bâties, N 12 à R 34 (1979).
+- [[1G 178]] Propriétés bâties et non bâties, R 35 à S 913 (1979).
+- [[1G 179]] Propriétés bâties et non bâties, T 8 à Z 20 (1979).
+- [[1G 180-212]] Matrice cadastrale des propriétés bâties et non bâties : relevé individuel de propriété. (1980)
+- [[1G 213-214]] Matrice cadastrale des propriétés bâties et non bâties : table des numéros communaux de propriétaire. (1980)
+- [[1G 215-216]] Registre des états de sections des propriétés non bâties. (1971-1978)
+- [[1G 217-224]] Taxes foncières sur les propriétés bâties et non bâties : copie de la Matrice. (1982)
+- [[2G 6-10]] Déclarations de propriété de biens immobiliers (maisons, cours, vacants, jardins, hermes, enclos…) dans la commune de… (1791)
+- [[2G 23]] Etat des citoyens soumis à la patente et état général de la patente, état des mutations des propriétés foncières,…
+- [[3H 10]] Pavillon du génie : avant-métré et devis estimatif, plans, adjudication, prix et sous-détail, acquisitions d'un terrain… (1879-1884)
+- [[6H 8]] Cantonnement des troupes de passage venues d'Algérie et du Maroc : état des hommes de troupe cantonnés dans la commune,… (1914-1920)
+- [[6H 11]] Vins : état des propriétaires, instructions générales, Compagnie des Salins du Midi : domaine du Castellas et château… (1916-1923)
+- [[17Fi 69]] Plan des terrains de la Montagne porté au folio de la Commune sur la matrice cadastrale (1876)
+- [[23Fi 1]] Planche cadastrale Section C9 feuille 2 (Salins) (1810)
+- [[23Fi 2]] Plan cadastral Napoléonien : Atlas de la commune de Cette tableau des feuillets qui compose l’atlas et des principaux… (1824)
+- [[23Fi 3]] Tableau d’assemblage du plan cadastral parcellaire de la commune de Cette (1824)
+- [[23Fi 4]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 1ère feuille (1824)
+- [[23Fi 5]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 2ème feuille (1824)
+- [[23Fi 6]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 3ème feuille (1824)
+- [[23Fi 7]] Plan cadastral Napoléonien : Atlas de la commune de Cette : section A de La Peyrade en 4 feuilles – 4ème feuille (1824)
+- [[23Fi 8]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 1ère… (1824)
+- [[23Fi 9]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 2ème… (1824)
+- [[23Fi 10]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 3ème… (1824)
+- [[23Fi 11]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 4ème… (1824)
+- [[23Fi 12]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 5ème… (1824)
+- [[23Fi 13]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 6ème… (1824)
+- [[23Fi 14]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section B de La ville et Saint-Clair en 7 feuilles – 7ème… (1824)
+- [[23Fi 15]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 1ère feuille (1824)
+- [[23Fi 16]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 2ème feuille (1824)
+- [[23Fi 17]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles – 3ème feuille (1824)
+- [[23Fi 18]] Plan cadastral Napoléonien : Atlas de la commune de Cette : Section C des Salines en 4 feuilles (1824)
+- [[23Fi 19]] Plan cadastral Napoléonien: Atlas de la commune de Cette : plan parcellaire Section F (1824)
+- [[23Fi 20]] Plan cadastral Ville de Cette avec annotation (1857)
+- [[23Fi 21]] Plan Tableau d'Assemblage du Plan Cadastral Parcellaire de la Ville (1943)
+- [[23Fi 22]] Plan Tableau d'Assemblage n° 1 (1981)
+- [[23Fi 23]] Plan Tableau d'Assemblage n° 2 (1981)
+- [[23Fi 24]] Plan Cadastral section AC (1971)
+- [[23Fi 25]] Plan Cadastral section AD (1971)
+- [[23Fi 26]] Plan Cadastral section AE (1971)
+- [[23Fi 27]] Plan Cadastral section AI (1971)
+- [[23Fi 28]] Plan Cadastral section AH (1971)
+- [[23Fi 29]] Plan Cadastral section AB (1981)
+- [[23Fi 30]] Plan Cadastral section AO (1981)
+- [[23Fi 31]] Plan Terrain du Souras Haut (1954)
+- [[23Fi 32]] Plan extrait plan cadastral section B – Acquisition d'une parcelle de terrain appartenant à la Ville – impasse Caron (1957)
+- [[23Fi 33]] Plan extrait matrice cadastrale sans date folio 309 (s.d.)
+- [[23Fi 34]] Plan Travaux d'assainissement et de voirie au quartier du Garrigou – Distribution d'eau – Plan d'ensemble (1953)
+- [[23Fi 35]] Plan réseau d'eau – Installation d'une nouvelle borne fontaine – Déplacement de celle existante Pont Levis (1957)
+- [[23Fi 36]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Profil en long (1958)
+- [[23Fi 37]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Traversée des voies ferrées (1958)
+- [[23Fi 38]] Plan Alimentation en eau des installations situées le long du CD2 à l'est de la Pointe Courte (1958)
+- [[23Fi 39]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte (1958)
+- [[23Fi 40]] Plan établissement de canalisations d'eau pour desserte du quartier de la Pointe Courte – Profil en long (1958)
+- [[23Fi 41]] Plan Réseau d'eau – Pose de canalisations à la suite de la reconstruction du Pont de La Peyrade (1959)
+- [[23Fi 42]] Plan réseau d'eau – Passage de canalisation au nouveau pont de La Peyrade coupe transversale (1957)
+- [[23Fi 43]] Plan réseau d'eau – Passage de canalisation au nouveau pont de La Peyrade coupe transversale (1960)
+- [[23Fi 44]] Plan établissement de canalisations pour alimentation d'eau – Zone Corniche et Barrou – Profil long (1960)
+- [[23Fi 45]] Plan établissement de canalisations pour alimentation d'eau – Zone Corniche et Barrou (1960)
+- [[23Fi 46]] Plan topographique Chemin du Phare ([1960])
+- [[23Fi 47]] Plan Réseau d'eau potable – Création d'un réseau moyen service – 1ère phase des travaux – Modifications apportées au Bd… (1965)
+- [[23Fi 48]] Plan extension du Réseau d'eau potable – Quartier Haut de la Ville – Plan de détail (1969)
+- [[23Fi 49]] Plan d'ensemble canalisation d'eau Grande Rue Haute sans date (s.d.)
+- [[23Fi 50]] Plan extension du Réseau d'eau potable – Rue Villaret Joyeuse – Rue Serre – sans date Détails des conduites (s.d.)
+- [[23Fi 51]] Plan prolongement de la canalisation d'eau potable au CR 87 sans date (s.d.)
+- [[23Fi 52]] Plan quartier des métairies métré pour pose de Bordure de trottoirs – Voie de 12 et 16 mètres (1968)
+- [[23Fi 53]] Plan propriété communale avant projet aménagement Centre d'Accueil quai des Moulins (1974)
+- [[23Fi 54]] Plan topographique Boulevard des Casernes sans date (s.d.)
+- [[23Fi 55]] Plan Syndicat du Bas Languedoc – Regard sous chaussée pour compteur – sans date Coffrage (s.d.)
+- [[23Fi 56]] Plan pont en construction [Sadi Carnot] sans date (s.d.)
+- [[23Fi 57]] Extrait du plan parcellaire du CD2, emplacement école Paul Langevin sans date (s.d.)
+- [[23Fi 58]] Plan de corps de rue quai Général Durand et Maximin Licciardi jusqu'à la criée (concessions de pêche) (2003)
+- [[23Fi 59]] Plan d'alignement rue des Amandiers sans date (s.d.)
+- [[23Fi 60]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P1 (1967)
+- [[23Fi 61]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P1 (1965)
+- [[23Fi 62]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Secteur mixte urbain et touristique n° PC1 (1965)
+- [[23Fi 63]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P2 (1965)
+- [[23Fi 64]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Schéma de structure n° P2 (1967)
+- [[23Fi 65]] Plan d'Urbanisme Directeur – Aménagement du Littoral Languedoc Roussillon – Service Sémaphorique n° P3 (1966)
+- [[23Fi 66]] Plan d'Urbanisme Directeur provisoire sans date (s.d.)
+- [[24Fi 24]] Plan Abri 3 rue des Trois Journées Propriétaire LOCATELLI ([1940])
+- [[24Fi 43]] Plan Abri 10 quai Inférieur Place Aristide Briand – CAYROL propriétaire 3ème étage ([1940])
+- [[24Fi 47]] Plan Abri 7 boulevard de l'Hospice Propriétaire M ([1940])
+- [[24Fi 49]] Plan Abri 10 rue des Postes Propriétaire CLAUZEL ([1940])
+- [[24Fi 50]] Plan Abri 12 rue des Postes Propriétaire CHEVALLIER ([1940])
+- [[24Fi 58]] Plan Abri 14 rue Révolution Propriétaire COMBE ([1940])
+- [[20J 1]] N° 1 : Fac similé de 15 journaux de la presse de collaboration (1940-1971)
+- [[32J 3]] Les communes voisines : coupures de presse.(3 dossiers) sans date (s.d.)
+- [[32J 55]] Planisphère couleur 92 X 59 (s.d.)
+
+## Mes annotations
+

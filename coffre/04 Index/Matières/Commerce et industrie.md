@@ -1,0 +1,167 @@
+---
+type: matière
+nb_cotes: 152
+tags:
+  - index/matière
+---
+# Commerce et industrie
+
+> [[Index des matières]]
+
+## Cotes
+
+- [[AA 7]] Messages divers envoyés par la ville de Cette (1731-1789)
+- [[AA 9]] Correspondances de divers personnages avec la ville de Cette (1751-1789)
+- [[BB 6]] Délibérations communales (1715-1737)
+- [[BB 10]] Délibérations communales (1751-1755)
+- [[BB 15]] Délibérations communales (1774-1778)
+- [[BB 18]] Délibérations communales (1783-1785)
+- [[CC 2]] Impôts divers (1713-1784)
+- [[CC 74-99]] Comptes du trésorier (1770-1789)
+- [[CC 159-165]] Lits militaires, continuation de la subvention, hôpital, local affermé (1762-1770)
+- [[CC 171-175]] Travaux à l'église Saint-Louis, pavage des rues, deniers sur la viande (1775-1780)
+- [[CC 189-236]] Rôles de la capitation et de l'industrie (1705-1788)
+- [[DD 35]] Eclairage public sinistres (1757-1758)
+- [[FF 4]] Procès divers (1762-1780)
+- [[FF 10]] Procès divers (1776-1781)
+- [[FF 11]] Procès divers (1782-1790)
+- [[FF 12]] Frais de procédures (1746-1775)
+- [[FF 13]] Frais de procédures (1776-1789)
+- [[GG 17bis]] Culte – Clergé (1658-1781)
+- [[HH 12]] Sels et salaisons (1711-1781)
+- [[HH 13]] Manufactures (1736-1784)
+- [[HH 14]] Industrie (1697-1789)
+- [[HH 16]] Commerce (1698-1785)
+- [[HH 17]] Arts et métiers (1661-1789)
+- [[HH 19]] Commerce maritime (1734-1788)
+- [[II 10]] Fragment d'un mémoire sur les ouvrages publics du Languedoc,
+- [[1A 28-28]] 1 , 6, 10 août (m-i) (1791)
+- [[1A 36]] 22 octobre (i) (1791)
+- [[1A 44-44 bis]] 10, 11 Décembre (m-i) (1791)
+- [[1A 55-56]] 23 janvier (m) (1792)
+- [[1A 72]] 22 avril (i) (1792)
+- [[1A 127-130]] 4, 6, 15, 17 octobre (i) (1792)
+- [[1A 131-134]] 20, 23, 24, 27 octobre (i-m) (1792)
+- [[1A 153 bis]] 27 germ (1794)
+- [[1A 156]] 26 prair (1794)
+- [[1A 159]] 26 fruc (1794)
+- [[3D 103]] Mémoire historique et politique sur le commerce de l'Inde par le citoyen Garonne aîné. (1802)
+- [[2F 1]] Extraits de délibérations et autres pièces relatives au commerce : nomination des membres du Tribunal de commerce,… (1790-1797)
+- [[2F 2]] Pièces relatives à la manufacture de tabac de Cette. (1791-1792)
+- [[2F 3]] Commerce et industrie : pièces diverses : lettre du ministère de l'Intérieur, Bureau du commerce au préfet au sujet de… (1823-1834)
+- [[2F 4]] Commerce et industrie : pièces diverses : contient droits de courtage, courtiers, renouvellement de la Chambre de… (1835-1872)
+- [[2F 5]] Cours de spiritueux ou marché aux trois-six : contient un document de 1782 : supplique des habitants de Cette aux… (1782-1849)
+- [[2F 6]] Lettres et papiers divers relatifs aux courtiers. (1839-1869)
+- [[2F 7]] Tribunal de commerce : nominations. (1834-1858)
+- [[2F 8]] Comptoir d'Escompte national. (1848-1851)
+- [[2F 9]] Hauts fourneaux : projet à établir dans les Eaux Blanches (abandonné) : procès-verbal de la conférence, statuts de la… (1876)
+- [[2F 10-14]] Commerce et industrie : dossiers annuels. (1870-1911)
+- [[2F 10]] Commerce et industrie : dossiers annuels : 1870-1879
+- [[2F 11]] Commerce et industrie : dossiers annuels : 1880-1883
+- [[2F 12]] Commerce et industrie : dossiers annuels : 1885-1891
+- [[2F 13]] 1892-1903 dont bourse du commerce (1899)
+- [[2F 14]] 1904-1912 dont liste des commerçants sétois
+- [[2F 15]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1879, 1884, 1892-1897). (1879-1897)
+- [[2F 16]] Commerce et industrie : statistiques : contient des situations commerciales et industrielles… (1902-1904). (1902-1904)
+- [[2F 17]] Commerce et industrie : statistiques (1905) ; statistiques commerciales et maritimes (1912-1915). (1905-1915)
+- [[2F 18]] Exposition universelle (délégation ouvrière). (1878)
+- [[2F 19]] Expositions universelles : comité départemental, membres de la localité (1889-1900) ; exposition universelle : banquet… (1889-1900)
+- [[2F 20]] Projet d'exposition internationale industrielle et commerciale à Cette (1897) ; exposition de chrysanthèmes et fleurs… (1897-1953)
+- [[2F 21]] Vins (1899-1919)
+- [[2F 22]] Usine du Creusot. (1903-1909)
+- [[2F 23]] Semaines commerciales (1932-1934) ; commerce – industrie (1932-1950)
+- [[2F 24-28]] Commerce et industrie : dossiers annuels. (1942-1949)
+- [[2F 24]] Commerce et industrie : dossiers annuels : 1942
+- [[2F 25]] Commerce et industrie : dossiers annuels : 1943
+- [[2F 26]] Commerce et industrie : dossiers annuels : 1944
+- [[2F 27]] Commerce et industrie : dossiers annuels : 1945
+- [[2F 28]] Commerce et industrie : dossiers annuels : 1946-1949
+- [[2F 29]] Chambre de Commerce : bilan des activités (1971, 1975) ; assemblée commerciale (1971) ; comité d’exploitation du port… (1945-1975)
+- [[2F 30]] Création d'une industrie de papier "la Cellulose" (1951) ; locaux industriels (1951-1965)
+- [[2F 31]] Relations commerciales avec l’Algérie : correspondance, états des principales marchandises importées d’Algérie,… (1962-1964)
+- [[2F 32]] Union des commerçants, industriels et artisans P.M.E, assemblée générale de la section P.M.E du canton de Sète… (1968)
+- [[2F 33]] A.P.R.I.L (Association Promotion Industrielle du Languedoc-Roussillon). (1970-1974)
+- [[2F 34-36]] Compagnie Nationale d'Aménagement de la région du Bas-Rhône et du Languedoc. (1951-1974)
+- [[2F 34]] Bulletins d'information et revues (1955-1974).
+- [[2F 35]] Dossiers divers (1951-1959).
+- [[2F 36]] Dossiers divers (1960-1972).
+- [[2F 37]] Comité régional d'expansion économique Languedoc-Roussillon– Cévennes (le Grand Delta) et industrialisation de la… (1972)
+- [[6F 1]] Pièces au sujet des assignats de prise pour la manufacture de tabac. (1791)
+- [[7F 3]] Conventions collectives du travail : corporations (de Commerce de détail à Transport en commun). (1936-1939)
+- [[7F 76]] Grèves et conflits : ouvriers menuisiers, charpentiers, boulangers (1881), ouvriers du port (1898), boulangers,… (1881-1903)
+- [[7F 78]] Grèves et conflits : matelot de l'art traînant, ouvriers de l'ameublement du Bois du Nord et sapins, des Bois merrains… (1906-1919)
+- [[7F 79]] Grèves et conflits : diverses affiches (1920-1930), documents sur les grèves (1920-1934), mouvement gréviste de Mai… (1920-1934)
+- [[1H 43]] Fusils, pistolets, états des réparations aux pièces des armes, instructions sur la fabrication du salpêtre militaire… (1790-1825)
+- [[1H 51]] Brigade de Cette : logement de gendarmerie, estimation des ouvrages à l’égorgeoir, projet de logement à côté de la… (1792-1836)
+- [[6H 41]] Ordres de réquisition à l'encontre de commerces sétois, réserves urbaines et départementales, locaux… (1942-1944) ;… (1942-1944)
+- [[6H 54]] Liste des "indispensables" après évacuation de la ville, autorisés à rester : tailleurs, négociants en vin, pâtissiers… (1944)
+- [[1K 443]] Elections au Tribunal de Commerce : listes de notables commerçants et correspondance. (1816-1858)
+- [[1K 445]] Listes des électeurs du Tribunal de Commerce de Cette. (1902-1914)
+- [[1K 446]] Listes des électeurs du Tribunal de Commerce de Cette. (1920-1934)
+- [[1K 447]] Elections au Tribunal de Commerce. (1872-1880)
+- [[1K 448]] Elections au Tribunal de Commerce. (1882-1898)
+- [[1K 449]] Elections au Tribunal de Commerce. (1899-1903)
+- [[1K 450]] Elections au Tribunal de Commerce. (1904-1913)
+- [[1K 451]] Elections au Tribunal de Commerce. (1919-1929)
+- [[1K 452]] Elections au Tribunal de Commerce (1930, 1950-1954, 1959) ; révision des listes électorales consulaires (1931-1933). (1930-1959)
+- [[1K 464-467]] Elections à la Chambre de Commerce (1875-1953).
+- [[1K 464]] Listes d’inscriptions et listes d’émargement des électeurs de la Chambre de Commerce. (1875-1923)
+- [[1K 466]] Renouvellement partiel de la Chambre de Commerce, procès-verbaux des opérations électorales, feuilles de dépouillement… (1886-1910)
+- [[1K 467]] Elections à la Chambre de Commerce de Sète : procès-verbaux des opérations électorales, listes des candidats, affiches… (1912-1953)
+- [[1K 492]] Listes des électeurs : ouvriers, maçons, plâtriers, menuisiers, tonneliers cercleurs, constructeurs de navires,… (1867-1888)
+- [[1K 493]] Listes des électeurs : tonneliers en vieux, rabatteurs et soutireurs, cordonniers, bourreliers, boulangers, chapeliers,… (1890-1903)
+- [[2K 142]] Etat des employés de la Mairie avec le taux de leur traitement : police, gardes, pesage, écoles, octrois… (1857) ;… (1854-1857)
+- [[2K 199]] Personnel communal : délibérations diverses approuvées (1877-1882) ; usine quai des Moulins : affaire Blanc (1893-1899)… (1877-1939)
+- [[3K 3]] Visite de son altesse la Bégum Aga Khan à l’occasion de la fête locale (1958) ; réception de Monsieur l’ambassadeur de… (1950-1972)
+- [[1Fi 75]] CETTE-Musée, Ecole de Commerce (Publicité Buffet de la Gare de Cette [avant 1928])
+- [[1Fi 77]] CETTE-Place Victor-Hugo, Ecole de Commerce et Musée ([Colorisée 1908])
+- [[1Fi 79]] CETTE-Musée, Ecole de Commerce ([1912])
+- [[1Fi 114]] 17-CETTE-Gare des Voyageurs-Au fond : Les Usines de Balaruc-les-Bains ([avant 1928])
+- [[1Fi 163]] 48-CETTE-Canal Maritime et Bateaux de Commerce ([1912])
+- [[1Fi 293]] 34301-S.38-SÈTE (Hérault) Vue aérienne-La Chambre de Commerce et le Canal-Plage du Lazaret-Portrait de Brassens-Les… ([Couleur])
+- [[1Fi 303]] Littoral Languedocien-34-SÈTE-La Consigne-Le Grand Canal-La Plage du Lazaret-Le Canal et la Chambre de Commerce ([Couleur 1987])
+- [[1Fi 351]] 36 SÈTE (Hérault)-Station Balnéaire Le Palais Consulaire et La Chambre de Commerce
+- [[1Fi 685]] Hérault-66-CETTE-Le Musée et l'Ecole de Commerce ([avant 1928])
+- [[1Fi 708]] 4-CETTE-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce et… ([1918])
+- [[1Fi 711]] 30-Cette-Station Climatique et Balnéaire-Vue générale du Mont St-Clair-Rue des Postes-Quai de Bosc-Cercle du Commerce… ([avant 1928])
+- [[17Fi 118]] Plan points de traversée vers entrepôt – Chambre de Commerce sans date (s.d.)
+- [[18Fi 161]] Plan SARL Warnery et Cie négociant en vins 13 quai Aspirant Herber (1961)
+- [[18Fi 165]] Plan Usine Hydraulique quai des Moulins – Salle des Machines (s.d.)
+- [[18Fi 166]] Plan Usine Hydraulique quai des Moulins – Salle des machines façade est (1945)
+- [[18Fi 167]] Plan Usine Hydraulique quai des Moulins – Modification du portail d'entrée (1945)
+- [[18Fi 168]] Plan Usine Hydraulique quai des Moulins – Salle des Machines (s.d.)
+- [[18Fi 169]] Plan Usine Hydraulique quai des Moulins – Chaufferie et soute à charbon (1945)
+- [[18Fi 170]] Plan Usine Hydraulique quai des Moulins – Construction d'un immeuble à usage de bureaux et de magasin (1945)
+- [[18Fi 171]] Plan Usine Hydraulique quai des Moulins – Habitation de M (1945)
+- [[18Fi 185]] Plan extension d'un Réseau d'eau potable CD 2 – Zone Industrielle des Eaux Blanches (1964)
+- [[18Fi 210]] Plan Cercle du Commerce 16 quai de la Résistance 1er étage sans date (s.d.)
+- [[18Fi 211]] Projet d'édifice consulaire à Cette – Façade Chambre de Commerce sans date (s.d.)
+- [[18Fi 215]] Projet d'édifice consulaire à Cette – Façade et plan Chambre de Commerce sans date (s.d.)
+- [[24Fi 64]] Construction d'un abri souterrain Usine quai des Moulins (1939)
+- [[24Fi 65]] Construction d'un abri souterrain Usine du quai des Moulins (1939)
+- [[24Fi 66]] Plan Abri Usine Hydraulique de la Caraussane – Etayement d'une cave (1939)
+- [[24Fi 67]] Plan Abri Usine Hydraulique de la Caraussane – Plan et Coupes (1939)
+- [[28Fi 23]] 36 photographies couleur exposition M (s.d.)
+- [[28Fi 24]] 11 photographies couleur commerces sétois 2002 (2002)
+- [[28Fi 27]] 18 reproductions photographies noir et blanc, exposition Le Commerce au XVIIIème siècle du 3 au 28 novembre 1992. (1992)
+- [[28Fi 39]] 1 classeur : collection de clichés sélectionnés de commerces sétois "A la Belle Epoque" Michel LHERMET - mai 2003 (2003)
+- [[6J 1]] Fac similé du recueil édité le 29 juillet 1666 par Jean MARTEL - Relation du Port de Saint-Louis au Cap de Sète en… (1979)
+- [[6J 2]] Livre relié des bulletins de la CCI (Chambre de Commerce et d'Industrie) Chambre de Commerce de Sète : 1979-1982 - 26,7… (1979-1986)
+- [[6J 3]] Photographie tirage sur papier Reflet de la Chambre de Commerce dans l'eau du 1870-2016 canal (s.d.)
+- [[6J 4]] Documents photocopiés : La presse sétoise de 1819 à 1875 par Roland ANDRÉANI 1820-1995 - 24,5 X 16 cm (s.d.)
+- [[6J 5]] Publication : Le Port de Cette : Cette et le bassin de l'étang de Thau (1918-2010)
+- [[6J 7]] Conseil Portuaire du 11 décembre 1991 : Concession d'Outillage Public pour le 1988-1999 Commerce
+- [[6J 8]] 1 chemise Conseil de Commerce : -Les Ports de Commerce du Languedoc Roussillon 1985-1995 – Cellule économique octobre… (1985-1999)
+- [[6J 9]] 1 chemise : Chambre de Commerce – Elections CCI – 1962 – Règlement intérieur 1962-1998 1962, 1969 (s.d.)
+- [[6J 10]] 1 chemise : Brouillon Sète, un port non autonome, exposé fait le 16 décembre 1983 par les Professeurs M (1962-1999)
+- [[11J 1]] DON DE M (1805-2005)
+- [[14J 5]] Reportages photographiques : clichés sur papier argentique (classement XXème-XXIème siècle thématique) Thèmes : Tempête…
+- [[14J 17]] Économie et statistiques : 1982-1993 - Les aides à la création d’emplois dans le Département de l’Hérault préfecture de… (s.d.)
+- [[32J 19]] Languedoc Méditerranéen et Roussillon d’hier et d’aujourd’hui ouvrage publié 1920-1955 sous la direction de M
+- [[32J 20]] Le premier port de Cette construit sous le règne D’Henri IV 1596-1605 Émile 1973-1993 BONNET (1928) copie (1891)
+- [[32J 28]] 1/ - Nomenclature des administrations municipales de la Ville de Sète de 1685 à nos jours par Hilaire MOURET révisé et… (1908-1989)
+- [[32J 40]] F (1845)
+- [[32J 46]] CCI de Sète : coupures d’articles 1976-1985 1969-1988 - Le Journal de la France hebdomadaire : 4 revues 1969-1971
+
+## Mes annotations
+

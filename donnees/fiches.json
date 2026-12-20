@@ -1424,16 +1424,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 19",
+  "cote": "CC 19-21",
   "dates": "1741-1788",
-  "description": "à 21 Vingtièmes Etablissement, recouvrement, abonnement de la province de Languedoc, demandes en décharge, etc.",
-  "intitule": "à 21 Vingtièmes",
+  "description": "Vingtièmes Etablissement, recouvrement, abonnement de la province de Languedoc, demandes en décharge, etc.",
+  "intitule": "Vingtièmes",
   "date_debut": 1741,
   "date_fin": 1788,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00060",
   "parent": null,
@@ -1460,8 +1460,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00061",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 19-21",
+  "intitule_parent": "Vingtièmes"
  },
  {
   "source": "anc",
@@ -1484,8 +1484,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00062",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 19-21",
+  "intitule_parent": "Vingtièmes"
  },
  {
   "source": "anc",
@@ -1508,8 +1508,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00063",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 19-21",
+  "intitule_parent": "Vingtièmes"
  },
  {
   "source": "anc",
@@ -1520,16 +1520,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 22",
+  "cote": "CC 22-48",
   "dates": "1707-1750",
-  "description": "à 48 Comptabilité communale : pièces de recette et de dépense des revenus patrimoniaux, comptes rendus par les trésoriers de la communauté.",
-  "intitule": "à 48 Comptabilité communale : pièces de recette et de dépense des",
+  "description": "Comptabilité communale : pièces de recette et de dépense des revenus patrimoniaux, comptes rendus par les trésoriers de la communauté.",
+  "intitule": "Comptabilité communale : pièces de recette et de dépense des",
   "date_debut": 1707,
   "date_fin": 1750,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00064",
   "parent": null,
@@ -1544,20 +1544,20 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 22",
+  "cote": "CC 22-35",
   "dates": "1707-1730",
-  "description": "à 35 Ferme du greffe consulaire, subvention, presbytère, la sœur régente, ferme de la boucherie, dixième, soldats de la milice, fournitures aux troupes du Roi, imposition sur la viande, le commandant du fort de Cette, le secondaire de la paroisse Saint-Louis, le garde-terre, chaperons des consuls, le puits en commun, le valet consulaire, compte particulier rendu par le fermier de la subvention, le commandant des invalides de Cette, honoraires des consuls, le commandant de place, ferme de l'abattoir, l'hôpital, le commandant de l'artillerie, le médecin communal etc.",
-  "intitule": "à 35",
+  "description": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente, ferme de la boucherie, dixième, soldats de la milice, fournitures aux troupes du Roi, imposition sur la viande, le commandant du fort de Cette, le secondaire de la paroisse Saint-Louis, le garde-terre, chaperons des consuls, le puits en commun, le valet consulaire, compte particulier rendu par le fermier de la subvention, le commandant des invalides de Cette, honoraires des consuls, le commandant de place, ferme de l'abattoir, l'hôpital, le commandant de l'artillerie, le médecin communal etc.",
+  "intitule": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,",
   "date_debut": 1707,
   "date_fin": 1730,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00065",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-48",
+  "intitule_parent": "Comptabilité communale : pièces de recette et de dépense des"
  },
  {
   "source": "anc",
@@ -1580,8 +1580,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00066",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1604,8 +1604,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00067",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1628,8 +1628,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00068",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1652,8 +1652,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00069",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1676,8 +1676,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00070",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1700,8 +1700,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00071",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1724,8 +1724,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00072",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1748,8 +1748,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00073",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1772,8 +1772,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00074",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1796,8 +1796,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00075",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1820,8 +1820,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00076",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1844,8 +1844,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00077",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1868,8 +1868,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00078",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1892,8 +1892,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00079",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-35",
+  "intitule_parent": "Ferme du greffe consulaire, subvention, presbytère, la sœur régente,"
  },
  {
   "source": "anc",
@@ -1904,20 +1904,20 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 36",
+  "cote": "CC 36-48",
   "dates": "1730-1750",
-  "description": "à 48 Ferme de la subvention sur le vin, ferme des bancs de la place, deniers imposés sur la viande, le lieutenant du Roi, le major de la place, logements militaires, corps de garde, emprunts communaux, mulets fournis aux troupes du Roi, maison servant au débit de la viande, cloche de la paroisse, feu de joie de la Saint Jean, pension faite aux Sœurs Noires, loyer de l'abattoir communal; Coustou, architecte, honoraires du maire et des consuls, prorogation de la subvention, ferme de la halle publique; ferme des poids et mesures, confrérie du Saint Sacrement, maison curiale, etc.",
-  "intitule": "à 48",
+  "description": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers imposés sur la viande, le lieutenant du Roi, le major de la place, logements militaires, corps de garde, emprunts communaux, mulets fournis aux troupes du Roi, maison servant au débit de la viande, cloche de la paroisse, feu de joie de la Saint Jean, pension faite aux Sœurs Noires, loyer de l'abattoir communal; Coustou, architecte, honoraires du maire et des consuls, prorogation de la subvention, ferme de la halle publique; ferme des poids et mesures, confrérie du Saint Sacrement, maison curiale, etc.",
+  "intitule": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers",
   "date_debut": 1730,
   "date_fin": 1750,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00080",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 22-48",
+  "intitule_parent": "Comptabilité communale : pièces de recette et de dépense des"
  },
  {
   "source": "anc",
@@ -1940,8 +1940,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00081",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -1964,8 +1964,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00082",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -1988,8 +1988,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00083",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2012,8 +2012,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00084",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2036,8 +2036,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00085",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2060,8 +2060,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00086",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2084,8 +2084,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00087",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2108,8 +2108,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00088",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2132,8 +2132,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00089",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2156,8 +2156,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00090",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2180,8 +2180,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00091",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2204,8 +2204,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00092",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2228,8 +2228,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00093",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 36-48",
+  "intitule_parent": "Ferme de la subvention sur le vin, ferme des bancs de la place, deniers"
  },
  {
   "source": "anc",
@@ -2240,16 +2240,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 49",
+  "cote": "CC 49-73",
   "dates": "1750-1770",
-  "description": "à 73 Comptes du trésorier Emprunt communal, maison servant de caserne, la garde d'artillerie, le major, trois esclaves corsaires amenés à Cette, réparations à l'église Saint Joseph, pension faite aux Sœurs Noires, directrices des écoles de jeunes filles, deniers imposés sur la viande, loyer de l'abattoir, hôpital, nettoiement des rues, vielles masures dite Saint Joseph, le puits public, ferme de la subvention, achat de terrain pour l'abattoir, entretien des pompes de la ville, Recouly, inspecteur des ouvrages publics, lits militaires, location de quatre boutiques appartenant à la ville, logement de l'Etat-major, farine prise d'autorité pour la subsistance des habitants, compte particulier de la subvention, frais d'établissement des comptes communaux; mise en ordre et inventaire des archives, réparations aux deux églises et aux casernes, pavé et aqueducs, gages du maire et des consuls, etc.",
-  "intitule": "à 73 Comptes du trésorier",
+  "description": "Comptes du trésorier Emprunt communal, maison servant de caserne, la garde d'artillerie, le major, trois esclaves corsaires amenés à Cette, réparations à l'église Saint Joseph, pension faite aux Sœurs Noires, directrices des écoles de jeunes filles, deniers imposés sur la viande, loyer de l'abattoir, hôpital, nettoiement des rues, vielles masures dite Saint Joseph, le puits public, ferme de la subvention, achat de terrain pour l'abattoir, entretien des pompes de la ville, Recouly, inspecteur des ouvrages publics, lits militaires, location de quatre boutiques appartenant à la ville, logement de l'Etat-major, farine prise d'autorité pour la subsistance des habitants, compte particulier de la subvention, frais d'établissement des comptes communaux; mise en ordre et inventaire des archives, réparations aux deux églises et aux casernes, pavé et aqueducs, gages du maire et des consuls, etc.",
+  "intitule": "Comptes du trésorier",
   "date_debut": 1750,
   "date_fin": 1770,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00094",
   "parent": null,
@@ -2276,8 +2276,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00095",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2300,8 +2300,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00096",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2324,8 +2324,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00097",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2348,8 +2348,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00098",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2372,8 +2372,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00099",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2396,8 +2396,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00100",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2420,8 +2420,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00101",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2444,8 +2444,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00102",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2468,8 +2468,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00103",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2492,8 +2492,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00104",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2516,8 +2516,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00105",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2540,8 +2540,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00106",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2564,8 +2564,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00107",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2588,8 +2588,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00108",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2612,8 +2612,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00109",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2636,8 +2636,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00110",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2660,8 +2660,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00111",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2684,8 +2684,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00112",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2708,8 +2708,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00113",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2732,8 +2732,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00114",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2756,8 +2756,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00115",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2780,8 +2780,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00116",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2804,8 +2804,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00117",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2828,8 +2828,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00118",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2852,8 +2852,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00119",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 49-73",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2864,16 +2864,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 74",
+  "cote": "CC 74-99",
   "dates": "1770-1789",
-  "description": "à 99 Comptes du trésorier Ferme des boutiques et logements attenants à l’hôtel de ville, fermes de la boucherie et de la halle, réparations à l’abattoir, procès de la ville contre l’évêque d’Agde, comptes particuliers de la subvention, ferme des deniers sur la viande, vingtième sur l’industrie, les sœurs noires régentes des écoles publiques, vins étrangers entrant à Cette, gages du précon ou trompette et du valet de ville, réparations de la halle et de l’hôtel de ville, loyer des écoles publiques, corps de garde, hôpital, bureau de santé, gages du maître d’école. Guy architecte, logement de l’Etat-major, vêtements donnés aux pauvres, réjouissances publiques, achat des offices municipaux, vingtième de l’industrie, hôpital Saint Eloi de Montpellier, ports des lettres et paquets, horloges de l’hôtel de ville et de la paroisse, feu de joie de la Saint Jean, etc.",
-  "intitule": "à 99 Comptes du trésorier",
+  "description": "Comptes du trésorier Ferme des boutiques et logements attenants à l’hôtel de ville, fermes de la boucherie et de la halle, réparations à l’abattoir, procès de la ville contre l’évêque d’Agde, comptes particuliers de la subvention, ferme des deniers sur la viande, vingtième sur l’industrie, les sœurs noires régentes des écoles publiques, vins étrangers entrant à Cette, gages du précon ou trompette et du valet de ville, réparations de la halle et de l’hôtel de ville, loyer des écoles publiques, corps de garde, hôpital, bureau de santé, gages du maître d’école. Guy architecte, logement de l’Etat-major, vêtements donnés aux pauvres, réjouissances publiques, achat des offices municipaux, vingtième de l’industrie, hôpital Saint Eloi de Montpellier, ports des lettres et paquets, horloges de l’hôtel de ville et de la paroisse, feu de joie de la Saint Jean, etc.",
+  "intitule": "Comptes du trésorier",
   "date_debut": 1770,
   "date_fin": 1789,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00120",
   "parent": null,
@@ -2900,8 +2900,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00121",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2924,8 +2924,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00122",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2948,8 +2948,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00123",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2972,8 +2972,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00124",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -2996,8 +2996,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00125",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3020,8 +3020,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00126",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3044,8 +3044,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00127",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3068,8 +3068,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00128",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3092,8 +3092,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00129",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3116,8 +3116,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00130",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3140,8 +3140,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00131",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3164,8 +3164,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00132",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3188,8 +3188,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00133",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3212,8 +3212,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00134",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3236,8 +3236,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00135",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3260,8 +3260,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00136",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3284,8 +3284,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00137",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3308,8 +3308,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00138",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3332,8 +3332,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00139",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3356,8 +3356,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00140",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3380,8 +3380,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00141",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3404,8 +3404,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00142",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3428,8 +3428,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00143",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3452,8 +3452,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00144",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3476,8 +3476,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00145",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3500,8 +3500,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00146",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 74-99",
+  "intitule_parent": "Comptes du trésorier"
  },
  {
   "source": "anc",
@@ -3560,16 +3560,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 102",
+  "cote": "CC 102-106",
   "dates": "1706-1769",
-  "description": "à 106 Droits de subvention sur le vin et sur la viande",
-  "intitule": "à 106 Droits de subvention sur le vin et sur la viande",
+  "description": "Droits de subvention sur le vin et sur la viande",
+  "intitule": "Droits de subvention sur le vin et sur la viande",
   "date_debut": 1706,
   "date_fin": 1769,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00149",
   "parent": null,
@@ -3596,8 +3596,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00150",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 102-106",
+  "intitule_parent": "Droits de subvention sur le vin et sur la viande"
  },
  {
   "source": "anc",
@@ -3620,8 +3620,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00151",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 102-106",
+  "intitule_parent": "Droits de subvention sur le vin et sur la viande"
  },
  {
   "source": "anc",
@@ -3644,8 +3644,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00152",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 102-106",
+  "intitule_parent": "Droits de subvention sur le vin et sur la viande"
  },
  {
   "source": "anc",
@@ -3668,8 +3668,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00153",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 102-106",
+  "intitule_parent": "Droits de subvention sur le vin et sur la viande"
  },
  {
   "source": "anc",
@@ -3692,8 +3692,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00154",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 102-106",
+  "intitule_parent": "Droits de subvention sur le vin et sur la viande"
  },
  {
   "source": "anc",
@@ -5888,16 +5888,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 180",
+  "cote": "CC 180-183",
   "dates": "1785-1789",
-  "description": "à 183 Deniers sur la viande de boucherie, presbytère, arbres plantés sur la place publique, nettoiement des rues, hôpital Saint-Charles, cadran de l'horloge de l'hôtel de ville, pavage des rues, intendant du Bureau de Santé, entretien du bâtiment des casernes, le trésorier-clavaire, subvention sur le vin, subvention sur la viande, l'hôpital Saint-Charles, l'œuvre de la Charité Miséricorde, ferme de la boucherie ; honoraires du lieutenant de maire, des consuls, du greffier consulaire, etc. Voir les comptes cotés CC 95 à 99",
-  "intitule": "à 183 Deniers sur la viande de boucherie, presbytère, arbres plantés sur la",
+  "description": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la place publique, nettoiement des rues, hôpital Saint-Charles, cadran de l'horloge de l'hôtel de ville, pavage des rues, intendant du Bureau de Santé, entretien du bâtiment des casernes, le trésorier-clavaire, subvention sur le vin, subvention sur la viande, l'hôpital Saint-Charles, l'œuvre de la Charité Miséricorde, ferme de la boucherie ; honoraires du lieutenant de maire, des consuls, du greffier consulaire, etc. Voir les comptes cotés CC 95 à 99",
+  "intitule": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la",
   "date_debut": 1785,
   "date_fin": 1789,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00246",
   "parent": "CC 119-183",
@@ -5924,8 +5924,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00247",
-  "parent": "CC 119-183",
-  "intitule_parent": "Pièces justificatives des comptes du trésorier de la communauté."
+  "parent": "CC 180-183",
+  "intitule_parent": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la"
  },
  {
   "source": "anc",
@@ -5948,8 +5948,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00248",
-  "parent": "CC 119-183",
-  "intitule_parent": "Pièces justificatives des comptes du trésorier de la communauté."
+  "parent": "CC 180-183",
+  "intitule_parent": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la"
  },
  {
   "source": "anc",
@@ -5972,8 +5972,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00249",
-  "parent": "CC 119-183",
-  "intitule_parent": "Pièces justificatives des comptes du trésorier de la communauté."
+  "parent": "CC 180-183",
+  "intitule_parent": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la"
  },
  {
   "source": "anc",
@@ -5996,8 +5996,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00250",
-  "parent": "CC 119-183",
-  "intitule_parent": "Pièces justificatives des comptes du trésorier de la communauté."
+  "parent": "CC 180-183",
+  "intitule_parent": "Deniers sur la viande de boucherie, presbytère, arbres plantés sur la"
  },
  {
   "source": "anc",
@@ -6008,16 +6008,16 @@
   "serie_titre": "Finances, impôts et comptabilité",
   "sous_serie": null,
   "sous_serie_titre": null,
-  "cote": "CC 184",
+  "cote": "CC 184-187bis",
   "dates": "1756-1788",
-  "description": "- Enregistrement des mandements délivrés par les consuls sur le 187bis trésorier de la communauté Entretien annuel de l'horloge de l'hôtel de ville, honoraires du maire et des consuls, logements du major et de l'aide major de la place, intérêts dus par la ville, hôpital Saint-Charles ; entretiens de deux pompes, placées aux fontaines de la ville ; habillement de l'archer chasse-gueux, gages du sonneur de la paroisse, hôpital Saint-Eloi de Montpellier, religieuses de la Visitation de Montpellier, corps de garde, etc.",
-  "intitule": "Enregistrement des mandements délivrés par les consuls sur le 187bis trésorier de la communauté Entretien annuel de…",
+  "description": "Enregistrement des mandements délivrés par les consuls sur le trésorier de la communauté Entretien annuel de l'horloge de l'hôtel de ville, honoraires du maire et des consuls, logements du major et de l'aide major de la place, intérêts dus par la ville, hôpital Saint-Charles ; entretiens de deux pompes, placées aux fontaines de la ville ; habillement de l'archer chasse-gueux, gages du sonneur de la paroisse, hôpital Saint-Eloi de Montpellier, religieuses de la Visitation de Montpellier, corps de garde, etc.",
+  "intitule": "Enregistrement des mandements délivrés par les consuls sur le",
   "date_debut": 1756,
   "date_fin": 1788,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "anc-00251",
   "parent": null,
@@ -6044,8 +6044,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00252",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 184-187bis",
+  "intitule_parent": "Enregistrement des mandements délivrés par les consuls sur le"
  },
  {
   "source": "anc",
@@ -6068,8 +6068,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00253",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 184-187bis",
+  "intitule_parent": "Enregistrement des mandements délivrés par les consuls sur le"
  },
  {
   "source": "anc",
@@ -6092,8 +6092,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00254",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 184-187bis",
+  "intitule_parent": "Enregistrement des mandements délivrés par les consuls sur le"
  },
  {
   "source": "anc",
@@ -6116,8 +6116,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00255",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 184-187bis",
+  "intitule_parent": "Enregistrement des mandements délivrés par les consuls sur le"
  },
  {
   "source": "anc",
@@ -6140,8 +6140,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "anc-00256",
-  "parent": null,
-  "intitule_parent": null
+  "parent": "CC 184-187bis",
+  "intitule_parent": "Enregistrement des mandements délivrés par les consuls sur le"
  },
  {
   "source": "anc",
@@ -11120,10 +11120,10 @@
   "serie_titre": "Lois et actes du pouvoir central (1790-1839)",
   "sous_serie": "1A",
   "sous_serie_titre": "Lois, arrêtés, proclamations et circulaires (1790-1839)",
-  "cote": "1A 33 tertio-2",
+  "cote": "1A 33 tertio-34",
   "dates": "1791",
-  "description": "5 octobre (i). Adm. du district : contrib. foncière et mobilière, 34 patentes ; (m). Dupin : lois sur le louage de la halle, \"les bâtiments…continuent d’appartenir à leurs propriétaires, la municipalité de Sette peut mettre les siens à loyer\".",
-  "intitule": "5 octobre (i)",
+  "description": "2, 5 octobre (i). Adm. du district : contrib. foncière et mobilière, patentes ; (m). Dupin : lois sur le louage de la halle, \"les bâtiments…continuent d’appartenir à leurs propriétaires, la municipalité de Sette peut mettre les siens à loyer\".",
+  "intitule": "2, 5 octobre (i)",
   "date_debut": 1791,
   "date_fin": 1791,
   "communicabilite_restreinte": false,
@@ -11132,8 +11132,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00464",
-  "parent": "1A 32-33 bis",
-  "intitule_parent": "23, 29 septembre (i)"
+  "parent": null,
+  "intitule_parent": null
  },
  {
   "source": "mod",
@@ -11888,10 +11888,10 @@
   "serie_titre": "Lois et actes du pouvoir central (1790-1839)",
   "sous_serie": "1A",
   "sous_serie_titre": "Lois, arrêtés, proclamations et circulaires (1790-1839)",
-  "cote": "1A 142 bis-2",
+  "cote": "1A 142 bis-146",
   "dates": "1793",
-  "description": "3, 9 octobre (i-m-a). Dupin (procur. général-syndic) : exemptions 146 du service militaire - armée des Pyrénées-Orientales ; avis et instruct. du min de l'Intérieur sur les secours ; Pavée (id). : consolidation de la dette publique. An II.",
-  "intitule": "3, 9 octobre (i-m-a)",
+  "description": "2, 3, 9 octobre (i-m-a). Dupin (procur. général-syndic) : exemptions du service militaire - armée des Pyrénées-Orientales ; avis et instruct. du min de l'Intérieur sur les secours ; Pavée (id). : consolidation de la dette publique. An II.",
+  "intitule": "2, 3, 9 octobre (i-m-a)",
   "date_debut": 1793,
   "date_fin": 1793,
   "communicabilite_restreinte": false,
@@ -11900,8 +11900,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00496",
-  "parent": "1A 140-142",
-  "intitule_parent": "1er janvier, 4 mai (i-a)"
+  "parent": null,
+  "intitule_parent": null
  },
  {
   "source": "mod",
@@ -12128,9 +12128,9 @@
   "serie_titre": "Lois et actes du pouvoir central (1790-1839)",
   "sous_serie": "1A",
   "sous_serie_titre": "Lois, arrêtés, proclamations et circulaires (1790-1839)",
-  "cote": "1A 154",
+  "cote": "1A 154 tertio-155",
   "dates": "1794",
-  "description": "23 flor., 1er prair. (a). Pavée (prés. du Conseil du district) : extraits des tertio -155 registres du Comité de Salut public de la Convention nationale sur le prix maximum des cochons sur pieds et les arbres abattus pour les fortifications.",
+  "description": "23 flor., 1er prair. (a). Pavée (prés. du Conseil du district) : extraits des registres du Comité de Salut public de la Convention nationale sur le prix maximum des cochons sur pieds et les arbres abattus pour les fortifications.",
   "intitule": "23 flor., 1er prair",
   "date_debut": 1794,
   "date_fin": 1794,
@@ -14552,10 +14552,10 @@
   "serie_titre": "Administration générale de la commune",
   "sous_serie": "1D",
   "sous_serie_titre": "Conseil municipal (1790-1982)",
-  "cote": "1D 1-98",
-  "dates": "1790-1982",
-  "description": "Délibérations municipales 104-106",
-  "intitule": "Délibérations municipales 104-106",
+  "cote": "1D 1-98, 104-106",
+  "dates": null,
+  "description": "Délibérations municipales 1790-1982",
+  "intitule": "Délibérations municipales 1790-1982",
   "date_debut": 1790,
   "date_fin": 1982,
   "communicabilite_restreinte": false,
@@ -14588,8 +14588,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00608",
-  "parent": "1D 1-98",
-  "intitule_parent": "Délibérations municipales 104-106"
+  "parent": "1D 1-98, 104-106",
+  "intitule_parent": "Délibérations municipales 1790-1982"
  },
  {
   "source": "mod",
@@ -14612,8 +14612,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00609",
-  "parent": "1D 1-98",
-  "intitule_parent": "Délibérations municipales 104-106"
+  "parent": "1D 1-98, 104-106",
+  "intitule_parent": "Délibérations municipales 1790-1982"
  },
  {
   "source": "mod",
@@ -14636,8 +14636,8 @@
   "niveau": "groupe",
   "annotations": "",
   "id": "mod-00610",
-  "parent": "1D 1-98",
-  "intitule_parent": "Délibérations municipales 104-106"
+  "parent": "1D 1-98, 104-106",
+  "intitule_parent": "Délibérations municipales 1790-1982"
  },
  {
   "source": "mod",
@@ -14756,8 +14756,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00615",
-  "parent": "1D 1-98",
-  "intitule_parent": "Délibérations municipales 104-106"
+  "parent": "1D 1-98, 104-106",
+  "intitule_parent": "Délibérations municipales 1790-1982"
  },
  {
   "source": "mod",
@@ -14780,8 +14780,8 @@
   "niveau": "groupe",
   "annotations": "",
   "id": "mod-00616",
-  "parent": "1D 1-98",
-  "intitule_parent": "Délibérations municipales 104-106"
+  "parent": "1D 1-98, 104-106",
+  "intitule_parent": "Délibérations municipales 1790-1982"
  },
  {
   "source": "mod",
@@ -17048,10 +17048,10 @@
   "serie_titre": "Administration générale de la commune",
   "sous_serie": "1D",
   "sous_serie_titre": "Conseil municipal (1790-1982)",
-  "cote": "1D 157-173",
-  "dates": "1802-1982",
-  "description": "Procès-verbaux 274-295",
-  "intitule": "Procès-verbaux 274-295",
+  "cote": "1D 157-173, 274-295",
+  "dates": null,
+  "description": "Procès-verbaux 1802-1982",
+  "intitule": "Procès-verbaux 1802-1982",
   "date_debut": 1802,
   "date_fin": 1982,
   "communicabilite_restreinte": false,
@@ -17084,8 +17084,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-00712",
-  "parent": "1D 157-173",
-  "intitule_parent": "Procès-verbaux 274-295"
+  "parent": "1D 157-173, 274-295",
+  "intitule_parent": "Procès-verbaux 1802-1982"
  },
  {
   "source": "mod",
@@ -17108,8 +17108,8 @@
   "niveau": "groupe",
   "annotations": "",
   "id": "mod-00713",
-  "parent": "1D 157-173",
-  "intitule_parent": "Procès-verbaux 274-295"
+  "parent": "1D 157-173, 274-295",
+  "intitule_parent": "Procès-verbaux 1802-1982"
  },
  {
   "source": "mod",
@@ -19952,10 +19952,10 @@
   "serie_titre": "Administration générale de la commune",
   "sous_serie": "2D",
   "sous_serie_titre": "Actes de l’administration municipale (1791-1982)",
-  "cote": "2D 1-32",
-  "dates": "1801-1982",
-  "description": "Actes et arrêtés du Maire 39-49, 51",
-  "intitule": "Actes et arrêtés du Maire 39-49, 51",
+  "cote": "2D 1-32, 39-49, 51",
+  "dates": null,
+  "description": "Actes et arrêtés du Maire 1801-1982",
+  "intitule": "Actes et arrêtés du Maire 1801-1982",
   "date_debut": 1801,
   "date_fin": 1982,
   "communicabilite_restreinte": false,
@@ -24368,10 +24368,10 @@
   "serie_titre": "Administration générale de la commune",
   "sous_serie": "3D",
   "sous_serie_titre": "Administration de la commune (1790-1979)",
-  "cote": "3D 119-122",
+  "cote": "3D 119-122, 133-146",
   "dates": "1896-1978",
-  "description": "Cabinet du Maire et adjoints 133-146, 155-163",
-  "intitule": "Cabinet du Maire et adjoints 133-146, 155-163",
+  "description": "Cabinet du Maire et adjoints 155-163",
+  "intitule": "Cabinet du Maire et adjoints 155-163",
   "date_debut": 1896,
   "date_fin": 1978,
   "communicabilite_restreinte": false,
@@ -24404,8 +24404,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-01017",
-  "parent": "3D 119-122",
-  "intitule_parent": "Cabinet du Maire et adjoints 133-146, 155-163"
+  "parent": "3D 119-122, 133-146",
+  "intitule_parent": "Cabinet du Maire et adjoints 155-163"
  },
  {
   "source": "mod",
@@ -24428,8 +24428,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-01018",
-  "parent": "3D 119-122",
-  "intitule_parent": "Cabinet du Maire et adjoints 133-146, 155-163"
+  "parent": "3D 119-122, 133-146",
+  "intitule_parent": "Cabinet du Maire et adjoints 155-163"
  },
  {
   "source": "mod",
@@ -24452,8 +24452,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-01019",
-  "parent": "3D 119-122",
-  "intitule_parent": "Cabinet du Maire et adjoints 133-146, 155-163"
+  "parent": "3D 119-122, 133-146",
+  "intitule_parent": "Cabinet du Maire et adjoints 155-163"
  },
  {
   "source": "mod",
@@ -24476,8 +24476,8 @@
   "niveau": "article",
   "annotations": "",
   "id": "mod-01020",
-  "parent": "3D 119-122",
-  "intitule_parent": "Cabinet du Maire et adjoints 133-146, 155-163"
+  "parent": "3D 119-122, 133-146",
+  "intitule_parent": "Cabinet du Maire et adjoints 155-163"
  },
  {
   "source": "mod",
@@ -25885,7 +25885,7 @@
   "description": "1790-17921.",
   "intitule": "1790-17921.",
   "date_debut": 1790,
-  "date_fin": 1792,
+  "date_fin": 1790,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42060,8 +42060,8 @@
   "dates": null,
   "description": "N°1805 à 2806.",
   "intitule": "N°1805 à 2806.",
-  "date_debut": 1805,
-  "date_fin": 2806,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42084,8 +42084,8 @@
   "dates": null,
   "description": "N°2807 à 3808.",
   "intitule": "N°2807 à 3808.",
-  "date_debut": 2807,
-  "date_fin": 3808,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42108,8 +42108,8 @@
   "dates": null,
   "description": "N°3809 à 4810.",
   "intitule": "N°3809 à 4810.",
-  "date_debut": 3809,
-  "date_fin": 4810,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42132,8 +42132,8 @@
   "dates": null,
   "description": "N°4811 à 5809.",
   "intitule": "N°4811 à 5809.",
-  "date_debut": 4811,
-  "date_fin": 5809,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42156,8 +42156,8 @@
   "dates": null,
   "description": "N°5810 à 6305.",
   "intitule": "N°5810 à 6305.",
-  "date_debut": 5810,
-  "date_fin": 6305,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42180,8 +42180,8 @@
   "dates": null,
   "description": "N°6306 à 7202.",
   "intitule": "N°6306 à 7202.",
-  "date_debut": 6306,
-  "date_fin": 7202,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42324,8 +42324,8 @@
   "dates": null,
   "description": "N°479 à 1094.",
   "intitule": "N°479 à 1094.",
-  "date_debut": 1094,
-  "date_fin": 1094,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42348,8 +42348,8 @@
   "dates": null,
   "description": "N°1095 à 1468.",
   "intitule": "N°1095 à 1468.",
-  "date_debut": 1095,
-  "date_fin": 1468,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42372,8 +42372,8 @@
   "dates": null,
   "description": "N°1469 à 2068.",
   "intitule": "N°1469 à 2068.",
-  "date_debut": 1469,
-  "date_fin": 2068,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42396,8 +42396,8 @@
   "dates": null,
   "description": "N°2069 à 2466.",
   "intitule": "N°2069 à 2466.",
-  "date_debut": 2069,
-  "date_fin": 2466,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42420,8 +42420,8 @@
   "dates": null,
   "description": "N°2467 à 2862.",
   "intitule": "N°2467 à 2862.",
-  "date_debut": 2467,
-  "date_fin": 2862,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42444,8 +42444,8 @@
   "dates": null,
   "description": "N°2863 à 3262.",
   "intitule": "N°2863 à 3262.",
-  "date_debut": 2863,
-  "date_fin": 3262,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42468,8 +42468,8 @@
   "dates": null,
   "description": "N°3263 à 3662.",
   "intitule": "N°3263 à 3662.",
-  "date_debut": 3263,
-  "date_fin": 3662,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42492,8 +42492,8 @@
   "dates": null,
   "description": "N°3656 à 4251.",
   "intitule": "N°3656 à 4251.",
-  "date_debut": 3656,
-  "date_fin": 4251,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42636,8 +42636,8 @@
   "dates": null,
   "description": "N°597 à 1190.",
   "intitule": "N°597 à 1190.",
-  "date_debut": 1190,
-  "date_fin": 1190,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42660,7 +42660,7 @@
   "dates": null,
   "description": "N°1191 à 1790.",
   "intitule": "N°1191 à 1790.",
-  "date_debut": 1191,
+  "date_debut": 1790,
   "date_fin": 1790,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -42684,8 +42684,8 @@
   "dates": null,
   "description": "N°1791 à 2386.",
   "intitule": "N°1791 à 2386.",
-  "date_debut": 1791,
-  "date_fin": 2386,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42708,8 +42708,8 @@
   "dates": null,
   "description": "N°2387 à 2990.",
   "intitule": "N°2387 à 2990.",
-  "date_debut": 2387,
-  "date_fin": 2990,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42732,8 +42732,8 @@
   "dates": null,
   "description": "N°2991 à 3596.",
   "intitule": "N°2991 à 3596.",
-  "date_debut": 2991,
-  "date_fin": 3596,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42756,8 +42756,8 @@
   "dates": null,
   "description": "N°3597 à 4000.",
   "intitule": "N°3597 à 4000.",
-  "date_debut": 3597,
-  "date_fin": 4000,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42780,8 +42780,8 @@
   "dates": null,
   "description": "N°4001 à 4400.",
   "intitule": "N°4001 à 4400.",
-  "date_debut": 4001,
-  "date_fin": 4400,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42804,8 +42804,8 @@
   "dates": null,
   "description": "N°4401 à 4900.",
   "intitule": "N°4401 à 4900.",
-  "date_debut": 4401,
-  "date_fin": 4900,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42828,8 +42828,8 @@
   "dates": null,
   "description": "N°4901 à 5100.",
   "intitule": "N°4901 à 5100.",
-  "date_debut": 4901,
-  "date_fin": 5100,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -42852,8 +42852,8 @@
   "dates": null,
   "description": "N°5101 à 5600.",
   "intitule": "N°5101 à 5600.",
-  "date_debut": 5101,
-  "date_fin": 5600,
+  "date_debut": null,
+  "date_fin": null,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
@@ -44964,7 +44964,7 @@
   "dates": null,
   "description": "Propriétés bâties, B 5 à B 1111 (1976).",
   "intitule": "Propriétés bâties, B 5 à B 1111 (1976).",
-  "date_debut": 1111,
+  "date_debut": 1976,
   "date_fin": 1976,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -44988,7 +44988,7 @@
   "dates": null,
   "description": "Propriétés bâties, C 3 à C 1136 (1976).",
   "intitule": "Propriétés bâties, C 3 à C 1136 (1976).",
-  "date_debut": 1136,
+  "date_debut": 1976,
   "date_fin": 1976,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -45156,7 +45156,7 @@
   "dates": null,
   "description": "Propriétés bâties, C 301 à C 1340 (1977).",
   "intitule": "Propriétés bâties, C 301 à C 1340 (1977).",
-  "date_debut": 1340,
+  "date_debut": 1977,
   "date_fin": 1977,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -45660,7 +45660,7 @@
   "dates": null,
   "description": "Propriétés bâties et non bâties, 845 à B 1149 (1979).",
   "intitule": "Propriétés bâties et non bâties, 845 à B 1149 (1979).",
-  "date_debut": 1149,
+  "date_debut": 1979,
   "date_fin": 1979,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -45684,7 +45684,7 @@
   "dates": null,
   "description": "Propriétés bâties et non bâties, B 1152 à C 1550 (1979).",
   "intitule": "Propriétés bâties et non bâties, B 1152 à C 1550 (1979).",
-  "date_debut": 1152,
+  "date_debut": 1979,
   "date_fin": 1979,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -45780,7 +45780,7 @@
   "dates": null,
   "description": "Propriétés bâties et non bâties, M 5 à M 1151 (1979).",
   "intitule": "Propriétés bâties et non bâties, M 5 à M 1151 (1979).",
-  "date_debut": 1151,
+  "date_debut": 1979,
   "date_fin": 1979,
   "communicabilite_restreinte": false,
   "provenance": null,
@@ -56386,7 +56386,7 @@
   "sous_serie_titre": "Elections (1790-1982)",
   "cote": "1K 13-47",
   "dates": "1900-1938",
-  "description": "Liste générale des électeurs. 13 1900. 14 1901. 15 1902. 16 1903. 17 1904. 18 1905. 19 1906. 20 1907. 21 1908. 22 1909. 23 1910. 24 1911. 25 1912. 26 1913. 27 1914. 28 1919. 29 1920. 30 1921. 31 1922. 32 1923. 33 1924. 34 1925. 35 1926. 36 1927. 37 1928. 38 1929. 39 1930. 40 1931. 41 1932. 42 1933. 43 1934. 44 1935. 45 1936. 46 1937. 47 1938. 1K 48-",
+  "description": "Liste générale des électeurs. 13 1900. 14 1901. 15 1902. 16 1903. 17 1904. 18 1905. 19 1906. 20 1907. 21 1908. 22 1909. 23 1910. 24 1911. 25 1912. 26 1913. 27 1914. 28 1919. 29 1920. 30 1921. 31 1922. 32 1923. 33 1924. 34 1925. 35 1926. 36 1927. 37 1928. 38 1929. 39 1930. 40 1931. 41 1932. 42 1933. 43 1934. 44 1935. 45 1936. 46 1937. 47 1938.",
   "intitule": "Liste générale des électeurs",
   "date_debut": 1900,
   "date_fin": 1938,
@@ -56408,20 +56408,20 @@
   "serie_titre": "Elections et personnel",
   "sous_serie": "1K",
   "sous_serie_titre": "Elections (1790-1982)",
-  "cote": "1K 48",
-  "dates": "1951-1952",
-  "description": "Listes électorales.",
-  "intitule": "Listes électorales.",
+  "cote": "1K 48-1",
+  "dates": null,
+  "description": "K48 Listes électorales. 1951-1952",
+  "intitule": "K48 Listes électorales",
   "date_debut": 1951,
   "date_fin": 1952,
   "communicabilite_restreinte": false,
   "provenance": null,
   "localisation": null,
-  "niveau": "article",
+  "niveau": "groupe",
   "annotations": "",
   "id": "mod-02351",
-  "parent": "1K 1-78",
-  "intitule_parent": "Listes et révision des listes électorales"
+  "parent": "1K 13-47",
+  "intitule_parent": "Liste générale des électeurs"
  },
  {
   "source": "mod",

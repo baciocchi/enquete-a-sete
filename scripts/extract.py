@@ -26,8 +26,8 @@ PAGE_NUM = re.compile(r"^\s{30,}\d{1,3}\s*$")
 SUFFIX = r"(?:\s?(?:bis|ter|tertio|quater|quarto))?"
 
 COTE = {
-    "anc": re.compile(r"^\s{0,3}(?P<cote>(?P<serie>AA|BB|CC|DD|EE|FF|GG|HH|II)\s?\d+(?:\s?[-–]\s?\d+)?" + SUFFIX + r")\b\s*(?P<rest>.*)$"),
-    "mod": re.compile(r"^\s*(?P<cote>(?P<ss>\d{1,2}\s?(?P<serie>[A-Z]))\s?\d+(?:\s?[-–]\s?\d+)?" + SUFFIX + r"(?:\s?[-–]\s?\d+)?)(?=[\s,.]|$)[,.]?\s*(?P<rest>.*)$"),
+    "anc": re.compile(r"^\s{0,3}(?P<cote>(?P<serie>AA|BB|CC|DD|EE|FF|GG|HH|II)\s?\d+" + SUFFIX + r"(?:\s?(?:[-–]|à)\s?\d+" + SUFFIX + r")?-?)(?=\s|$)\s*(?P<rest>.*)$"),
+    "mod": re.compile(r"^\s*(?P<cote>(?P<ss>\d{1,2}\s?(?P<serie>[A-Z]))\s?\d+(?:\s?[-–]\s?\d+)?" + SUFFIX + r"(?:[-–]\d+)?-?)(?=[\s,.]|$)[,.]?\s*(?P<rest>.*)$"),
     "J":   re.compile(r"^\s{0,3}(?P<cote>(?P<ss>\d+J)\s?\d+(?:\s?[-–]\s?\d+)?" + SUFFIX + r")\b\s*(?P<rest>.*)$"),
     "Fi":  re.compile(r"^\s{0,3}(?P<cote>(?P<ss>\d+\s?Fi)\s?\d+(?:\s?[-–]\s?\d+)?" + SUFFIX + r")\b\s*(?P<rest>.*)$", re.I),
 }
@@ -37,7 +37,7 @@ SS_HEAD_JFI = re.compile(r"^\s{5,}(?P<ss>\d+\s?(?:J|Fi))\s*$", re.I)
 
 
 def norm_cote(c):
-    c = re.sub(r"\s+", " ", c.strip()).replace("–", "-")
+    c = re.sub(r"\s+", " ", c.strip()).rstrip(",").replace("–", "-").replace(" à ", "-")
     c = re.sub(r"\s?-\s?", "-", c)
     c = re.sub(r"^(\d+) ?([A-Z]) ?(\d)", r"\1\2 \3", c)          # 1 K243 -> 1K 243
     c = re.sub(r"^(\d+) ?(Fi|FI|fi) ?(\d)", lambda m: f"{m.group(1)}Fi {m.group(3)}", c)
@@ -101,6 +101,18 @@ def parse_generic(key):
                     if t and not t.startswith(("Série", "Entrées", "Documents Figurés")):
                         ss_t = (ss_t + " " + t) if ss_t else t
                         continue
+            if isinstance(cur, dict) and cur.get("_cont") and key in ("anc", "mod"):
+                ind = 12 if cur["cote"].endswith("-") else 4
+                mc = re.match(r"^\s{0,%d}((?:bis|ter|tertio|quarto|quater)(?:\s?-\s?\d+)?|\d+\s?bis|-\s?\d+\w*|\d+(?:\s?[-,]\s?\d+)*,?)(?:\s+(.*))?$" % ind, line)
+                if mc and (cur["cote"].endswith(("-", ",")) and mc.group(1)[0] in "-0123456789" or mc.group(1)[0].isalpha()):
+                    tok = mc.group(1)
+                    sep = "" if cur["cote"].endswith("-") or tok.startswith("-") else " "
+                    cur["cote"] = norm_cote(cur["cote"] + sep + tok)
+                    if mc.group(2):
+                        cur["lignes"].append(mc.group(2).strip())
+                    cur["_cont"] = False
+                    continue
+                cur["_cont"] = False
             m = rx.match(line)
             if key in ("J", "Fi"):
                 dpos = re.search(r"\s(" + DATE_TOKEN + r")$", line)
@@ -135,6 +147,9 @@ def parse_generic(key):
                     "lignes": [rest.strip()] if rest.strip() else [],
                     "dates": date or pend_date,
                 }
+                cur["_cont"] = True
+                if re.match(r"^\s*" + re.escape(m.group("cote")) + r",", line):
+                    cur["cote"] += ","
                 if key == "mod" and cur["sous_serie"] != ss:
                     cur["sous_serie_titre"] = None
                 recs.append(cur)
@@ -217,8 +232,11 @@ def finish(r):
     if re.search(r"\bavant \d{4}", r.get("dates") or "") and r["date_debut"] == r["date_fin"]:
         r["date_debut"] = None
     if r["date_debut"] is None and r["date_fin"] is None and r["source"] in ("mod", "anc"):
-        r["date_debut"], r["date_fin"] = split_dates(text)  # dates citées dans l'analyse (ex. registres)
-    r.pop("lignes0", None)
+        lo, hi = (1200, 1800) if r["source"] == "anc" else (1600, 2026)
+        ys = [int(y) for y in re.findall(r"(?<![Nn]°)(?<![Nn]° )(?<!\d)(\d{4})(?!\d)", text) if lo <= int(y) <= hi]
+        if ys:  # dates citées dans l'analyse (ex. registres datés)
+            r["date_debut"], r["date_fin"] = min(ys), max(ys)
+    r.pop("lignes0", None); r.pop("_cont", None)
     r["communicabilite_restreinte"] = bool(re.search(r"COMMUNICABILIT[ÉE] RESTREINTE", text))
     dons = re.findall(r"[Dd]ons? de (?:(?:M\.|Mme|Mlle|Melle|Mmes|MM\.|Monsieur|Madame)\s?)?(?:et M\. )?([A-ZÉÈ][^.,;:]{2,120}?)(?=[.,;:]|$)", text)
     if not dons and r.get("sous_serie_titre") and re.match(r"^(Don|Fonds)\b", r["sous_serie_titre"]):

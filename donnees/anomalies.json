@@ -1,0 +1,3402 @@
+[
+ {
+  "type": "doublon interne",
+  "cote": "3G 1-5",
+  "source": "mod",
+  "page": 82,
+  "detail": "cote répétée deux fois de suite dans le même inventaire ; descriptions réunies",
+  "decision": "fusionnées"
+ },
+ {
+  "type": "doublon entre inventaires",
+  "cote": "1Fi 1",
+  "source": "CP",
+  "page": 1,
+  "detail": "présente dans Fi (p. 2) et CP (p. 1)",
+  "decision": "fiche globale de la Série Fi convertie en description de la sous-série 1Fi ; fiche détaillée (cartes postales) conservée"
+ },
+ {
+  "type": "complément",
+  "cote": "1Fi 347",
+  "source": "Fi",
+  "page": 2,
+  "detail": "provenance reprise de la Série Fi : Carte Postale : 39 - CETTE (Station Balnéaire) Coup de Mer vers la Jetée Don de M. Daniel BOURANDY",
+  "decision": "reportée"
+ },
+ {
+  "type": "complément",
+  "cote": "1Fi 348",
+  "source": "Fi",
+  "page": 2,
+  "detail": "provenance reprise de la Série Fi : Carte Postale : 54 - Cette - Un Coup de Mer Don de M. Daniel BOURANDY",
+  "decision": "reportée"
+ },
+ {
+  "type": "ajout",
+  "cote": "1Fi 933",
+  "source": "Fi",
+  "page": 2,
+  "detail": "carte absente de l'inventaire des cartes postales, connue par la Série Fi : Carte Postale : CETTE - Mont Saint-Clair Don de M. Daniel BOURANDY.",
+  "decision": "fiche créée"
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "1Fi",
+  "source": "Fi",
+  "page": null,
+  "detail": "numéros absents entre 1 et 933 : 781-789, 925-932",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "II",
+  "source": "anc",
+  "page": null,
+  "detail": "numéros absents entre 1 et 10 : 1-9",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "1A",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 226 : 34, 143-146, 155",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "1D",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 646 : 99-103, 107-156, 174-273, 298-397, 404-453, 485-514, 521-570, 582-631",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "1F",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 69 : 6-25",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "1K",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 525 : 79-91, 101-130, 132-141, 149-157, 181-210, 213-242, 259-288, 293-322, 358-387, 389-398, 413-442",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "2D",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 203 : 33-38, 50, 52-61, 120-169",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "2E",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 588 : 29-100, 196-300, 391-500",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "2K",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 235 : 4-13, 42-51, 81-90, 116-125, 132-141, 152-161, 170-179, 187-196, 209-218, 225-234",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "3D",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 163 : 14-63, 69-78, 81-90, 109-118, 123-132, 147-156",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "4F",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 90 : 32-44, 47-68",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "5E",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 107 : 18-23, 25-31, 89-103",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "5H",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 8 : 1",
+  "decision": null
+ },
+ {
+  "type": "lacune de cotes",
+  "cote": "7F",
+  "source": "mod",
+  "page": null,
+  "detail": "numéros absents entre 1 et 81 : 8-27, 47-66",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 50",
+  "source": "anc",
+  "page": 17,
+  "detail": "dates 1747-1751 hors de celles du groupe CC 49-73 (1750-1770)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 103",
+  "source": "anc",
+  "page": 19,
+  "detail": "dates 1770-1787 hors de celles du groupe CC 102-106 (1706-1769)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 104",
+  "source": "anc",
+  "page": 19,
+  "detail": "dates 1788-1789 hors de celles du groupe CC 102-106 (1706-1769)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 105",
+  "source": "anc",
+  "page": 19,
+  "detail": "dates 1729-1770 hors de celles du groupe CC 102-106 (1706-1769)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 106",
+  "source": "anc",
+  "page": 19,
+  "detail": "dates 1771-1789 hors de celles du groupe CC 102-106 (1706-1769)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 107",
+  "source": "anc",
+  "page": 19,
+  "detail": "dates 1750-1788 hors de celles du groupe CC 107-108 (1751-1789)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "CC 119-183",
+  "source": "anc",
+  "page": 20,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 120",
+  "source": "anc",
+  "page": 20,
+  "detail": "dates 1706-1712 hors de celles du groupe CC 119-121 (1707-1715)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 129",
+  "source": "anc",
+  "page": 21,
+  "detail": "dates 1714-1723 hors de celles du groupe CC 127-131 (1721-1725)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 143",
+  "source": "anc",
+  "page": 22,
+  "detail": "dates 1745-1746 hors de celles du groupe CC 143-149 (1746-1751)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 148",
+  "source": "anc",
+  "page": 23,
+  "detail": "dates 1750-1752 hors de celles du groupe CC 143-149 (1746-1751)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 151",
+  "source": "anc",
+  "page": 23,
+  "detail": "dates 1750-1753 hors de celles du groupe CC 150-153 (1751-1754)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 153",
+  "source": "anc",
+  "page": 23,
+  "detail": "dates 1747-1771 hors de celles du groupe CC 150-153 (1751-1754)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 158",
+  "source": "anc",
+  "page": 23,
+  "detail": "dates 1754-1771 hors de celles du groupe CC 154-158 (1754-1762)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "CC 237",
+  "source": "anc",
+  "page": 28,
+  "detail": "dates 1723-1758 hors de celles du groupe CC 237-239 (1735-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "DD 4",
+  "source": "anc",
+  "page": 29,
+  "detail": "dates 1756-1771 hors de celles du groupe DD 4-5 (1756-1756)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "DD 5",
+  "source": "anc",
+  "page": 29,
+  "detail": "dates 1784-1792 hors de celles du groupe DD 4-5 (1756-1756)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1A 151 bis",
+  "source": "mod",
+  "page": 10,
+  "detail": "dates 1794-1794 hors de celles du groupe 1A 150-151 (1793-1793)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1A 187 bis",
+  "source": "mod",
+  "page": 12,
+  "detail": "dates 1796-1796 hors de celles du groupe 1A 180-187 (1795-1795)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1D 484",
+  "source": "mod",
+  "page": 28,
+  "detail": "dates 1971-1971 hors de celles du groupe 1D 454-484 (1942-1968)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1D 580",
+  "source": "mod",
+  "page": 29,
+  "detail": "dates 1968-1971 hors de celles du groupe 1D 571-581 (1941-1970)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1D 581",
+  "source": "mod",
+  "page": 29,
+  "detail": "dates 1968-1971 hors de celles du groupe 1D 571-581 (1941-1970)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "3D 94",
+  "source": "mod",
+  "page": 36,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3D 144",
+  "source": "mod",
+  "page": 38,
+  "detail": "dates 1967-1971 hors de celles du groupe 3D 133-144 (1959-1968)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 2",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1941-1947 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 3",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1948-1951 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 4",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1952-1957 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 5",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1958-1963 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 6",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1964-1966 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7E 7",
+  "source": "mod",
+  "page": 52,
+  "detail": "dates 1967-1969 hors de celles du groupe 7E 1-7 (1917-1940)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1F 65",
+  "source": "mod",
+  "page": 57,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1F 66",
+  "source": "mod",
+  "page": 57,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1F 67",
+  "source": "mod",
+  "page": 57,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1F 68",
+  "source": "mod",
+  "page": 57,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2F 14",
+  "source": "mod",
+  "page": 58,
+  "detail": "dates 1904-1912 hors de celles du groupe 2F 10-14 (1870-1911)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "7F 4",
+  "source": "mod",
+  "page": 66,
+  "detail": "dates 1966-1974 hors de celles du groupe 7F 1-7 (1900-1973)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 23",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 24",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1G 25",
+  "source": "mod",
+  "page": 71,
+  "detail": "dates 1804-1804 hors de celles du groupe 1G 23-31 (1911-1970)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 26",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 27",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 28",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 29",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 30",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 31",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 32",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 33",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 34",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 35",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 36",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 37",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 38",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 39",
+  "source": "mod",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 40",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 41",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 42",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 43",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 44",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 45",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 46",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 47",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1G 48",
+  "source": "mod",
+  "page": 72,
+  "detail": "dates 1790-1790 hors de celles du groupe 1G 43-56 (1915-1970)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 49",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 50",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 51",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 52",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 53",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 54",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 55",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 56",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 58",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 59",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 60",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 61",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 62",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 63",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 64",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 65",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 66",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 67",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 68",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 69",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 70",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 71",
+  "source": "mod",
+  "page": 72,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 72",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 73",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 74",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 75",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 76",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 77",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 78",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 79",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 80",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 81",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 82",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 83",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 84",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 85",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 86",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 87",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 88",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 89",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 90",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 91",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 92",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 93",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 94",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 95",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 96",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 97",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 98",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 99",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 100",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 101",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 102",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 103",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 104",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 105",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 106",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 107",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 108",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 109",
+  "source": "mod",
+  "page": 73,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 110",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 111",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 112",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 113",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 114",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 115",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 116",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 117",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 118",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 119",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 120",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 121",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 122",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 123",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 124",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 125",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 126",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 127",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 128",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 129",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 130",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 131",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 132",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 133",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 134",
+  "source": "mod",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 180",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 181",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 182",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 183",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 184",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 185",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 186",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 187",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 188",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 189",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 190",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 191",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 192",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 193",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 194",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 195",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 196",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 197",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 198",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 199",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 200",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 201",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 202",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 203",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 204",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 205",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 206",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 207",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 208",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 209",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 210",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 211",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 212",
+  "source": "mod",
+  "page": 76,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 213",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 214",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 215",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 216",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 217",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 218",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 219",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 220",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 221",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 222",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 223",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1G 224",
+  "source": "mod",
+  "page": 77,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 5",
+  "source": "mod",
+  "page": 80,
+  "detail": "dates 1791-1793 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 6-10",
+  "source": "mod",
+  "page": 80,
+  "detail": "dates 1791-1791 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2G 6",
+  "source": "mod",
+  "page": 80,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2G 7",
+  "source": "mod",
+  "page": 80,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2G 8",
+  "source": "mod",
+  "page": 80,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2G 9",
+  "source": "mod",
+  "page": 80,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2G 10",
+  "source": "mod",
+  "page": 80,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 12",
+  "source": "mod",
+  "page": 80,
+  "detail": "dates 1791-1791 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 13",
+  "source": "mod",
+  "page": 80,
+  "detail": "dates 1791-1791 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 14",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1792-1792 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 15",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1793-1793 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 16",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1794-1794 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 17",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1790-1795 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 18",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1795-1795 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 19",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1795-1795 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 20",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1796-1796 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 21",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1797-1797 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 22",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1798-1798 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2G 23",
+  "source": "mod",
+  "page": 81,
+  "detail": "dates 1799-1799 hors de celles du groupe 2G 5-23 (1790-1790)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 1",
+  "source": "mod",
+  "page": 82,
+  "detail": "dates 1800-1801 hors de celles du groupe 3G 1-5 (1790-1799)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 2",
+  "source": "mod",
+  "page": 82,
+  "detail": "dates 1808-1824 hors de celles du groupe 3G 1-5 (1790-1799)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 3",
+  "source": "mod",
+  "page": 82,
+  "detail": "dates 1825-1828 hors de celles du groupe 3G 1-5 (1790-1799)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 4",
+  "source": "mod",
+  "page": 82,
+  "detail": "dates 1829-1832 hors de celles du groupe 3G 1-5 (1790-1799)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 5",
+  "source": "mod",
+  "page": 82,
+  "detail": "dates 1833-1835 hors de celles du groupe 3G 1-5 (1790-1799)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 13",
+  "source": "mod",
+  "page": 83,
+  "detail": "dates 1932-1964 hors de celles du groupe 3G 9-13 (1801-1957)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "3G 17",
+  "source": "mod",
+  "page": 83,
+  "detail": "dates 1947-1969 hors de celles du groupe 3G 14-17 (1837-1960)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 5",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 6",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 7",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 8",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 9",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 10",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 11",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 12",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 13",
+  "source": "mod",
+  "page": 84,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 24",
+  "source": "mod",
+  "page": 85,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 25",
+  "source": "mod",
+  "page": 85,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 28",
+  "source": "mod",
+  "page": 85,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 37",
+  "source": "mod",
+  "page": 86,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 64",
+  "source": "mod",
+  "page": 88,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1H 65",
+  "source": "mod",
+  "page": 88,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 47",
+  "source": "mod",
+  "page": 102,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 48",
+  "source": "mod",
+  "page": 102,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 49",
+  "source": "mod",
+  "page": 102,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 55",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 56",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 57",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 58",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 59",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 60",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 61",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 62",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 63",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 64",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 65",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 66",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6H 67",
+  "source": "mod",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1K 48-1",
+  "source": "mod",
+  "page": 111,
+  "detail": "dates 1951-1952 hors de celles du groupe 1K 13-47 (1900-1938)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1K 92",
+  "source": "mod",
+  "page": 112,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "1K 452",
+  "source": "mod",
+  "page": 126,
+  "detail": "dates 1930-1959 hors de celles du groupe 1K 443-453 (1816-1955)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "2K 91",
+  "source": "mod",
+  "page": 131,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 92",
+  "source": "mod",
+  "page": 131,
+  "detail": "dates 1810-1872 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 93",
+  "source": "mod",
+  "page": 131,
+  "detail": "dates 1806-1838 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 94",
+  "source": "mod",
+  "page": 131,
+  "detail": "dates 1832-1853 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 95",
+  "source": "mod",
+  "page": 131,
+  "detail": "dates 1836-1897 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 96",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1871-1895 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 97",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1875-1889 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 98",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1882-1898 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 99",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1884-1917 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 100",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1890-1909 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 101",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1907-1929 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 102",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1908-1914 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 103",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1918-1939 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 104",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1919-1929 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 105",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1921-1924 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 106",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1924-1934 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 107",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1938-1954 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 108",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1941-1948 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 109",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1947-1965 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 110",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1955-1968 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 111",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1962-1965 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 112",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1963-1967 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 113",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1971-1979 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 114",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1974-1979 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "date hors du groupe",
+  "cote": "2K 115",
+  "source": "mod",
+  "page": 132,
+  "detail": "dates 1978-1981 hors de celles du groupe 2K 91-115 (1982-1982)",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 1",
+  "source": "CP",
+  "page": 1,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 2",
+  "source": "CP",
+  "page": 1,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 12",
+  "source": "CP",
+  "page": 1,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 29",
+  "source": "CP",
+  "page": 2,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 33",
+  "source": "CP",
+  "page": 2,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 40",
+  "source": "CP",
+  "page": 3,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 47",
+  "source": "CP",
+  "page": 3,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 51",
+  "source": "CP",
+  "page": 3,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 74",
+  "source": "CP",
+  "page": 4,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 113",
+  "source": "CP",
+  "page": 6,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 129",
+  "source": "CP",
+  "page": 7,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 144",
+  "source": "CP",
+  "page": 7,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 147",
+  "source": "CP",
+  "page": 7,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 150",
+  "source": "CP",
+  "page": 8,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 155",
+  "source": "CP",
+  "page": 8,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 156",
+  "source": "CP",
+  "page": 8,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 168",
+  "source": "CP",
+  "page": 8,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 169",
+  "source": "CP",
+  "page": 8,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 173",
+  "source": "CP",
+  "page": 9,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 177",
+  "source": "CP",
+  "page": 9,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 178",
+  "source": "CP",
+  "page": 9,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 180",
+  "source": "CP",
+  "page": 9,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 189",
+  "source": "CP",
+  "page": 9,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 196",
+  "source": "CP",
+  "page": 10,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 208",
+  "source": "CP",
+  "page": 10,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 214",
+  "source": "CP",
+  "page": 11,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 218",
+  "source": "CP",
+  "page": 11,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 220",
+  "source": "CP",
+  "page": 11,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 237",
+  "source": "CP",
+  "page": 12,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 238",
+  "source": "CP",
+  "page": 12,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 253",
+  "source": "CP",
+  "page": 13,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 273",
+  "source": "CP",
+  "page": 14,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 324",
+  "source": "CP",
+  "page": 17,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 325",
+  "source": "CP",
+  "page": 17,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 327",
+  "source": "CP",
+  "page": 17,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 328",
+  "source": "CP",
+  "page": 17,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 329",
+  "source": "CP",
+  "page": 17,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 342",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 343",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 344",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 345",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 346",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 351",
+  "source": "CP",
+  "page": 18,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 363",
+  "source": "CP",
+  "page": 19,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 376",
+  "source": "CP",
+  "page": 20,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 387",
+  "source": "CP",
+  "page": 20,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 412",
+  "source": "CP",
+  "page": 21,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 444",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 449",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 451",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 452",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 453",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 460",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 461",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 462",
+  "source": "CP",
+  "page": 23,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 464",
+  "source": "CP",
+  "page": 24,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 467",
+  "source": "CP",
+  "page": 24,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 469",
+  "source": "CP",
+  "page": 24,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 470",
+  "source": "CP",
+  "page": 24,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 475",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 477",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 480",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 482",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 484",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 485",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 486",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 487",
+  "source": "CP",
+  "page": 25,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 620",
+  "source": "CP",
+  "page": 32,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 662",
+  "source": "CP",
+  "page": 34,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 893",
+  "source": "CP",
+  "page": 44,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 898",
+  "source": "CP",
+  "page": 44,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 909",
+  "source": "CP",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 913",
+  "source": "CP",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 919",
+  "source": "CP",
+  "page": 46,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "1Fi 933",
+  "source": "Fi",
+  "page": 2,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "4Fi 1",
+  "source": "Fi",
+  "page": 11,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 1",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 2",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 3",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 4",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 5",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "15Fi 6",
+  "source": "Fi",
+  "page": 45,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "17Fi 15",
+  "source": "Fi",
+  "page": 50,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "17Fi 61",
+  "source": "Fi",
+  "page": 53,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "26Fi 2",
+  "source": "Fi",
+  "page": 108,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "28Fi 1",
+  "source": "Fi",
+  "page": 112,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "5J 6",
+  "source": "J",
+  "page": 10,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "6J 7",
+  "source": "J",
+  "page": 19,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "9J 1",
+  "source": "J",
+  "page": 31,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "9J 2",
+  "source": "J",
+  "page": 31,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "9J 3",
+  "source": "J",
+  "page": 31,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "12J 6",
+  "source": "J",
+  "page": 39,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 1",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 2",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 3",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 4",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 5",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 6",
+  "source": "J",
+  "page": 43,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 7",
+  "source": "J",
+  "page": 44,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 8",
+  "source": "J",
+  "page": 44,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "14J 11",
+  "source": "J",
+  "page": 44,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "16J 1",
+  "source": "J",
+  "page": 51,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "18J 1",
+  "source": "J",
+  "page": 55,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "19J 2",
+  "source": "J",
+  "page": 58,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "21J 1",
+  "source": "J",
+  "page": 65,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "24J 1",
+  "source": "J",
+  "page": 71,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "26J 3",
+  "source": "J",
+  "page": 74,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "28J 1",
+  "source": "J",
+  "page": 78,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 2",
+  "source": "J",
+  "page": 86,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 16",
+  "source": "J",
+  "page": 89,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 17",
+  "source": "J",
+  "page": 89,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 19",
+  "source": "J",
+  "page": 90,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 21",
+  "source": "J",
+  "page": 91,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 23",
+  "source": "J",
+  "page": 92,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 34",
+  "source": "J",
+  "page": 97,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 36",
+  "source": "J",
+  "page": 97,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 46",
+  "source": "J",
+  "page": 100,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 51",
+  "source": "J",
+  "page": 102,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "32J 57",
+  "source": "J",
+  "page": 103,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 1",
+  "source": "J",
+  "page": 107,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 4",
+  "source": "J",
+  "page": 108,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 6",
+  "source": "J",
+  "page": 108,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 7",
+  "source": "J",
+  "page": 108,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 27",
+  "source": "J",
+  "page": 111,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 35",
+  "source": "J",
+  "page": 112,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 36",
+  "source": "J",
+  "page": 112,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "33J 61",
+  "source": "J",
+  "page": 114,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "34J 3",
+  "source": "J",
+  "page": 119,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ },
+ {
+  "type": "sans date",
+  "cote": "34J 6",
+  "source": "J",
+  "page": 120,
+  "detail": "aucune date dans l'inventaire",
+  "decision": null
+ }
+]
